@@ -359,11 +359,11 @@ Ara bé, no és gran cosa que algú juri de qualsevol manera, sinó on, com, en 
 ## Capítol 18
 **[18.1]** I què direm d'aquelles preguntes i interrogacions? No és cert que amb aquestes mateixes figures els arguments esdevenen molt més pràctics i solemnes? "O és que voleu anar d'aquí d'allà preguntant-vos els uns als altres: 'Es diu res de nou?' Doncs què hi pot haver de més nou que un home macedoni que fa la guerra a Grècia? 'Ha mort Filip?' 'No, per Zeus, però està malalt.' 'I què us importa? Car encara que li passi quelcom, aviat en fareu un altre Filip.'" I de nou diu: "Naveguem contra Macedònia". "On ancorem, doncs?", va preguntar algú. "La mateixa guerra trobarà els punts febles dels afers de Filip." Dit simplement, això hauria estat del tot inferior, però ara l'ímpetu entusiasta i el to agut de la pregunta i resposta, i el fet de respondre's a si mateix com si fos un altre, no sols ha fet més sublim l'expressió mitjançant la figura sinó també més convincent.
 
-**[18.2]** Perquè les emocions s'apoderen de l'auditori sobretot quan sembla que l'orador no les ha buscades, sinó que les ha fet néixer el moment; i la pregunta que un es fa a si mateix, amb la seva resposta, imita l'espontaneïtat de la passió. Quan algú ens interroga i ens irrita de sobte, responem a allò que ens han dit amb vehemència i amb tota sinceritat. Igualment, la figura de la pregunta i la resposta desvia l'oient i l'enganya, i li fa creure que cada punt, per ben meditat que estigui, ha brollat i s'ha dit a l'acte. I encara, a més (perquè el passatge d'Heròdot es considera un dels més sublims), si així […]
+**[18.2]** Perquè les emocions commouen més quan sembla que el qui parla no les busca a posta, sinó que les hi suscita el moment. I la pregunta que un es fa a si mateix, amb la seva resposta, imita la immediatesa de l'emoció. Els qui són interrogats per altres s'exalten a l'instant davant del que s'ha dit i repliquen amb ardor, des de la veritat mateixa. De la mateixa manera, la figura de pregunta i resposta fa creure a l'oient que cada punt, tot i haver estat meditat, ha sorgit i s'ha dit d'improvís; així l'arrossega i l'enganya. A més —perquè el passatge d'Heròdot es considera un dels més sublims—, si així [...]
 
 ## Capítol 19
 
-**[19.1]** […] sense lligam, les paraules surten disparades i com vessades, i gairebé s'avancen a qui parla. «I, quan es van trobar», diu Xenofont, «empenyien els escuts, lluitaven, mataven, morien.» I les paraules d'Euríloc: «Vam anar, com ordenaves, pel bosc espès, il·lustre Ulisses; vam veure en una fondalada unes cases belles, ben bastides.» Perquè les frases, tallades les unes de les altres i, tanmateix, atropellades, fan sentir una angoixa que alhora frena i empeny. Això és el que el poeta aconsegueix amb l'asíndeton.
+**[19.1]** [...] deslligades, les paraules surten en allau, com si es vessessin, i gairebé s'avancen al mateix qui parla. «I, escut contra escut», diu Xenofont, «empenyien, lluitaven, mataven, morien.» I les paraules d'Euríloc: «Vam anar, com ordenaves, pels boscos, il·lustre Odisseu; en una vall vam veure una bella casa ben bastida.» Perquè aquestes frases entrecortades i alhora precipitades donen la impressió d'una angoixa que frena i empeny a la vegada. Això és el que el poeta aconsegueix mitjançant l'asíndeton.
 
 ## Capítol 20
 **[20.1]** La convergència de figures també és especialment eficaç. Quan dues o tres s'uneixen com una associació, es combinen per aportar força, persuasió i bellesa. Això passa amb els passatges contra Medias, on es combinen anàfores i descripcions vívides entrellaçades amb asíndets: «Qui pega pot fer moltes coses, algunes de les quals la víctima ni seria capaç d'explicar a un altre: amb el gest, amb la mirada, amb la veu.
@@ -375,35 +375,39 @@ Ara bé, no és gran cosa que algú juri de qualsevol manera, sinó on, com, en 
 ## Capítol 22
 **[22.1]** De la mateixa categoria cal considerar els hipèrbats. Són el canvi d'ordre natural de paraules o pensaments i el caràcter més fidel d'una passió combativa. Tal com els que de debò s'enfaden, s'espanten, s'indignen o pateixen gelosia o qualsevol altra emoció —són moltes i innombrables les passions, ningú no podria dir quantes—, quan es proposen una cosa, sovint salten a una altra. Intercalen elements irracionals, després tornen als primers punts, i arrossegats d'una banda a l'altra per l'angoixa com per un vent capritxós, canvien de mil maneres l'ordre natural de paraules, pensaments i seqüència. Així entre els millors escriptors la imitació, mitjançant els hipèrbats, es dirigeix cap a les obres de la naturalesa. L'art és perfecte quan sembla naturalesa, i la naturalesa reeixida quan conté art sense que es noti.
 
-**[22.2]** Aquí tocava l'ordre natural: «Joni(e) s, ara és l'hora d'esforçar-se, perquè els nostres afers pengen del tall d'una navalla.» Però ell va desplaçar el vocatiu «Ions»: va entrar de ple en matèria, empès per la por, com qui, amb el perill ja a sobre, ni tan sols té temps d'adreçar-se als qui l'escolten. I després va capgirar també l'ordre dels pensaments. Abans de dir que cal esforçar-se (que és el que vol recomanar-los), n'exposa primer el motiu: «els nostres afers pengen del tall d'una navalla». Així no sembla que parli de coses pensades amb calma, sinó de coses que la necessitat li imposa.
+**[22.2]** Aquí hi havia l'ordre natural: «Homes de Jònia, ara és el moment d'afrontar fatigues, perquè ens ho juguem tot al tall d'una navalla.» Però ell va desplaçar l'apel·latiu «homes de Jònia»: va entrar de cop en matèria, empès per la por, i amb l'espant que tenia al damunt ni tan sols va tenir temps d'adreçar-se als oients. Després també va capgirar l'ordre de les idees. Abans de dir que cal que ells s'esforcin, que és el que els vol encomanar, n'exposa primer el motiu: «ens ho juguem tot al tall d'una navalla». Així no sembla que parli de coses meditades, sinó forçades per les circumstàncies.
 
-**[22.3]** Tucídides encara hi va més lluny: és insuperable a l'hora de separar amb hipèrbats fins i tot allò que, per naturalesa, forma un tot indissoluble. Demòstenes no és tan altiu com ell, però és el que més abusa d'aquest recurs. Amb les transposicions dona una forta sensació de combat i, per Zeus!, també d'improvisació. A més, arrossega els oients cap al risc dels hipèrbats llargs.
+**[22.3]** Tucídides encara més: ningú no el supera a l'hora de separar, amb hipèrbatons, fins i tot allò que per naturalesa forma un tot indivisible. Demòstenes no és tan obstinat com ell, però de tots és qui més abusa d'aquest recurs. Amb els hipèrbatons hi deixa veure un gran esperit combatiu i, certament, també l'empenta de qui parla d'improvís. I a sobre fa que els oients comparteixin el risc dels hipèrbatons llargs.
 
-**[22.4]** Sovint deixa en suspens la idea que havia començat a dir. Enmig, tot seguit, hi intercala una cosa darrere l'altra, com si vinguessin d'un altre indret, en un ordre estrany i discordant. Així sembla que el discurs s'ensorrarà del tot, i l'oient, amb la por al cos, s'angoixa i corre el mateix perill que l'orador. Però després, contra tota expectativa, al cap de molta estona, Demòstenes aporta al final, just al moment oportú, allò que feia tant que es buscava. I precisament pel risc i el precipici que comporten aquests hipèrbats, l'impacte és molt més fort. Estalviem els exemples, perquè són massa.
+**[22.4]** Sovint deixa en suspens la idea que havia començat a dir i, pel mig, hi va encabint, d'on sigui i en un ordre estrany i fora de lloc, una cosa rere l'altra. Així fa témer a l'oient que el discurs s'ensorrarà del tot i el força a compartir el risc amb l'orador, per l'angoixa. Després, contra tota previsió, al cap de molt, just al final i en el moment oportú, hi afegeix allò que feia temps que es buscava. I amb aquest risc mateix, amb aquest anar sempre vora el precipici dels hipèrbatons, commou molt més. Estalviem-nos els exemples, que serien massa.
 
 ## Capítol 23
 
-**[23.1]** Els anomenats políptons —acumulacions, canvis i gradacions— són, com saps, molt eficaços en la lluita oratòria, i contribueixen a l'ornament, a la sublimitat i a la passió. I què en direm de les alternances de casos, temps, persones, nombres i gèneres? Quanta varietat no donen a l'expressió, i com la desperten! Dic que, pel que fa als nombres, no són només aquests els que adornen: també ho fan els mots que, singulars per la forma, resulten plurals pel sentit si s'hi mira bé.
+**[23.1]** Els anomenats políptotons, és a dir, les acumulacions, els canvis i les gradacions, són, com saps, molt eficaços en la lluita oratòria i contribueixen a l'ornament, a tota mena d'elevació i a la passió. I què dir de les alternances de casos, temps, persones, nombres i gèneres? Com varien l'expressió i com la desperten! Perquè no són només les formes del nombre les que embelleixen aquelles paraules que, singulars en la forma, si hi tornem a mirar, resulten plurals pel sentit:
 
-**[23.2]** Per exemple, diu:
+**[23.2]** Tot seguit, diu el poeta, una gentada inexperta,
 
-un poble innombrable, escampat per les platges,
-va cridar davant la tonyina.
+escampada per la platja, es va posar a cridar per la tonyina.
 
-Però aquests altres casos mereixen més atenció: de vegades els plurals sonen més solemnes i fan més efecte per la pura munió del nombre. Així són, a Sòfocles, els versos sobre Èdip:
+Però val més la pena fixar-se en els casos en què els plurals sonen més grandiloqüents i fan impressió només per la multitud que el nombre suggereix. Així, en Sòfocles, les paraules d'Èdip:
 
 Oh noces, noces,
-ens vau engendrar, i després de sembrar-nos
-vau fer brotar de nou la mateixa llavor, i vau mostrar
-pares, germans, fills, sang d'una mateixa família,
-nuvies, esposes, mares, i tots els actes
-més vergonyosos que es fan entre els homes.
 
-Tot això és un sol nom, Èdip, i de l'altra banda Iocasta; però, tanmateix, el nombre, escampat en plurals, ha multiplicat també les desgràcies. I el mateix plural trobem en aquest altre vers:
+ens vau engendrar i, un cop engendrats,
 
-Van sortir uns Hèctors i uns Sarpedons.
+vau fer brollar de nou la mateixa llavor i vau mostrar
 
-I la frase de Plató sobre els atenesos, que ja hem citat en un altre moment: «Perquè ni Pèlops, ni Cadmes, ni Egiptes, ni Danaos, ni tants altres bàrbars de natura no conviuen amb nosaltres, sinó que hi vivim nosaltres mateixos, grecs de debò i no pas mig bàrbars», i la resta.
+pares, germans, fills, sang de parents,
+
+núvies, esposes, mares, i tot el que
+
+hi ha de més vergonyós entre els homes.
+
+Tot això és un sol nom, Èdip, i, pel que fa a l'altra, Jocasta. Tanmateix, el nombre, escampat en plurals, va multiplicar també les desgràcies. I igual passa en aquell vers:
+
+Sortiren Hèctors i Sarpedons.
+
+I el mateix en aquell passatge de Plató, que ja hem citat en un altre lloc, a propòsit dels atenesos: «Perquè ni Pèlops, ni Cadmes, ni Egiptes, ni Danaus, ni tants d'altres bàrbars de naturalesa no conviuen amb nosaltres; vivim aquí nosaltres mateixos, grecs i no pas mig bàrbars», i el que segueix.
 
 ---
 

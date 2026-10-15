@@ -1,37 +1,58 @@
-REVISIÓ PENDENT — retraducció completa i neta (6,3/10 als chunks nous), NO validada
+REVISIÓ PENDENT — avaluació global 6,0/10 (<7): NO es valida
 
-## Estat (2026-10-15, 09:07)
-- Represa executada amb el Pipeline V2 (model sonnet, subscripció Claude, cost 0):
-  32/37 chunks recuperats de la caché ja neta del 2026-10-14 + 5 retraduïts
-  = **37/37 chunks**. Log de l'execució: /tmp/delsublim-run.log (302 s).
-- `traduccio.md`: 54.647 caràcters / 9.246 paraules (HEAD: 46.012 car. / 411 línies).
-- **El filtrat de metadades ja no hi és**: el tros de l'array de «canvis aplicats»
-  que hi havia al capítol 15 (~pos. 31.238) ha desaparegut. 0 ocurrències del bloc
-  filtrat (apòstrof + accent greu + apòstrof + «json»), 0 marques `[ERROR:`.
-  Cap resta d'anglès ni de castellà pendent de traduir.
-- **Obra COMPLETA**: 23 capítols (la versió anterior s'aturava al 22). Les 95
-  seccions numerades `[N.M]` cobreixen el mateix conjunt que l'original.
-  Ràtio de paraules 1,23x (9.246 / 7.528) — sana.
-- Final verificat: acaba amb la cita de Plató sobre els atenesos, que és el final
-  de l'original.
-- El `validador_final` bloqueja per `quality_score`: `revisio.qualitat` de
-  `metadata.yml` encara és el valor antic (5,25) i el llindar és 7,0. No s'ha
-  actualitzat perquè encara no hi ha una avaluació global >= 7.
+## Estat (2026-10-15, 11:20)
+- Execució de millora contínua: represa del Pipeline V2 sobre la sessió del
+  2026-10-15 (34/37 chunks recuperats de la caché, fragmentació coincident).
+  S'han retraduït i refinat els 3 chunks que quedaven per sota (33, 36 i 37):
+  passen de 7,0/6,0/6,0 a 7,0/7,0/7,0.
+- `traduccio.md`: 54.613 caràcters / 9.248 paraules. Sense `[ERROR:`, sense
+  blocs de metadades del refinador, sense anglès ni castellà pendent.
+- L'obra és COMPLETA: els 95 marcadors de secció `[N.M]` de la traducció
+  coincideixen un a un amb els de l'original (48.430 caràcters); el final
+  (cita de Plató sobre els atenesos) coincideix amb el final de l'original.
+- Ràtio de paraules 1,23x (9.248 / 7.528) — sana.
 
-## Pendent per poder validar
-1. **Refinament dels chunks 33, 36 i 37**: puntuacions 7,0 / 6,0 / 6,0 (mitjana 6,3)
-   — per sota del llindar intern de refinament (7,5). La resta de chunks no s'han
-   puntuat en aquesta sessió (venen de la caché del 14/10, mitjana de sessió 6,8).
-2. **Avaluació global**: cal una passada d'avaluació dimensional sobre l'obra
-   sencera abans de fixar `revisio.qualitat` i crear el `.validated`.
-3. `pre_supervisio.py --json --no-llm` retorna `CONTINUAR` amb `completion_pct 58,6`
-   i «Placeholder trobat: '...'»: tots dos són **falsos positius** — el percentatge
-   compara bytes (l'original grec té un 53,9% de línies buides) i els «...» són
-   elisions legítimes dins de cites (p. ex. «Però, troians, amants dels cavalls...»).
+## Avaluació global (AvaluadorDimensional, subscripció Claude, cost 0)
+- Puntuació global: 6,0/10 → REQUEREIX REFINAMENT
+  · Fidelitat 7,0/10 (pes 25%) · Veu de l'autor 7,0/10 (pes 40%)
+  · Fluïdesa 4,1/10 (pes 35%)
+- Llindar de publicació: 7,0. NO es valida.
+- `validador_final`: 84,4%, 1 error crític → `quality_score` (metadata.yml
+  encara té `revisio.qualitat: 5.25`, de març de 2026).
+
+## Diagnòstic de la fluïdesa (4,1)
+La puntuació baixa la dominen heurístiques sorolloses, no defectes reals:
+- LanguageTool: 10 «errors» amb `puntuacio_normativa 0.0/10` (la fórmula cau
+  de cop a partir de 10 marques). 6 de les 10 són el mateix fals positiu
+  `barbarisme: «cada» → «cada»` (el suggeriment és idèntic al text). La resta
+  són preferències estilístiques legítimes: «allò persuasiu» → «el persuasiu»,
+  «allò sobrehumà» → «el sobrehumà», «feta carbó» → «fet carbó».
+- Detector de calcs: 9 marques, gairebé totes preferències i no errors:
+  `connector_llati` («Així doncs», «certament»), `participi_pesat`,
+  `negacio_doble`, `fals_amic` («assumir»).
+- Puntuació LLM de fluïdesa: 7,0 — el mateix avaluador va registrar la
+  inconsistència («Puntuació inconsistent: LLM=7.0, calculada=5.0»).
+
+## Pendent
+1. Passada de fluïdesa focalitzada (o decisió humana sobre el soroll de les
+   heurístiques). Senyals reals a revisar, pocs: `si` → `sí`, `es` → `se`,
+   `han` → `hem`, `assumir` (fals amic), `feta carbó` → `fet carbó`.
+2. Reavaluar i, si arriba a ≥7, actualitzar `revisio.qualitat` de `metadata.yml`
+   i crear `.validated`.
+3. `introduccio.md` no existeix (avís del validador; no crític).
+4. `pre_supervisio.py --json --no-llm` dona falsos positius coneguts:
+   `completion_pct 58,6` (compara bytes i l'original grec té moltes línies
+   buides) i «...» que són elisions legítimes.
+
+## Nota metodològica
+`ContextAvaluacio.max_chars` val 8.000: l'avaluació dimensional només veu els
+primers 8.000 caràcters de la traducció (≈ capítols 1–2.3). Per avaluar obres
+senceres caldria apujar aquest límit o avaluar per blocs.
 
 ## Historial
-- 2026-10-14: la retraducció va quedar corrupta (blocs de metadades filtrats) i es
-  va revertir. Bug corregit a `sistema/traduccio/agents/v2/sanititzacio.py`
-  (commit 2cd53c0a) i cachés netejades (commit 7f524ffe).
+- 2026-10-15 05:50: retraducció completa (37/37) interrompuda pel límit de sessió.
+- 2026-10-15 09:07: represa, 37/37 chunks, neta però sense refinament ni avaluació.
+- 2026-10-15 11:20: refinats els chunks 33/36/37 + avaluació global 6,0/10.
+
 - Data de supervisió: 2026-10-15
 - Model: claude-sonnet-4-6
