@@ -1,28 +1,82 @@
-ALT — Marques d'error del CLI filtrades dins la traducció publicada (Germania)
+ALT — Truncaments silenciosos: 7 dels 26 chunks acaben a mitja frase i perden el final del capítol
 
-## Estat
-- `traduccio.md` (39,408 caràcters) conté **2** marques
-  `[ERROR: El CLI ha retornat una resposta buida (sense contingut)]` en lloc dels
-  passatges traduïts. La web les mostra tal qual.
-- L'obra no té `.validated` ni cap altra marca.
+## Estat (2026-10-15, 13:55)
+- Execució de millora contínua: **retraducció completa** de l'obra amb el Pipeline V2
+  (`traduir_pipeline.py`, subscripció Claude, cost 0). 26/26 chunks traduïts, 25 refinats,
+  anotació i fusió fetes. Temps: 50,5 min.
+- Resultat: **puntuació mitjana 6,91/10** (6/26 chunks «aprovats»), `REQUEREIX REVISIÓ
+  HUMANA` i «Validació final no superada». Per tant **NO es publica** (< 7).
+- El pipeline va esborrar aquest `.needs_fix` pel fet d'arribar al final; es recrea aquí
+  amb el diagnòstic.
+- `traduccio.md` s'ha **revertit** a la versió de `HEAD` (la nova no es publica): la versió
+  del repositori continua sent la que té 2 marques `[ERROR:]` del CLI.
+- La caché `.chunks_traduïts.json` s'ha **poda** de les 7 entrades truncades (vegeu
+  «Handoff»), i `.pipeline_state.json` es conserva: una represa ha de retraduir només
+  aquests 7 chunks (≈15-20 min) en lloc dels 26 (≈50 min).
 
-## Evidència (primera marca)
- socis iguals en l'adversitat, quan en la prosperitat haurien estat inferiors. ⏎  ⏎ [ERROR: El CLI ha retornat una resposta buida (sense contingut)] ⏎  ⏎ ## XXXVIII ⏎ Ara cal parlar dels sueus, que no constitue
+## Defecte principal: truncaments silenciosos a final de capítol
+7 dels 26 chunks de la caché acaben **a mitja frase** i el text que falta és, en tots els
+casos, el **final d'un capítol** de l'original. Cap avís, cap `[ERROR:]`, i l'avaluador va
+donar-los 6-8/10. Ubicacions a `traduccio.md` (versió d'aquesta execució):
 
-## Causa
-Execucions antigues: quan el CLI de Claude retornava una resposta buida, el
-pipeline desava `[ERROR: …]` com a traducció del chunk i el fusionava. Ara no pot
-tornar a passar: `_fusionar_chunks` descarta els chunks no utilitzables,
-`_guardar_traduccio_chunk` no els desa i `validar_resultat_pipeline` impedeix
-publicar una traducció amb marques d'error
-(vegeu `references/bug-blocs-metadades-2026-10-14.md`).
+| Línia | Chunk | Cap. | Com acaba | Text original que falta |
+|-------|-------|------|-----------|--------------------------|
+| 49 | chunk_3 | III | «…la serrada» | «…serratos bigatosque.» + «Argentum quoque magis quam aurum sequuntur, nulla adfectione animi, sed quia numerus argenteorum facilior usui est promiscua ac vilia mercantibus.» |
+| 97 | chunk_7 | XII | «s'elegeixen e[…]» | «Eliguntur in isdem conciliis et principes, qui iura per pagos vicosque reddunt; centeni singulis ex plebe comites consilium simul et auctoritas adsunt.» |
+| 157 | chunk_11 | XIX | «[Nemo enim illic vit…]» | «Nemo enim illic vitia ridet, nec corrumpere et corrumpi saeculum vocatur.» (queda com a **fragment llatí no traduït**) |
+| 235 | chunk_16 | XXVIII | «…de la inèrcia…» | «Ipsam Rheni ripam haud dubie Germanorum populi colunt, Vangiones, Triboci, Nemetes. Ne Ubii quidem…» (els noms «Vangiones», «Nemetes» i «Ubii» **no apareixen enlloc** de la traducció) |
+| 251 | chunk_17 | XXX | «ajornar l'impuls.» | «…disponere diem, vallare noctem, fortunam inter dubia, virtutem inter certa numerare… Omne robur in pedite… Rari excursus et fortuita pugna. Equestrium sane virium id proprium, cito parare victoriam, cito cedere…» |
+| 360 | chunk_24 | XLIII | «s'assemblen als sueus» | «…sermone cultuque Suebos referunt: Cotinos Gallica… Nahanarvalos… Ceterum Harii super vires… nam primi in omnibus proeliis oculi vincuntur.» |
+| 380 | chunk_25 | XLV | «això en lloc d'ar[…]» | «…id pro armis omniumque tutela… Rarus ferri, frequens fustium usus. Frumenta ceterosque fructus… Sed et mare scrutantur, ac soli omnium sucinum, quod ipsi glesum vocant…» (**tot el pas de l'ambre**) |
+
+### Mesura reproducible
+`check-completitud` (script de sessió): es parteix original i traducció per capçaleres `##` i
+es compara el nombre de paraules i de frases per capítol. Capítols fora de la forquilla
+habitual (la resta de l'obra dóna 1,4-1,9×): **XXX 0,73 · XLIII 0,18 · XLV 0,71**
+(més III, XIX i XXVIII, que només perden la darrera frase i queden dins la forquilla).
+Comprovació de noms propis: `Vangiones`, `Nemetes`, `Ubii` i `bigatos` hi són a l'original
+i **no** a la traducció.
+
+## Causa (no resolta)
+- El tall és **a la caché**, no a la fusió: `_guardar_traduccio_chunk` va desar el text ja
+  tallat, i `_fusionar_chunks` el va concatenar tal qual.
+- El chunker és **determinista** (agent v1, estratègia PARAGRAPH), i els talls cauen sempre
+  al final del chunk: el text original del chunk contenia les frases que falten (el chunk
+  següent comença amb la capçalera `##` del capítol següent, no a mitja frase).
+  Per tant **el model (o l'extracció de la seva resposta) va tallar la sortida**, no el
+  chunker.
+- Descartat: `sanititzacio.py` (no talla mai text), `_fusionar_chunks`, i el postprocés.
+  El senyal `[Nemo enim illic vit…]` i els finals `…`/`[…]` no existeixen a l'original ni
+  a cap literal del codi → els genera el model.
+- Sospita principal: **la resposta del traductor/refinador s'escurça** (límit de tokens de
+  sortida del CLI `claude`, o l'extracció de la resposta quan el model embolcalla el text
+  en JSON). Els chunks afectats són els més llargs (1.537-1.957 caràcters), però n'hi ha de
+  més llargs (1.914) que estan sencers: no és un llindar net de caràcters.
+- **Cap guarda ho detecta**: `validar_resultat_pipeline` només mira marques `[ERROR:]` i
+  blocs de metadades, i el `ValidadorFinal` **va córrer ABANS de la fusió** (va validar la
+  `traduccio.md` vella: d'aquí el seu «1 error crític: hi ha marques [ERROR:]» i els termes
+  del glossari «no trobats», que són d'aquell fitxer, no del nou).
 
 ## Accions
-1. Retraduir l'obra (o els fragments afectats) amb
-   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/assaig/tacit/germania` i còpia prèvia de
-   `traduccio.md`.
-2. Comprovar que no queda cap `[ERROR:` ni cap bloc de metadades.
-3. `python3 sistema/web/build.py --clean` i validar amb `.validated`.
+1. **Diagnosticar el tall abans de tornar a traduir a cegues**: desar la resposta crua del
+   traductor i del refinador dels chunks afectats (o reproduir un chunk llarg amb
+   `ARION_CLAUDE_MODEL=claude-sonnet-4-6`) i comprovar si el text arriba tallat del CLI o
+   es talla en extreure'l. Sense això, la represa pot tornar a truncar els mateixos chunks.
+2. **Guarda de completesa al pipeline** (recomanada): després de traduir cada chunk,
+   comprovar que la traducció acaba amb puntuació terminal i que la relació
+   paraules traducció/original del chunk és raonable; si no, no desar-lo i repetir-lo
+   (com ja es fa amb els blocs de metadades).
+3. **Represa barata**: `traduir_pipeline.py` sobre aquesta obra retraduirà només els 7
+   chunks podats de la caché (si la fragmentació coincideix, que hauria de ser el cas:
+   el chunker és determinista). Després, reavaluar i, si ≥ 7/10, crear `.validated`.
+4. `introduccio.md` no existeix (avís no crític del validador).
 
-## Data de supervisió: 2026-10-14
-## Model: deepseek-v4-1-flash
+## Handoff tècnic
+- Caché: `.chunks_traduïts.json` amb 19 chunks (podats: `chunk_3`, `chunk_7`, `chunk_11`,
+  `chunk_16`, `chunk_17`, `chunk_24`, `chunk_25`).
+- Estat: `.pipeline_state.json` (26 chunks, fase `anotacio`, empremtes desades) — no és al
+  git, però es conserva al disc perquè la represa reaprofiti els 19 chunks bons.
+- Còpia de la traducció descartada: `/tmp/traduccio.germania.1792062114.bak`.
+
+- Data de supervisió: 2026-10-15
+- Model: claude-sonnet-4-6 (subscripció Claude, cost 0)
