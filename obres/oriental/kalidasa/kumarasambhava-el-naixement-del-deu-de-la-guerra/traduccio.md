@@ -1463,7 +1463,8 @@ _Ni va esperar el toc de la donzella._[] Es refereix a la creença hindú segons
 "I doubt not, the flowers of that garden sweet
   Rejoiced in the sound of her gentle feet."
                                                     _Sensitive Plant._
-["No dubto que les flors d'aquell jardí dolç / es van alegrar del so dels seus peus gentils."]
+"No dubto que les flors d'aquell jardí dolç
+  es van alegrar del so dels seus peus gentils."
 _Agrupant les síl·labes._[] Aquesta comparació sembla forçada més del que s'escau al gust europeu. Kālidāsa no es conforma amb anomenar el ram de mango la Fletxa de l'Amor; ha de dir-nos que les seves fulles són les plomes i que les abelles l'han marcat amb el nom del propietari.
 _Aquella flor bellíssima._[] La _karṇikāra_.
 _El seu tilaka florit._[] Nom d'un arbre; també significa una marca feta amb terres de colors o ungüents al front i entre les celles, ja sigui com a ornament o com a distintiu sectari; el poeta pretén que la paraula transmeti totes dues idees alhora. En aquest passatge hi ha una altra comparació del ram de mango: l'anomena el _llavi_ de l'Amor; el seu carmí és el vermell de l'alba, i el seu cosmètic més fosc són les abelles que s'hi amunteguen. Per la pràctica universal de tenyir els llavis, els poetes sànscrits parlen constantment dels seus "matisos vermellosos", etc., com quedarà prou evident al llarg d'aquesta obra.

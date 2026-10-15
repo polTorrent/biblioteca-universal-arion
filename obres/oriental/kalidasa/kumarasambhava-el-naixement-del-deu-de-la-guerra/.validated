@@ -1,1 +1,29 @@
-7.5
+data: 2026-10-15
+puntuacio: 7.5/10
+supervisor: Hermes (supervisió automàtica) — correcció del bloc filtrat
+
+verificacions:
+  - `sembla_metadades(traduccio.md)` i `te_bloc_metadades(traduccio.md)` → False
+    (abans de la correcció, True: array JSON del refinador filtrat a la nota de
+    Shelley, ~pos. 91.323 del fitxer).
+  - 0 marques `[ERROR:` i cap línia amb JSON a `traduccio.md` (97.055 caràcters).
+  - `core/validador_final.py`: 27/31 checks, `pot_publicar: true`, 0 errors crítics
+    (4 avisos no obligatoris: `introduccio.md` absent; termes del glossari en IAST
+    (Himālaya, Maināka…) que a la traducció surten catalanitzats; «1879» llegit com
+    a unitat inventada per `recompte_unitats`).
+  - `.chunks_traduïts.json`: 67 chunks, tots nets (`neteja_blocs_metadades.py`,
+    mode simulació: 1.063 chunks revisats al catàleg, 0 canvis).
+  - `pre_supervisio.py --no-llm`: cap error real (`real_errors: 0`); el
+    `completion_pct` 77,2 % i el placeholder «...» són falsos positius coneguts en
+    obres en vers.
+  - `sistema/web/build.py --clean` i `check_links.py` sense errors.
+
+correccions_aplicades:
+  - Nota del Cant III (cita de Shelley, _The Sensitive Plant_): l'array JSON
+    filtrat `["No dubto que les flors d'aquell jardí dolç / es van alegrar del so
+    dels seus peus gentils."]` s'ha substituït pel vers net, sense tanques JSON.
+
+nota:
+  - La puntuació 7,5/10 és la vigent (metadata `revisio.qualitat` i `.validated`
+    anterior); la intervenció del 2026-10-15 és una correcció puntual d'un
+    fragment filtrat, sense retraducció.
