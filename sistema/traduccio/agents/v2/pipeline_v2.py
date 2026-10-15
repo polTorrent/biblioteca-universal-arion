@@ -51,6 +51,7 @@ from agents.v2.analitzador_pre import AnalitzadorPreTraduccio, SelectorExemplesF
 from agents.v2.traductor_enriquit import TraductorEnriquit
 from agents.v2.avaluador_dimensional import AvaluadorDimensional, AvaluadorSimple
 from agents.v2.refinador_iteratiu import RefinadorIteratiu
+from agents.v2.verificador_completesa import ResultatCompletesa, VerificadorCompletesa
 from agents.v2.sanititzacio import (
     acaba_amb_terminador,
     detectar_truncament,
@@ -155,6 +156,16 @@ class ConfiguracioPipelineV2(BaseModel):
     llindars: LlindarsAvaluacio = Field(default_factory=lambda: LLINDARS_DEFAULT)
     usar_avaluador_simple: bool = Field(default=True, description="Usar avaluador simplificat (1 criteri) en lloc de 3")
     llindar_qualitat: float = Field(default=8.0, description="Llindar mínim per aprovar amb avaluador simple")
+
+    # Completessa (cap passatge oms en silenci)
+    verificar_completesa: bool = Field(
+        default=True,
+        description="Comprovar amb un agent que cada chunk no omet cap passatge de l'original",
+    )
+    max_reparacions_completesa: int = Field(
+        default=1, ge=0, le=3,
+        description="Intents de reparar un chunk amb omissions abans de rebutjar-lo",
+    )
 
     # Anotació crítica
     generar_anotacions: bool = Field(default=True, description="Generar notes crítiques automàticament")
@@ -331,6 +342,11 @@ class PipelineV2:
         self.traductor = TraductorEnriquit(agent_config, logger)
         self.avaluador = AvaluadorDimensional(agent_config, self.config.llindars, logger)
         self.refinador = RefinadorIteratiu(agent_config, self.config.llindars, logger)
+        self.verificador_completesa = (
+            VerificadorCompletesa(agent_config, logger)
+            if self.config.verificar_completesa
+            else None
+        )
 
         # Selector d'exemples
         self.selector_exemples = SelectorExemplesFewShot(corpus_path)
@@ -992,6 +1008,7 @@ class PipelineV2:
             resultats_chunks: list[ResultatChunk] = []
             puntuacions: list[float] = []
             chunks_truncats: list[int] = []
+            chunks_incomplets: list[int] = []
 
             # Obtenir chunks pendents (per represes)
             chunks_pendents = set()
@@ -1049,10 +1066,26 @@ class PipelineV2:
                     # amb metadades internes (JSON del refinador) filtrades o tallada.
                     traduccio_neta, motiu = netejar_i_validar(resultat_chunk.traduccio_final)
                     resultat_chunk.traduccio_final = traduccio_neta
+                    # Guarda estructural: un chunk que acaba a mitja frase no es
+                    # pot publicar ni desar (es retraduirà).
                     if motiu is None:
                         motiu = detectar_truncament(chunk, traduccio_neta)
                         if motiu is not None:
                             chunks_truncats.append(i + 1)
+
+                    # Completessa: `detectar_truncament` no veu una traducció que
+                    # acaba amb punt però ha perdut un passatge sencer a dins
+                    # (cas de germania: caps. VIII, XIV i XLVI). Això ho mira un
+                    # agent, i si hi ha omissions amb cos intenta reparar-les.
+                    if motiu is None and self.verificador_completesa:
+                        traduccio_neta, veredicte = self._verificar_i_reparar_completesa(
+                            chunk, traduccio_neta, chunk_index=i
+                        )
+                        resultat_chunk.traduccio_final = traduccio_neta
+                        if veredicte is not None and not veredicte.pot_publicar:
+                            chunks_incomplets.append(i + 1)
+                            motiu = f"hi falta contingut de l'original — {veredicte.resum()}"
+
                     if motiu is not None:
                         resultat_chunk.aprovat = False
                         error_msg = f"Chunk {i+1} amb contingut no utilitzable: {motiu}"
@@ -1157,17 +1190,26 @@ class PipelineV2:
             temps_fases["traduccio"] = sum(r.temps_processament for r in resultats_chunks)
 
             # ═══════════════════════════════════════════════════════════════
-            # GUARDA: cap chunk tallat pot arribar a la fusió
+            # GUARDA: cap chunk tallat o incomplet pot arribar a la fusió
             # ═══════════════════════════════════════════════════════════════
-            # Un chunk tallat (la traducció s'atura a mitja frase) no s'ha desat
-            # a la caché i es tornarà a traduir a la propera execució. Publicar-lo
-            # faria perdre el final d'un capítol en silenci (cas de germania,
-            # 2026-10-15), així que aquí s'atura el pipeline SENSE escriure res.
-            if chunks_truncats:
-                missatge = (
-                    "chunks tallats (la traducció s'atura a mitja frase; no es "
-                    "publica res): " + ", ".join(f"chunk_{c}" for c in chunks_truncats)
-                )
+            # Un chunk tallat (la traducció s'atura a mitja frase) o amb omissions
+            # de contingut no s'ha desat a la caché i es tornarà a traduir a la
+            # propera execució. Publicar-lo faria perdre contingut de l'original en
+            # silenci (cas de germania, 2026-10-15), així que aquí s'atura el
+            # pipeline SENSE escriure res.
+            if chunks_truncats or chunks_incomplets:
+                trossos = []
+                if chunks_truncats:
+                    trossos.append(
+                        "chunks tallats (la traducció s'atura a mitja frase): "
+                        + ", ".join(f"chunk_{c}" for c in chunks_truncats)
+                    )
+                if chunks_incomplets:
+                    trossos.append(
+                        "chunks amb omissions de contingut: "
+                        + ", ".join(f"chunk_{c}" for c in chunks_incomplets)
+                    )
+                missatge = "No es publica res — " + "; ".join(trossos)
                 errors.append(missatge)
                 print(f"[Pipeline] {missatge}")
                 if self.estat:
@@ -1815,6 +1857,66 @@ resumeixis, no escurcis i no ometis res. Ha de sonar natural en català."""
             if self.logger:
                 self.logger.log_warning("Pipeline", f"Error en refinament simple: {e}")
             return traduccio
+
+    def _verificar_i_reparar_completesa(
+        self, text_original: str, traduccio: str, chunk_index: int = 0
+    ) -> tuple[str, "ResultatCompletesa | None"]:
+        """Comprova la completesa d'un chunk i intenta reparar les omissions.
+
+        La guarda estructural (`detectar_truncament`) només veu els talls a mitja
+        frase. Una traducció pot acabar amb punt i, tot i així, haver perdut un
+        passatge sencer de l'original (cas de germania, 2026-10-15). Aquí es
+        pregunta a un agent i, si confirma omissions amb cos, es refina el chunk
+        dient-li exactament què falta (màxim `max_reparacions_completesa`).
+
+        Args:
+            text_original: Text original del chunk, sencer.
+            traduccio: Traducció actual del chunk.
+            chunk_index: Índex (0-based) per als logs.
+
+        Returns:
+            ``(traducció, veredicte)``. El veredicte és ``None`` si el pipeline no
+            té verificador. Si la verificació no s'ha pogut fer, el veredicte porta
+            `error` i no bloqueja res.
+        """
+        if self.verificador_completesa is None:
+            return traduccio, None
+
+        veredicte = self.verificador_completesa.verificar(text_original, traduccio)
+        if veredicte.error:
+            if self.logger:
+                self.logger.log_warning(
+                    "Completesa",
+                    f"Chunk {chunk_index + 1}: completesa no verificada ({veredicte.error})",
+                )
+            return traduccio, veredicte
+
+        intents = 0
+        while veredicte.omissions_confirmades and intents < self.config.max_reparacions_completesa:
+            intents += 1
+            problemes = [
+                f"falta aquest passatge de l'original: «{o.fragment_original[:300]}»"
+                for o in veredicte.omissions_confirmades
+            ]
+            if self.logger:
+                self.logger.log_warning(
+                    "Completesa",
+                    f"Chunk {chunk_index + 1}: {veredicte.resum()} — intent {intents} de reparació",
+                )
+            print(f"[Pipeline] Chunk {chunk_index + 1}: {veredicte.resum()} — reparant...")
+
+            nova = self._refinar_simple(
+                text_original=text_original,
+                traduccio=traduccio,
+                problemes=problemes,
+                suggeriments=["recupera el passatge que falta sense tocar la resta del text"],
+            )
+            if nova == traduccio:
+                break  # el refinament no ha canviat res: no insistim
+            traduccio = nova
+            veredicte = self.verificador_completesa.verificar(text_original, traduccio)
+
+        return traduccio, veredicte
 
     @staticmethod
     def _refinament_incomplet(traduccio: str, refinada: str) -> str | None:

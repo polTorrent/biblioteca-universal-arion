@@ -46,6 +46,11 @@ from agents.v2.pipeline_v2 import (
     ResultatChunk,
     EstatPipeline,
 )
+from agents.v2.verificador_completesa import (
+    Omisio,
+    ResultatCompletesa,
+    VerificadorCompletesa,
+)
 
 __all__ = [
     # Models anàlisi pre-traducció
@@ -84,4 +89,8 @@ __all__ = [
     "ResultatPipelineV2",
     "ResultatChunk",
     "EstatPipeline",
+    # Completesa
+    "VerificadorCompletesa",
+    "ResultatCompletesa",
+    "Omisio",
 ]

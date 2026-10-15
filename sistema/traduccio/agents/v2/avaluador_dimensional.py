@@ -1000,13 +1000,16 @@ Retorna JSON:
         Returns:
             AvaluacioSimple amb la puntuació i feedback.
         """
+        # No es talla l'entrada: avaluar només els primers 1500 caràcters feia que
+        # els chunks llargs es puntuessin per una part del text (i que el refinador
+        # rebés suggeriments sobre un text que no havia vist sencer).
         prompt = f"""Avalua aquesta traducció del {llengua_origen} al català.
 
 ORIGINAL:
-{text_original[:1500]}
+{text_original}
 
 TRADUCCIÓ:
-{traduccio[:1500]}
+{traduccio}
 
 Sona natural en català o sona a traducció?"""
 
