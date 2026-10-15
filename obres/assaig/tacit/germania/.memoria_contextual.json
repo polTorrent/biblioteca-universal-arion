@@ -1,1 +1,326 @@
-{}
+{
+  "traduccions": {
+    "gens, gentis": {
+      "original": "gens, gentis",
+      "traduccio": "poble / llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "natio, nationis": {
+      "original": "natio, nationis",
+      "traduccio": "nació (nom col·lectiu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex, regis": {
+      "original": "rex, regis",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "princeps, principis": {
+      "original": "princeps, principis",
+      "traduccio": "cap / home principal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "legatus, legati": {
+      "original": "legatus, legati",
+      "traduccio": "ambaixador / legat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patria": {
+      "original": "patria",
+      "traduccio": "pàtria / terra pròpia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "indigena, indigenae": {
+      "original": "indigena, indigenae",
+      "traduccio": "autòcton",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "annales": {
+      "original": "annales",
+      "traduccio": "annals / crònica",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "classis, classis": {
+      "original": "classis, classis",
+      "traduccio": "flota",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "proelium": {
+      "original": "proelium",
+      "traduccio": "batalla / combat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "acies, aciei": {
+      "original": "acies, aciei",
+      "traduccio": "línia de combat / formació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scutum": {
+      "original": "scutum",
+      "traduccio": "escut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impetus": {
+      "original": "impetus",
+      "traduccio": "envestida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barditus": {
+      "original": "barditus",
+      "traduccio": "barditus (cant de guerra)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virtus, virtutis": {
+      "original": "virtus, virtutis",
+      "traduccio": "valor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fortuna": {
+      "original": "fortuna",
+      "traduccio": "sort / fortuna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fides": {
+      "original": "fides",
+      "traduccio": "crèdit / confiança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ingenium": {
+      "original": "ingenium",
+      "traduccio": "criteri / temperament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "memoria": {
+      "original": "memoria",
+      "traduccio": "memòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "argumentum": {
+      "original": "argumentum",
+      "traduccio": "prova / argument",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patientia": {
+      "original": "patientia",
+      "traduccio": "resistència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vetustas": {
+      "original": "vetustas",
+      "traduccio": "antiguitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "deus, dei (pl. di)": {
+      "original": "deus, dei (pl. di)",
+      "traduccio": "déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "carmen, carminis": {
+      "original": "carmen, carminis",
+      "traduccio": "cant / poema",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "augurari": {
+      "original": "augurari",
+      "traduccio": "presagiar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ara, arae": {
+      "original": "ara, arae",
+      "traduccio": "altar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "monumentum / tumulus": {
+      "original": "monumentum / tumulus",
+      "traduccio": "monument / túmul",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "propitius / iratus": {
+      "original": "propitius / iratus",
+      "traduccio": "propici / irat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "conubium": {
+      "original": "conubium",
+      "traduccio": "matrimoni mixt / enllaç",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hospitium": {
+      "original": "hospitium",
+      "traduccio": "hostalatge / acolliment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "commercium": {
+      "original": "commercium",
+      "traduccio": "comerç",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "opes": {
+      "original": "opes",
+      "traduccio": "riqueses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "armentum / pecus": {
+      "original": "armentum / pecus",
+      "traduccio": "bestiar gros / bestiar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vasa argentea": {
+      "original": "vasa argentea",
+      "traduccio": "vasos de plata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aurum / argentum": {
+      "original": "aurum / argentum",
+      "traduccio": "or / plata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "habitus corporum": {
+      "original": "habitus corporum",
+      "traduccio": "aspecte físic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cultus": {
+      "original": "cultus",
+      "traduccio": "aspecte conreat / manera de viure",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Publius (o Gaius) Cornelius Tacitus (el praenomen és incert: els manuscrits donen Publius i Sidoni Apol·linar dona Gaius) (c. 56 d.C. - c. 120 d.C. (dates aproximades; la data de mort és incerta)), Incert. Probablement la Gàl·lia Narbonense o la Gàl·lia Cisalpina; no es pot precisar la ciutat.. Orador, senador i historiador romà. Va fer el cursus honorum sota els Flavis (qüestor, pretor el 88, quindecimvir sacris faciundis), va ser cònsol sufecte el 97 sota Nerva i procònsol d'Àsia c. 112-113. Es va casar amb la filla de Gnaeus Iulius Agricola, i després de la caiguda de Domicià (96) va escriure les seves obres històriques: Agricola, Germania, Dialogus de oratoribus, Històries i Annals.",
+    "context_historic": "Tàcit va viure sota els Flavis (Vespasià, Titus, Domicià), Nerva i Trajà. El règim de Domicià va ser opressiu per al Senat, i Tàcit el recorda com un període de silenci forçat. L'ascens de Nerva i Trajà (98) va portar una relativa llibertat, que ell celebra a l'inici de l'Agricola. En aquest context hi ha el debat sobre el principat, la decadència moral de Roma, les campanyes de Domicià al Rin (83-85) i l'any 98, en què Trajà era a la frontera germànica.",
+    "context_obra": "De origine et situ Germanorum (també De origine et moribus Germanorum; coneguda com a Germania) (98 d.C. (referències internes al segon consolat de Trajà donen un terminus aproximat)) - Monografia etnogràfica i geogràfica, amb component moralitzant i política implícita. Escrita poc després de la mort de Domicià, quan Trajà era a la frontera del Rin i del Danubi. No es coneix cap dedicatària ni motiu explícit. La investigació ha proposat diverses interpretacions: informació etnogràfica pròpia d'una època d'interès per la frontera, contrast moral entre els germans i la Roma contemporània, o preparació per a les Històries. El debat sobre la intenció de l'obra continua obert.",
+    "influencies": [
+      "Salusti (brevitas, arcaisme, mirada moral sobre la història)",
+      "Titus Livi (tradició analística romana)",
+      "Plini el Vell (Bella Germaniae, font probable)",
+      "Cèsar (De bello Gallico, tradició etnogràfica)",
+      "Posidoni (tradició etnogràfica grega a través de fonts intermèdies)",
+      "Retòrica ciceroniana i quintilianea (formació oratòria)",
+      "Moralisme estoic i tradició romana de crítica a la luxúria"
+    ],
+    "temes_principals": [
+      "Geografia i origen dels pobles germànics (autoctonia)",
+      "Costums, institucions i organització social (reis i caps, assemblees, comitatus)",
+      "Moralitat, fidelitat conjugal i virtuts guerreres, contrastades implícitament amb la Roma imperial",
+      "Religió i pràctiques rituals (Mercuri, Hèrcules, Marts, Nerthus, endevinació)",
+      "Llibertat i guerra com a elements de la identitat germànica"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Tuisto (déu nascut de la terra) i el seu fill Mannus",
+    "[H] Personatge històric: Ingaevones, Herminones, Istaevones (grups tribals)",
+    "[H] Personatge històric: Hèrcules (identificat amb un déu germànic)",
+    "[H] Personatge històric: Mercuri (Wodan/Odin per interpretatio Romana)",
+    "[H] Personatge històric: Marts (Tiwaz)",
+    "[H] Personatge històric: Isis (culte suev)",
+    "[H] Personatge històric: Nerthus (Terra Mater)",
+    "[H] Personatge històric: Castor i Pòl·lux (Alcis)",
+    "[H] Personatge històric: Ulisses (llegenda de la fundació d'Asciburgium)",
+    "[H] Personatge històric: Veleda (profetessa bructera)",
+    "[H] Personatge històric: Arminius (Herman, victoriós a Teutoburg)",
+    "[H] Personatge històric: Cèsar, Drus, Germànic, Domicià, Trajà (referències romanes)",
+    "[H] Personatge històric: Maroboduus i Tuder (menció de reis)",
+    "[C] Referència cultural: Geografia romana: Rin, Danubi, Oceà Septentrional, Sarmàcia, Dàcia, Rècia, Panònia",
+    "[C] Referència cultural: Pobles: Gals, Helvecis, Bois, Tèncters, Bructers, Catts, Cimbres, Suevs, Sitons, Suions, Fenns, Èstis, Hermundurs, Quads, Marcomans",
+    "[C] Referència cultural: Desastre de Varus al bosc de Teutoburg (9 d.C.) i guerres germàniques",
+    "[C] Referència cultural: Cimbres i teutons i la guerra contra Mari (113-101 a.C.)",
+    "[C] Referència cultural: La interpretatio romana dels déus estrangers",
+    "[C] Referència cultural: El contrast ethos romà / germànic i el motiu del 'bon salvatge'",
+    "[C] Referència cultural: Costum del comitatus (seguici de guerrers)",
+    "[C] Referència cultural: L'ambre (glaesum) i el comerç de l'ambre al Bàltic",
+    "[C] Referència cultural: La relació amb Plini el Vell i les fonts perdudes",
+    "[C] Referència cultural: L'Hersfeldensis i la tradició manuscrita",
+    "[T] Terme tècnic: civitas",
+    "[T] Terme tècnic: princeps (caps tribals)",
+    "[T] Terme tècnic: comitatus / comites",
+    "[T] Terme tècnic: rex / dux",
+    "[T] Terme tècnic: concilium (assemblea)",
+    "[T] Terme tècnic: framea (llança germànica)",
+    "[T] Terme tècnic: interpretatio Romana",
+    "[T] Terme tècnic: ingenui / liberti / servi",
+    "[T] Terme tècnic: wergild (compensació; terme no llatí, usat per la historiografia)",
+    "[T] Terme tècnic: lucus (bosc sagrat)",
+    "[T] Terme tècnic: sortes (sorts, endevinació)",
+    "[T] Terme tècnic: auspicia",
+    "[T] Terme tècnic: barritus (cant de guerra)",
+    "[T] Terme tècnic: glaesum (ambre)",
+    "[T] Terme tècnic: ius gentium"
+  ]
+}

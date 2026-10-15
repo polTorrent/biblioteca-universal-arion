@@ -1,0 +1,45 @@
+ATURADA — retraducció de Germania interrompuda pel límit de subscripció Claude (no és un veredicte de qualitat)
+
+## Estat (2026-10-15, 17:17)
+- S'ha **reiniciada de zero** la traducció d'aquesta obra (caché i estat de la sessió
+  del matí apartats a `/tmp/germania-cache-prefix-*.json` i `/tmp/germania-state-prefix-*.json`).
+- Motiu: la represa anterior va reaprofitar 19 chunks de la sessió de 13:02, produïts
+  ABANS de l'arranjament de `_refinar_simple`, i van quedar-hi **omissions silencioses**
+  verificades contra l'original: el passatge del duel del captiu (cap. VIII, línies
+  105-106 de `original.md`), la frase final del cap. XIV («electi equi, magna arma,
+  phalerae torquesque; iam et pecuniam accipere docuimus») i la clàusula final del
+  cap. XLVI («quod ego ut incompertum in medio relinquam»). `detectar_truncament` no
+  les veu perquè el text sí que acaba amb punt.
+- Execució nova (17:00 → 17:17): 26/26 chunks traduïts, però **`chunk_25` i `chunk_26`
+  van fallar amb `api_error_status: 429`, `usage_limit_reached`** («You've hit your
+  session limit · resets 7:40pm (Europe/Madrid)») i **no s'han desat a la caché**
+  (correcte: no es desa contingut no utilitzable). L'anotació també va fallar pel mateix
+  motiu. `traduccio.md` s'ha revertit a la versió de `HEAD` per no deixar mitja obra.
+- Caché actual: **24/26 chunks** (falten `chunk_25` i `chunk_26`). `.pipeline_state.json`
+  els dóna per completats amb qualitat 0,0, però en no ser a la caché es retraduiran sols.
+- Qualitat mitjana d'aquesta execució: 6,9/10 (24 chunks avaluats; el 6,9 està contaminat
+  pels dos 0,0 del límit).
+
+## Pròxims passos (a la propera execució, després del reset de quota de les 19:40)
+1. Reprendre amb el pipeline (ruta ABSOLUTA): `python3 sistema/traduccio/traduir_pipeline.py
+   /home/jo/biblioteca-universal-arion/obres/assaig/tacit/germania`
+   → retraduirà només `chunk_25` i `chunk_26`, refarà l'anotació i reescriurà `traduccio.md`.
+2. Comprovar completesa **de veritat**: que els 36 capítols hi siguin i que cap capítol
+   perdi la darrera frase. Llista de control dels finals que ja van faltar: VIII («…pro
+   praeiudicio accipitur»), XIV («…pecuniam accipere docuimus»), XLVI («…in medio relinquam»).
+3. Avaluació dimensional de l'obra sencera amb el text SENCER: `AvaluadorDimensional`
+   trunca a `ContextAvaluacio.max_chars` (per defecte **8.000** caràcters, i llavors
+   «veu» que la traducció s'acaba al cap. VIII i puntua 4,9). Cal passar
+   `max_chars = len(text)+1000`. Script a punt:
+   `/usr/bin/python3 /home/jo/.hermes/cache/scratch/avalua_obra.py <ABS_OBRA> assaig`.
+   Nota: la dimensió de fluïdesa ve dominada per LanguageTool (10 avisos → 0,0/10) i
+   arrossega la global cap avall; llegir-la amb cautela.
+4. Si ≥ 7/10 i sense omissions → commit (`[model: claude-sonnet-4-6]`) + `.validated`.
+   Si no → `.needs_fix` amb el motiu concret.
+
+## Referències
+- Còpies: `/tmp/traduccio.germania.1792075179.mixte.bak` (versió 24/26 chunks),
+  `/tmp/traduccio.germania.1792062114.bak` i `…1792073739.bak` (versió de `HEAD`).
+- Logs: `/tmp/germania-run2.log` (execució interrompuda), `/tmp/germania-run.log` (represa
+  amb caché contaminada), `/tmp/germania-avaluacio2.log` (avaluació dimensional sencera).
+- Data de supervisió: 2026-10-15 · Model: claude-sonnet-4-6 (subscripció Claude, cost 0)
