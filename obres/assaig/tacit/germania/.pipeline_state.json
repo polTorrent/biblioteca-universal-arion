@@ -1,0 +1,88 @@
+{
+  "sessio_id": "tàcit-germania-2026-10-15",
+  "obra": {
+    "autor": "Tàcit",
+    "titol": "Germania",
+    "llengua": "llatí"
+  },
+  "timestamps": {
+    "inici": "2026-10-15T13:02:07.243654",
+    "ultima_activitat": "2026-10-15T13:52:38.396449"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 26,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17",
+      "chunk_18",
+      "chunk_19",
+      "chunk_20",
+      "chunk_21",
+      "chunk_22",
+      "chunk_23",
+      "chunk_24",
+      "chunk_25",
+      "chunk_26"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "f2f596ed120e",
+      "d827e164794d",
+      "2b91b07d0ee6",
+      "0c5e228c6f49",
+      "e6c46a0a797b",
+      "1e82498b3afc",
+      "d94ef50976a2",
+      "fbbccc054fc1",
+      "ff7d7de53c4e",
+      "711a41f01d31",
+      "507aa341d6b2",
+      "20e7bfada4b6",
+      "bdc86cce7020",
+      "b4f638455d3b",
+      "4a9f98cdd2d9",
+      "89a8d129f520",
+      "89c7c2159579",
+      "1ed698d846ec",
+      "a197b8edf49b",
+      "d0a6f5f2a954",
+      "f6e2fe20f283",
+      "9808986e4191",
+      "9a837b5912d5",
+      "f7b2253f6e8e",
+      "185949cae94f",
+      "ff216edbbd6f"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 6.91,
+    "temps_total_min": 50.52
+  },
+  "errors": [],
+  "warnings": []
+}
