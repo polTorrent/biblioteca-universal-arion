@@ -1006,6 +1006,200 @@ Però ara, sens dubte, als cossos dels principis
 
 no se'ls dona cap repòs, perquè no hi ha res que sigui del tot al fons,
 
+cap on, com si hi confluïssin, trobessin on assentar-se.
+
+Totes les coses es mouen sempre sense repòs,
+per totes les parts, i de baix estant, de l'infinit,
+els arriben cossos veloços de matèria.
+
+Finalment, davant dels ulls veiem que una cosa en limita una altra:
+l'aire separa els turons, i les muntanyes, l'aire;
+la terra delimita el mar, i el mar, al seu torn, totes les terres;
+el tot, en canvi, no té res enllà que el pugui limitar.
+
+Així doncs, la natura del lloc i la fondària de l'espai són tals
+que ni els llamps resplendents, corrent en la seva carrera
+durant un temps sense fi, lliscant pel curs de les edats,
+no podrien travessar-lo, ni a força de fer camí
+aconseguirien que els en quedés menys per recórrer;
+tan immens s'obre arreu el camp per a les coses,
+sense límits, cap a totes les bandes i de tots costats.
+
+A més, la natura no deixa que el conjunt de les coses
+es posi un límit a si mateix: fa que el buit limiti el cos,
+i el cos, el buit,
+de manera que, per aquesta alternança, tot resulta infinit;
+o bé, si un dels dos no limités l'altre,
+tot sol, amb la seva natura simple, s'estendria igualment sense mesura.
+
+En aquest cas, ni el mar, ni la terra, ni els temples lluminosos del cel,
+ni el llinatge dels mortals, ni els cossos sants dels déus
+podrien mantenir-se ni el curt espai d'una hora;
+perquè, escampada lluny del seu aplec, la matèria.
+
+… El conjunt d'àtoms vagaria deslligat pel gran buit,
+o, més aviat, unit no hauria creat mai cap cosa,
+perquè, dispers, no hauria pogut aplegar-se.
+És clar que els primordis de les coses no es van pas disposar,
+cadascun al seu lloc, amb una intenció i una ment sagaç,
+ni, certament, van convenir <quins moviments donaria cadascun>;
+sinó que, com que són molts i han canviat de mil maneres,
+per tot l'univers els cops els sacsegen i els empenyen des de l'infinit,
+i, a força d'assajar tota mena de moviments i d'agrupacions,
+acaben arribant a les disposicions
+en què s'ha format aquest conjunt de les coses.
+I aquest conjunt, un cop llançat a uns moviments adequats
+i mantingut així durant molts anys,
+fa que els rius, amb les seves ones abundants, omplin de nou el mar insaciable,
+i que la terra, escalfada pel vapor del sol,
+renovi els seus fruits.
+Fa també que l'espècie dels vivents, alimentada, prosperi
+i que els focs de l'èter que llisca segueixin vius.
+I no ho farien de cap manera si de l'infinit
+no pogués sorgir un cabal inesgotable de matèria,
+d'on es refan les pèrdues quan cal.
+Perquè, igual que la naturalesa dels vivents, privada d'aliment,
+s'afebleix i perd el cos, així tot s'ha de dissoldre
+tan bon punt la matèria, desviada del seu camí per algun motiu,
+hagi deixat de fornir-la.
+I els cops de fora, vinguts d'arreu, no poden pas el conjunt…
+
+conservar tot allò que s'ha anat aplegant.
+
+Els cops, en efecte, poden colpejar sovint i frenar una part,
+
+fins que n'arribin d'altres i es pugui refer la suma total.
+
+Tanmateix, de tant en tant són forçats a rebotar, i així
+
+als principis de les coses els donen espai i temps per escapar-se,
+
+perquè puguin anar-se'n lliures de l'agrupament.
+
+Per això cal, una vegada i una altra, que en neixin molts de nous;
+
+i perquè els cops mateixos no deixin de produir-se,
+
+cal una força infinita de matèria de totes bandes.
+
+En aquestes qüestions, Memmi, guarda't molt de creure
+
+allò que diuen: que totes les coses tendeixen cap al centre del conjunt,
+
+i que per això la natura del món es manté sense cap
+
+mena de cops de fora, i que enlloc no es pot desfer
+
+ni el més alt ni el més baix, perquè tot tendeix cap al centre,
+
+si és que creus que res pot sostenir-se sobre si mateix;
+
+i que tots els pesos que hi ha sota la terra pugen cap amunt
+
+i descansen a la terra, posats del revés,
+
+com les imatges de les coses que ara veiem dins les aigües;
+
+i amb el mateix raonament sostenen que els vius caminen de cap per avall
+
+i que no poden caure de la terra cap a les regions més baixes del cel,
+
+de la mateixa manera que els nostres cossos no poden
+
+volar per si sols cap als espais del cel;
+
+afirmen que quan ells veuen el sol, nosaltres veiem els estels de la nit,
+
+i que comparteixen amb nosaltres, per torns, les estacions i les hores del cel
+
+[...] repartir les nits i fer-les passar igual que els dies.
+
+Però el qui parla en va, als insensats, aquestes coses [...]
+
+abraçant el que tenen, perv[...]
+
+Perquè no pot haver-hi cap centre [...]
+
+infinit; i de cap manera, encara que ja hi hagués ⟨un centre⟩,
+
+hi podria res aturar-se [...]
+
+més que per qualsevol altra raó, de molt [...]
+
+Perquè tot lloc i tot espai, que ⟨anomenem buit⟩,
+
+han ⟨de cedir⟩, tant pel centre com pel que no és centre,
+
+igualment, als pesos, per allà on els moviments els duguin.
+
+No hi ha cap lloc on els cossos, un cop hi han arribat,
+
+puguin quedar-se ⟨en⟩ el buit, perduda la força del pes;
+
+i el que és buit tampoc no pot fer de suport a res,
+
+sinó que ha de seguir cedint, tal com demana la seva natura.
+
+Així doncs, per aquest camí no es poden retenir les coses,
+
+vençudes per l'afany d'ajuntar-se al centre.
+
+A més, com que suposen que no tots els cossos s'esforcen
+
+cap al centre, sinó només la terra i l'aigua,
+
+la mar i els grans torrents que baixen de les muntanyes,
+
+i tot allò que sembla contingut en un cos de terra;
+
+mentre que, al contrari, afirmen que l'aire tènue
+
+i, amb ell, els focs càlids s'allunyen del centre,
+
+que per això l'èter, al voltant, tremola d'estels,
+
+i la flama del sol pastura pels camps blaus del cel,
+
+perquè la calor, fugint del centre, s'hi aplega tota;
+
+i que les branques més altes dels arbres no podrien
+
+de cap manera cobrir-se de fullam, si de la terra, a poc a poc,
+
+l'aliment a cadascun [...]
+
+perquè no passi que, a la manera de les flames que volen, les muralles del món
+
+s'esvaeixin de cop, desfetes pel gran buit,
+
+ni que tota la resta les segueixi de la mateixa manera;
+
+ni que els temples tronadors del cel s'enfonsin des de dalt,
+
+ni que la terra s'esfondri de sobte sota els peus, i tots els cossos,
+
+desfent-se enmig de la barreja de ruïnes de les coses i del cel,
+
+marxin pel buit profund,
+
+de manera que en un instant no en quedi cap resta,
+
+fora de l'espai desert i els principis primers invisibles.
+
+Perquè, per la part que sigui que primer decideixis que manquen cossos,
+
+aquesta serà per a les coses la porta de la mort,
+
+per aquí sortirà tota la massa de la matèria.
+
+Tot això ho coneixeràs a fons, guiat amb poc esforç;
+
+perquè una cosa s'aclarirà a partir d'una altra, i la nit cega
+
+no et prendrà el camí: podràs veure fins al fons
+
+els últims secrets de la natura. Així, unes coses faran llum a les altres.
+
 ---
 
 *Traducció de domini públic.*

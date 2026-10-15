@@ -1,0 +1,54 @@
+ALT — Traducció COMPLETA (46/46 chunks) però sense avaluació global i amb un bug de l'anotador pendent
+
+⚠ NO cal retraduir l'obra: el text és complet (46/46 chunks, arriba al darrer vers) i
+verificat. Tornar a llançar el pipeline només reaprofita la caché, torna a saltar
+l'anotació i reescriu el mateix text. Les accions són les del final del fitxer.
+
+## Estat (2026-10-16 01:20)
+- `traduccio.md`: 61.127 caràcters / 11.054 paraules / 1.206 línies. **46/46 chunks**
+  traduïts i desats a `.chunks_traduïts.json`; el text arriba fins al darrer vers de
+  l'original («…ita res accendent lumina rebus»). Ratio trad/orig = 1,51 (normal en vers
+  llatí). Cap marca `[ERROR:]`, cap secció duplicada.
+- `check_completesa.py`: ✅ sense omissions confirmades.
+- `pre_supervisio.py --json` (amb LLM): `real_errors: 0`, veredicte LLM **OK**,
+  decisió `SUPERVISAR` («Traducció 121,6% completada — només supervisió»).
+- Pipeline V2: «⚠ REQUEREIX REVISIÓ HUMANA» i «Validació final no superada» (fals
+  positiu, vegeu Causa 2). Puntuació mitjana de chunk: 6,6/10 als 42 primers, 7,2/10
+  als 4 nous; la mitjana de l'estat és 6,1/10. **NO validada, NO publicada.**
+
+## Causa 1 (CRÍTICA) — l'anotador va substituir la traducció sencera per una versió resumida
+- Execució 2026-10-16 01:02-01:14: l'AnotadorCritic va retornar un `text_anotat`
+  **abreujat** (4.831 caràcters, farcit de `[...]` i talls a mig mot com «perv[...]»)
+  i `pipeline_v2.py:1307-1308` (`if text_anotat: traduccio_final = text_anotat`) el va
+  escriure com a traducció final, sobreescrivint un text de 54.421 caràcters.
+- No hi ha cap guarda de longitud per a l'anotació (el refinament sí que en té, la del
+  85 %). La traducció es va poder recuperar de la caché de chunks, no del fitxer.
+- Prova: còpia de la versió resumida a `/tmp/traduccio_condensada_anotador.md` (temporal)
+  i `notes.md` (35 notes) generat per la mateixa fase.
+- Efecte col·lateral: com que `anotacio` queda marcada com a completada, la represa la
+  **salta** — i la traducció final queda sense marques `[^n]` de notes, de manera que
+  `notes.md` (35 notes) no té referències dins el text.
+
+## Causa 2 (ALTRA) — la validació final llegeix el fitxer vell
+- El `ValidadorFinal` corre dins del pipeline i llegeix `traduccio.md` **de disc**, que
+  en una represa encara conté el text de l'execució anterior. A la represa del
+  2026-10-16 01:17 va dictaminar «Ratio sospitós: 0,09x (orig=50.266, trad=4.716)» i
+  «INTEGRITAT FALLIDA — Possible al·lucinació» sobre el text resumit de Causa 1, no
+  sobre el text final (61.127 caràcters, ratio 1,51). És un fals positiu sistemàtic en
+  qualsevol represa amb fase d'anotació/fusió saltada.
+
+## Accions
+1. **No validar encara**: cal una avaluació dimensional del text complet (avaluador del
+   pipeline sobre els 46 chunks) abans de crear `.validated`.
+2. Arreglar la Causa 1 a `sistema/traduccio/agents/v2/pipeline_v2.py` (guarda de
+   longitud per a `text_anotat`, p. ex. rebutjar si < 85 % del text fusionat) — **amb
+   vistiplau humà**, i provar-ho en una obra sintètica de `/tmp` abans de tocar cap obra.
+3. Decidir la convenció de les llacunes: els 8 `[...]` de `traduccio.md` corresponen a
+   llacunes reals `* * *` de l'original llatí (p. ex. «amplexi quod habent perv * * *»),
+   no a omissions. `pre_supervisio` els marca com a «Placeholder trobat: '...'»; val la
+   pena unificar el marcador (p. ex. `[llacuna]`) i documentar-lo a `notes.md`.
+4. Actualitzar `metadata.yml` (`revisio`, `estadistiques`) i, si l'avaluació supera el
+   7/10, crear `.validated` i esborrar aquest fitxer.
+
+## Data de supervisió: 2026-10-16
+## Model: claude-opus-4-7 (traducció, subscripció, cost €0)

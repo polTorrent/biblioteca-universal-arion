@@ -18,26 +18,27 @@ obra:
     '
 estadistiques:
   versos_original: 1111
-  versos_traduits: ~1010
-  cobertura: ~91% (estimat — falten els chunks 43-46)
+  versos_traduits: ~1111
+  cobertura: 100% (46/46 chunks; el text arriba al darrer vers de l'original)
   paraules_original: ~7500
-  paraules_traduccio: 9845
-  notes: 0
+  paraules_traduccio: 11054
+  notes: 35
   termes_glossari: 16
 revisio:
   estat: en_progres
-  data_revisio: '2026-10-15'
+  data_revisio: '2026-10-16'
   model_retraduccio: claude-opus-4-7
   comentari: >-
-    RETRADUCCIÓ NETA EN CURS (2026-10-15, 21:04-22:11). S'ha retraduït l'obra de zero
-    (caché i estat esborrats) per eliminar la duplicació de seccions de la versió
-    anterior: el text nou NO té cap secció duplicada ni cap marca d'error.
-    Queden 42/46 chunks traduïts: l'execució es va aturar quan la subscripció Claude
-    va tocar el límit de sessió (429 usage_limit_reached) i els chunks 43-46 (els
-    darrers ~100 versos) no s'han traduït. Qualitat mitjana de chunk 6.6/10; encara
-    no hi ha avaluació global. NO publicar. Vegeu .fixing per a la represa.
+    TRADUCCIÓ COMPLETA (2026-10-16 01:20): 46/46 chunks, 61.127 caràcters / 11.054
+    paraules, cap marca d'error i cap secció duplicada. `check_completesa.py` no
+    detecta omissions i `pre_supervisio.py` (amb LLM) dona 0 errors reals i veredicte
+    OK, però la decisió és SUPERVISAR. No hi ha avaluació dimensional del text complet
+    (mitjana de chunk 6,1-7,2/10) i l'anotador va retornar un text resumit que va
+    sobreescriure la traducció (recuperada de la caché de chunks); la fase d'anotació
+    queda saltada a les represes, així que `notes.md` (35 notes) no té marques [^n]
+    dins el text. NO validada, NO publicada. Vegeu .needs_fix.
 avaluacio_final:
-  data: '2026-10-15'
+  data: '2026-10-16'
   estat: pendent_reavaluacio
   comentari: >-
     L'avaluació del 2026-05-04 (8,7/10) corresponia al text duplicat que s'ha
