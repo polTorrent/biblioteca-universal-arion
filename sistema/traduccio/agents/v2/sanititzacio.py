@@ -39,6 +39,8 @@ __all__ = [
     "te_bloc_metadades",
     "te_marques_error",
     "netejar_i_validar",
+    "detectar_truncament",
+    "acaba_amb_terminador",
 ]
 
 # Camps que contenen el text traduït de debò.
@@ -354,6 +356,62 @@ def te_marques_error(text: str) -> bool:
     if not text:
         return False
     return any(marca in text for marca in MARQUES_ERROR)
+
+
+# ── Completesa: detecció de chunks tallats ──────────────────────────────────
+#
+# Un chunk pot arribar TALLAT sense cap senyal d'error: el model (o el
+# refinador) retorna només la primera part del text i el pipeline el desa com si
+# fos sencer. Va passar a germania (7/26 chunks tallats a final de capítol,
+# 2026-10-15) i la causa era que `_refinar_simple` enviava a l'agent només els
+# primers 1500 caràcters i després substituïa la traducció sencera per la
+# resposta.
+#
+# El senyal fiable que s'ha mesurat sobre tot el catàleg (390 chunks amb
+# fragmentació verificada): si l'ORIGINAL tanca amb puntuació forta i la
+# TRADUCCIÓ no tanca amb cap terminador, el chunk està tallat. Sobre les 390
+# mostres marca 32 casos i tots 32 són talls reals (cap fals positiu); en canvi
+# el ratio de paraules NO serveix (la poesia legítima baixa fins a 0,4x).
+
+# Puntuació que tanca una frase de debò: si l'original l'hi té, la traducció
+# també hi ha de ser.
+_TERMINADOR_FORT = re.compile(r'[.!?»"]\s*$')
+
+# Qualsevol senyal de final (inclou dos punts, claudàtors de nota, cometes).
+_TERMINADOR = re.compile(r'[.!?…:»"\'\)\]]\s*$')
+
+
+def acaba_amb_terminador(text: str, fort: bool = False) -> bool:
+    """True si el text acaba amb puntuació de tancament."""
+    if not text or not text.strip():
+        return False
+    patro = _TERMINADOR_FORT if fort else _TERMINADOR
+    return bool(patro.search(text.rstrip()))
+
+
+def detectar_truncament(original: str, traduccio: str) -> str | None:
+    """Diu si la traducció d'un chunk sembla tallada abans d'hora.
+
+    Args:
+        original: Text original del chunk.
+        traduccio: Traducció obtinguda per a aquest chunk.
+
+    Returns:
+        ``None`` si no hi ha senyal de tall; altrament una explicació breu
+        (per als logs i per a `.needs_fix`).
+    """
+    if not original or not traduccio:
+        return None
+    o, t = original.strip(), traduccio.strip()
+    if not o or not t:
+        return None
+
+    if acaba_amb_terminador(o, fort=True) and not acaba_amb_terminador(t):
+        return (
+            "chunk tallat: l'original tanca amb puntuació final i la traducció "
+            f"acaba a mitja frase (…{t[-50:]!r})"
+        )
+    return None
 
 
 def netejar_i_validar(text: str) -> tuple[str, str | None]:

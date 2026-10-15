@@ -352,6 +352,18 @@ class BaseAgent(ABC):
                 f"Claude CLI ha retornat un error (api_error_status={status}): {detall}"
             )
 
+        # Sortida tallada pel límit de tokens: el text arriba incomplet i, si es
+        # desés, la traducció perdria el final en silenci. Millor fallar i
+        # reintentar que desar un chunk a mitges.
+        if isinstance(response_data, dict):
+            stop = response_data.get("stop_reason")
+            terminal = response_data.get("terminal_reason")
+            if stop == "max_tokens" or terminal in ("max_tokens", "output_limit"):
+                raise RuntimeError(
+                    "Claude CLI ha tallat la resposta pel límit de tokens "
+                    f"(stop_reason={stop!r}, terminal_reason={terminal!r})"
+                )
+
         return response_data
 
     def _call_claude_cli_with_retry(

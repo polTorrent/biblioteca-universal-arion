@@ -187,7 +187,7 @@ FORMAT RESPOSTA (JSON):
                 if len(context_memoria) > max_chars_context_memoria:
                     context_memoria = context_memoria[:max_chars_context_memoria] + "\n[...context truncat...]"
                 seccions.append("\n" + "="*60)
-                seccions.append("CONTEXT DE MEMÒRIA (usa-ho per coherència)")
+                seccions.append("CONTEXT DE MEMÒRIA (NOMÉS per coherència: NO el tornis a traduir ni en repeteixis cap fragment)")
                 seccions.append("="*60)
                 seccions.append(context_memoria)
 
@@ -226,7 +226,10 @@ FORMAT RESPOSTA (JSON):
 
         # Instrucció final
         seccions.append("\n" + "="*60)
-        seccions.append("Tradueix ara. Recorda: SENTIT i VEU per sobre de literalitat.")
+        seccions.append(
+            "Tradueix ara NOMÉS el TEXT ORIGINAL de dalt, sencer i sense repetir "
+            "res del context. Recorda: SENTIT i VEU per sobre de literalitat."
+        )
         seccions.append("="*60)
 
         return "\n".join(seccions)

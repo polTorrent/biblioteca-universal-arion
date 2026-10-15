@@ -52,6 +52,8 @@ from agents.v2.traductor_enriquit import TraductorEnriquit
 from agents.v2.avaluador_dimensional import AvaluadorDimensional, AvaluadorSimple
 from agents.v2.refinador_iteratiu import RefinadorIteratiu
 from agents.v2.sanititzacio import (
+    acaba_amb_terminador,
+    detectar_truncament,
     netejar_i_validar,
     netejar_metadades,
     te_bloc_metadades,
@@ -86,6 +88,15 @@ except ImportError:
 
 if TYPE_CHECKING:
     from utils.logger import AgentLogger
+
+
+# =============================================================================
+# CONSTANTS DE COMPLETESA
+# =============================================================================
+
+# Un refinament que escurça la traducció per sota d'aquest llindar es descarta
+# (es manté la traducció prèvia): evita perdre text en silenci.
+LLINDAR_COMPLETESA_REFINAMENT = 0.85
 
 
 # =============================================================================
@@ -529,13 +540,21 @@ class PipelineV2:
 
         return text_net.strip()
 
-    def _guardar_traduccio_chunk(self, chunk_id: str, traduccio: str) -> bool:
+    def _guardar_traduccio_chunk(
+        self, chunk_id: str, traduccio: str, original: str | None = None
+    ) -> bool:
         """Guarda la traducció d'un chunk per poder reprendre sessions.
 
         IMPORTANT: Neteja qualsevol metadada residual abans de guardar i **no
-        guarda mai** contingut buit o que sigui només metadades (JSON intern del
-        refinador): si el contingut no serveix, s'esborra la clau perquè el chunk
-        es torni a traduir en una execució posterior.
+        guarda mai** contingut buit, que sigui només metadades (JSON intern del
+        refinador) o que estigui **tallat** (vegeu `detectar_truncament`): si el
+        contingut no serveix, s'esborra la clau perquè el chunk es torni a
+        traduir en una execució posterior.
+
+        Args:
+            chunk_id: Identificador del chunk (``chunk_3``…).
+            traduccio: Traducció obtinguda.
+            original: Text original del chunk (per comprovar que no estigui tallat).
 
         Returns:
             True si s'ha desat una traducció utilitzable; False altrament.
@@ -544,6 +563,9 @@ class PipelineV2:
             return False
 
         text_a_guardar, motiu = netejar_i_validar(traduccio)
+
+        if motiu is None and original is not None:
+            motiu = detectar_truncament(original, text_a_guardar)
 
         chunks_path = self.estat.obra_dir / ".chunks_traduïts.json"
         chunks_data: dict = {}
@@ -574,11 +596,18 @@ class PipelineV2:
         )
         return True
 
-    def _carregar_traduccio_chunk(self, chunk_id: str) -> str | None:
+    def _carregar_traduccio_chunk(
+        self, chunk_id: str, original: str | None = None
+    ) -> str | None:
         """Carrega la traducció d'un chunk guardat prèviament.
 
         Neteja el contingut i el descarta si no és text de traducció (metadades
-        internes, marques d'error o buit).
+        internes, marques d'error, buit) o si està **tallat** respecte de
+        l'original: en aquest darrer cas el chunk es tornarà a traduir.
+
+        Args:
+            chunk_id: Identificador del chunk.
+            original: Text original del chunk, si es coneix.
         """
         if not self.estat:
             return None
@@ -591,6 +620,8 @@ class PipelineV2:
             if not isinstance(traduccio, str):
                 return None
             neta, motiu = netejar_i_validar(traduccio)
+            if motiu is None and original is not None:
+                motiu = detectar_truncament(original, neta)
             if motiu is not None or not neta.strip():
                 if self.logger:
                     self.logger.log_warning(
@@ -960,6 +991,7 @@ class PipelineV2:
 
             resultats_chunks: list[ResultatChunk] = []
             puntuacions: list[float] = []
+            chunks_truncats: list[int] = []
 
             # Obtenir chunks pendents (per represes)
             chunks_pendents = set()
@@ -972,7 +1004,7 @@ class PipelineV2:
                 # Saltar chunks ja completats (represa)
                 if self.estat and chunk_id not in chunks_pendents and self.estat.chunks_completats > 0:
                     # Intentar carregar la traducció guardada
-                    traduccio_guardada = self._carregar_traduccio_chunk(chunk_id)
+                    traduccio_guardada = self._carregar_traduccio_chunk(chunk_id, chunk)
                     if traduccio_guardada:
                         print(f"[Pipeline] Chunk {i+1} recuperat de sessió anterior")
                         resultats_chunks.append(ResultatChunk(
@@ -1013,10 +1045,14 @@ class PipelineV2:
                     )
                     resultat_chunk.temps_processament = time.time() - temps_chunk
 
-                    # Control del contingut: mai donar per bona una traducció buida
-                    # o amb metadades internes (JSON del refinador) filtrades.
+                    # Control del contingut: mai donar per bona una traducció buida,
+                    # amb metadades internes (JSON del refinador) filtrades o tallada.
                     traduccio_neta, motiu = netejar_i_validar(resultat_chunk.traduccio_final)
                     resultat_chunk.traduccio_final = traduccio_neta
+                    if motiu is None:
+                        motiu = detectar_truncament(chunk, traduccio_neta)
+                        if motiu is not None:
+                            chunks_truncats.append(i + 1)
                     if motiu is not None:
                         resultat_chunk.aprovat = False
                         error_msg = f"Chunk {i+1} amb contingut no utilitzable: {motiu}"
@@ -1029,9 +1065,12 @@ class PipelineV2:
                     resultats_chunks.append(resultat_chunk)
 
                     # Guardar traducció del chunk per poder reprendre sessions
-                    # (retorna False si el contingut no és utilitzable: aleshores
-                    # el chunk NO es marca com a completat i es repetirà).
-                    desat = self._guardar_traduccio_chunk(chunk_id, resultat_chunk.traduccio_final)
+                    # (retorna False si el contingut no és utilitzable o està
+                    # tallat: aleshores el chunk NO es marca com a completat i
+                    # es repetirà).
+                    desat = self._guardar_traduccio_chunk(
+                        chunk_id, resultat_chunk.traduccio_final, chunk
+                    )
 
                     if resultat_chunk.avaluacio_final:
                         puntuacio = resultat_chunk.avaluacio_final.puntuacio_global
@@ -1116,6 +1155,38 @@ class PipelineV2:
                 self._guardar_estat_amb_memoria()
 
             temps_fases["traduccio"] = sum(r.temps_processament for r in resultats_chunks)
+
+            # ═══════════════════════════════════════════════════════════════
+            # GUARDA: cap chunk tallat pot arribar a la fusió
+            # ═══════════════════════════════════════════════════════════════
+            # Un chunk tallat (la traducció s'atura a mitja frase) no s'ha desat
+            # a la caché i es tornarà a traduir a la propera execució. Publicar-lo
+            # faria perdre el final d'un capítol en silenci (cas de germania,
+            # 2026-10-15), així que aquí s'atura el pipeline SENSE escriure res.
+            if chunks_truncats:
+                missatge = (
+                    "chunks tallats (la traducció s'atura a mitja frase; no es "
+                    "publica res): " + ", ".join(f"chunk_{c}" for c in chunks_truncats)
+                )
+                errors.append(missatge)
+                print(f"[Pipeline] {missatge}")
+                if self.estat:
+                    self.estat.registrar_error(missatge)
+                    self._guardar_estat_amb_memoria()
+                return ResultatPipelineV2(
+                    text_original=text,
+                    traduccio_final="",
+                    llengua_origen=llengua_origen,
+                    autor=autor,
+                    obra=obra,
+                    genere=genere,
+                    num_chunks=len(chunks),
+                    chunks_aprovats=sum(1 for r in resultats_chunks if r.aprovat),
+                    temps_total=round(time.time() - temps_inici, 2),
+                    fase=FasePipeline.ERROR,
+                    errors=errors,
+                    avisos=avisos,
+                )
 
             # ═══════════════════════════════════════════════════════════════
             # FASE 4: FUSIÓ
@@ -1675,14 +1746,21 @@ class PipelineV2:
     ) -> str:
         """Refinament simple en una sola passada.
 
+        ⚠️ Mai s'ha de tallar el text que s'envia a l'agent: la resposta
+        SUBSTITUEIX la traducció sencera, de manera que si l'agent només en veu
+        una part, la resta es perd en silenci (era la causa dels chunks tallats
+        de germania, 2026-10-15). Tampoc no s'accepta una resposta que escurci
+        el text de manera significativa (guarda de completesa).
+
         Args:
-            text_original: Text original.
-            traduccio: Traducció actual.
+            text_original: Text original del chunk (sencer).
+            traduccio: Traducció actual del chunk (sencera).
             problemes: Problemes detectats.
             suggeriments: Suggeriments de millora.
 
         Returns:
-            Traducció refinada.
+            Traducció refinada, o la mateixa que entrava si el refinament no és
+            de fiar.
         """
         prompt = f"""Millora aquesta traducció.
 
@@ -1690,12 +1768,14 @@ PROBLEMES: {', '.join(problemes) if problemes else 'Cap detectat'}
 SUGGERIMENTS: {', '.join(suggeriments) if suggeriments else 'Cap'}
 
 ORIGINAL:
-{text_original[:1500]}
+{text_original}
 
 TRADUCCIÓ:
-{traduccio[:1500]}
+{traduccio}
 
-Retorna NOMÉS la traducció millorada. Ha de sonar natural en català."""
+Retorna NOMÉS la traducció millorada i SENCERA: ha de començar al primer mot i
+acabar a l'últim de la traducció que et dono, amb tots els paràgrafs. No
+resumeixis, no escurcis i no ometis res. Ha de sonar natural en català."""
 
         try:
             response = self.traductor.process(prompt)
@@ -1718,11 +1798,42 @@ Retorna NOMÉS la traducció millorada. Ha de sonar natural en català."""
                     )
                 return traduccio
 
+            # Guarda de completesa: un refinament no pot perdre text.
+            motiu_incomplet = self._refinament_incomplet(traduccio, neta)
+            if motiu_incomplet:
+                if self.logger:
+                    self.logger.log_warning(
+                        "Pipeline",
+                        f"Refinament simple descartat ({motiu_incomplet}); "
+                        "es manté la traducció prèvia.",
+                    )
+                print(f"[Pipeline] Refinament descartat: {motiu_incomplet}")
+                return traduccio
+
             return neta
         except Exception as e:
             if self.logger:
                 self.logger.log_warning("Pipeline", f"Error en refinament simple: {e}")
             return traduccio
+
+    @staticmethod
+    def _refinament_incomplet(traduccio: str, refinada: str) -> str | None:
+        """Diu si un refinament ha perdut text respecte de l'entrada.
+
+        Returns:
+            ``None`` si el refinament és acceptable; altrament el motiu.
+        """
+        entrada, sortida = traduccio.strip(), refinada.strip()
+        if not entrada or not sortida:
+            return None
+        if len(sortida) < len(entrada) * LLINDAR_COMPLETESA_REFINAMENT:
+            return (
+                f"la resposta és un {100 * len(sortida) / len(entrada):.0f}% de la "
+                f"traducció d'entrada ({len(sortida)}/{len(entrada)} caràcters)"
+            )
+        if acaba_amb_terminador(entrada, fort=True) and not acaba_amb_terminador(sortida):
+            return "la resposta no tanca la darrera frase que sí que tancava l'entrada"
+        return None
 
     def _fusionar_chunks(self, resultats: list[ResultatChunk]) -> str:
         """Fusiona les traduccions dels chunks.

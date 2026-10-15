@@ -183,20 +183,33 @@ def test_cap_chunk_real_rete_bloc_filtrat():
     assert revisats > 0
 
 
-def test_detecta_traduccions_publicades_amb_filtrat():
-    """Les traduccions publicades amb filtrat conegut han de ser detectables."""
-    conegudes = [
-        _ROOT / "obres/assaig/pseudo-longi/del-sublim/traduccio.md",
-        _ROOT / "obres/oriental/kalidasa/kumarasambhava-el-naixement-del-deu-de-la-guerra/traduccio.md",
+def test_traduccions_abans_filtrades_ara_netes():
+    """Les obres que van tenir filtrat publicat han de continuar netes.
+
+    (Aquest test abans demanava el contrari — que el detector trobés filtrat
+    publicat a del-sublim i kumarasambhava. El 2026-10-15 les dues obres es van
+    netejar, així que ara el que cal fixar és que la neteja es mantingui: si
+    algú reintrodueix el bug, això torna a fallar.)
+    """
+    netes = [
+        _ROOT / "obres/assaig/pseudo-longi/del-sublim",
+        _ROOT / "obres/oriental/kalidasa/kumarasambhava-el-naixement-del-deu-de-la-guerra",
     ]
-    trobades = 0
-    for path in conegudes:
-        if not path.exists():
+    revisats = 0
+    for obra in netes:
+        trad = obra / "traduccio.md"
+        cache = obra / ".chunks_traduïts.json"
+        if not trad.exists():
             continue
-        text = path.read_text(encoding="utf-8")
-        if sembla_metadades(text) or te_bloc_metadades(text):
-            trobades += 1
-    assert trobades > 0, "el detector no veu cap filtrat on n'hi ha"
+        revisats += 1
+        text = trad.read_text(encoding="utf-8")
+        assert not sembla_metadades(text), f"{obra.name}: filtrat tornat a traduccio.md"
+        assert not te_bloc_metadades(text), f"{obra.name}: bloc de metadades a traduccio.md"
+        if cache.exists():
+            for cid, valor in json.loads(cache.read_text(encoding="utf-8")).items():
+                assert not sembla_metadades(valor), f"{obra.name}:{cid} filtrat a la caché"
+                assert not te_bloc_metadades(valor), f"{obra.name}:{cid} metadades a la caché"
+    assert revisats > 0
 
 
 # ── 5. GUARDES DEL PIPELINE (desar/carregar chunks) ─────────────────────────
