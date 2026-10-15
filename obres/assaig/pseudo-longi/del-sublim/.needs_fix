@@ -1,69 +1,37 @@
-CRÍTIC — El bug del refinador PERSISTEIX: la retraducció del 2026-10-14 va reproduir la corrupció
+REVISIÓ PENDENT — retraducció completa i neta (6,3/10 als chunks nous), NO validada
 
-## Estat
-- El commit 981641e5 («fix: el refinador no filtra el JSON de canvis + neteja de
-  tanques de codi», 2026-10-11) NO cobreix el format REAL del bloc filtrat.
-- Retraducció completa del 2026-10-14 (Pipeline V2, model sonnet, 37 chunks):
-  35/37 chunks de `.chunks_traduïts.json` contenen blocs de «canvis aplicats»
-  filtrats; `traduccio.md` va quedar truncat a 3.350 caràcters (6,9% de l'original)
-  enfront dels 46.012 de HEAD. Puntuació mitjana del pipeline: 6,8/10 (< 7,0).
-- S'ha REVERTIT `traduccio.md` i l'estat intern a HEAD (no s'ha publicat res
-  corrupte). Evidència desada a /tmp/delsublim.CORRUPT.traduccio.md i
-  /tmp/delsublim.CORRUPT.chunks.json.
+## Estat (2026-10-15, 09:07)
+- Represa executada amb el Pipeline V2 (model sonnet, subscripció Claude, cost 0):
+  32/37 chunks recuperats de la caché ja neta del 2026-10-14 + 5 retraduïts
+  = **37/37 chunks**. Log de l'execució: /tmp/delsublim-run.log (302 s).
+- `traduccio.md`: 54.647 caràcters / 9.246 paraules (HEAD: 46.012 car. / 411 línies).
+- **El filtrat de metadades ja no hi és**: el tros de l'array de «canvis aplicats»
+  que hi havia al capítol 15 (~pos. 31.238) ha desaparegut. 0 ocurrències del bloc
+  filtrat (apòstrof + accent greu + apòstrof + «json»), 0 marques `[ERROR:`.
+  Cap resta d'anglès ni de castellà pendent de traduir.
+- **Obra COMPLETA**: 23 capítols (la versió anterior s'aturava al 22). Les 95
+  seccions numerades `[N.M]` cobreixen el mateix conjunt que l'original.
+  Ràtio de paraules 1,23x (9.246 / 7.528) — sana.
+- Final verificat: acaba amb la cita de Plató sobre els atenesos, que és el final
+  de l'original.
+- El `validador_final` bloqueja per `quality_score`: `revisio.qualitat` de
+  `metadata.yml` encara és el valor antic (5,25) i el llindar és 7,0. No s'ha
+  actualitzat perquè encara no hi ha una avaluació global >= 7.
 
-## Format REAL del bloc (NO el que mira el fix)
-- El bloc filtrat comença per la seqüència `` '`'json `` (apòstrof + accent greu +
-  apòstrof + «json»), NO per tres accents greus (```` ``` ````).
-- Exemple (chunk_1, íntegre, 11 caràcters): `` '`'json `` + salt de línia + `` '`' ``.
-- El fix i el seu test (`sistema/tests/test_refinador_json_leak.py`, `BT = "`"*3`)
-  només reconeixen ```` ```json … ``` ````; per tant el bloc `` '`'json `` passa
-  intacte i el test passa vacuament.
+## Pendent per poder validar
+1. **Refinament dels chunks 33, 36 i 37**: puntuacions 7,0 / 6,0 / 6,0 (mitjana 6,3)
+   — per sota del llindar intern de refinament (7,5). La resta de chunks no s'han
+   puntuat en aquesta sessió (venen de la caché del 14/10, mitjana de sessió 6,8).
+2. **Avaluació global**: cal una passada d'avaluació dimensional sobre l'obra
+   sencera abans de fixar `revisio.qualitat` i crear el `.validated`.
+3. `pre_supervisio.py --json --no-llm` retorna `CONTINUAR` amb `completion_pct 58,6`
+   i «Placeholder trobat: '...'»: tots dos són **falsos positius** — el percentatge
+   compara bytes (l'original grec té un 53,9% de línies buides) i els «...» són
+   elisions legítimes dins de cites (p. ex. «Però, troians, amants dels cavalls...»).
 
-## Causa arrel (per què el fix no n'hi ha prou)
-- `PipelineV2._netejar_json_traduccio` (pipeline_v2.py:433-462): tots els patrons de
-  tanca de codi són ```` ```json ```` → no coincideixen amb `` '`'json ``.
-- `AgentRefinador._sembla_json` (refinador_iteratiu.py:244): només detecta
-  `t.startswith("```")` o `{`/`[`; una resposta que comença per `` '`' `` no es
-  detecta → `_extreure_traduccio` (línia 299) retorna el bloc com si fos traducció.
-- `AgentRefinador._extreure_traduccio` (línies 281-282): els `re.sub` de neteja també
-  busquen només ```` ``` ````.
-- Verificació: una crida directa al CLI amb el system prompt real del refinador
-  retorna JSON cru correcte (sense tanca). El format `` '`'json `` apareix en
-  execucions reals; cal capturar una resposta crua del model en context de fallada
-  per determinar-ne l'origen exacte (possible bucle de retroalimentació si un chunk
-  ja corromput s'inclou al prompt de refinament).
-
-## Abast (sistèmic — 2026-10-14)
-- 11 `.chunks_traduïts.json` contenen encara el format `` '`'json ``:
-  del-sublim (35), medea (11), sala-numero-6 (8), bartleby (5), criton (3),
-  justine (3), werther (2), leopardi (2), lucreci (1), husserl (1), safo (1).
-- Detecció: cercar la seqüència `` '`'json `` dins els `.chunks_traduïts.json`
-  d'aquestes obres.
-
-## Accions / Recomanació
-1. NO re-executar el pipeline sobre cap de les 11 obres fins que la neteja reconegui
-   el format `` '`'json `` (es reproduiria la corrupció).
-2. Ampliar `_netejar_json_traduccio`, `_sembla_json` i `_extreure_traduccio` perquè
-   detectin i eliminin el bloc `` '`'json … '`' `` (buidar el chunk si en queda buit).
-3. Reforçar `test_refinador_json_leak.py` amb el format real `` '`'json ``.
-4. Un cop corregit: retraduir del-sublim (puntuació prèvia 5,25 < 7,0) i restaurar
-   les seccions [9.1]–[9.5].
-
-## Data de supervisió: 2026-10-14
-## Model: deepseek-v4-flash
-
-## ACTUALITZACIÓ 2026-10-14 (vespre) — neteja corregida i cacera feta
-- El bug està corregit de debò: mòdul nou `sistema/traduccio/agents/v2/sanititzacio.py`
-  (reconeix les tanques mutilades ``'`'json``, els `{ "traduccio": … }` amb escapes
-  trencats i els fragments d'array). `_guardar_traduccio_chunk` no desa mai
-  contingut no utilitzable, `_carregar_traduccio_chunk` descarta la caché corrupta
-  i `validar_resultat_pipeline` impedeix publicar metadades. Detalls a
-  `references/bug-blocs-metadades-2026-10-14.md`.
-- Caché netejada (`sistema/scripts/neteja_blocs_metadades.py --aplica`): 6 chunks
-  afectats → descartats perquè es retraduiran.
-- **Aquesta traducció publicada encara conté el filtrat**: a `traduccio.md`
-  (~pos. 31.238, capítol 15) hi ha un tros de l'array de «canvis aplicats»
-  (6 línies `"…",`). Cal retraduir o corregir el fitxer a mà.
-- **Pendent:** retraduir l'obra (puntuació prèvia 6,8 < 7,0) amb
-  `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/assaig/pseudo-longi/del-sublim`
-  i després `python3 sistema/web/build.py --clean`.
+## Historial
+- 2026-10-14: la retraducció va quedar corrupta (blocs de metadades filtrats) i es
+  va revertir. Bug corregit a `sistema/traduccio/agents/v2/sanititzacio.py`
+  (commit 2cd53c0a) i cachés netejades (commit 7f524ffe).
+- Data de supervisió: 2026-10-15
+- Model: claude-sonnet-4-6
