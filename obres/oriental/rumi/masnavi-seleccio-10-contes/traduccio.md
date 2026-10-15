@@ -85,7 +85,6 @@ Moral i de Política.
 
 ÍNDEX.
 
-```català
 PÀG.
   PREFACI DEL TRADUCTOR                                              vii
 
@@ -114,7 +113,6 @@ PÀG.
                         _EL MASNAVI — LLIBRE I._
 
   PREFACI                                                              i
-```
 
 INTRODUCCIÓ.—PLANY DE LA FLAUTA DE CANYA                          1
 
@@ -143,7 +141,6 @@ INTRODUCCIÓ.—PLANY DE LA FLAUTA DE CANYA                          1
 
   XII. Josep i el Mirall                                            228
 
-```català
 XIII. L'Amanuense del Profeta                                      234
 
   XIV. Els Artistes Xinesos i els Romans d'Orient                  248
@@ -158,7 +155,6 @@ XIII. L'Amanuense del Profeta                                      234
 
 
 PREFACI DEL TRADUCTOR.[1]
-```
 
 L'historiador El Eflākī fou deixeble de Txelebí Emir 'Àrif, nét de l'autor del Masnavi. 'Àrif morí l'any 1320 de l'era cristiana; però, com que les dates dels successors de 'Àrif arriben fins a l'any 754 de l'Hègira (1353 de l'era cristiana), quan es completà el recull d'anècdotes d'Eflākī, l'historiador degué sobreviure a aquesta darrera data. Com a deixeble de l'Emir 'Àrif, fou un dervix de l'orde anomenat Mevleví, és a dir, seguidors de la regla i les pràctiques de Mawlana Jalal al-Din, er-Rumi, coneguts comunament en la literatura anglesa com «els dervixos dansaires», expressió que els americans tradueixen per «dervixos giravoltants». No tots els dervixos de l'orde dansen ni «giravolten». Alguns són músics, i d'altres cantaires o salmistes, encara que també poden ser dansaires ocasionals.
 
