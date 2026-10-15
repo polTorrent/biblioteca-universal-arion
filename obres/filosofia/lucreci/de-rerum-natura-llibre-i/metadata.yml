@@ -18,41 +18,28 @@ obra:
     '
 estadistiques:
   versos_original: 1111
-  versos_traduits: 1108
-  cobertura: 99.7%
+  versos_traduits: ~1010
+  cobertura: ~91% (estimat — falten els chunks 43-46)
   paraules_original: ~7500
-  paraules_traduccio: ~14500
+  paraules_traduccio: 9845
   notes: 0
   termes_glossari: 16
 revisio:
-  estat: completat
-  qualitat: 8.7
-  data_revisio: '2026-05-04'
-  data_retraduccio: '2026-05-04'
+  estat: en_progres
+  data_revisio: '2026-10-15'
   model_retraduccio: claude-opus-4-7
   comentari: >-
-    RETRADUCCIÓ COMPLETADA (versos 1-1108, 99.7% del poema).
-    
-    Qualitat excel·lent amb claude-opus-4-7. Prosapoètica fidel a l'original llatí.
-    
-    Últims versos (1109-1111) són línies de tancament que poden afegir-se manualment si cal.
-    
-    La traducció antiga amb errors de CLI s'ha guardat com traduccio_antic_amb_errors.md
+    RETRADUCCIÓ NETA EN CURS (2026-10-15, 21:04-22:11). S'ha retraduït l'obra de zero
+    (caché i estat esborrats) per eliminar la duplicació de seccions de la versió
+    anterior: el text nou NO té cap secció duplicada ni cap marca d'error.
+    Queden 42/46 chunks traduïts: l'execució es va aturar quan la subscripció Claude
+    va tocar el límit de sessió (429 usage_limit_reached) i els chunks 43-46 (els
+    darrers ~100 versos) no s'han traduït. Qualitat mitjana de chunk 6.6/10; encara
+    no hi ha avaluació global. NO publicar. Vegeu .fixing per a la represa.
 avaluacio_final:
-  data: '2026-05-04T03:30:00'
-  puntuacions:
-    fidelitat: 9.0
-    veu_autor: 8.5
-    fluidesa: 8.5
-    correccio_linguistica: 9.0
-    coherencia: 8.5
-    global: 8.7
-  total_errors: 0
-  errors_critics: 0
-  errors_alts: 0
-  aprovat: false
-  requereix_revisio_humana: false
-  notes_qualitatives: >-
-    Traducció de molt alta qualitat. Prosapoètica catalana fluida que respecta
-    el to filosòfic i argumentatiu de Lucreci. Conserva els noms propis i 
-    la terminologia filosòfica. Notes: glossari filosòfic recomanat.
+  data: '2026-10-15'
+  estat: pendent_reavaluacio
+  comentari: >-
+    L'avaluació del 2026-05-04 (8,7/10) corresponia al text duplicat que s'ha
+    retraduït: no és vàlida per a la versió actual. Cal avaluar el text nou
+    (avaluació dimensional) abans de validar.

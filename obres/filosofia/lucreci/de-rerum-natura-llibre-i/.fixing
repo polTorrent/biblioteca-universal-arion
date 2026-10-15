@@ -1,0 +1,38 @@
+ESTAT: retraducció interrompuda pel límit de sessió de Claude (429 usage_limit_reached)
+DATA: 2026-10-15
+TIPUS: OBRA_INCOMPLETA — 42/46 chunks traduïts (falten els darrers ~100 versos)
+
+## Què ha passat (2026-10-15, 21:04-22:11)
+- Retraducció neta de zero (esborrats `.pipeline_state.json` i `.chunks_traduïts.json`)
+  per arreglar la duplicació de seccions que denunciava l'antic `.needs_fix` (CRÍTIC).
+  46 chunks; 42 traduïts i desats (`.chunks_traduïts.json`).
+- A les 22:11 la subscripció Claude va tocar el límit de sessió («You've hit your
+  session limit · resets 12:40am»). Van fallar la verificació de completesa dels
+  chunks 43-46 i l'anotació, i la fusió es va fer amb els 42 chunks disponibles.
+- Resultat: `traduccio.md` (54.421 caràcters / 9.845 paraules) és una traducció
+  **neta, sense duplicacions ni marques d'error**, però **incompleta**: acaba a
+  «...no hi ha res que sigui del tot al fons» (≈ vers 995 de l'original) i li falten
+  els versos finals del Llibre I («...ita res accendent lumina rebus», v. 1111).
+- Qualitat mitjana de chunk 6.6/10 (46 chunks: 4 aprovats, 40 refinats). NO validada.
+- El pipeline va esborrar l'antic `.needs_fix` perquè el defecte que denunciava
+  (dues retraduccions intercalades) ja no existeix en el text nou.
+- NO publicar: `builder.py` només genera EPUB de les obres amb `.validated`, però la
+  pàgina de l'obra sí que es regenera amb el text actual.
+
+## Propera execució (quan la quota torni; reset 00:40 Europe/Madrid)
+1. Llançar el pipeline amb ruta ABSOLUTA (l'estat ja marca `fase_actual: traduccio`
+   i `pendents: chunk_43…chunk_46`):
+   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/lucreci/de-rerum-natura-llibre-i`
+   → recuperarà els 42 chunks de la caché si la fragmentació coincideix i traduirà
+   els 4 que falten. Si la fragmentació no coincideix, descartarà la caché i
+   retraduirà tot (≈70 min de quota).
+2. Comprovar que `traduccio.md` arriba fins al final de l'original (v. 1111) i que
+   no hi ha cap secció duplicada (el defecte antic).
+   `python3 sistema/scripts/check_completesa.py <obra>`
+3. Avaluació dimensional (llindar 7/10):
+   - Si ≥ 7 i sense problemes crítics → `.validated` (data, puntuacio, supervisor,
+     dimensions), actualitzar `revisio` de `metadata.yml` i esborrar aquest `.fixing`.
+   - Si < 7 → refinar/retraduir i, si convé, recrear `.needs_fix` amb el motiu.
+
+## Data de supervisió: 2026-10-15
+## Model: claude-opus-4-7 (subscripció, cost €0)

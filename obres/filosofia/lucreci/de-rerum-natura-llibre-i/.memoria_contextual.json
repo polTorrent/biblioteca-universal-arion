@@ -1,42 +1,364 @@
 {
-  "ultim_context": "\nLa veritat, però, és, segons crec, aquesta: existeixen certs cossos els quals,\namb la seva trobada, moviment, ordre, posició i figura,\nprodueixen el foc, i amb l'ordre canviat muden\nla natura, i no s'assemblen ni al foc ni a cap altra\ncosa que pugui enviar als sentits els seus cossos\ni tocar amb el seu contacte els nostres tactes.\n\nDir, a més, que totes les coses són foc i que cap\ncosa veritable no es compta entre les coses sinó el foc,\ncom fa aquest mateix [Heràclit], sembla un deliri complet.",
-  "timestamp": 1777855120.2288988,
-  "historial": [
-    {
-      "context": "umstàncies, a la salvació comuna.\n\nCar és necessari que tota la natura dels déus, per ella mateixa,\ngaudeixi d'una vida immortal amb la més alta pau,\nallunyada i separada ben lluny dels nostres afers;\npuix, lliure de tot dolor, lliure de tot perill,\npoderosa per les seves pròpies forces, sense cap necessitat de nosaltres,\nni es deixa guanyar pels mèrits ni la commou la ira.\n\nQuan la vida humana jeia, davant dels ulls, vergonyosament\noprimida sobre la terra sota una feixuga superstició religiosa,",
-      "timestamp": 1777774181.6673124
+  "traduccions": {
+    "rerum natura": {
+      "original": "rerum natura",
+      "traduccio": "la natura de les coses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "p manera de fer-hi front, cap recurs,\npuix que cal témer càstigs eterns després de la mort.\nPerquè s'ignora quina és la natura de l'ànima:\nsi neix amb nosaltres o, al contrari, s'introdueix en els qui neixen,\ni si pereix juntament amb nosaltres, dissolta per la mort,\no bé visita les tenebres de l'Orc i els seus vasts abismes,\no si per voluntat divina s'introdueix en altres bèsties,\ntal com va cantar el nostre Enni, el qui primer\nva davallar de l'amè Helicó portant una corona de fullatge perenne,",
-      "timestamp": 1777774227.5409832
+    "voluptas": {
+      "original": "voluptas",
+      "traduccio": "delit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "-se moltes coses a la terra i al cel\n\nde les quals no poden veure les causes per cap raonament,\n\ni pensen que s'esdevenen per voluntat divina.\n\nPer aquestes raons, quan haurem vist que res no pot ser creat\n\ndel no-res, llavors, d'aquí estant, ja percebrem més rectament\n\nallò que perseguim: i d'on pot ser creada cada cosa\n\ni de quina manera s'esdevé tot, sense intervenció dels déus.\n\nCar si les coses naixessin del no-res, de tota cosa\n\npodria néixer tota mena, res no tindria necessitat de llavor.",
-      "timestamp": 1777774269.2543297
+    "ratio": {
+      "original": "ratio",
+      "traduccio": "raó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "s,\n\nja que les coses necessiten una llavor des de la qual cadascuna,\n\nun cop creada, pugui sortir a les tendres aures de l'aire.\n\nFinalment, com que veiem que les terres conreades superen\n\nles incultes i, treballades per les mans, retornen millors fruits,\n\nés evident que hi ha a la terra primers principis de les coses\n\nque nosaltres, en girar amb la rella les glebes fecundes\n\ni en remoure el sòl, excitem perquè brotin;\n\ncar si no n'hi hagués cap, veuries que totes elles, sense el nostre treball,",
-      "timestamp": 1777774313.1322014
+    "elementa": {
+      "original": "elementa",
+      "traduccio": "elements, principis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "b membres encara febles, juganera per l'herba tendra,\n\nsalta, amb les ments novelles trasbalsades per la llet pura.\n\nNo pereixen, doncs, del tot les coses que veiem,\n\nja que la natura refà l'una a partir de l'altra i no permet\n\nque res neixi si no és amb l'ajut de la mort d'alguna altra cosa.\n\nAra bé, com que t'he ensenyat que les coses no poden ser creades\n\ndel no-res, ni tampoc, un cop nascudes, ser reduïdes a no-res,\n\nperquè potser, malgrat tot, no comencis a desconfiar de les meves paraules,",
-      "timestamp": 1777774355.5442846
+    "animus": {
+      "original": "animus",
+      "traduccio": "ànim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "circumstàncies tals, al bé comú.\n\nPerquè, per la seva pròpia natura, cal que tots els déus\ngaudeixin d'una vida immortal en pau suprema,\nallunyats i separats ben lluny dels nostres afers;\ncar, lliures de tot dolor, lliures de tot perill,\npoderosos pels seus propis recursos, sense necessitar res de nosaltres,\nni són guanyats pels nostres mèrits ni tocats per la ira.\n\nQuan la vida humana jeia, davant dels ulls de tothom, vergonyosament\nabatuda sobre la terra, oprimida sota una feixuga superstició,",
-      "timestamp": 1777774444.3170455
+    "mens": {
+      "original": "mens",
+      "traduccio": "ment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "rencament\ndels cossos, caldria tanmateix que des del temps etern\nencara ara sobrevisquessin alguns cossos en les coses,\nque mai no haguessin estat posats a prova per cap perill.\nPerò com que estan dotats d'una natura fràgil,\nno s'avé que haguessin pogut perdurar un temps etern\nsotragats per cops innombrables al llarg dels segles.\n\nFinalment, ja que segons llur gènere s'ha establert un límit\nal créixer de les coses i al mantenir la vida,\ni allò que cadascuna pot fer segons les lleis de la natura,",
-      "timestamp": 1777855038.5163639
+    "moenia mundi": {
+      "original": "moenia mundi",
+      "traduccio": "les muralles del món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "ia, ella mateixa, refer res a partir d'aquelles,\nperquè allò que no està dotat de cap part\nno pot tenir el que ha de posseir la matèria generadora:\nels diversos enllaços, els pesos, els xocs,\nels encontres, els moviments, pels quals es realitzen totes les coses.\n\nPer això, els qui van pensar que la matèria de les coses\nera el foc i que de sol foc es constituïa la suma total,\nsembla que han caigut greument fora de la veritable raó.\n\nD'entre ells, Heràclit entra el primer com a capitost al combat,",
-      "timestamp": 1777855078.1398962
+    "immensum": {
+      "original": "immensum",
+      "traduccio": "l'immens, l'infinit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "\nLa veritat, però, és, segons crec, aquesta: existeixen certs cossos els quals,\namb la seva trobada, moviment, ordre, posició i figura,\nprodueixen el foc, i amb l'ordre canviat muden\nla natura, i no s'assemblen ni al foc ni a cap altra\ncosa que pugui enviar als sentits els seus cossos\ni tocar amb el seu contacte els nostres tactes.\n\nDir, a més, que totes les coses són foc i que cap\ncosa veritable no es compta entre les coses sinó el foc,\ncom fa aquest mateix [Heràclit], sembla un deliri complet.",
-      "timestamp": 1777855120.2291162
+    "terminus (finita potestas)": {
+      "original": "terminus (finita potestas)",
+      "traduccio": "fita, poder limitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virtus (animi)": {
+      "original": "virtus (animi)",
+      "traduccio": "coratge (de l'ànim)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "genus animantum": {
+      "original": "genus animantum",
+      "traduccio": "tota espècie d'éssers vius",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pax": {
+      "original": "pax",
+      "traduccio": "pau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patria": {
+      "original": "patria",
+      "traduccio": "pàtria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "salus communis": {
+      "original": "salus communis",
+      "traduccio": "salvació comuna, bé comú",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "princeps": {
+      "original": "princeps",
+      "traduccio": "cap, príncep",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex": {
+      "original": "rex",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "civis": {
+      "original": "civis",
+      "traduccio": "ciutadà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "propago": {
+      "original": "propago",
+      "traduccio": "estirp, llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "militia (munera militiae)": {
+      "original": "militia (munera militiae)",
+      "traduccio": "servei de les armes, fatigues de la guerra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bellum": {
+      "original": "bellum",
+      "traduccio": "guerra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "armipotens": {
+      "original": "armipotens",
+      "traduccio": "poderós en armes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ductores (danaum)": {
+      "original": "ductores (Danaum)",
+      "traduccio": "capitans (dels danaus)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "victoria": {
+      "original": "victoria",
+      "traduccio": "victòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ferrum": {
+      "original": "ferrum",
+      "traduccio": "ferro, arma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "religio": {
+      "original": "religio",
+      "traduccio": "religió (en sentit de superstició opressora)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dea / diva / divi": {
+      "original": "dea / diva / divi",
+      "traduccio": "deessa / divinitat / déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "genetrix / alma": {
+      "original": "genetrix / alma",
+      "traduccio": "mare / nodridora (fecunda)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "divum natura": {
+      "original": "divum natura",
+      "traduccio": "la naturalesa dels déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ara": {
+      "original": "ara",
+      "traduccio": "altar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hostia": {
+      "original": "hostia",
+      "traduccio": "víctima (sacrificial)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "infula": {
+      "original": "infula",
+      "traduccio": "cinta sacra, ínfula",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sacra": {
+      "original": "sacra",
+      "traduccio": "ritus, cerimònies sagrades",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ministri": {
+      "original": "ministri",
+      "traduccio": "ministres, oficiants",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fulmina": {
+      "original": "fulmina",
+      "traduccio": "llamps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impius / scelus": {
+      "original": "impius / scelus",
+      "traduccio": "impiu / crim, sacrilegi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pecudes / pabula": {
+      "original": "pecudes / pabula",
+      "traduccio": "bestiar / pastures",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "terrae frugiferentes": {
+      "original": "terrae frugiferentes",
+      "traduccio": "terres fructíferes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mare navigerum": {
+      "original": "mare navigerum",
+      "traduccio": "mar navegable (portadora de naus)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verna dies": {
+      "original": "verna dies",
+      "traduccio": "dia de primavera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "comptus": {
+      "original": "comptus",
+      "traduccio": "pentinat, cabells arreglats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hymenaeus": {
+      "original": "Hymenaeus",
+      "traduccio": "himeneu, cant nupcial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nubere": {
+      "original": "nubere",
+      "traduccio": "casar-se (la dona)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gremium": {
+      "original": "gremium",
+      "traduccio": "falda, si",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Titus Lucretius Carus (c. 99 a.C. - c. 55 a.C. (les dates són incertes; la tradició, a través de Donat-Jeroni, situa el naixement el 94 o 96 a.C. i la mort al voltant del 55 a.C.)), Incert; probablement Roma o l'Itàlia central/campana. Cap font antiga no ho confirma. El nom gentilici Lucretius era propi d'una família aristocràtica romana.. De la vida de Lucreci es coneix molt poc amb certesa. La notícia biogràfica més coneguda, la de Jeroni (a partir de Suetoni), diu que va quedar mig boig per un filtre amorós, que va compondre l'obra en els intervals de lucidesa i que es va suïcidar; els estudiosos moderns la tracten amb molta cautela, perquè sembla influïda per la polèmica cristiana. Va ser contemporani de Ciceró, que va editar el poema segons la tradició (també de dubtosa fiabilitat), i de Catul, i va dedicar l'obra a Gai Memmi.",
+    "context_historic": "Època de la crisi final de la República romana: conflictes civils entre Màrius i Sul·la, la dictadura de Sul·la, la conspiració de Catilina (63 a.C.), el primer triumvirat (60 a.C.: Cèsar, Pompeu i Cras) i una violència política creixent. Culturalment, hi ha una forta helenització de l'elit romana i l'epicureisme es difon a Itàlia (Filodem de Gàdara a Herculà, Sir Siró a Nàpols). Lucreci escriu per a un públic romà aristocràtic, en un moment d'angoixa política i religiosa.",
+    "context_obra": "De Rerum Natura (en grec, Περὶ φύσεως, que és el títol de l'obra principal d'Epicur; la traducció habitual és «Sobre la naturalesa de les coses» o «Sobre la natura de les coses») (Aproximadament 60-55 a.C. L'obra no va ser acabada ni revisada del tot, i la tradició diu que va ser editada després de la mort de l'autor.) - Poema didàctic en hexàmetres dactílics, que exposa la física i l'ètica epicúries.. Dedicada a Gai Memmi (probablement Gai Memmi Gemel, pretor el 58 a.C.), a qui Lucreci s'adreça en tot el poema. La finalitat declarada és alliberar els lectors del temor als déus i de la por a la mort (metus deorum, metus mortis) mitjançant l'explicació física del món. Lucreci justifica l'ús de la poesia amb la imatge del metge que unta de mel la vora de la copa amarga (I.921-950). Les circumstàncies exactes de la composició són incertes.",
+    "influencies": [
+      "Epicur (principal font filosòfica; Lucreci el presenta com un heroi alliberador, sobretot a I.62-79 i en els proemis dels llibres III, V i VI)",
+      "Demòcrit i Leucip (atomisme)",
+      "Empèdocles (model poètic de poema filosòfic en hexàmetres, que Lucreci lloa a I.716-733)",
+      "Enni (llengua i mètrica de l'hexàmetre llatí arcaic)",
+      "Homer i la poesia èpica",
+      "Filodem de Gàdara i l'epicureisme de la Campània (influència discutida)"
+    ],
+    "temes_principals": [
+      "L'atomisme i el buit: tot és fet d'àtoms i de buit",
+      "Els principis «res no neix del no-res» i «res no es redueix al no-res» (I.150-264)",
+      "La crítica a la religió (religio) com a font de crims (I.62-101)",
+      "L'elogi d'Epicur com a alliberador de la humanitat",
+      "La infinitud de l'univers i la crítica a les doctrines dels presocràtics monistes (Heràclit, Empèdocles, Anaxàgores) (I.635-920)",
+      "La invocació a Venus com a força creadora i principi de la natura, i com a protectora de Roma"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Venus (Venus Genetrix, mare dels Enèades, és a dir, dels romans)",
+    "[H] Personatge històric: Mart (Mavors), amant de Venus (I.29-40)",
+    "[H] Personatge històric: Gai Memmi (Memmiades; dedicatari)",
+    "[H] Personatge històric: Epicur (el «home grec» de I.62-79)",
+    "[H] Personatge històric: Ifigenia i Agamèmnon (I.80-101)",
+    "[H] Personatge històric: Enni (I.117-126)",
+    "[H] Personatge històric: Heràclit, Empèdocles i Anaxàgores (crítica doctrinal, I.635-920)",
+    "[H] Personatge històric: Demòcrit (influència atomista; hi ha referències implícites)",
+    "[H] Personatge històric: Enees i els Enèades (descendents d'Enees, els romans)",
+    "[C] Referència cultural: El sacrifici d'Ifigenia a Àulida (I.80-101) com a exemple dels mals causats per la religio",
+    "[C] Referència cultural: La invocació a Venus com a força de la natura, i el seu vincle amb Roma",
+    "[C] Referència cultural: Els Enèades com a denominació dels romans (descendents d'Enees)",
+    "[C] Referència cultural: La poesia de les Muses (Calíope, I.924-934) i la imatge de les fonts verges de les Muses (I.926-930)",
+    "[C] Referència cultural: El tema de l'Aqueront i les «regions de l'Orc» (el temor als inferns)",
+    "[C] Referència cultural: L'oracle d'Apol·lo a Delfos (I.736-739)",
+    "[C] Referència cultural: L'«Enni» com a primer poeta romà que va portar la corona del Parnàs (I.117-119)",
+    "[C] Referència cultural: La difusió de l'epicureisme a Roma i a la Campània",
+    "[C] Referència cultural: La polèmica amb els estoics i amb altres escoles",
+    "[C] Referència cultural: Els quatre elements d'Empèdocles: terra, aigua, aire i foc",
+    "[T] Terme tècnic: genetrix",
+    "[T] Terme tècnic: voluptas (en el sentit de plaer epicuri, i no només de plaer sensual)",
+    "[T] Terme tècnic: natura / natura rerum",
+    "[T] Terme tècnic: atomi (en Lucreci: corpora prima, primordia, semina rerum, genitalia corpora, elementa)",
+    "[T] Terme tècnic: inane (el buit)",
+    "[T] Terme tècnic: vacuum / locus",
+    "[T] Terme tècnic: religio",
+    "[T] Terme tècnic: ratio",
+    "[T] Terme tècnic: animus i anima (ment i ànima)",
+    "[T] Terme tècnic: clinamen (apareix al llibre II, no al I)",
+    "[T] Terme tècnic: summa (la totalitat de l'univers)",
+    "[T] Terme tècnic: patrii sermonis egestas (la pobresa de la llengua patrícia)",
+    "[T] Terme tècnic: ataràxia (concepte epicuri, no apareix com a terme en llatí)",
+    "[T] Terme tècnic: foedera naturai (lleis de la natura)",
+    "[T] Terme tècnic: simulacra (imatges o efluvis, ja al llibre IV)"
   ]
 }
