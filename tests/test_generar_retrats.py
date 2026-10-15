@@ -141,7 +141,7 @@ class TestCopiarAWeb:
         retrat = tmp_path / "retrat_kafka.png"
         retrat.write_bytes(b"data")
 
-        web_dir = tmp_path / "web" / "assets" / "autors"
+        web_dir = tmp_path / "sistema" / "web" / "assets" / "autors"
         assert not web_dir.exists()
 
         with patch("scripts.generar_retrats.ROOT", tmp_path):

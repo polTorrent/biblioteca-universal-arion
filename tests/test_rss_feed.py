@@ -64,7 +64,7 @@ def projecte_temporal(tmp_path: Path):
     (obra2_dir / "traduccio.md").write_text("## I\n\nTraducció", encoding="utf-8")
 
     # Templates mínims
-    templates_dir = tmp_path / "web" / "templates"
+    templates_dir = tmp_path / "sistema" / "web" / "templates"
     templates_dir.mkdir(parents=True)
     (templates_dir / "base.html").write_text(
         "{% block content %}{% endblock %}", encoding="utf-8"
@@ -87,8 +87,8 @@ def projecte_temporal(tmp_path: Path):
     )
 
     # CSS / JS / data / assets dirs buits
-    (tmp_path / "web" / "css").mkdir(parents=True, exist_ok=True)
-    (tmp_path / "web" / "js").mkdir(parents=True, exist_ok=True)
+    (tmp_path / "sistema" / "web" / "css").mkdir(parents=True, exist_ok=True)
+    (tmp_path / "sistema" / "web" / "js").mkdir(parents=True, exist_ok=True)
     (tmp_path / "data").mkdir(exist_ok=True)
     (tmp_path / "docs").mkdir(exist_ok=True)
 
