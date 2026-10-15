@@ -37,7 +37,7 @@ habitual (la resta de l'obra dóna 1,4-1,9×): **XXX 0,73 · XLIII 0,18 · XLV 0
 Comprovació de noms propis: `Vangiones`, `Nemetes`, `Ubii` i `bigatos` hi són a l'original
 i **no** a la traducció.
 
-## Causa (no resolta)
+## Causa (RESOLTA el 2026-10-15, 16:00 — vegeu «Diagnòstic»)
 - El tall és **a la caché**, no a la fusió: `_guardar_traduccio_chunk` va desar el text ja
   tallat, i `_fusionar_chunks` el va concatenar tal qual.
 - El chunker és **determinista** (agent v1, estratègia PARAGRAPH), i els talls cauen sempre
@@ -58,10 +58,23 @@ i **no** a la traducció.
   del glossari «no trobats», que són d'aquell fitxer, no del nou).
 
 ## Accions
+0. **DIAGNÒSTIC FET I CAUSA ARREGLADA (2026-10-15).** El culpable era `_refinar_simple`
+   (`sistema/traduccio/agents/v2/pipeline_v2.py`): enviava a l'agent l'original i la
+   traducció **tallats a 1500 caràcters** i després **substituïa la traducció sencera**
+   per la resposta. Tot el que passava dels ~1500 caràcters de traducció es perdia en
+   silenci — i com que la resposta acabava on acabava l'entrada tallada, el chunk
+   quedava a mitja frase. Reproduït amb una execució real: chunk de 1914 caràcters →
+   resposta de 1318 (es perdien els 414 finals, que són justament el final del capítol).
+   Arreglat: no es talla res, s'exigeix a l'agent que retorni el text sencer i es
+   descarta qualsevol refinament que escurci el text per sota del 85%. A més, ara el
+   pipeline **no publica res** si algun chunk queda tallat (`detectar_truncament`).
+   **Els 7 chunks podats de la caché es poden retraduir amb la represa normal.**
 1. **Diagnosticar el tall abans de tornar a traduir a cegues**: desar la resposta crua del
    traductor i del refinador dels chunks afectats (o reproduir un chunk llarg amb
    `ARION_CLAUDE_MODEL=claude-sonnet-4-6`) i comprovar si el text arriba tallat del CLI o
    es talla en extreure'l. Sense això, la represa pot tornar a truncar els mateixos chunks.
+   → **Fet** (2026-10-15): el tall no venia del CLI (`stop_reason=end_turn`), sinó del
+   propi `_refinar_simple`.
 2. **Guarda de completesa al pipeline** (recomanada): després de traduir cada chunk,
    comprovar que la traducció acaba amb puntuació terminal i que la relació
    paraules traducció/original del chunk és raonable; si no, no desar-lo i repetir-lo
