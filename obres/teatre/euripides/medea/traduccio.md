@@ -733,9 +733,8 @@ que vaig trair per tu, com la pàtria, quan vaig venir aquí?
 O cap a les desgraciades filles de Elles? Sí, que bé
 m'acollirien a casa seva, a mi, que els vaig matar el pare!     505
 Les coses són així: per als meus de casa
-m'he tornat una enemiga, i aquells a qui no havia de fer cap mal…
-
-[...] fer mal, ara els tinc per enemics, per fer-te a tu un favor.
+m'he tornat una enemiga, i aquells a qui no havia de fer cap mal,
+ara els tinc per enemics, per fer-te a tu un favor.
 I en paga d'això m'has fet la dona més envejada de Grècia!
 Quin marit més admirable i fidel que tinc, pobra de mi,     510
 si he de fugir a l'exili, foragitada d'aquesta terra,
@@ -762,8 +761,7 @@ explicar com l'Amor et va forçar,     530
 amb els seus dards que ningú no esquiva, a salvar-me la vida.
 Però no hi miraré gaire prim:
 en la mesura que em vas ajudar, ja està bé.
-Ara bé, a canvi de la meva salvació, més [...]
-
+Ara bé, a canvi de la meva salvació,
 has rebut més del que has donat, com ara et faré veure.     535
 Primer de tot, vius en terra grega
 i no en un país bàrbar; coneixes la justícia
@@ -971,53 +969,53 @@ Me. I doncs, què et va dir Febus sobre els fills?
 
 Eg. Paraules massa savies perquè un home les desxifri.     675
 
-**MEDEA.** És lícit[T] que jo conegui l'oracle del déu?
+MEDEA. És lícit[T] que jo conegui l'oracle del déu?
 
-**EGEU.** I tant, perquè cal un esperit savi per entendre'l.
+EGEU. I tant, perquè cal un esperit savi per entendre'l.
 
-**MEDEA.** Què et va respondre, doncs? Digues-m'ho, si és lícit escoltar-ho.
+MEDEA. Què et va respondre, doncs? Digues-m'ho, si és lícit escoltar-ho.
 
-**EGEU.** Que no deslligui el peu que sobresurt de l'odre…[43]
+EGEU. Que no deslligui el peu que sobresurt de l'odre…[43]
 
-**MEDEA.** Abans de fer què, o d'arribar a quina terra? 680
+MEDEA. Abans de fer què, o d'arribar a quina terra? 680
 
-**EGEU.** Abans de tornar a la llar paterna.
+EGEU. Abans de tornar a la llar paterna.
 
-**MEDEA.** I tu, què cerques navegant cap a aquesta terra?
+MEDEA. I tu, què cerques navegant cap a aquesta terra?
 
-**EGEU.** Hi ha un tal Piteu, senyor del país de Trezè[44]…
+EGEU. Hi ha un tal Piteu, senyor del país de Trezè[44]…
 
-**MEDEA.** Fill de Pèlops, segons diuen, i home molt pietós.
+MEDEA. Fill de Pèlops, segons diuen, i home molt pietós.
 
-**EGEU.** Amb ell vull compartir l'oracle del déu. 685
+EGEU. Amb ell vull compartir l'oracle del déu. 685
 
-**MEDEA.** És un home savi i avesat en aquestes coses.
+MEDEA. És un home savi i avesat en aquestes coses.
 
-**EGEU.** I per a mi, el més estimat dels meus aliats[T].
+EGEU. I per a mi, el més estimat dels meus aliats[T].
 
-**MEDEA.** Doncs que tinguis sort i aconsegueixis tot el que desitges.
+MEDEA. Doncs que tinguis sort i aconsegueixis tot el que desitges.
 
-**EGEU.** Però per què tens els ulls i la cara tan desfets?
+EGEU. Però per què tens els ulls i la cara tan desfets?
 
-**MEDEA.** Egeu, el meu marit és el pitjor de tots els homes. 690
+MEDEA. Egeu, el meu marit és el pitjor de tots els homes. 690
 
-**EGEU.** Què dius? Explica'm clarament què t'afligeix.
+EGEU. Què dius? Explica'm clarament què t'afligeix.
 
-**MEDEA.** Jasó m'ha ofès, i jo no li he fet cap mal.
+MEDEA. Jasó m'ha ofès, i jo no li he fet cap mal.
 
-**EGEU.** Què t'ha fet? Digues-m'ho amb més claredat.
+EGEU. Què t'ha fet? Digues-m'ho amb més claredat.
 
-**MEDEA.** Ha posat una altra dona per sobre meu, com a senyora de la casa.
+MEDEA. Ha posat una altra dona per sobre meu, com a senyora de la casa.
 
-**EGEU.** No em diràs que ha gosat fer una cosa tan vergonyosa? 695
+EGEU. No em diràs que ha gosat fer una cosa tan vergonyosa? 695
 
-**MEDEA.** Pots estar-ne ben segura. I els qui abans li érem estimats, ara som menyspreats[T].
+MEDEA. Pots estar-ne ben segura. I els qui abans li érem estimats, ara som menyspreats[T].
 
-**EGEU.** Ho ha fet per amor d'una altra, o perquè detestava el teu llit?
+EGEU. Ho ha fet per amor d'una altra, o perquè detestava el teu llit?
 
-**MEDEA.** Per una gran passió, sí. No ha estat mai fidel als seus.
+MEDEA. Per una gran passió, sí. No ha estat mai fidel als seus.
 
-**EGEU.** Doncs que se'n vagi, si és tan dolent com dius.
+EGEU. Doncs que se'n vagi, si és tan dolent com dius.
 
 Me. Té el cor posat a emparentar-se amb reis.     700
 
@@ -1327,15 +1325,15 @@ No acceptes de bon grat les paraules que et dic?
 
 Med. No és res. Pensava en aquests fills.     925
 
-JÀS. — Tranquil·la, doncs: d'això ja me n'encarrego jo.
+JÀSON. — Tranquil·la, doncs: d'això ja me n'encarrego jo.
 
-MED. — Així ho faré; no desconfiaré de les teves paraules.
+MEDEA. — Així ho faré; no desconfiaré de les teves paraules.
 
 Però la dona és feble de mena i té el plor a flor de pell.
 
-JÀS. — Però per què plores tant per aquests fills?
+JÀSON. — Però per què plores tant per aquests fills?
 
-MED. — Jo els vaig portar al món. I quan pregaves que visquessin,     930
+MEDEA. — Jo els vaig portar al món. I quan pregaves que visquessin,     930
 
 em va venir una gran pena: qui sap si serà així.
 
@@ -1357,15 +1355,15 @@ Però tu, perquè els fills puguin créixer al teu costat,
 
 demana a Creont que no els desterri.     940
 
-JÀS. — No sé si el podré convèncer, però cal provar-ho.
+JÀSON. — No sé si el podré convèncer, però cal provar-ho.
 
-MED. — Doncs, si més no, digues a la teva dona
+MEDEA. — Doncs, si més no, digues a la teva dona
 
 que demani al seu pare que no enviï els fills a l'exili.
 
-JÀS. — I tant; i estic segur que la convenceré.
+JÀSON. — I tant; i estic segur que la convenceré.
 
-MED. — Si és que és una dona com les altres.     945
+MEDEA. — Si és que és una dona com les altres.     945
 
 I jo també t'ajudaré en aquesta feina:
 
@@ -1668,7 +1666,7 @@ I una criada vella, convençuda potser
 que l'havia posseïda la fúria de Pan o d'algun altre déu,
 va llançar el crit sagrat[58]. Però llavors veu que per la boca
 
-... l'escuma blanca que li sortia per la boca, els ulls que se li giraven en blanc i la pell sense gota de sang. Llavors, en lloc del crit d'invocació, va esclatar en un gran gemec de dol. De seguida una va córrer cap al palau del pare i una altra cap al marit acabat d'esposar, per anunciar-los la desgràcia de la núvia. Tota la casa ressonava de corredisses.
+l'escuma blanca que li sortia, els ulls que se li giraven en blanc i la pell sense gota de sang. Llavors, en lloc del crit d'invocació, va esclatar en un gran gemec de dol. De seguida una va córrer cap al palau del pare i una altra cap al marit acabat d'esposar, per anunciar-los la desgràcia de la núvia. Tota la casa ressonava de corredisses.
 
 No havia passat ni el temps que un bon caminant triga a recórrer sis pletres[T], quan la infeliç, que havia restat muda i amb els ulls closos, es va incorporar amb un gemec terrible. L'envestia un doble mal: la diadema d'or que li cenyia el cap deixava anar un doll prodigiós de foc devorador, i els peples fins, regal dels teus fills, rosegaven la carn delicada de la dissortada.
 
@@ -1964,7 +1962,7 @@ amb el cap esberlat per un tros de l'Argo[65],
 
 veient l'amarg desenllaç de les meves noces.
 
-JASÓ. Que t'aniquili l'Erínia dels fills
+JÀSON. Que t'aniquili l'Erínia dels fills
 
 i la Justícia que venja la sang!     1390
 
@@ -1972,31 +1970,31 @@ MEDEA. I quin déu o quina divinitat t'escolta,
 
 perjur, traïdor de l'hoste?
 
-JASÓ. Ai, ai, criatura abominable, assassina d'infants!
+JÀSON. Ai, ai, criatura abominable, assassina d'infants!
 
 MEDEA. Vés a casa i enterra la teva esposa.
 
-JASÓ. Hi vaig, privat dels meus dos fills.     1395
+JÀSON. Hi vaig, privat dels meus dos fills.     1395
 
 MEDEA. Encara no plores de debò: espera la vellesa.
 
-JASÓ. Oh fills estimadíssims! MEDEA. Per a la seva mare, sí; per a tu, no.
+JÀSON. Oh fills estimadíssims! MEDEA. Per a la seva mare, sí; per a tu, no.
 
-JASÓ. I, així i tot, els has matat? MEDEA. Sí, per fer-te mal.
+JÀSON. I, així i tot, els has matat? MEDEA. Sí, per fer-te mal.
 
-JASÓ. Ai de mi, desgraciat! Com voldria
+JÀSON. Ai de mi, desgraciat! Com voldria
 
 besar la boca estimada dels meus fills i abraçar-los!     1400
 
 MEDEA. Ara els parles, ara els acaricies,
 
-quan abans els vas rebutjar. JASÓ. Pels déus, deixa'm
+quan abans els vas rebutjar. JÀSON. Pels déus, deixa'm
 
 tocar la pell tendra dels meus fills.
 
 MEDEA. No pot ser. Parles en va.
 
-JASÓ. Zeus, sents com em fa fora     1405
+JÀSON. Zeus, sents com em fa fora     1405
 
 i tot el que he de patir per culpa d'aquesta lleona
 

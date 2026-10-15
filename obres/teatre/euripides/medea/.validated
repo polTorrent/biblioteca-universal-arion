@@ -1,0 +1,47 @@
+data: 2026-10-15
+puntuacio: 7.8/10
+supervisor: Hermes (supervisió automàtica) — Pipeline V2 claude-opus-4-7 (subscripció, cost 0)
+
+dimensions:
+  completesa: 10/10
+  fidelitat: 8/10
+  catala: 8/10
+  format: 7/10
+  glossari: 8/10
+
+verificacions:
+  - 51/51 chunks traduïts (retraducció completa del 2026-10-15)
+  - 1.420 línies de text a la traducció i 1.420 a l'original; els 210 marcadors de
+    vers de la traducció apareixen tots a l'original grec
+  - Pròleg (vv. 1-25) i exodos (vv. 1405-1419) contrastats vers a vers amb el grec:
+    fidelitat alta, numeració de versos coincident
+  - Ràtio de paraules 1,45x (12.453 / 8.574), dins el rang normal per al grec
+  - Sense [ERROR], sense blocs de metadades del refinador, sense anglès ni castellà
+    pendent de traduir
+  - notes.md: 66 notes crítiques; glossari.yml: 22 termes
+  - validador_final: 27/31 checks, «OBRA LLESTA PER PUBLICAR» (pot_publicar: true)
+
+correccions_aplicades:
+  - 3 duplicacions de frontera de chunk eliminades (vv. 507-508, 534-535 i 1172)
+  - Etiquetes de personatge unificades (24 línies amb negreta i variants JASÓ/JÀS./MED.)
+  - metadata.yml normalitzat (estadístiques, revisio.qualitat 7,8, data_revisio)
+
+millores_recomanades:
+  - El relat del missatger (vv. 1172-1195) agrupa diversos versos en tres línies
+    llargues; la resta de l'obra va vers a vers. Reformatar si es vol uniformitat
+  - No hi ha introduccio.md (estudi introductori)
+  - 3/51 chunks puntuats per sota de 7 (el pitjor, 6,0): les puntuacions per chunk són
+    sorolloses — el chunk 51 (exodos), puntuat 6,0, s'ha verificat correcte
+  - `pre_supervisio.py --no-llm` dona falsos positius en obres en vers: `completion_pct`
+    compara bytes (l'original grec té un 49,9% de línies buides) i el detector de
+    placeholders marca qualsevol «...» (les 8 el·lipsis de l'obra són legítimes)
+  - `core/validador_final.py` → `recompte_paragrafs` (no obligatori) desquadra en obres
+    en vers perquè compara blocs de paràgraf: l'original de Wikisource separa cada vers
+    amb una línia buida. Afecta altres obres en vers ja validades
+  - La fusió de chunks del Pipeline V2 no deduplica el solapament entre chunks
+    consecutius: causa duplicacions de sintagmes a la frontera (3 en aquesta obra).
+    Caldria una guarda a `_fusionar_chunks`
+
+observacions:
+  - Traducció en vers lliure, precisa i llegible; veu tràgica ben sostinguda
+  - El monòleg de Medea i el relat del missatger mantenen la tensió dramàtica

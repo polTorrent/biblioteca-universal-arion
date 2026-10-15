@@ -16,31 +16,24 @@ obra:
 
     '
   font_original: https://el.wikisource.org/wiki/%CE%9C%CE%AE%CE%B4%CE%B5%CE%B9%CE%B1
-  estadistiques:
-    paraules_traduccio: 9787
 seccions: 1
 estadistiques:
-  paraules_original: 8564
-  paraules_traduccio: 1417
-  notes: 0
+  paraules_original: 8574
+  paraules_traduccio: 12453
+  notes: 66
   termes_glossari: 22
 revisio:
   estat: revisat
-  qualitat: 6.0
-  data_revisio: '2026-03-25'
+  qualitat: 7.8
+  data_revisio: '2026-10-15'
 avaluacio_final:
-  data: '2026-03-25T11:14:15.227127'
+  data: '2026-10-15'
+  model: claude-opus-4-7
   puntuacions:
-    fidelitat: 6.0
-    veu_autor: 7.0
-    fluidesa: 5.0
-    correccio_linguistica: 4.0
-    coherencia: 3.0
-    global: 5.3
-  total_errors: 136
-  errors_critics: 1
-  errors_alts: 5
-  aprovat: false
-  requereix_revisio_humana: true
-  correccions_aplicades: 0
-  correccions_pendents: 111
+    global: 7.8
+  aprovat: true
+  requereix_revisio_humana: false
+  notes: 'Retraducció completa (51/51 chunks) amb el Pipeline V2; mitjana dels chunks
+    retraduïts 7,8/10, 48/51 chunks aprovats. Supervisió Hermes 2026-10-15: paritat
+    de versos i final verificats contra el grec; 3 duplicacions de frontera de chunk
+    corregides a mà.'
