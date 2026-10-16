@@ -1,28 +1,32 @@
-ALT — Marques d'error del CLI filtrades dins la traducció publicada (Odes (selecció))
+ALT — Retraducció incompleta i per sota del llindar (Carmina, 103 odes)
 
 ## Estat
-- `traduccio.md` (34,675 caràcters) conté **72** marques
-  `[ERROR: El CLI ha retornat una resposta buida (sense contingut)]` en lloc dels
-  passatges traduïts. La web les mostra tal qual.
-- L'obra no té `.validated` ni cap altra marca.
-
-## Evidència (primera marca)
-s. ⏎ I si m'inclous entre els poetes lírics, ⏎ tocaré els astres amb el capdamunt. ⏎  ⏎ [ERROR: El CLI ha retornat una resposta buida (sense contingut)] ⏎  ⏎ [ERROR: El CLI ha retornat una resposta buida (sense c
-
-## Causa
-Execucions antigues: quan el CLI de Claude retornava una resposta buida, el
-pipeline desava `[ERROR: …]` com a traducció del chunk i el fusionava. Ara no pot
-tornar a passar: `_fusionar_chunks` descarta els chunks no utilitzables,
-`_guardar_traduccio_chunk` no els desa i `validar_resultat_pipeline` impedeix
-publicar una traducció amb marques d'error
-(vegeu `references/bug-blocs-metadades-2026-10-14.md`).
+- Represa del 2026-10-16 (13:05 → 22:33, 96 chunks) que el pipeline va donar per
+  «TRADUCCIÓ PIPELINE V2 COMPLETADA», però el resultat NO és publicable:
+  - Informe del pipeline: **33/96 chunks aprovats**, 34 refinats, qualitat mitjana
+    de chunk **1.9/10**, «⚠ REQUEREIX REVISIÓ HUMANA».
+  - Validació de domini: 81.2% amb **1 error crític** — `quality_score`: qualitat
+    (4.55) inferior a 7.0.
+  - `traduccio.md` (85 KB) té 70 seccions enfront de les 103 de `original.md`:
+    falten les odes finals (els chunks 92-96 van morir amb `api_error_status: 429`,
+    `usage_limit_reached`).
+  - Bona notícia: ha desaparegut la causa del `.needs_fix` anterior — 0 marques
+    `[ERROR:` a `traduccio.md` (abans n'hi havia 72).
+- El pipeline va esborrar el `.needs_fix` anterior en acabar; aquest fitxer el restaura.
+- Els canvis (traduccio.md, metadata.yml, .chunks_traduïts.json, .pipeline_state.json)
+  queden **sense commit** a l'arbre de treball.
 
 ## Accions
-1. Retraduir l'obra (o els fragments afectats) amb
-   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/poesia/horaci/odes-seleccio-20-odes` i còpia prèvia de
-   `traduccio.md`.
-2. Comprovar que no queda cap `[ERROR:` ni cap bloc de metadades.
-3. `python3 sistema/web/build.py --clean` i validar amb `.validated`.
+1. Reprendre el pipeline amb la mateixa ruta absoluta quan la subscripció Claude
+   estigui per sota del límit (reset 2am Europe/Madrid):
+   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/poesia/horaci/odes-seleccio-20-odes`
+   (còpia prèvia de `traduccio.md`; la represa reaprofita la caché si la
+   fragmentació coincideix).
+2. Comprovar que `traduccio.md` cobreix les 103 odes de `original.md` i que
+   `metadata.yml` → `revisio.qualitat` ≥ 7.0.
+3. `introduccio.md` no existeix (mínim 200 paraules) i el recompte de paràgrafs
+   desquadra perquè l'obra és en vers: cal revisar-ho abans de validar.
+4. Només aleshores: `python3 sistema/web/build.py --clean` i `.validated`.
 
-## Data de supervisió: 2026-10-14
+## Data de supervisió: 2026-10-17
 ## Model: deepseek-v4-1-flash
