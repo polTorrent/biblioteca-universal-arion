@@ -1,5 +1,5 @@
 obra:
-  titol: Odes (Carmina) — Selecció de 20 Odes
+  titol: Odes (Carmina)
   titol_original: Carmina
   autor: Horaci
   autor_original: Quintus Horatius Flaccus
@@ -8,14 +8,15 @@ obra:
   any_traduccio: 2026
   llengua_original: llatí
   categoria: poesia
-  descripcio: Selecció de 20 odes dels quatre llibres de les Carmina d'Horaci, el
-    gran poeta líric romà. Les Odes són l'obra mestra de la lírica llatina, amb temes
-    com el carpe diem, l'amistat, l'amor, la naturalesa i la reflexió sobre la mortalitat.
+  descripcio: Els quatre llibres de les Carmina d'Horaci (103 odes), l'obra mestra
+    de la lírica llatina, amb temes com el carpe diem, l'amistat, l'amor, la
+    naturalesa i la reflexió sobre la mortalitat. El text de l'original inclou
+    també el Cant secular (Carmen Saeculare).
   font_original: https://www.thelatinlibrary.com/hor.html
   font_original_alt: https://www.gutenberg.org/ebooks/13507
   estadistiques:
     paraules_traduccio: 5838
-seccions: 20
+seccions: 103
 estadistiques:
   paraules_original: 14353
   paraules_traduccio: 0
