@@ -1,7 +1,276 @@
 {
-  "traduccions": {},
+  "traduccions": {
+    "philosophus (ad philosophos)": {
+      "original": "philosophus (ad philosophos)",
+      "traduccio": "filòsof",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ingenium": {
+      "original": "ingenium",
+      "traduccio": "caràcter, tarannà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "studium": {
+      "original": "studium",
+      "traduccio": "afició, dedicació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ne quid nimis (nequid nimis)": {
+      "original": "ne quid nimis (nequid nimis)",
+      "traduccio": "res en excés",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mediocriter": {
+      "original": "mediocriter",
+      "traduccio": "moderadament, sense excés",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sapienter": {
+      "original": "sapienter",
+      "traduccio": "assenyadament, amb seny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "obsequium": {
+      "original": "obsequium",
+      "traduccio": "complaença",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veritas": {
+      "original": "veritas",
+      "traduccio": "veritat, franquesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fides": {
+      "original": "fides",
+      "traduccio": "lleialtat, fiabilitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "taciturnitas": {
+      "original": "taciturnitas",
+      "traduccio": "discreció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gratia (gratiam habere)": {
+      "original": "gratia (gratiam habere)",
+      "traduccio": "gratitud (agrair)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libertus": {
+      "original": "libertus",
+      "traduccio": "llibert",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servitus / servus": {
+      "original": "servitus / servus",
+      "traduccio": "esclavitud / esclau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "liberaliter": {
+      "original": "liberaliter",
+      "traduccio": "com un home lliure, noblement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "populus": {
+      "original": "populus",
+      "traduccio": "poble, públic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ephebi (ex ephebis excedere)": {
+      "original": "ephebi (ex ephebis excedere)",
+      "traduccio": "efebs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nuptiae": {
+      "original": "nuptiae",
+      "traduccio": "noces, casament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lana ac tela": {
+      "original": "lana ac tela",
+      "traduccio": "llana i teler",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "victum quaeritare": {
+      "original": "victum quaeritare",
+      "traduccio": "guanyar-se el pa, buscar-se el sustent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "quaestus (quaestum occipere)": {
+      "original": "quaestus (quaestum occipere)",
+      "traduccio": "guany, ofici lucratiu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "condicio": {
+      "original": "condicio",
+      "traduccio": "proposta, tracte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "amans": {
+      "original": "amans",
+      "traduccio": "enamorat, pretendent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "equos alere, canes ad venandum": {
+      "original": "equos alere, canes ad venandum",
+      "traduccio": "criar cavalls, tenir gossos de caça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "adulescentulus": {
+      "original": "adulescentulus",
+      "traduccio": "jovenet, jove",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cognati": {
+      "original": "cognati",
+      "traduccio": "parents (per llinatge)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servolus": {
+      "original": "servolus",
+      "traduccio": "esclavet, criat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prologus": {
+      "original": "prologus",
+      "traduccio": "pròleg",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fabula": {
+      "original": "fabula",
+      "traduccio": "obra, peça (teatral)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "contaminare": {
+      "original": "contaminare",
+      "traduccio": "contaminar (fusionar obres)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auctores": {
+      "original": "auctores",
+      "traduccio": "models, autoritats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
   "personatges": {},
   "decisions_estil": [],
-  "context_investigacio": null,
-  "notes_pendents": []
+  "context_investigacio": {
+    "autor_bio": "Publius Terentius Afer (Publi Terenci Afer) (c. 195/185 a.C. - 159 a.C.), Cartago (o l'Àfrica romana); arribà a Roma com a esclau. Incert: la data de naixement exacta (Suetoni la situa el 185 a.C., però algunes fonts moderns proposen c. 195 a.C.). Terenci va ser portat a Roma com a esclau del senador Terenci Lucà, que el va educar i el va alliberar. Va escriure sis comèdies (Andria, Hecyra, Heautontimorumenos, Eunuchus, Phormio, Adelphoe) i va formar part del cercle dels Escipions. Segons la tradició, va morir el 159 a.C. durant o després d'un viatge a Grècia, però les circumstàncies exactes són incertes.",
+    "context_historic": "Roma de mitjan segle II a.C., després de la Segona Guerra Púnica i en plena expansió pel Mediterrani oriental (victòria de Pidna, 168 a.C.). Hi havia una forta penetració de la cultura grega (hel·lenització) i debat entre els corrents filohel·lènics del cercle dels Escipions (Escipió Emilià, Leli) i els sectors conservadors. La comèdia s'escenificava en els ludi públics (Megalenses, Ludi Romani, etc.), organitzats pels edils, i les obres es comprava als autors a través dels directors de companyia.",
+    "context_obra": "Andria (La noia d'Andros) (166 a.C. (representada als Ludi Megalenses, segons les didascàlies transmeses)) - Comèdia (fabula palliata), de model grec. Primera obra de Terenci. Segons la tradició transmesa per Suetoni (Vita Terenti) i recollida per Donat, Terenci va llegir l'obra a Cecili Estaci, que en va quedar impressionat. Es va representar als Ludi Megalenses de 166 a.C., sota els edils curuls M. Fulvi i M. Glabrió, amb música de Flaccus, esclau de Claudi, i tibiae pars et dextrae (incert el detall tècnic). Combina dues comèdies de Menandre, l'Andria i la Perinthia (contaminatio), cosa que el prolèg defensa davant les crítiques del «vell poeta malèvol», identificat tradicionalment amb Luscius Lanuvinus. No té un dedicatari conegut.",
+    "influencies": [
+      "Menandre i la Comèdia Nova grega",
+      "Apol·lodor de Caristos (model de Phormio i Hecyra)",
+      "Plaute i Nevi (predecessors llatins en la fabula palliata)",
+      "El cercle filohel·lènic dels Escipions i l'ideal d'humanitas"
+    ],
+    "temes_principals": [
+      "Conflicte generacional entre pare i fill",
+      "Amor i matrimoni concertat enfront de l'elecció personal",
+      "Intriga, engany i astúcia dels esclaus (Davus)",
+      "Reconeixement (anagnorisi) i identitat de la jove Glicèria",
+      "Humanitat, indulgència i educació dels fills"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Simó (senex, pare de Pàmfil)",
+    "[H] Personatge històric: Pàmfil (jove enamorat)",
+    "[H] Personatge històric: Glicèria (jove d'Andros)",
+    "[H] Personatge històric: Davus (servus callidus)",
+    "[H] Personatge històric: Cremes (pare de Filumena i, en realitat, de Glicèria)",
+    "[H] Personatge històric: Carí (amic de Pàmfil)",
+    "[H] Personatge històric: Birria (esclau de Carí)",
+    "[H] Personatge històric: Sosia (liberto de Simó)",
+    "[H] Personatge històric: Misis (serventa de Glicèria)",
+    "[H] Personatge històric: Critó (foraster d'Andros)",
+    "[H] Personatge històric: Lesbia (llevadora)",
+    "[H] Personatge històric: Dromó (esclau)",
+    "[H] Personatge històric: Luscius Lanuvinus (poeta rival, al prolèg)",
+    "[H] Personatge històric: Menandre (model grec)",
+    "[H] Personatge històric: Cecili Estaci (poeta cap de la tradició anecdòtica)",
+    "[C] Referència cultural: Ludi Megalenses (festival en honor de Cíbele, abril, 166 a.C.)",
+    "[C] Referència cultural: Fabula palliata (comèdia llatina d'ambientació grega)",
+    "[C] Referència cultural: Contaminatio (fusió de dos originals grecs) i les crítiques de Luscius Lanuvinus",
+    "[C] Referència cultural: La Comèdia Nova grega (Menandre, Andria i Perinthia)",
+    "[C] Referència cultural: Institució del matrimoni arranjat i la dot a Atenes (ambientació grega)",
+    "[C] Referència cultural: Condició de la meretrix i la ciutadania de les dones",
+    "[C] Referència cultural: Exposició de nadons (la Glicèria va ser abandonada) i els costums d'adopció",
+    "[C] Referència cultural: Manumissió d'esclaus i figura del libertus",
+    "[C] Referència cultural: Andros (illa de les Cíclades) i Atenes com a escenari",
+    "[C] Referència cultural: Tradició biogràfica de Suetoni-Donat sobre Terenci",
+    "[T] Terme tècnic: prologus",
+    "[T] Terme tècnic: contaminatio",
+    "[T] Terme tècnic: fabula palliata",
+    "[T] Terme tècnic: servus callidus",
+    "[T] Terme tècnic: senex",
+    "[T] Terme tècnic: adulescens",
+    "[T] Terme tècnic: meretrix",
+    "[T] Terme tècnic: dos / dotem",
+    "[T] Terme tècnic: peculium",
+    "[T] Terme tècnic: libertus",
+    "[T] Terme tècnic: cantica / diverbia",
+    "[T] Terme tècnic: senari iàmbic",
+    "[T] Terme tècnic: septenari trocaic",
+    "[T] Terme tècnic: didascalia",
+    "[T] Terme tècnic: anagnorisi (agnitio)"
+  ]
 }
