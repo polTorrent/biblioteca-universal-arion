@@ -1,28 +1,63 @@
-ALT — Marques d'error del CLI filtrades dins la traducció publicada (Andria)
+ALT — Retraducció completa feta (53/53 chunks, sense marques d'error), però avaluació global 4,2/10 (<7): NO es valida
 
-## Estat
-- `traduccio.md` (50,004 caràcters) conté **11** marques
-  `[ERROR: El CLI ha retornat una resposta buida (sense contingut)]` en lloc dels
-  passatges traduïts. La web les mostra tal qual.
-- L'obra no té `.validated` ni cap altra marca.
+## Estat (2026-10-16, 06:45)
+- Retraducció COMPLETA amb el Pipeline V2 (claude-opus-4-7, subscripció Claude, cost €0),
+  represa de la sessió interrompuda el 2026-10-16 a les 03:34 pel límit de sessió.
+  Execucions: 06:03-06:10 (chunks 50-53: 8/8/8/7), 06:15-06:20 (chunks 20/21/42: 8/5/9),
+  06:25-06:31 (chunk 21 refet: 8). Resultat: **53/53 chunks aprovats**, mitjana 8,0/10.
+- `traduccio.md`: 69.829 caràcters / 12.914 paraules / 1.655 línies. **0 marques `[ERROR:]`**
+  (la versió de `HEAD` en tenia 11), 0 blocs de metadades del refinador, sense anglès ni
+  castellà pendent.
+- Completesa verificada: el text arriba fins al darrer vers de l'original («alter exitus»,
+  marcador 1000a, «Terenci»); `check_completesa.py` → «Sense omissions confirmades»;
+  ràtio de paraules 1,37x (12.914 / 9.405).
+- `pre_supervisio.py --json --no-llm`: `real_errors: 0`, `payment_errors: 0`,
+  decisió `SUPERVISAR` («Traducció 120,9% completada — només supervisió»).
+- Anti-al·lucinació (mostreig contra l'original): «hinc illae lacrumae» (v. 126) →
+  «d'aquí vénen les llàgrimes, aquesta és la compassió»; «Davo' sum, non Oedipus» (v. 449) →
+  «Jo sóc Davus, no Èdip»; el pròleg, la revelació de Cremes i el dot de sis talents hi són.
 
-## Evidència (primera marca)
-e'n va ressentir. ⏎ SI. Però ara ho farà i, segons crec, no sense gran dany teu. ⏎  ⏎ [ERROR: El CLI ha retornat una resposta buida (sense contingut)] ⏎  ⏎ **SIMO.** Si m'adono que avui intentes qualsevol engan
+## Avaluació dimensional de l'obra SENCERA (max_chars = len(text)+1000)
+- GLOBAL **4,23/10 → NO es valida**. Fidelitat 7,0 · Veu de l'autor 5,0 · Fluïdesa 3,5.
+- Prioritats de l'avaluador: 1) veu de l'autor, 2) fidelitat, 3) fluïdesa.
+- Llegiu la fluïdesa amb cautela (mateix patró que `tacit/germania` i `pseudo-longi/del-sublim`):
+  LanguageTool, 5 avisos → penalització normativa ×0,9, i el detector de calcs, 21 marques →
+  «penalització SEVERA». **4 dels 5 avisos de LanguageTool són el mateix fals positiu**:
+  «casi» assenyalat com a barbarisme quan al text és la forma verbal correcta («que es casi»,
+  «que s'hi casi», «m'hi casi», línies 382/421/1057/1363).
+- La puntuació de veu (5,0) sí que assenyala defectes reals (vegeu «Pendent»).
 
-## Causa
-Execucions antigues: quan el CLI de Claude retornava una resposta buida, el
-pipeline desava `[ERROR: …]` com a traducció del chunk i el fusionava. Ara no pot
-tornar a passar: `_fusionar_chunks` descarta els chunks no utilitzables,
-`_guardar_traduccio_chunk` no els desa i `validar_resultat_pipeline` impedeix
-publicar una traducció amb marques d'error
-(vegeu `references/bug-blocs-metadades-2026-10-14.md`).
+## Verificacions que descarten falsos positius
+- La línia «CAR. m o» (1566) **no és un artefacte**: l'original porta «CH. m o» (línia 2494,
+  fragment corrupte de la Latin Library). Les 43 línies que són només un número de vers
+  («977a», «140»…) reprodueixen els marcadors de l'original (173), que hi són de manera
+  irregular perquè la font numera només alguns blocs.
+- `pre_supervisio` marca «Placeholder trobat: '...'»: les el·lipsis són legítimes (diàleg
+  interromput).
+- `validador_final`: l'únic error crític que queda és `quality_score` (metadata amb
+  `revisio.qualitat: 6.2`, de març de 2026) — no és un defecte del text.
 
-## Accions
-1. Retraduir l'obra (o els fragments afectats) amb
-   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/teatre/terenci/andria` i còpia prèvia de
-   `traduccio.md`.
-2. Comprovar que no queda cap `[ERROR:` ni cap bloc de metadades.
-3. `python3 sistema/web/build.py --clean` i validar amb `.validated`.
+## Pendent (propera execució: passada de veu, NO cal retraduir)
+La caché és completa i la fidelitat és 7,0: no cal tornar a traduir, cal polir el text.
+1. **Unificar noms i etiquetes de locutor**: «Nyap» → «Bírria» (línies 358, 360, 433, 516);
+   una sola forma per a Davos, Pàmfil, Carí, Cremes, Mísis, Glícera i treure les sigles
+   llatines (SI/SO/CH/BY/MY).
+2. **Atribucions de locutor**: v. 594 «CARÍ. Aniré a casa…» → «CREMES»;
+   v. 951 «CARÍ: Vaig a veure la meva filla…» → «CREMES».
+3. **Afegits explicatius no presents a l'original** (l'avaluador en cita): «quan el mar
+   l'havia deixat a la platja», «la confiança dels qui no menteixen», «l'agafa per la cintura».
+4. **Registre massa col·loquial**: «Collons!», «merder», «em foto mala sang», «mala llet»,
+   «Au, ja comença el rotllo!» → alternatives més clàssiques (l'avaluador en proposa).
+5. **Numeració i format de vers**: decidir si es conserven els números de vers (avui n'hi ha 43
+   de solts) i, si es conserven, fer-ho de manera uniforme; valorar l'alineació vers a vers.
+6. Quan la puntuació arribi a ≥ 7: actualitzar `revisio.qualitat` de `metadata.yml` i crear
+   `.validated`.
 
-## Data de supervisió: 2026-10-14
-## Model: deepseek-v4-1-flash
+## Historial
+- 2026-10-16 03:34: retraducció (49/53) aturada pel límit de sessió; es va restaurar
+  `traduccio.md` a la versió de `HEAD` i es va conservar la caché.
+- 2026-10-16 06:31: represa completada, 53/53 chunks, `traduccio.md` reescrit net.
+- 2026-10-16 06:45: avaluació dimensional global 4,23/10 → es manté aquest fitxer i no es valida.
+
+- Data de supervisió: 2026-10-16
+- Model: claude-opus-4-7 (traducció, subscripció, cost €0)

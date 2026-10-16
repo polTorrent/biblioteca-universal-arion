@@ -19,28 +19,31 @@ obra:
       nom: "The Latin Library"
 seccions: 5
 estadistiques:
-  paraules_original: 9500
-  paraules_traduccio: 1200
+  paraules_original: 9405
+  paraules_traduccio: 12914
   notes: 15
-  termes_glossari: 0
+  termes_glossari: 23
 revisio:
   estat: revisat
-  qualitat: 6.2
-  data_revisio: '2026-03-14'
-  comentari: Només traduït el pròleg i inici Acte I (~5-10%). Falten Actes II-V.
+  qualitat: 4.2
+  data_revisio: '2026-10-16'
+  comentari: >-
+    Retraducció completa (53/53 chunks, Pipeline V2, 2026-10-16), sense marques d'error.
+    Avaluació dimensional global 4,2/10 (fidelitat 7,0 · veu 5,0 · fluïdesa 3,5; la fluïdesa
+    està dominada per heurístiques sorolloses). NO validada: pendent una passada de veu i
+    de fluïdesa (vegeu .needs_fix).
 avaluacio_final:
-  data: '2026-03-14T04:09:17.341609'
+  data: '2026-10-16'
+  model: claude-opus-4-7
   puntuacions:
-    fidelitat: 0.0
-    veu_autor: 0.0
-    fluidesa: 0.0
-    correccio_linguistica: 0.0
-    coherencia: 0.0
-    global: 0.0
-  total_errors: 196
-  errors_critics: 0
-  errors_alts: 0
+    fidelitat: 7.0
+    veu_autor: 5.0
+    fluidesa: 3.5
+    global: 4.23
   aprovat: false
   requereix_revisio_humana: true
-  correccions_aplicades: 0
-  correccions_pendents: 186
+  notes: >-
+    Avaluació dimensional de l'obra sencera (AvaluadorDimensional, subscripció Claude, cost 0).
+    La dimensió de fluïdesa (3,5) rep penalitzacions d'heurístiques sorolloses (LanguageTool i
+    detector de calcs); la de veu (5,0) sí que assenyala defectes reals.
+
