@@ -26,3 +26,26 @@ publicar una traducció amb marques d'error
 
 ## Data de supervisió: 2026-10-14
 ## Model: deepseek-v4-1-flash
+
+## Execució 2026-10-17 (millora contínua, 09:08-10:21)
+- Relançat el Pipeline V2 (subscripció Claude, cost €0) amb `timeout 5400`. Investigació,
+  glossari i **rechunking nou: 205 chunks** (la caché anterior en tenia 20, d'una
+  fragmentació diferent).
+- Traduïts **55/205 chunks** (chunk_1..chunk_55, mitjana 8,1/10) fins que la subscripció
+  va tocar el límit de sessió a les **10:16** («You've hit your session limit · resets
+  12pm»); els chunks 56-205 van fallar amb 429.
+- **Incidència (corregida):** tot i que la validació final va dir «✗ 2 ERRORS CRÍTICS —
+  No es pot publicar», la fusió va sobreescriure `traduccio.md` amb **només els 55 chunks
+  disponibles** (82.904 B / 15.043 paraules, tallat a mitja narració) i el pipeline va
+  esborrar aquest `.needs_fix`.
+  - `traduccio.md` **restaurat a la versió de `HEAD`** (297.000 caràcters / 32.691
+    paraules, 191 marques `[ERROR:]`), que és més completa.
+  - Aquest `.needs_fix` restaurat.
+  - `.pipeline_state.json` reparat: `fase_actual=traduccio`, `completats=chunk_1..55`,
+    `pendents=chunk_56..205` → la propera execució reprèn on toca (el pipeline
+    retradueix sol els chunks marcats com a completats que no tenen traducció desada,
+    `pipeline_v2.py:1034`).
+- Caché nova conservada (`.chunks_traduïts.json`, 55 chunks, cap amb `[ERROR:]`).
+- **Propera execució:** tornar a llançar el pipeline sobre l'obra (ruta absoluta) per
+  acabar els 150 chunks pendents quan la quota hagi resetejat (12:00). No cal cap acció
+  manual addicional.
