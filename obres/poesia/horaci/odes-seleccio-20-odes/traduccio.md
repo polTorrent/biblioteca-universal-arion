@@ -4548,6 +4548,160 @@ i el palau desert,
 
 la Fortuna pròspera, al tercer lustre,
 
+ha donat a la guerra un desenllaç pròsper
+i ha reivindicat per a les campanyes acabades
+la lloança i l'honor tan desitjat.               40
+
+A tu t'admiren el càntabre, indomable fins aleshores,
+i el mede i l'indi, i l'escita fugitiu,
+oh guardià propici que vetlles
+per Itàlia i per Roma sobirana.
+A tu t'escolten el Nil, que amaga les seves fonts,               45
+i l'Íster, i el Tigris rabent,
+i l'Oceà ple de monstres que brama
+contra els britans llunyans,
+i la terra de la Gàl·lia, que no tem la mort,
+i l'aspra Hibèria.               50
+A tu els sigambres, que es delecten en la matança,
+et veneren amb les armes deposades.
+
+## XV
+
+Quan jo volia cantar combats
+i ciutats vençudes, Febus em va reprendre amb la lira
+perquè no desplegués les meves petites veles
+per la mar Tirrena. El teu temps, Cèsar,
+ha retornat als camps les collites abundoses               5
+i ha restituït al nostre Júpiter les ensenyes
+arrencades dels portals superbs
+dels parts. Ha tancat les portes del temple de Janus Quirí,
+ara que no hi ha guerres; ha posat fre
+a la llicència que es desbocava fora de l'ordre just,               10
+ha bandejat els vicis
+i ha fet reviure les antigues virtuts.
+Gràcies a elles han crescut el nom llatí i les forces
+d'Itàlia, i la fama i la majestat de l'imperi
+s'han estès des del jaç hesperi del sol               15
+fins allà on neix.
+
+Mentre César guardi el món, ni la fúria
+civil ni la violència no esvairan la pau,
+ni la ira, que forja les espases
+i enemista les dissortades ciutats.               20
+
+Els qui beuen del Danubi profund no trencaran
+els edictes julians, ni els getes,
+ni els seres, ni els perses deslleials,
+ni els nascuts vora el riu Tanais.
+
+I nosaltres, en dies feiners i en dies sagrats,               25
+entre els dons del jovial Líber,
+amb els fills i amb les nostres matrones,
+després d'haver pregat els déus com mana el ritu.
+
+cantarem, segons el costum dels avis,
+els capitans que van complir la vida amb virtut,               30
+amb cants que es fonen amb les flautes lídies,
+Troia, Anquises i el llinatge de la bona Venus.
+
+CANT SECULAR
+
+Febus, i tu, Diana, senyora dels boscos,
+esplendor del cel, oh vosaltres,
+sempre dignes de culte i sempre honrats, doneu-nos
+el que us preguem en aquest temps sagrat.
+
+en què els versos sibil·lins van manar               5
+que donzelles escollides i nois purs
+cantessin un himne als déus
+que estimen els set turons.
+
+Oh Sol nodridor, que amb el carro lluent
+portes el dia i l'amagues, i renaixes               10
+sempre nou i sempre igual: que mai no puguis veure
+res més gran que Roma.
+
+Tu que, benigna, obres a temps els parts madurs,
+Ilitia, empara les mares,
+tant si vols que t'invoquin com a Lucina               15.
+
+o bé Genitàlis:
+
+Deessa, fes créixer la nissaga i fes prosperar
+els decrets dels pares sobre el casament
+de les dones i la llei del matrimoni,
+fèrtil en prole nova,               20.
+
+perquè el cicle cert de deu vegades onze anys
+torni a portar els cants i els jocs, concorreguts per la multitud
+tres cops a la llum clara del dia i altres tants
+en la nit amable.
+
+I vosaltres, Parques, que anuncieu amb veritat               25
+allò que un cop fou dit, i que el ferm termini
+de les coses ho mantingui: afegiu bons destins
+als que ja s'han acomplert.
+
+Que la Terra, fèrtil en grans i en ramats,
+coroni Ceres amb garlanda d'espigues;               30
+que les aigües saludables i les brises de Júpiter
+nodreixin els fruits.
+
+Amb la fletxa desada, benigne i plàcid,
+escolta els nois que et supliquen, Apol·lo;
+reina dels astres, bicorne, escolta,               35
+Lluna, les noies.
+
+Si Roma és obra vostra, i les esquadres d'Ílion
+arribaren a la riba etrusca —la part
+a la qual es manà canviar de Lars i de ciutat
+en un viatge feliç;               40.
+
+la part a la qual el pur Enees, supervivent de la pàtria,
+obrí un camí lliure, sense cap dany, per Troia en flames,
+per donar-li més
+del que havia deixat—,
+
+déus, doneu costums honestos a la joventut dòcil,               45
+déus, doneu repòs a la vellesa plàcida,
+i a la nissaga de Ròmul, prosperitat, prole
+i tota glòria;
+
+i que obtingui el que us prega amb bous blancs
+la il·lustre sang d'Anquises i de Venus,               50
+superior a l'enemic en armes, i clement
+amb l'enemic abatut.
+
+Ja per mar i per terra el mede tem
+les mans poderoses i les destrals albanes;
+ja els escites demanen oracles, i els indis,               55
+fins fa poc altius.
+
+ja la Fe i la Pau i l'Honor i el Pudor
+antic, i la Virtut oblidada, gosen
+tornar, i apareix l'Abundància feliç
+amb el corn ple;               60
+
+l'àugur Febus, ornat amb l'arc lluent,
+estimat de les nou Camenes,
+ell, que amb art salutífer alleuja
+els membres cansats del cos,
+
+si mira propici les ciutadelles del Palatí,               65
+prolonga la fortuna de Roma i del Laci feliç
+per un altre lustre i per una era
+sempre millor;
+
+i Diana, que té l'Aventí i l'Àlgid,
+atén les pregàries dels quindecímvirs               70
+i presta una orella amiga
+als precs dels infants.
+
+Ens en tornem a casa amb l'esperança bona i certa
+que Júpiter i tots els déus ho volen així,
+nosaltres, el cor instruït a cantar les lloances               75
+de Febus i de Diana.
+
 ---
 
 *Traducció de domini públic.*

@@ -1,29 +1,76 @@
-ALT — Retraducció incompleta i per sota del llindar (Carmina, 103 odes)
+ALT — Text COMPLET (103/103 odes) però avaluació dimensional global 3,7/10 (<7): NO es valida
 
-## Estat
-- Represa del 2026-10-17 (02:02 → 03:31, 96 chunks, timeout 5400 s): 35 chunks
-  retraduïts (59-93) amb qualitat de chunk 7-8; la caché puja a 93/96.
-  - Els chunks 94-96 van morir amb `api_error_status: 429`,
-    `usage_limit_reached` («resets 7am Europe/Madrid»): límit de la subscripció
-    Claude, no defecte de l'obra.
-  - `traduccio.md` (132 KB) té **102 seccions** enfront de les 103 d'`original.md`:
-    l'última oda queda tallada a mitja frase («la Fortuna pròspera, al tercer
-    lustre,»). 0 marques `[ERROR:` (abans n'hi havia 72).
-  - Validació del pipeline: **81.2%, 1 error crític** — `quality_score` (4.55 < 7.0);
-    5 avisos: `introduccio.md` absent i recompte de paràgrafs en vers desquadrat.
-  - El pipeline va donar la feina per «COMPLETADA» i va esborrar aquest fitxer
-    malgrat els 3 chunks fallits; es restaura des del commit anterior.
-- Els canvis (traduccio.md, metadata.yml, .chunks_traduïts.json,
-  .pipeline_state.json) queden desats en un commit `estat:`; NO es publica res.
+## Estat (2026-10-17, 07:15)
+- Represa del Pipeline V2 (subscripció Claude, cost €0) de la sessió del 2026-10-16:
+  **93/96 chunks recuperats de la caché** (fragmentació coincident) i **chunks 94-96
+  retraduïts** (qualitats 8,0 / 7,0 / 6,0). Pipeline: `94/96 aprovats`, mitjana 7,0/10,
+  486,9 s. L'obra ja no queda tallada.
+- `traduccio.md`: 137.342 caràcters / 23.486 paraules / 4.707 línies. **103 seccions =
+  103 de `original.md`** (abans 102: l'última oda quedava a mitja frase). **0 marques
+  `[ERROR:`**. El text acaba a «…de Febus i de Diana», que correspon al final real de
+  l'original («doctus et Phoebi chorus et Dianae dicere laudes», Carm. Saec.).
+- Validació final del pipeline: 84,4 %, **1 error crític** = `quality_score`, que només
+  llegia el `revisio.qualitat` caducat de `metadata.yml` (4,55, de 2026-03-17). No és cap
+  defecte del text.
 
-## Accions
-1. Reprendre el pipeline amb la mateixa ruta absoluta quan la subscripció estigui
-   per sota del límit (reset 7am Europe/Madrid):
-   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/poesia/horaci/odes-seleccio-20-odes`
-   (còpia prèvia de `traduccio.md`; la represa reaprofita la caché dels 93 chunks).
-2. Comprovar que `traduccio.md` cobreix les 103 odes i que la puntuació ≥ 7/10.
-3. Crear `introduccio.md` (mínim 200 paraules) abans de validar.
-4. Només aleshores: `python3 sistema/web/build.py --clean` i `.validated`.
+## Avaluació dimensional de l'obra SENCERA (max_chars = len(text)+1000)
+- **GLOBAL 3,7/10 → NO es valida.** Fidelitat 0,0 · Veu de l'autor 6,0 · Fluïdesa 3,6.
+  (L'avaluador de fidelitat, amb 12 problemes —4 de gravetat 3—, va puntuar 0,0; la
+  xifra és probablement durament arrodonida, però els defectes que assenyala són reals
+  i verificats un a un, vegeu més avall.)
+- Llegiu la fluïdesa amb cautela (mateix patró que `tacit/germania`, `pseudo-longi/del-sublim`
+  i `terenci/andria`): LanguageTool dona 10 avisos → 0,0/10 i **5 dels 10 són el mateix
+  fals positiu** («cada» → «cada»); el detector de calcs marca 46 «calcs» → «penalització
+  SEVERA», gairebé tots preferències estilístiques.
+- Log complet: `/tmp/horaci-avaluacio-global.log`.
 
-## Data de supervisió: 2026-10-17
-## Model: claude-opus-4-7 (subscripció Claude; informe: deepseek-v4-1-flash)
+## Defectes REALS confirmats (tots dos presents ja a `HEAD`, NO els ha introduïts aquesta execució)
+1. **Metatext dins el cos del poema** (artefactes de frontera de chunk):
+   «Correcció de l'errada esmentada a l'avís…» (1), «[Final de l'oda II, 2: fragment]» (1),
+   «[Inici de l'oda II, 4: fragment]» (1), «[I, 21, vv. 5-16]» (1), «[…]» (2).
+2. **Versos o sintagmes duplicats**: primer vers de l'oda II.4 dues vegades (línia 1277);
+   III.3 amb «Mentre s'enfureixi, vast, entre Ílion» (línia 2232) seguit de la versió
+   sencera; IV.6 (muralles «sota auspicis més propicis»), IV.5 (consell dels pares),
+   III.24 («els seus claus»).
+3. **Versos que falten**: III.14 (estrofa 1: «morte venalem petiisse laurum»),
+   II.13 (vv. 29-30), I.29 (estrofa 2, quart vers).
+4. **Onomàstica incoherent**: «Pales» (4) → «Pal·las»; «Emboliqueu» (3) → «Lieu» /
+   «el Deslliurador» (Lyaeus); «Asdrúbal» (1) vs «Àsdrubal».
+5. **Contrasentit a III.16**: `beatior` → «em fan més maleït»; ha de ser «més feliç /
+   més benaurat».
+6. **Cometes trencades**: 8 ocurrències de «» al cos del text.
+
+## Falsos positius que NO cal «arreglar»
+- Les marques `[T]` (18) i `[^N]` (42) són la convenció pròpia del projecte (glossari i
+  notes) dins `traduccio.md`; l'avaluador les llegeix com a metatext, però hi han de ser.
+- `check_completesa.py` marca «cap. 92 (IV): chunk tallat» perquè la traducció acaba amb
+  el número de vers («…i aviat les noies s'escalfaran.               20»). És un fals
+  positiu: l'oda acaba exactament a «mox virgines tepebunt» → «i aviat les noies
+  s'escalfaran». La resta de la verificació LLM no es va poder fer (falta `claude` al PATH).
+- `pre_supervisio.py --json --no-llm`: `metadata.yml falta camp: title/author/…` (el
+  metadata fa servir l'esquema `obra.titol`/`obra.autor`), `glossari.yml no té termes
+  definits` (tot i que `metadata.yml` en compta 31 — revisar), i `quality_avg: null`.
+
+## Accions (propera execució)
+1. **NO tornar a llançar el pipeline sencer a cegues**: la caché és completa (96/96) i els
+   defectes són dins chunks ja recuperats; una represa només reescriuria el mateix text.
+   Cal feina dirigida: retraduir/refinar els chunks que contenen els passatges duplicats i
+   els versos que falten (III.14, II.13, I.29) i, després, una passada de veu i onomàstica
+   amb la llista del punt 4 i el contrasentit del punt 5.
+2. Suprimir els artefactes del punt 1 (metatext i marcadors de frontera de chunk) i
+   arreglar les cometes del punt 6.
+3. Reavaluar amb l'avaluador dimensional sobre l'obra sencera i, si ≥ 7, actualitzar
+   `revisio.qualitat` de `metadata.yml` i crear `.validated`.
+4. `introduccio.md` no existeix (avís del validador; no crític).
+5. `metadata.yml`: el bloc `estadistiques` està duplicat (`obra.estadistiques.paraules_traduccio:
+   5838` vs `estadistiques.paraules_traduccio: 0`); unificar.
+
+## Historial
+- 2026-10-16: retraducció de 33/96 chunks, aturada pel límit de sessió; text tallat (102/103).
+- 2026-10-17 02:02-03:31: represa de 35 chunks (93/96); els 3 finals aturats pel límit
+  (reset 7am). Es va restaurar aquest fitxer.
+- 2026-10-17 07:06-07:15: represa completada, 96/96 chunks, text complet (103/103 odes);
+  avaluació dimensional global 3,7/10 → es manté aquest fitxer i no es valida.
+
+- Data de supervisió: 2026-10-17
+- Model: claude-opus-4-7 (traducció i avaluació, subscripció Claude, cost €0)
