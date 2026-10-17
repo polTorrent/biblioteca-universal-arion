@@ -1,32 +1,29 @@
 ALT — Retraducció incompleta i per sota del llindar (Carmina, 103 odes)
 
 ## Estat
-- Represa del 2026-10-16 (13:05 → 22:33, 96 chunks) que el pipeline va donar per
-  «TRADUCCIÓ PIPELINE V2 COMPLETADA», però el resultat NO és publicable:
-  - Informe del pipeline: **33/96 chunks aprovats**, 34 refinats, qualitat mitjana
-    de chunk **1.9/10**, «⚠ REQUEREIX REVISIÓ HUMANA».
-  - Validació de domini: 81.2% amb **1 error crític** — `quality_score`: qualitat
-    (4.55) inferior a 7.0.
-  - `traduccio.md` (85 KB) té 70 seccions enfront de les 103 de `original.md`:
-    falten les odes finals (els chunks 92-96 van morir amb `api_error_status: 429`,
-    `usage_limit_reached`).
-  - Bona notícia: ha desaparegut la causa del `.needs_fix` anterior — 0 marques
-    `[ERROR:` a `traduccio.md` (abans n'hi havia 72).
-- El pipeline va esborrar el `.needs_fix` anterior en acabar; aquest fitxer el restaura.
-- Els canvis (traduccio.md, metadata.yml, .chunks_traduïts.json, .pipeline_state.json)
-  queden **sense commit** a l'arbre de treball.
+- Represa del 2026-10-17 (02:02 → 03:31, 96 chunks, timeout 5400 s): 35 chunks
+  retraduïts (59-93) amb qualitat de chunk 7-8; la caché puja a 93/96.
+  - Els chunks 94-96 van morir amb `api_error_status: 429`,
+    `usage_limit_reached` («resets 7am Europe/Madrid»): límit de la subscripció
+    Claude, no defecte de l'obra.
+  - `traduccio.md` (132 KB) té **102 seccions** enfront de les 103 d'`original.md`:
+    l'última oda queda tallada a mitja frase («la Fortuna pròspera, al tercer
+    lustre,»). 0 marques `[ERROR:` (abans n'hi havia 72).
+  - Validació del pipeline: **81.2%, 1 error crític** — `quality_score` (4.55 < 7.0);
+    5 avisos: `introduccio.md` absent i recompte de paràgrafs en vers desquadrat.
+  - El pipeline va donar la feina per «COMPLETADA» i va esborrar aquest fitxer
+    malgrat els 3 chunks fallits; es restaura des del commit anterior.
+- Els canvis (traduccio.md, metadata.yml, .chunks_traduïts.json,
+  .pipeline_state.json) queden desats en un commit `estat:`; NO es publica res.
 
 ## Accions
-1. Reprendre el pipeline amb la mateixa ruta absoluta quan la subscripció Claude
-   estigui per sota del límit (reset 2am Europe/Madrid):
+1. Reprendre el pipeline amb la mateixa ruta absoluta quan la subscripció estigui
+   per sota del límit (reset 7am Europe/Madrid):
    `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/poesia/horaci/odes-seleccio-20-odes`
-   (còpia prèvia de `traduccio.md`; la represa reaprofita la caché si la
-   fragmentació coincideix).
-2. Comprovar que `traduccio.md` cobreix les 103 odes de `original.md` i que
-   `metadata.yml` → `revisio.qualitat` ≥ 7.0.
-3. `introduccio.md` no existeix (mínim 200 paraules) i el recompte de paràgrafs
-   desquadra perquè l'obra és en vers: cal revisar-ho abans de validar.
+   (còpia prèvia de `traduccio.md`; la represa reaprofita la caché dels 93 chunks).
+2. Comprovar que `traduccio.md` cobreix les 103 odes i que la puntuació ≥ 7/10.
+3. Crear `introduccio.md` (mínim 200 paraules) abans de validar.
 4. Només aleshores: `python3 sistema/web/build.py --clean` i `.validated`.
 
 ## Data de supervisió: 2026-10-17
-## Model: deepseek-v4-1-flash
+## Model: claude-opus-4-7 (subscripció Claude; informe: deepseek-v4-1-flash)

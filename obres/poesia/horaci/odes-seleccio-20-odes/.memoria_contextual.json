@@ -1,7 +1,429 @@
 {
-  "traduccions": {},
+  "traduccions": {
+    "curriculum": {
+      "original": "curriculum",
+      "traduccio": "carro de cursa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "meta": {
+      "original": "meta",
+      "traduccio": "meta (fita de gir)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "palma": {
+      "original": "palma",
+      "traduccio": "palma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "praesidium et dulce decus": {
+      "original": "praesidium et dulce decus",
+      "traduccio": "empara i dolç honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "quirites": {
+      "original": "Quirites",
+      "traduccio": "quirites",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tergemini honores": {
+      "original": "tergemini honores",
+      "traduccio": "els tres honors (magistratures)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "horreum": {
+      "original": "horreum",
+      "traduccio": "graner",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "area": {
+      "original": "area",
+      "traduccio": "era (de batre)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sarculum": {
+      "original": "sarculum",
+      "traduccio": "aixada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "attalicae condiciones": {
+      "original": "Attalicae condiciones",
+      "traduccio": "riqueses d'Àtal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "trabs cypria": {
+      "original": "trabs Cypria",
+      "traduccio": "nau xipriota",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "otium": {
+      "original": "otium",
+      "traduccio": "oci (repòs)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pauperies": {
+      "original": "pauperies",
+      "traduccio": "pobresa (modesta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pocula massici": {
+      "original": "pocula Massici",
+      "traduccio": "copes de vi màssic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dies solidus": {
+      "original": "dies solidus",
+      "traduccio": "jornada sencera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caput aquae sacrae": {
+      "original": "caput aquae sacrae",
+      "traduccio": "deu d'aigua sagrada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "castra": {
+      "original": "castra",
+      "traduccio": "campament (vida militar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lituus": {
+      "original": "lituus",
+      "traduccio": "litu (clarí de cavalleria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tuba": {
+      "original": "tuba",
+      "traduccio": "trompeta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sub iove frigido": {
+      "original": "sub Iove frigido",
+      "traduccio": "sota el cel fred (a la intempèrie)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "plagae": {
+      "original": "plagae",
+      "traduccio": "xarxes (de caça)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hedera": {
+      "original": "hedera",
+      "traduccio": "heura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nemus": {
+      "original": "nemus",
+      "traduccio": "bosc (sagrat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tibiae": {
+      "original": "tibiae",
+      "traduccio": "flautes (dobles)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barbitos": {
+      "original": "barbitos",
+      "traduccio": "bàrbitos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vates": {
+      "original": "vates",
+      "traduccio": "vate (poeta inspirat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arx (sacrae arces)": {
+      "original": "arx (sacrae arces)",
+      "traduccio": "ciutadelles sagrades",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "saeculum": {
+      "original": "saeculum",
+      "traduccio": "època (edat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "monstrum": {
+      "original": "monstrum",
+      "traduccio": "prodigi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "monumenta regis": {
+      "original": "monumenta regis",
+      "traduccio": "els monuments del rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virgines sanctae": {
+      "original": "virgines sanctae",
+      "traduccio": "les vestals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "carmen": {
+      "original": "carmen",
+      "traduccio": "cant (fórmula ritual)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scelus expiare": {
+      "original": "scelus expiare",
+      "traduccio": "expiar el crim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "augur": {
+      "original": "augur",
+      "traduccio": "àugur",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ultor": {
+      "original": "ultor",
+      "traduccio": "venjador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "triumphus": {
+      "original": "triumphus",
+      "traduccio": "triomf",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pater (patriae)": {
+      "original": "pater (patriae)",
+      "traduccio": "pare (de la pàtria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "princeps": {
+      "original": "princeps",
+      "traduccio": "príncep (el primer ciutadà)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperium": {
+      "original": "imperium",
+      "traduccio": "imperi (poder de Roma)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vitium": {
+      "original": "vitium",
+      "traduccio": "culpa (vici)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "galea": {
+      "original": "galea",
+      "traduccio": "casc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pedes": {
+      "original": "pedes",
+      "traduccio": "infant (soldat de peu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dux": {
+      "original": "dux",
+      "traduccio": "cabdill (general)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "civis": {
+      "original": "civis",
+      "traduccio": "ciutadà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "propempticon": {
+      "original": "propempticon",
+      "traduccio": "propèmptic (poema de comiat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "animae dimidium meae": {
+      "original": "animae dimidium meae",
+      "traduccio": "meitat de la meva ànima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "robur et aes triplex": {
+      "original": "robur et aes triplex",
+      "traduccio": "roure i triple bronze",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impius": {
+      "original": "impius",
+      "traduccio": "impiu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "oceanus dissociabilis": {
+      "original": "Oceanus dissociabilis",
+      "traduccio": "l'Oceà que separa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
   "personatges": {},
   "decisions_estil": [],
-  "context_investigacio": null,
-  "notes_pendents": []
+  "context_investigacio": {
+    "autor_bio": "Quintus Horatius Flaccus (Quint Horaci Flac) (8 de desembre del 65 a.C. - 27 de novembre del 8 a.C.), Venúsia (Venusia, actual Venosa), a la frontera entre l'Apúlia i la Lucània, Itàlia meridional. Fill d'un llibert (coactor, cobrador en subhastes) que li va pagar l'educació a Roma i després a Atenes, on va estudiar filosofia. Hi va combatre com a tribunus militum a l'exèrcit de Brut i va ser a la derrota de Filips (42 a.C.). Després de l'amnistia va treballar com a scriba quaestorius, i cap al 38 a.C. Virgili i Vari el van presentar a Mecenàs. Aquest el va acollir en el seu cercle i li va regalar una finca a la Sabina, i amb el temps Horaci es va convertir en el poeta líric de referència del règim d'August.",
+    "context_historic": "Horaci va viure la fi de la República romana: les guerres civils entre cesarians i republicans, l'assassinat de Cèsar (44 a.C.), Filips (42 a.C.) i Àccium (31 a.C.). Va veure també la instauració del Principat d'August (27 a.C.) i la Pax Augusta. És l'època daurada de la literatura llatina, amb Virgili, Properci, Tibul, Ovidi i Livi, i amb el mecenatge literari de Mecenàs al servei, en part, del programa ideològic augustal (restauració moral i religiosa, glorificació de Roma).",
+    "context_obra": "Carmina (Q. Horati Flacci Carminum libri IV); tradicionalment també anomenades Odae (Llibres I-III publicats conjuntament cap al 23 a.C. (composició aproximada entre el 30 i el 23 a.C.). Llibre IV publicat cap al 13 a.C., per encàrrec d'August segons Suetoni (Vita Horati). El Carmen Saeculare (17 a.C.) n'és una obra independent però relacionada.) - Poesia lírica (lírica mèlica d'inspiració grega arcaica): odes en metres eòlics, amb subgèneres d'himne, propèmptic, poesia simposíaca, eròtica, consolatòria, moral i cívica (les 'Odes romanes').. El conjunt està dedicat a Mecenàs, a qui s'adrecen el poema inicial (1.1) i el final dels tres primers llibres (amb 3.30 com a epíleg, 'Exegi monumentum aere perennius'). Horaci pretenia fer per al llatí allò que Alceu i Safo havien fet en grec, és a dir, crear una lírica llatina de prestigi. L'obra coincideix amb la consolidació del poder d'August després d'Àccium i reflecteix el seu programa ideològic, sobretot a les sis 'Odes romanes' (3.1-6). El llibre IV, publicat uns deu anys més tard, inclou elogis de Drus i Tiberi (4.4, 4.14) i d'August (4.5, 4.15).",
+    "influencies": [
+      "Alceu de Mitilene (model principal declarat: 'Aeolium carmen ad Italos deduxisse modos', Carm. 3.30)",
+      "Safo de Lesbos",
+      "Píndar (admirat però declarat inimitable, Carm. 4.2)",
+      "Anacreont",
+      "Simònides i Baquílides",
+      "Arquíloc (sobretot als Epodes)",
+      "Poesia hel·lenística (Cal·límac i la poètica del refinament)",
+      "Epicureisme (carpe diem, aurea mediocritas, ataraxia)",
+      "Estoïcisme (virtus, constància del savi)",
+      "Lucili (sàtira) i la tradició romana"
+    ],
+    "temes_principals": [
+      "Brevetat de la vida i aprofitament del present (carpe diem, Carm. 1.11; eheu fugaces, 2.14)",
+      "Moderació i 'aurea mediocritas' (2.10), autosuficiència i rebuig de l'ambició i la riquesa",
+      "Amor, vi i simposi (Lídia, Pirra, Glícera, Cloe; banquets amb amics)",
+      "Amistat i mecenatge (Mecenàs, Virgili, Pol·li, Vari...)",
+      "Roma, August i la restauració moral i religiosa (Odes romanes 3.1-6; Cleòpatra, 1.37)",
+      "Immortalitat de la poesia i vocació poètica (2.20, 3.30, 4.3, 4.8-9)",
+      "Natura, estacions i paisatge (Sabina, font de Bandúsia 3.13, Soracte 1.9)"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Gai Cilni Mecenàs (Maecenas), patró, d'ascendència reial etrusca ('atavis edite regibus')",
+    "[H] Personatge històric: August (Cèsar Octavià)",
+    "[H] Personatge històric: Virgili (1.3, 4.12)",
+    "[H] Personatge històric: Gai Asini Pol·lió (2.1)",
+    "[H] Personatge històric: Marc Agripa (1.6)",
+    "[H] Personatge històric: Luci Vari Rufus (1.18, 1.24 sobre Quintili)",
+    "[H] Personatge històric: Quintili Var de Cremona (1.24)",
+    "[H] Personatge històric: Tibul (Albi, 1.33)",
+    "[H] Personatge històric: Lici Murena (2.10)",
+    "[H] Personatge històric: Quint Del·li (2.3)",
+    "[H] Personatge històric: Pompeu Varus (2.7, company de Filips)",
+    "[H] Personatge històric: Drus i Tiberi, fillastres d'August (4.4, 4.14)",
+    "[H] Personatge històric: Cleòpatra VII (1.37)",
+    "[H] Personatge històric: Marc Antoni (al·ludit)",
+    "[H] Personatge històric: Marc Atili Règul (3.5)",
+    "[H] Personatge històric: Cató d'Útica, Juli Cèsar ('Iulium sidus', 1.12)",
+    "[H] Personatge històric: Figures femenines literàries: Lídia, Pirra, Leucònoe, Glícera, Cloe, Lalage, Barine, Lice, Fil·lis",
+    "[H] Personatge històric: Divinitats: Júpiter, Apol·lo, Diana, Venus, Bacus/Líber, Mercuri, Faune, Juno, les Muses (Melpòmene, Euterpe, Polímnia, Clio, Cal·líope)",
+    "[H] Personatge històric: Herois i figures mítiques: Prometeu, Dèdal i Ícar, Hèrcules, Àiax, Aquil·les, Paris i Hèlena, Nereu, Tàntal, Sísif, Europa (3.27), Hipermnestra i les Danaides (3.11), Ròmul i Quirí, Rea Sílvia",
+    "[H] Personatge històric: Alceu i Safo (2.13)",
+    "[C] Referència cultural: Jocs Olímpics i curses de carros: 'meta' (punta de gir), 'pulvis Olympicus', 'palma' (1.1.3-5)",
+    "[C] Referència cultural: 'Quirites': ciutadans romans en la seva condició civil; 'mobilium turba Quiritium', massa electoral voluble",
+    "[C] Referència cultural: 'Tergemini honores': les tres magistratures del cursus honorum (edilitat, pretura, consolat)",
+    "[C] Referència cultural: Blat de Líbia/Àfrica i la provisió anonària de Roma (horreum, area: era per batre)",
+    "[C] Referència cultural: 'Attalicae condiciones': la riquesa proverbial dels reis Atàlides de Pèrgam",
+    "[C] Referència cultural: 'Trabs Cypria' i 'Mare Myrtoum': fusta xipriota per a vaixells i el mar de Mirtos (sud-oest de l'Egeu)",
+    "[C] Referència cultural: Simposi romà: vi de Falern, Massic, Cècub, Càlix, Sabí; garlandes; magister bibendi",
+    "[C] Referència cultural: Mecenatge literari i relació patronus-cliens",
+    "[C] Referència cultural: Batalla de Filips (42 a.C.), Àccium (31 a.C.) i la victòria sobre Cleòpatra",
+    "[C] Referència cultural: Partis i la recuperació de les insígnies de Crassus (20 a.C.)",
+    "[C] Referència cultural: Ritual religiós romà: sacrificis, lustració, Saturnals, festes Faunàlia, Neptunàlia",
+    "[C] Referència cultural: Geografia sentimental: Tíbur (Tívoli), Sabina, font de Bandúsia, Venúsia, mont Soracte, Tàrent, Prenest",
+    "[C] Referència cultural: Llegenda de la fundació de Roma i mite troià (3.3)",
+    "[C] Referència cultural: Fórmula 'Odi profanum vulgus et arceo' i el poeta com a 'Musarum sacerdos' (3.1)",
+    "[C] Referència cultural: Topos de l'immortalitat literària i el 'monumentum'",
+    "[C] Referència cultural: Arquetips de la lírica grega: propèmptic (1.3), recusatio (1.6), paraclausithyron (3.10), himne (1.10, 1.35)",
+    "[T] Terme tècnic: carpe diem (1.11.8)",
+    "[T] Terme tècnic: aurea mediocritas (2.10.5)",
+    "[T] Terme tècnic: otium / negotium",
+    "[T] Terme tècnic: virtus, pietas, fides, pudor (valors augustals)",
+    "[T] Terme tècnic: vates (poeta-profeta) en contrast amb poeta",
+    "[T] Terme tècnic: recusatio (rebuig del gènere èpic)",
+    "[T] Terme tècnic: callida iunctura",
+    "[T] Terme tècnic: Musa, Camena (musa itàlica), lyra, barbitos, testudo, plectrum",
+    "[T] Terme tècnic: Lesbium/Aeolium carmen (lírica eòlica)",
+    "[T] Terme tècnic: metres: estrofa alcaica, estrofa sàfica, asclepiadeu menor, asclepiadeu major, gliconi, ferecraci, arquiloqui, hipponacteu, iònic menor",
+    "[T] Terme tècnic: beatus / beatitudo",
+    "[T] Terme tècnic: ataraxia (tranquil·litat epicúria) i 'aequam memento rebus in arduis servare mentem' (2.3)",
+    "[T] Terme tècnic: Orcus, Manes, umbrae (món d'ultratomba)",
+    "[T] Terme tècnic: Lares, Penates, Genius",
+    "[T] Terme tècnic: Fortuna, Necessitas, Fides (personificacions divines)",
+    "[T] Terme tècnic: triumphus, imperium, princeps"
+  ]
 }
