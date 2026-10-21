@@ -82,13 +82,13 @@ Per això la religió, al seu torn, queda sota els peus i és trepitjada,
 
 i la victòria ens iguala al cel.
 
-Hi ha una cosa que temo en tot això: que potser pensis
+Una cosa temo en tot això: que potser pensis
 
-Potser tems que t'iniciïs en la impietat, que entris pel camí del crim. Però és tot al contrari: massa sovint ha estat aquesta religió la que ha engendrat fets criminals i impius. Així, a Àulida, els caps escollits dels dànaus, flor dels homes, van tacar vilment l'altar de la verge Trívia amb la sang d'Ifianassa. Quan li van cenyir la cinta de verge als cabells, que li queia a banda i banda de les galtes, va veure el pare dret davant l'altar, abatut, i els ministres al seu costat amagant el ganivet, i els conciutadans vessant llàgrimes en veure-la. Muda de por, es va deixar caure de genolls a terra. I de res no va servir a la pobra, en aquell moment, haver estat la primera a donar al rei el nom de pare. Perquè els homes la van alçar en volandes, tremolosa, i la van dur a l'altar. No la hi duien perquè, acabat el ritu solemne, la pogués acompanyar el cant clar d'Himeneu, sinó perquè, casta, caigués de manera impura en l'hora mateixa de les noces, víctima trista, immolada pel seu pare, perquè l'estol tingués una sortida feliç i favorable. Tant de mal va poder aconsellar la religió.
+que t'inicies en els principis d'una doctrina impia i que entres pel camí del crim. Però és tot al contrari: massa sovint ha estat aquesta religió la que ha engendrat fets criminals i impius. Així, a Àulida, els caps escollits dels dànaus, flor dels homes, van tacar vilment l'altar de la verge Trívia amb la sang d'Ifianassa. Quan li van cenyir la cinta de verge als cabells, que li queia a banda i banda de les galtes, va veure el pare dret davant l'altar, abatut, i els ministres al seu costat amagant el ganivet, i els conciutadans vessant llàgrimes en veure-la. Muda de por, es va deixar caure de genolls a terra. I de res no va servir a la pobra, en aquell moment, haver estat la primera a donar al rei el nom de pare. Perquè els homes la van alçar en volandes, tremolosa, i la van dur a l'altar. No la hi duien perquè, acabat el ritu solemne, la pogués acompanyar el cant clar d'Himeneu, sinó perquè, casta, caigués de manera impura en l'hora mateixa de les noces, víctima trista, immolada pel seu pare, perquè l'estol tingués una sortida feliç i favorable. Tant de mal va poder aconsellar la religió.
 
-Tu mateix, algun dia, vençut per les paraules que fan basarda dels endevins, intentaràs apartar-te de nosaltres. I és que, ben mirat, de quantes ficcions et poden inventar
+Tu mateix, un dia o altre, vençut pels mots terribles dels endevins, voldràs desertar de nosaltres. I és que, ben mirat, quants somnis et poden inventar ja
 
-somnis que poden capgirar el rumb de la vida
+que et poden capgirar el rumb de la vida
 
 i enterbolir-te la sort amb la por!
 
@@ -96,7 +96,7 @@ I és ben natural; perquè si els homes veiessin que els afanys
 
 tenen una fi segura, tindrien algun mitjà per fer front
 
-ales supersticions i a les amenaces dels endevins.
+a les supersticions i a les amenaces dels endevins.
 
 Ara no hi ha manera d'oposar-s'hi, ni cap recurs,
 
@@ -201,11 +201,11 @@ i de la terra brollarien arbres de sobte.
 
 És evident que res d'això no passa, ja que tot
 
-creixen a poc a poc, com és just que passi amb una llavor determinada,
+creix a poc a poc, com és just que passi amb una llavor determinada,
 i en créixer guarden la seva espècie; d'on pots conèixer
 que cada cosa creix i es nodreix de la seva pròpia matèria.
 A això s'hi afegeix que, sense pluges fixes cada any,
-la terra no podria donar fruits que alegrin els ulls,
+la terra no podria donar fruits joiosos,
 i que, apartada de l'aliment, la natura dels vius
 no podria propagar la seva espècie ni protegir la vida.
 Per això cal pensar, més aviat, que hi ha molts cossos comuns
@@ -280,7 +280,7 @@ i no deixa néixer res si no l'ajuda la mort d'una altra cosa.
 Ara, vinga: ja t'he ensenyat que res no pot crear-se
 del no-res, ni, un cop nascut, tornar-hi;
 i perquè no et vingui l'escrúpol de dubtar de les meves paraules,
-ja que els ulls no poden veure els primers elements de les coses,
+ja que els ulls no poden veure els primordis de les coses,
 escolta encara quins cossos has d'admetre tu mateix
 que existeixen en les coses, tot i que no es poden veure.
 
@@ -304,7 +304,7 @@ I ni els ponts més sòlids no poden aguantar l'embat sobtat de l'aigua que arri
 ho esbarria tot amb gran fragor, fa rodolar sota les ones roques enormes, i s'ho emporta tot allà on alguna cosa s'oposa a l'onada.
 Així, doncs, també els bufs dels vents han de fer el mateix camí.
 Quan s'han llançat, com un riu cabalós, cap a una banda qualsevol, empenyen les coses endavant i les tomben amb embats repetits; de vegades les agafen en un vòrtex retorçat i se les enduen en un remolí que gira de pressa.
-Per això, de debò i tant, els vents són cossos invisibles,
+Per això, una vegada i una altra, els vents són cossos invisibles,
 ja que en fets i en comportament es mostren rivals dels grans rius, que tenen un cos visible.
 
 A més, sentim les olors diverses de les coses,
@@ -646,14 +646,14 @@ d'aquell cos que els nostres sentits
 ja no poden distingir, aquest cim, sens dubte, no té parts
 i és de naturalesa mínima. Mai no ha existit per si sol,
 ni existirà mai més així,
-perquè és part d'una altra cosa, la primera i l'única;
+perquè és ell mateix part primera i única d'una altra cosa;
 d'ella en surten, per ordre, altres parts i altres de semblants,
 que, en filera atapeïda, formen la naturalesa del cos.
 I com que aquestes parts no poden subsistir per elles soles,
 cal que quedin fermes al lloc d'on no se les pot arrencar de cap manera.
 Així doncs, els principis primers són d'una simplicitat sòlida,
 ben travats i estrets per parts mínimes,
-no pas formats per l'ajuntament d'aquelles,
+no pas formats per l'aplec d'aquelles,
 sinó més aviat forts gràcies a una simplicitat eterna.
 
 Per això la natura ja no deixa que res es desfaci ni es redueixi, perquè guarda les llavors de les coses.
@@ -726,9 +726,9 @@ I encara, per què hauria algú d'eliminar-ho tot i voler deixar només la natur
 
 Per això, els qui van pensar que la matèria de les coses era el foc, i que del foc podia constituir-se el conjunt de l'univers.
 
-I els qui posen l'aire com a principi de les coses que han de néixer,
-o creuen que ho és la humitat; o que el foc, tot sol, forma les coses,
-o que la terra les crea totes; i que tot es transforma en tota mena de coses,
+I els qui van establir l'aire com a principi de les coses que han de néixer,
+o els qui van pensar que és la humitat la que, per ella mateixa, forma les coses,
+o que és la terra la que les crea totes, i que tot es transforma en tota mena de coses,
 em semblen ben allunyats de la veritat.
 Afegeix-hi encara els qui admeten dos principis,
 unint l'aire al foc i la terra a l'aigua,
@@ -750,7 +750,7 @@ ni més sant, ni més admirable, ni més estimat.
 
 i els seus cants, fins i tot, proclamen a plena veu les troballes esplèndides d'aquell cor diví, fins al punt que amb prou feines sembla nascut d'estirp humana.
 
-Amb tot, ell i els qui hem esmentat més amunt li són inferiors en molts aspectes, i molt més petits. Van fer moltes descobertes belles i dignes d'un déu, i des del fons del pit, com des d'un santuari, van donar respostes més sagrades i amb una raó molt més segura que la Pítia, que profetitza des del trípode de Febus i del llorer. Però pel que fa als principis de les coses, van fracassar estrepitosament, i allà, grans com eren, van fer una caiguda gran.
+Tanmateix, els qui hem esmentat abans són molt inferiors a aquest en molts aspectes, i molt més petits. Van fer moltes descobertes belles i dignes d'un déu, i des del fons del pit, com des d'un santuari, van donar respostes més sagrades i amb una raó molt més segura que la Pítia, que profetitza des del trípode de Febus i del llorer. Però en els principis de les coses van fer ruïna, i allà, grans com eren, van caure amb una gran caiguda.
 
 Primer, perquè, havent tret el buit de les coses, admeten el moviment i deixen les coses toves i poroses: l'aire, el sol, el foc, les terres, els vivents, els fruits; i, tanmateix, no barregen cap buit dins el seu cos.
 
@@ -764,7 +764,7 @@ A més, són enemics de moltes maneres i es fan verí els uns als altres. Per ai
 
 Finalment, si totes les coses es creen a partir de quatre elements i totes es dissolen de nou en aquests mateixos, per què haurien de ser aquests els principis de les coses, i no pas les coses els principis d'aquests? Perquè neixen els uns dels altres i, des de sempre, es canvien mútuament el color i tota la natura.
 
-[Vers repetit: veiem que fugen els llamps, els núvols de pluja i els vents.]
+[veiem que fugen els llamps, els núvols de pluja i els vents.]
 
 Però si per cas penses que el cos del foc i el de la terra, les alenades de l'aire i la humitat de l'aigua s'uneixen de manera que, en aquesta unió, cap d'ells no canvia la seva natura, d'aquí no en podrà sorgir cap cosa: ni un ésser viu, ni una cosa sense ànima, com ara un arbre. Perquè cada element mostrarà la seva pròpia natura dins la barreja d'aquell munt divers, i veuràs que l'aire resta barrejat amb la terra i, alhora, amb una mica de rosada.
 
@@ -780,7 +780,7 @@ Perquè tot allò que canvia i surt dels seus límits, a l'acte és la mort d'al
 
 Per això, ja que les coses que fa poc hem dit canvien, cal que estiguin fetes d'altres principis que no es poden mai transmutar, no sigui que totes les coses et tornin del tot al no-res. I per què no suposar, més aviat, que hi ha uns cossos d'una natura tal que, si per atzar han creat el foc, poden, treient-ne uns quants i afegint-n'hi uns altres, i canviant-ne l'ordre i el moviment, fer aire, i que així totes les coses es transformen les unes en les altres?
 
-«Però és ben clar», diràs, «i a ulls vistos, que tot creix a l'aire i es nodreix, sorgint de la terra; i si el temps, en sazó favorable, no les afavoreix amb pluges perquè els arbres s'amarin sota l'aiguat dels núvols i es tombin, i si el sol, per la seva part, no els dona calor, ni les collites, ni els arbres, ni els éssers vius no podrien créixer.»
+«Però és ben clar», diràs, «i a ulls vistos, que tot creix a l'aire i es nodreix, sorgint de la terra; i si el temps, en saó favorable, no les afavoreix amb pluges perquè els arbres s'amarin sota l'aiguat dels núvols i es vinclin, i si el sol, per la seva part, no els dona calor, ni les collites, ni els arbres, ni els éssers vius no podrien créixer.»
 
 És cert, i també nosaltres, si no ens ajudessin l'aliment sec i la humitat suau, perdríem el cos, i la vida se'ns escolaria sencera de tots els nervis i de tots els ossos. Ens ajuden i ens nodreixen, ben segur, unes coses determinades, i a les altres, unes altres de ben diferents.
 
@@ -880,11 +880,11 @@ sinó que les llavors, comunes a moltes coses,
 
 han de restar barrejades i amagades de maneres diverses dins les coses.
 
-«»Però —dius— sovint passa a les grans muntanyes, a les altes...
+«Però —dius— sovint a les grans muntanyes passa que
 
 els cimals més alts d'arbres veïns es freguin entre ells,
 forçats pels vents impetuosos,
-fins que, brotada la flor de la flama, han espurnejat.«»
+fins que, brotada la flor de la flama, han espurnejat.»
 És clar, però, que a la llenya no hi ha foc ficat a dins des del principi:
 el que hi ha són moltes llavors d'ardor, i quan,
 amb el fregament, conflueixen, provoquen incendis als boscos.
@@ -1035,9 +1035,9 @@ tot sol, amb la seva natura simple, s'estendria igualment sense mesura.
 En aquest cas, ni el mar, ni la terra, ni els temples lluminosos del cel,
 ni el llinatge dels mortals, ni els cossos sants dels déus
 podrien mantenir-se ni el curt espai d'una hora;
-perquè, escampada lluny del seu aplec, la matèria.
+perquè, escampada lluny del seu aplec, la massa de matèria
 
-… El conjunt d'àtoms vagaria deslligat pel gran buit,
+vagaria deslligada pel gran buit,
 o, més aviat, unit no hauria creat mai cap cosa,
 perquè, dispers, no hauria pogut aplegar-se.
 És clar que els primordis de les coses no es van pas disposar,

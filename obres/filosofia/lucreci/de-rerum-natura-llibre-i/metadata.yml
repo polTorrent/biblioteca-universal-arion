@@ -12,7 +12,7 @@ obra:
   font_original: https://www.thelatinlibrary.com/lucretius/lucretius1.shtml
   descripcio: 'Primer llibre del poema filosòfic epicuri «De la natura de les coses».
     Lucreci exposa els principis fonamentals de la física atomista: res no sorgeix
-    del no-res, res no es destrueix completament, la matèria es composaàtoms invisibles
+    del no-res, res no es destrueix completament, la matèria es compon d''àtoms invisibles
     i buit. Dedicat a Memmi, s''obre amb un himne a Venus com a força generatriu de
     la natura i inclou l''elogi d''Epicur.
     '
@@ -21,26 +21,32 @@ estadistiques:
   versos_traduits: ~1111
   cobertura: 100% (46/46 chunks; el text arriba al darrer vers de l'original)
   paraules_original: ~7500
-  paraules_traduccio: 11054
+  paraules_traduccio: 11047
   notes: 35
   termes_glossari: 16
 revisio:
-  estat: en_progres
-  data_revisio: '2026-10-16'
+  estat: en_progress
+  data_revisio: '2026-10-22'
   model_retraduccio: claude-opus-4-7
   comentari: >-
-    TRADUCCIÓ COMPLETA (2026-10-16 01:20): 46/46 chunks, 61.127 caràcters / 11.054
-    paraules, cap marca d'error i cap secció duplicada. `check_completesa.py` no
-    detecta omissions i `pre_supervisio.py` (amb LLM) dona 0 errors reals i veredicte
-    OK, però la decisió és SUPERVISAR. No hi ha avaluació dimensional del text complet
-    (mitjana de chunk 6,1-7,2/10) i l'anotador va retornar un text resumit que va
-    sobreescriure la traducció (recuperada de la caché de chunks); la fase d'anotació
-    queda saltada a les represes, així que `notes.md` (35 notes) no té marques [^n]
-    dins el text. NO validada, NO publicada. Vegeu .needs_fix.
+    TEXT COMPLET (46/46 chunks, 11.047 paraules, ràtio 1,51) i verificat amb
+    check_completesa.py. Primera avaluació dimensional del text complet (2026-10-22,
+    opus, subscripció): 4,53/10 — fidelitat 8,0, veu 5,0, fluïdesa 3,8. S'han corregit
+    21 defectes concrets (vers duplicat, jerarquia d'Empèdocles, addició del foc a la
+    llista de monistes, «àtoms» per «massa de matèria», metatext «[Vers repetit: …]»,
+    cometes trencades, terminologia, errors de català). El bloqueig és la FORMA: el
+    llibre alterna prosa i vers i cal reescriure en vers els trams en prosa. NO
+    validada, NO publicada. Vegeu .needs_fix.
 avaluacio_final:
-  data: '2026-10-16'
-  estat: pendent_reavaluacio
+  data: '2026-10-22'
+  estat: pendent_millora_forma
+  puntuacio: 4.53
+  dimensions:
+    fidelitat: 8.0
+    veu_autor: 5.0
+    fluidesa: 3.8
   comentari: >-
-    L'avaluació del 2026-05-04 (8,7/10) corresponia al text duplicat que s'ha
-    retraduït: no és vàlida per a la versió actual. Cal avaluar el text nou
-    (avaluació dimensional) abans de validar.
+    Llindar de publicació 7,0. L'avaluació del 2026-05-04 (8,7/10) corresponia al text
+    duplicat, ja retraduït: no és vàlida per a aquesta versió. Fluïdesa i normativa
+    estan penalitzades per falsos positius coneguts de LanguageTool («cada» → «cada»);
+    la veu (5,0) sí que és un senyal real (ritme 3,0: prosa barrejada amb vers).
