@@ -7,7 +7,7 @@
   },
   "timestamps": {
     "inici": "2026-10-17T09:04:13.435830",
-    "ultima_activitat": "2026-10-17T12:19:21.028056"
+    "ultima_activitat": "2026-10-21T09:30:21.670616"
   },
   "fase_actual": "traduccio",
   "fases_completades": [
@@ -152,7 +152,7 @@
       "chunk_132",
       "chunk_133"
     ],
-    "en_curs": "chunk_134",
+    "en_curs": "chunk_127",
     "pendents": [
       "chunk_135",
       "chunk_136",
@@ -435,7 +435,7 @@
     ]
   },
   "metriques": {
-    "qualitat_mitjana": 1.53,
+    "qualitat_mitjana": 3.87,
     "temps_total_min": 76.9
   },
   "errors": [
