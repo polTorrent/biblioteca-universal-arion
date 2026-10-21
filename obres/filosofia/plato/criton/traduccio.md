@@ -1,251 +1,430 @@
 # Critó
 *Plató*
 
-Traduït de l'anglès (versió de Benjamin Jowett) per Biblioteca Arion
-
----
-
-**Personatges del diàleg:** Sòcrates, Critó.
-
-**Escena:** La presó de Sòcrates.
+Traduït del grec per Biblioteca Arion
 
 ---
 
 ## 43a
-**SÒCRATES.** Per què has vingut tan d'hora, Critó? Encara no és molt aviat?
-**CRITÓ.** Sí que ho és, sens dubte.
-**SÒCRATES.** Quina hora és exactament?
-**CRITÓ.** Molt d'hora encara.
-**SÒCRATES.** M'estranya que el guardià de la presó t'hagi volgut obeir.
-**CRITÓ.** Ja em coneix bé, Sòcrates, perquè vinc sovint per aquí, i a més li he fet algun favor.
-**SÒCRATES.** Acabes d'arribar o fa temps?
-**CRITÓ.** Fa força temps.
+
+SÒCRATES. Com és que véns a aquestes hores, Critó[1]? Que no és encara molt d'hora?
+
+CRITÓ. I tant que ho és.
+
+SÒCRATES. Quina hora deu ser, més o menys?
+
+CRITÓ. Tot just clareja; encara és ben fosc.
+
+SÒCRATES. Em sorprèn que el guarda de la presó[2] t'hagi volgut fer cas.
+
+CRITÓ. Ja em coneix, Sòcrates, de tant venir per aquí. I, a més, algun favor li he fet.
+
+SÒCRATES. I què, acabes d'arribar o fa estona que ets aquí?
+
+CRITÓ. Fa una bona estona.
 
 ## 43b
-**SÒCRATES.** Llavors per què no m'has despertat immediatament, sinó que t'has quedat assegut en silenci?
-**CRITÓ.** Per Zeus, Sòcrates! Ni jo mateix voldria estar en tanta insomnia i tristor. Però fa temps que admiro com dorms tan plàcidament, i a propòsit no t'he despertat perquè passessis el temps el més agradablement possible. Sovint t'he envejat el caràcter durant tota la teva vida, però molt especialment en aquesta desgràcia que et toca viure, per la facilitat i serenitat amb què la portes.
-**SÒCRATES.** És que seria inadequat, Critó, irritar-se a la meva edat quan ja toca morir.
+
+SÒCRATES. I doncs, com és que no m'has despertat de seguida i t'has quedat assegut al meu costat sense dir res?
+
+CRITÓ. No, per Zeus, Sòcrates! Tampoc jo no voldria estar tan desvetllat i tan afligit. Però fa estona que t'observo, i em meravella veure que dorms tan tranquil. Si no t'he despertat, ha estat a posta: volia que passessis aquestes hores tan bé com poguessis. Moltes vegades, al llarg de la teva vida, ja t'havia trobat afortunat pel teu caràcter. Però mai tant com ara, veient amb quina serenitat i quina calma suportes la desgràcia que t'ha caigut al damunt.
+
+SÒCRATES. És que, Critó, a la meva edat seria fora de to indignar-me perquè ja m'ha arribat l'hora de morir.
 
 ## 43c
-**CRITÓ.** També altres de la teva edat, Sòcrates, es troben en desgràcies semblants, però l'edat no els impedeix gens irritar-se per la mala sort que els toca.
-**SÒCRATES.** Això és cert. Però per què has vingut tan d'hora?
-**CRITÓ.** Porto una notícia dolorosa, Sòcrates. No per a tu, segons em sembla, sinó per a mi i per a tots els teus amics: dolorosa i pesada, que crec que serà una de les més dures de suportar.
-**SÒCRATES.** Quina notícia? És que el vaixell ha arribat de Delos, i amb la seva arribada
+
+CRITÓ. També n'hi ha d'altres de la teva edat, Sòcrates, que es veuen atrapats en desgràcies com aquesta, però l'edat no els impedeix pas d'indignar-se davant la sort que els toca.
+
+SÒCRATES. Així és. Però digues, per què has vingut tan d'hora?
+
+CRITÓ. Porto una notícia dura, Sòcrates. No per a tu, em sembla, però sí per a mi i per a tots els teus amics: dura i feixuga. I diria que jo seré dels qui la suportaran amb més pena.
+
+SÒCRATES. Quina notícia? O és que ja ha tornat de Delos la nau[3] que, un cop arribada,
 
 ## 43d
-he de morir?
-**CRITÓ.** Encara no ha arribat, però em sembla que arribarà avui, segons el que diuen uns que han vingut del cap Suni i l'han deixat allà. És evident, doncs, que arribarà avui, i demà, Sòcrates, serà l'últim dia de la teva vida.
+
+m'ha de portar la mort?
+
+CRITÓ. No, encara no ha arribat. Però tinc la impressió que arribarà avui, segons expliquen uns que venen de Súnion[4] i que l'han deixada allà. Pel que diuen aquests missatgers, doncs, és clar que arribarà avui, i que demà, Sòcrates, per força hauràs d'acabar la vida.
+
+SÒCRATES. Doncs que sigui per bé, Critó! Si així ho volen els déus, que així sigui. Però no crec que la nau arribi avui.
 
 ## 44a
-**SÒCRATES.** Molt bé, Critó; si tal és la voluntat dels déus, que així sigui. Però tinc la convicció que hi haurà un dia de demora.
-**CRITÓ.** Per què ho creus?
-**SÒCRATES.** T'ho explicaré. He de morir l'endemà de l'arribada del vaixell, oi?
-**CRITÓ.** Sí, almenys això diuen les autoritats.
-**SÒCRATES.** Doncs no crec que el vaixell arribi fins demà. Ho dedueixo d'una visió que he tingut aquesta nit, o més aviat fa ben poc, quan afortunadament m'has deixat dormir.
+
+CRITÓ. D'on ho treus, això?
+
+SÒCRATES. Ara t'ho diré. Haig de morir, si no m'erro, l'endemà del dia que arribi la nau.
+
+CRITÓ. Això diuen, si més no, els qui en tenen l'autoritat.
+
+SÒCRATES. Doncs no crec que arribi demà, sinó l'endemà passat. Ho dedueixo d'un somni que he tingut fa poca estona, aquesta mateixa nit. I potser has fet ben fet de no despertar-me.
+
+CRITÓ. I quin somni era?
+
+SÒCRATES. Em va semblar que se m'acostava una dona bella i de bona planta,
 
 ## 44b
-**CRITÓ.** I quina era la visió?
-**SÒCRATES.** Se m'ha aparegut la imatge d'una dona bella i agradable, vestida amb robes blanques i resplendents, que m'ha cridat i m'ha dit: «Sòcrates, al tercer dia arribaràs a la fèrtil Ftia.»[^1]
-**CRITÓ.** Quin somni més singular, Sòcrates!
-**SÒCRATES.** El significat és ben clar, em sembla, Critó.
+
+vestida de blanc, que em cridava i em deia: «Sòcrates,
+
+*al tercer dia arribaràs a Ftia, la de glebes fèrtils.*[5]»
+
+CRITÓ. Quin somni més estrany, Sòcrates!
+
+SÒCRATES. Més aviat clar, Critó, si més no a mi m'ho sembla.
+
+CRITÓ. Massa i tot, pel que sembla. Però, benvolgut Sòcrates, encara som a temps: fes-me cas i salva't. Perquè, si tu mors, per a mi no serà una sola desgràcia. A part de perdre un amic com tu, que mai més no en trobaré cap d'igual, a més a més a molts, que no ens coneixen bé ni a tu ni a mi, els semblarà.
 
 ## 44c
-**CRITÓ.** Sí, massa clar. Però, oh estimat Sòcrates, encara ara escolta'm i salva't! Perquè, si tu mors, per a mi no serà una sola desgràcia. A part de perdre un amic com tu —que mai no en trobaré un altre de semblant—, encara a més molts que no ens coneixen bé a tu i a mi pensaran que, tot i poder salvar-te si hagués volgut gastar diners, no he fet res per evitar-ho. I quina reputació seria més vergonyosa que aquesta: semblar que tens els diners en més estima que els amics? La gent no es creurà que tu mateix no vas voler marxar d'aquí malgrat la nostra insistència.
-**SÒCRATES.** Però per què hem de tenir tanta cura, estimat Critó, de l'opinió de la gent? Les persones més assenyades, que són les úniques que val la pena tenir en compte, jutjaran els fets pel que realment són.
+
+que, tot i que hauria pogut salvar-te si hagués volgut gastar diners, me n'he desentès. I quina reputació pot ser més vergonyosa que donar la impressió que t'estimes més els diners que els amics? Perquè la gent no es creurà pas que vas ser tu mateix qui no va voler sortir d'aquí, quan nosaltres n'estàvem tan disposats.
+
+SÒCRATES. Però, benaurat Critó, per què ens ha d'importar tant l'opinió de la majoria[6]? Les persones més assenyades, que són les que val més la pena de tenir en compte, entendran que les coses han anat tal com han anat de debò.
 
 ## 44d
-**CRITÓ.** Però veus bé que també cal tenir cura de l'opinió de la gent, Sòcrates. Els fets d'ara mateix ho demostren: que la multitud és capaç de fer no pas els mals més petits, sinó gairebé els més grans, quan algú ha estat calumniat davant d'ells.
-**SÒCRATES.** Tant de bo poguessin, Critó, fer els mals més grans, perquè aleshores també podrien fer els béns més grans, i seria magnífic. Però ara no poden fer cap de les dues coses: no són capaços de fer ningú ni savi ni ignorant, sinó que fan allò que els ve de gust.
 
-## 44e–45a
-**CRITÓ.** Doncs deixem estar això. Però digue'm una cosa, Sòcrates. Tinc por que et preocupis per mi i pels altres amics, que si tu fugissis d'aquí els delators ens causessin problemes per haver-te ajudat a escapar, i perdéssim tota la nostra fortuna o una bona part, o fins i tot ens pogués passar alguna cosa pitjor. Si tens aquest temor pel nostre compte, tranquil·litza't: perquè per salvar-te hem de córrer aquest risc i fins i tot un de més gran. Fes-me cas, doncs, i fes el que et dic.
-**SÒCRATES.** Sí, Critó, aquest és un dels meus temors, però no pas l'únic.
+CRITÓ. Però ja veus, Sòcrates, que també cal preocupar-se de l'opinió de la majoria. Ho demostra prou la situació d'ara mateix: la gent és capaç de causar no pas els mals més petits, sinó gairebé els més grans, si algú ha quedat desacreditat als seus ulls.
 
-## 45a–45b
-**CRITÓ.** No tinguis por: hi ha gent disposada a treure't de la presó per un cost no gaire elevat. I quant als delators, no són gaire exigents en les seves demandes: poca cosa els satisfà. Els meus recursos, que certament són abundants, estan al teu servei; i si tens escrúpols de gastar tots els meus, aquí hi ha estrangers que et donaran els seus. Un d'ells, Símmias el tebà, ha portat una gran suma de diners precisament amb aquesta finalitat; i Cebes i molts d'altres estan disposats a gastar els seus diners per ajudar-te a escapar. Per tant, no dubtis pel nostre compte, i no diguis, com vas dir al tribunal, que no sabries què fer amb tu mateix en un altre lloc. Perquè els homes t'estimaran en altres llocs on puguis anar, i no només a Atenes.
+SÒCRATES. Tant de bo, Critó, la gent fos capaç de causar els mals més grans, perquè així també fos capaç de fer els béns més grans! I seria magnífic. Però ara no és capaç ni d'una cosa ni de l'altra. No pot fer ningú ni assenyat ni insensat, i el que fa, ho fa a l'atzar.
 
-## 45b–45c
-Tinc amics a Tessàlia, si hi vols anar, que et valoraran i et protegiran, i cap tessali et causarà cap problema. A més, Sòcrates, no em sembla just que et traeixis a tu mateix quan pots salvar-te. T'afanyes perquè et passi el que els teus enemics han volgut i desitjat per destruir-te. I també abandones els teus fills, que podries criar i educar, però te'n vas i els deixes, i hauran de fer el que els toqui en sort; i si no pateixen les desgràcies habituals dels orfes, poc t'ho deuran. No s'han de tenir fills si no es vol perseverar fins al final en la seva criança i educació.
+## 44e
 
-## 45c–46a
-Però tu tries el camí més fàcil, no pas el millor i el més viril, que hauria estat més propi d'algú que diu que es preocupa per la virtut en totes les seves accions, com tu. Jo tinc vergonya, tant per tu com per nosaltres, els teus amics. Em fa por que tot aquest assumpte sembli causat per la nostra covardia: primer, que el procés entrés al tribunal quan podia no haver-hi entrat; després, com va anar el judici; i finalment això, que sembla una burla de tota l'acció, que se'ns hagi escapat de les mans per maldad i covardia nostra, nosaltres que no t'hem salvat ni tu t'has salvat, quan era possible amb una mica d'esforç. Així doncs, Sòcrates, vés amb compte que això no sigui alhora dolent i deshonrós per a tu i per a nosaltres. Decideix-te, o més aviat tingues-ho ja decidit, perquè el temps de deliberar s'ha acabat i només queda una cosa per fer, que s'ha de fer aquesta mateixa nit, i si ens endarrerim ja no serà possible. Per tot això, Sòcrates, escolta'm i fes el que et dic.
+CRITÓ. Bé, deixem-ho així. Però digues-me una cosa, Sòcrates: no serà que et preocupes per mi i pels altres amics, no fos cas que, si tu surts d'aquí, els delators[T][7] ens portin problemes acusant-nos d'haver-te tret d'amagat, i ens vegem obligats a perdre tot el patrimoni[T], o bona part dels diners, o a patir encara alguna altra cosa a més d'això? Perquè, si és això el que
+
+## 45a
+
+et fa por, treu-t'ho del cap: és ben just que nosaltres, per salvar-te, correm aquest risc, i encara un de més gran si cal. Fes-me cas, i no em diguis que no.
+
+SÒ. Sí que em preocupo per això, Critó, i per moltes altres coses.
+
+CRITÓ. Doncs no tinguis por d'això. Al capdavall, ni tan sols és gaire la suma que demanen uns quants per salvar-te i treure't d'aquí. I, a més, no veus que aquests delators surten barats, i que amb ells no caldrien pas gaires diners?
+
+## 45b
+
+Tens a la teva disposició els meus diners, que crec que són prou; i a més, si per amor a mi creus que no has de gastar els meus, aquí hi ha aquests forasters, disposats a posar-hi els seus. Un d'ells, Símmias de Tebes, fins i tot ha portat expressament els diners que calen, i també hi està disposat Cebes[8], i molts i molts altres. De manera que, com et dic, no renunciïs a salvar-te per por d'això, i que tampoc no et faci enrere allò que deies al tribunal[9]: que, un cop fora, no sabries què fer de la teva vida. Perquè en molts llocs,
+
+## 45c
+
+i allà on vagis, t'estimaran; i si vols anar a Tessàlia[10], hi tinc amics que et tindran en gran estima i et protegiran, de manera que ningú de Tessàlia no et molestarà. I encara més, Sòcrates: no em sembla gens just això que intentes fer, trair-te a tu mateix quan et pots salvar. I et maldes perquè et passi precisament allò que voldrien els teus enemics, i que ja han procurat, decidits a perdre't. I a més d'això, em sembla que també traeixes els teus fills[11], que…
+
+## 45d
+
+… Quan podries criar-los i educar-los, te'n vas i els abandones; i, pel que fa a tu, viuran com la sort[T] els porti. I el que els tocarà, com és d'esperar, és el que solen patir els orfes. Perquè o bé no s'han de tenir fills, o bé cal patir amb ells fins al final, criant-los i educant-los. Però a mi em sembla que tu tries el camí més còmode. Cal triar, en canvi, allò que triaria un home bo i valent, sobretot tu, que dius que t'has preocupat tota la vida de la virtut[T]. Perquè jo, tant per tu com
+
+## 45e
+
+per nosaltres, els teus amics[T], tinc vergonya que sembli que tot el que t'ha passat ha anat així per covardia[T] nostra. Penso en com el cas va arribar al tribunal quan podia no haver-hi arribat[12], en com es va desenvolupar el judici mateix, i ara, com a colofó ridícul de tot plegat, en això: que sembli que, per mesquinesa i covardia[T] nostres, se'ns ha escapat de les mans.
+
+## 46a
+
+… Que semblarem nosaltres, que no et vam salvar, ni tu no et vas salvar a tu mateix, quan era ben possible, per poc que haguéssim servit de res.
+
+CRITÓ. Vigila, doncs, Sòcrates, que tot això, a més de dolent, no sigui també vergonyós per a tu i per a nosaltres. Vinga, decideix-te. O, més ben dit, ja no és hora de decidir-se, sinó d'haver-ho decidit, i només hi ha una decisió possible. Aquesta mateixa nit tot això ha d'estar enllestit; si encara esperem, ja serà impossible, ja no hi haurà manera. Fes-me cas, Sòcrates, sigui com sigui, i no t'hi resisteixis.
 
 ## 46b
-**SÒCRATES.** Estimat Critó, el teu fervor és inestimable, si és just; però si és erroni, com més gran el fervor, més gran el perill. Per això hem de considerar si faré o no el que dius. Perquè jo sóc i sempre he estat de naturalesa tal que em deixo guiar per la raó, sigui quina sigui la raó que, després de reflexionar, em sembli millor. I ara que m'ha sobrevingut aquesta desgràcia, no puc renegar de les meves pròpies paraules: els principis que fins ara he honrat i venerat els honro encara.
+
+SÒCRATES. Estimat Critó, el teu zel valdria molt si anés acompanyat d'una certa rectitud. Si no, com més gran és, més perillós resulta. Cal, doncs, que examinem si això s'ha de fer o no. Perquè jo, i no pas d'ara sinó de sempre, soc així: de tot el que hi ha en mi, no faig cas de res més que del raonament que, després de pensar-hi, em sembla el millor. Els raonaments que sostenia fins ara no els puc pas llençar perquè m'hagi tocat aquesta sort. Al contrari, em semblen gairebé els mateixos,
 
 ## 46c
-I si no podem trobar-ne de seguida d'altres i millors, estigues segur que no estaré d'acord amb tu; no, ni tan sols si el poder de la multitud pogués infligir molts més empresonaments, confiscacions, morts, espantant-nos com si fóssim criatures amb terrors fantàstics. Quina serà la manera més justa de considerar la qüestió? Tornaré al teu antic argument sobre les opinions dels homes: dèiem que unes s'han de tenir en compte, i d'altres no. Teníem raó en mantenir això abans que fos condemnat?
+
+i respecto i honoro els mateixos que abans. Si ara mateix no en tenim de millors per dir, ja ho pots ben saber: no et donaré la raó. No te la donaré ni que el poder de la majoria[T], com si fóssim criatures, ens volgués fer por amb el papu[13] encara més que ara, amenaçant-nos amb la presó, la mort i la confiscació dels béns. Com ho podríem examinar, doncs, de la manera més assenyada? Primer de tot, reprenent aquest raonament[T] que tu fas sobre les opinions[T]. Teníem raó o no quan dèiem sempre
 
 ## 46d
-I l'argument que una vegada era bo, s'ha demostrat ara que era xerrar per xerrar, pura ximpleria infantil? Això és el que vull examinar amb tu, Critó: si em semblarà diferent d'alguna manera ara que em trobo en aquesta situació, o el mateix; i l'abandonarem o li obeïrem. Es deia, segons crec, sempre així pels qui pensaven que deien alguna cosa important: que de les opinions que tenen els homes cal tenir-ne unes en gran estima i d'altres no.
 
-## 46e–47a
-Això, per tots els déus, Critó, no et sembla que es diu correctament? Perquè tu estàs fora del perill de morir demà, i la desgràcia present no et faria perdre el judici. Considera doncs: no et sembla que es diu prou bé que no cal honrar totes les opinions dels homes, sinó unes sí i d'altres no? Ni les de tothom, sinó les d'uns sí i les d'altres no? Què en dius? Això no es diu correctament?
-**CRITÓ.** Correctament.
-**SÒCRATES.** Doncs cal honrar les bones opinions i no les dolentes?
-**CRITÓ.** Sí.
-**SÒCRATES.** I bones són les dels savis, i dolentes les dels ignorants?
-**CRITÓ.** I com no?
+que cal fer cas d'unes opinions i no d'unes altres? O bé teníem raó abans que jo hagués de morir, i ara ha quedat clar que ho dèiem per dir, i que en realitat era joc i xerrameca? Jo, Critó, tinc ganes d'examinar-ho amb tu: vull veure si ara, en la situació en què em trobo, el raonament em sembla diferent o el mateix, i si l'hem de deixar córrer o fer-li cas. Si no m'erro, els qui pensaven que parlaven amb seny ho deien sempre més o menys així, tal com ho deia jo fa un moment: que de les opinions que els homes.
+
+## 46e
+
+… Que es formen els homes, caldria tenir-ne unes en gran estima i d'altres no. Per tots els déus, Critó, no et sembla que això és ben dit?
+
+SÒ. —Tu, almenys pel que fa a les coses humanes, no has de morir
+
+## 47a
+
+demà, i la desgràcia present no t'hauria d'enterbolir el judici. Mira-ho bé, doncs: no et sembla prou ben dit que no s'han d'estimar totes les opinions dels homes, sinó unes sí i unes altres no? I que tampoc no s'han d'estimar les de tothom, sinó les d'uns quants i no les dels altres? Què en dius? No és ben dit, això?
+
+CRITÓ. Sí, és ben dit.
+
+SÒ. Així, doncs, cal honorar les bones i no les dolentes, oi?
+
+CRITÓ. Sí.
+
+SÒ. I les bones, no són les dels assenyats, i les dolentes, les dels insensats?
+
+CRITÓ. És clar!
+
+SÒ. Doncs bé, què dèiem sobre aquestes qüestions? Un home que s'exercita
 
 ## 47b
-**SÒCRATES.** I què dèiem sobre una altra qüestió? L'alumne que es dedica a la gimnàstica ha de fer cas dels elogis, les crítiques i les opinions de qualsevol persona, o només d'una: el seu metge o entrenador?
-**CRITÓ.** Només d'una persona.
-**SÒCRATES.** I ha de témer la crítica i rebre amb gust l'elogi d'aquesta persona, i no pas de la multitud?
-**CRITÓ.** És evident.
-**SÒCRATES.** I ha d'actuar i entrenar-se, menjar i beure segons el criteri del seu mestre expert, i no pas segons l'opinió de tots els altres plegats?
-**CRITÓ.** Cert.
+
+i que s'hi dedica, para atenció a l'elogi, a la censura i a l'opinió de qualsevol home, o només a la d'un sol home, el que sigui metge o entrenador[14]?
+
+CRITÓ. D'un de sol.
+
+SÒCRATES. Per tant, cal témer les censures i acollir de bon grat els elogis d'aquell sol home, i no els de la majoria.
+
+CRITÓ. És clar.
+
+SÒCRATES. Així, doncs, ha d'actuar, entrenar-se, i fins i tot menjar i beure, tal com li sembli bé a aquell sol home, el mestre i entès, més que no pas com els sembli a tots els altres plegats.
+
+CRITÓ. Així és.
 
 ## 47c
-**SÒCRATES.** I si desobeeix i menysprea l'opinió i l'aprovació d'aquell que s'hi entén, i fa cas de l'opinió dels molts que no hi entenen, no patirà un mal?
-**CRITÓ.** Sens dubte que sí.
-**SÒCRATES.** I quin serà aquest mal, cap a on tendeix i a què afecta?
-**CRITÓ.** Clarament afecta el cos, que és el que es destrueix amb el mal.
+
+SÒCRATES. Bé. I si desobeeix aquest sol home i en menysprea l'opinió i els elogis, i, en canvi, fa cas de les paraules de la majoria, de gent que no hi entén gens, no en patirà cap mal?
+
+CRITÓ. Com no?
+
+SÒCRATES. I quin és aquest mal? Cap a on apunta, i a quina part de qui desobeeix afecta?
+
+CRITÓ. És evident que al cos, perquè és el cos el que destrueix.
+
+SÒCRATES. Ben dit. Doncs amb les altres coses passa igual, Critó, per no repassar-les totes. I sobretot pel que fa al just i a l'injust, al lleig i al bell, al bo i al dolent, que és sobre el que ara deliberem: si és a l'opinió de la majoria.
 
 ## 47d
-**SÒCRATES.** Parles amb encert. Doncs bé, també en les altres coses, Critó, passa el mateix —per no haver de repassar-ho tot—, i justament pel que fa al just i l'injust, el vergonyós i el bell, el bo i el dolent, sobre els quals ara hem de deliberar: hem de seguir i témer l'opinió dels molts, o la d'un sol home, si n'hi ha algun que s'hi entengui? A aquest l'hem de respectar i témer més que no pas a tots els altres plegats. I si no el seguim, corromprem i farem malbé allò que amb el just millora i amb l'injust es perd. O això no és res?
-**CRITÓ.** Jo diria que sí, Sòcrates.
+
+… Hem de seguir i témer aquesta, o la d'un de sol, si n'hi ha cap d'entès, davant del qual cal sentir més vergonya i més temor que davant de tots els altres plegats? Perquè, si no el seguim, corromprem i malmetrem allò que la justícia millorava i la injustícia destruïa[15]. O és que no existeix, això?
+
+CRITÓ. Jo crec que sí que existeix, Sòcrates.
+
+SÒCRATES. Doncs vegem: si, per fer cas d'una opinió que no és la dels entesos, destruïm allò que la salut millora i la malaltia corromp, val la pena viure.
 
 ## 47e
-**SÒCRATES.** Vinga, doncs. Si destruïm allò que amb la salut millora, però amb la malaltia es corromp, seguint una opinió que no és la dels entesos, podem viure quan s'ha fet malbé? I això és el cos, no?
-**CRITÓ.** Sí.
-**SÒCRATES.** Podem viure, doncs, amb un cos corromput i malmès?
-**CRITÓ.** De cap manera.
-**SÒCRATES.** Però sí que podem viure quan s'ha corromput allò que l'injust danya i el just beneficia? O considerem que és menys valuós que el cos allò nostre, sigui el que sigui, que té a veure amb la injustícia i la justícia?
-**CRITÓ.** De cap manera.
-**SÒCRATES.** Sinó que és més valuós?
-**CRITÓ.** Molt més.
+
+amb això corromput? I això, suposo, és el cos, oi?
+
+CRITÓ. Sí.
+
+SÒCRATES. I val la pena viure amb un cos dolent i corromput?
+
+CRITÓ. De cap manera.
+
+SÒCRATES. I val la pena viure, en canvi, si tenim corromput allò que la injustícia malmet i la justícia beneficia? O és que creiem que val menys que el cos, allò, sigui el que sigui d'entre…
 
 ## 48a
-**SÒCRATES.** Doncs no hem de preocupar-nos gaire, bon amic, del que dirà la gent, sinó del que digui qui s'entén de justícia i injustícia: un sol home, i la veritat mateixa. Així doncs, de primer ja no proposes bé quan dius que hem de tenir en compte l'opinió dels molts sobre el just i el bell i el bo i els seus contraris. «Però és clar», diria algú, «els molts ens poden matar.»
-**CRITÓ.** Sí, Sòcrates; és evident que aquest seria l'argument.
+
+… De nosaltres, aquella part que té a veure amb la justícia i la injustícia?
+
+CRITÓ. De cap manera.
+
+SÒCRATES. Més valuosa, doncs?
+
+CRITÓ. I molt!
+
+SÒCRATES. Així doncs, benvolgut amic, no ens ha d'amoïnar gaire què dirà de nosaltres la majoria. El que ens ha d'importar és què en dirà l'únic que entén de justícia i d'injustícia, i què en diu la veritat mateixa. De manera que, d'entrada, no vas pel bon camí quan proposes que ens cal preocupar-nos de l'opinió de la majoria sobre el que és just, bell i bo, i sobre els seus contraris. «Però és clar», podria dir algú, «la majoria és capaç de fer-nos matar.»
 
 ## 48b
-**SÒCRATES.** I és cert; però trobo amb sorpresa que l'antic argument es manté tan ferm com sempre. I voldria saber si puc dir el mateix d'una altra proposició: que el que cal valorar no és la vida, sinó la bona vida.
-**CRITÓ.** Sí, això també es manté.
-**SÒCRATES.** I que la bona vida equival a la justa i honorable, també es manté?
-**CRITÓ.** Sí, es manté.
+
+CRITÓ. També això és ben clar. Sí que ho podria dir, Sòcrates. Tens raó.
+
+SÒCRATES. Però, amic meu, aquest raonament que hem examinat em sembla que encara és el mateix d'abans. I ara mira si encara mantenim aquest altre o no: que el que cal estimar per damunt de tot no és viure, sinó viure bé[16].
+
+CRITÓ. Sí que es manté.
+
+SÒ. I que viure bé és el mateix que viure amb noblesa i justícia, això encara es manté o no?
+
+CRITÓ. Es manté.
+
+SÒ. Doncs, partint del que hem acordat, hem d'examinar això: si és just o no que jo intenti sortir d'aquí sense el permís.
 
 ## 48c
-**SÒCRATES.** A partir d'aquestes premisses procedeixo a argumentar la qüestió de si he d'intentar o no escapar sense el consentiment dels atenesos. I si clarament tinc raó d'escapar, ho intentaré; però si no, m'hi abstindré. Les altres consideracions que menciones —els diners, la pèrdua de reputació, el deure d'educar els fills— em temo que són només les doctrines de la multitud, que estaria tan disposada a tornar la gent a la vida, si pogués, com ho està a fer-los morir, i amb tan poca raó.
+
+dels atenesos. Si resulta just, ho intentarem; si no, ho deixarem córrer. Pel que fa a les consideracions que tu fas sobre la despesa de diners, la reputació i la criança dels fills, sospito, Critó, que en realitat són càlculs propis de la gent comuna. És la gent que fa matar algú a la lleugera i que, si pogués, el faria reviure amb la mateixa lleugeresa, sense gens de seny. Nosaltres, en canvi, ja que el raonament ens hi porta, crec que no hem d'examinar res més que allò que dèiem fa un moment: obrarem justament si paguem diners i favors.
 
 ## 48d
-Però ara, atès que l'argument ha prevalgut fins aquí, l'única qüestió que queda per considerar és si actuarem justament pagant diners i gràcies als qui m'ajudin a escapar, o si en realitat no actuarem justament; i si és així, la mort o qualsevol altra calamitat que pugui resultar de quedar-me aquí no ha d'entrar en el càlcul.
-**CRITÓ.** Crec que tens raó, Sòcrates. Com procedirem, doncs?
 
-## 48e–49a
-**SÒCRATES.** Examinem-ho junts, bon amic, i si tens alguna objecció mentre parlo, fes-m'ho saber i t'escoltaré. Però si no, deixa ja, estimat amic, de repetir-me tantes vegades el mateix argument: que he de marxar d'aquí contra la voluntat dels atenesos. Perquè m'importa molt actuar amb el teu consentiment, i no contra la teva voluntat. Mira, doncs, si el principi de l'examen et sembla prou ben exposat, i prova de respondre allò que et pregunto de la manera que consideris més encertada.
-**CRITÓ.** Ho intentaré.
-**SÒCRATES.** Diem que mai no cal cometre injustícia voluntàriament, o que d'alguna manera sí cal cometre-la i d'alguna altra no? O bé que cometre injustícia no és mai ni bo ni bell, tal com vam convenir moltes vegades abans?
+als qui m'han de treure d'aquí, i si ens hi impliquem nosaltres mateixos, uns ajudant-me a fugir i jo fugint? O bé, de fet, cometrem una injustícia fent tot això? I si resulta que obrem injustament, no crec que calgui tenir en compte ni si, quedant-nos aquí quiets, hem de morir, ni si hem de patir qualsevol altra cosa, abans que cometre una injustícia.
+
+CRITÓ. Em sembla que parles bé, Sòcrates. Però mira què hem de fer.
+
+SÒCRATES. Examinem-ho junts, bon amic. I si d'alguna manera pots rebatre
+
+## 48e
+
+el que dic, rebat-ho, i em deixaré convèncer. Si no, deixa ja, benaurat, de repetir-me una vegada i una altra el mateix argument: que he de sortir d'aquí contra la voluntat dels atenencs. Per a mi compta molt fer-ho després de convèncer-te, i no contra la teva voluntat. Mira, doncs, si el punt de partida de l'examen et sembla
+
+## 49a
+
+prou ben plantejat, i intenta respondre el que et pregunti tal com millor et sembli.
+
+CRITÓ. Ho intentaré, és clar.
+
+SÒCRATES. Diem que de cap manera no s'ha de cometre injustícia voluntàriament, o que d'una manera sí i d'una altra no? O bé que cometre injustícia no és mai ni bo ni honorable, tal com moltes vegades havíem acordat també en el passat, i com dèiem fa un moment? O potser tots aquells acords d'abans se'ns han escolat en aquests pocs dies, i fa temps, Critó, que nosaltres, homes ja tan grans, quan conversàvem seriosament l'un amb l'altre…
 
 ## 49b
-O és que tots els nostres acords anteriors s'han esvaït en aquests pocs dies, i ja fa temps, Critó, que homes de la nostra edat, parlant seriosament entre nosaltres, no ens vam adonar que no érem gens diferents dels nens? O més aviat és cert allò que aleshores es deia: tant si ho diu la multitud com si no, i tant si hem de patir coses encara més dures que aquestes com si n'hem de patir de més suaus, cometre injustícia és sempre un mal i una vergonya per a qui la comet? Ho diem o no?
-**CRITÓ.** Ho diem.
+
+… Ens ha passat per alt que no érem gens diferents dels infants? O bé, sens cap dubte, les coses són tal com dèiem aleshores? Tant si la majoria hi està d'acord com si no, i tant si encara hem de patir coses més dures que aquestes com si n'hem de patir de més suaus, cometre injustícia és, en qualsevol cas, dolent i vergonyós per a qui la comet. Ho afirmem o no?
+
+CRITÓ. Ho afirmem.
+
+SÒCRATES. Així doncs, no s'ha de cometre injustícia de cap manera.
+
+CRITÓ. És clar que no.
+
+SÒCRATES. Per tant, tampoc no s'ha de tornar injustícia per injustícia[17] quan te'n fan, com creu la majoria, ja que de cap manera no s'ha de cometre injustícia.
 
 ## 49c
-**SÒCRATES.** De cap manera, doncs, no hem de cometre injustícia.
-**CRITÓ.** Certament no.
-**SÒCRATES.** Ni quan rebem injustícia hem de respondre amb injustícia, com creu la multitud, ja que mai no hem de cometre injustícia.
-**CRITÓ.** Evidentment no.
-**SÒCRATES.** I podem fer el mal, Critó?
-**CRITÓ.** De cap manera, Sòcrates.
-**SÒCRATES.** I respondre al mal amb el mal, que és la moral de la multitud, és just o no?
-**CRITÓ.** No és just.
-**SÒCRATES.** Perquè fer el mal a algú és el mateix que cometre injustícia contra ell?
-**CRITÓ.** Ben cert.
 
-## 49d–49e
-**SÒCRATES.** Doncs no hem de tornar el mal ni la injustícia a ningú, sigui quin sigui el mal que haguem rebut d'ell. Però vull que consideris bé, Critó, si realment vols dir el que dius, perquè aquesta opinió no l'ha sostinguda mai, ni la sostindrà mai, un nombre considerable de persones. I els qui hi estan d'acord i els qui no hi estan no tenen cap terreny comú, i només es poden menysprear mútuament en veure com difereixen. Digues-me, doncs, si estàs d'acord amb el meu primer principi: que ni la injustícia ni la represàlia ni respondre al mal amb el mal és mai correcte. O bé discrepes i dissents d'això? Perquè jo sempre ho he pensat així i continuo pensant-ho; però si tu ets d'una altra opinió, digues el que tinguis a dir. Si, tanmateix, mantens la mateixa opinió de sempre, passaré al punt següent.
-**CRITÓ.** Pots passar-hi, perquè no he canviat d'opinió.
+CRITÓ. Sembla que no.
+
+SÒCRATES. I doncs? S'ha de fer mal, Critó, o no?
+
+CRITÓ. És clar que no, Sòcrates.
+
+SÒCRATES. I què? Tornar mal per mal quan te'n fan, com diu la majoria, és just o no ho és?
+
+CRITÓ. De cap manera.
+
+SÒCRATES. Perquè fer mal a la gent no es diferencia gens de cometre injustícia.
+
+CRITÓ. Tens raó.
+
+SÒCRATES. Doncs no s'ha de tornar injustícia per injustícia ni fer mal a ningú, per gaire mal que ens hagin fet. I mira…,
+
+## 49d
+
+Critó, en admetre tot això, vigila que no ho admetis contra la teva opinió. Perquè sé que són ben pocs els qui ho pensen així, i els qui ho pensaran. Entre els qui en són del parer i els qui no, no hi pot haver deliberació comuna: per força s'han de menysprear els uns als altres quan veuen què decideix cadascú. Mira, doncs, també tu, i mira-ho molt bé, si hi combregues i penses com jo. En aquest cas, comencem a deliberar a partir d'aquí: que mai no és correcte cometre injustícia, ni tornar la injustícia, ni defensar-se del mal que hom pateix responent amb mal. O bé te n'apartes i no combregues amb aquest principi?
+
+## 49e
+
+Jo, de fet, fa temps que ho penso així, i encara ara ho penso. Però si tu ho veus d'alguna altra manera, digues-ho i explica-m'ho. I si et mantens en el que hem convingut abans, escolta el que ve ara.
+
+CR. M'hi mantinc, i tant, i penso com tu. Vinga, parla.
+
+SÒ. Dic, doncs, el que ve ara; o, més ben dit, ho pregunto: quan algú ha convingut[18] amb un altre una cosa que és justa, l'ha de complir o l'ha d'enganyar?
+
+CRITÓ. Cal fer-ho.
+
+SÒCRATES. Doncs, a partir d'això, fixa-t'hi bé. Si ens n'anem d'aquí sense
 
 ## 50a
-**SÒCRATES.** Doncs passaré al punt següent, que es pot formular com una pregunta: ha de fer un home el que admet que és just, o ha de trair la justícia?
-**CRITÓ.** Ha de fer el que considera just.
-**SÒCRATES.** Però si això és cert, quina és l'aplicació? Si marxo de la presó contra la voluntat dels atenesos, faig mal a algú? O més aviat no faig mal a aquells a qui menys hauria de fer-ne? No abandono els principis que hem reconegut com a justos? Què en dius?
-**CRITÓ.** No ho sé dir, Sòcrates, perquè no ho sé.
+
+haver convençut la ciutat, fem mal a algú, i precisament a qui menys ho hauríem de fer, o no? I ens mantenim fidels al que vam acordar que era just, o no?
+
+CRITÓ. No sé què respondre a la teva pregunta, Sòcrates. No l'entenc.
+
+SÒCRATES. Doncs mira-ho així. Suposem que, quan estiguéssim a punt d'escapolir-nos d'aquí, o com calgui anomenar-ho, vinguessin les Lleis i la comunitat de la ciutat[19]. Suposem que se'ns plantessin al davant i ens preguntessin: «Digue'm, Sòcrates, què tens al cap? Amb aquesta
 
 ## 50b
-**SÒCRATES.** Doncs considera-ho d'aquesta manera. Imagina't que, quan estic a punt de fugir —o com vulguis dir-ne—, vénen les lleis i el govern de la ciutat i m'interroguen: «Digues-nos, Sòcrates», diuen, «què et proposes fer? No intentes, amb aquest acte teu, destruir-nos a nosaltres, les lleis, i tot l'estat, tant com estigui en les teves mans? O creus que pot subsistir i no ser destruït un estat en què les decisions legals no tenen cap força, sinó que són menyspreades i trepitjades pels particulars?»
+
+acció que emprens, què et proposes, sinó destruir-nos a nosaltres, les Lleis, i la ciutat sencera, en la part que et toca? O et sembla que encara pot existir sense capgirar-se una ciutat on les sentències dictades no tenen cap força, i on els particulars les deixen sense validesa i les anul·len?» Què respondrem, Critó, a això i a altres retrets semblants? Perquè qualsevol, i sobretot un orador, tindria molt a dir en defensa d'aquesta llei que es veuria destruïda, la que ordena que les sentències dictades siguin vinculants.
 
 ## 50c
-Què respondrem, Critó, a aquestes paraules i a d'altres de semblants? Qualsevol, i especialment un retòric, tindrà molt a dir en defensa de la llei que exigeix que una sentència sigui executada. Li respondrem: «Sí, però l'estat ens ha causat un perjudici i ens ha dictat una sentència injusta»? Suposem que dic això.
-**CRITÓ.** Molt bé, Sòcrates.
 
-## 50d–50e
-**SÒCRATES.** «I no era aquest el nostre acord amb tu?», respondrien les lleis. «O havies d'acatar la sentència de l'estat?» I si jo expressés el meu estupor davant les seves paraules, les lleis probablement afegirien: «Respon, Sòcrates, en lloc de mostrar-te sorprès. Tens el costum de fer preguntes i donar respostes. Digues-nos: quina queixa tens contra nosaltres que et justifiqui intentar destruir-nos i destruir l'estat?»
+O bé els direm: «És que la ciutat ens ha tractat injustament i no ha jutjat bé la causa»? Això, o què els direm?
 
-## 50e–51a
-«En primer lloc, no et vam donar la vida? El teu pare es va casar amb la teva mare amb la nostra ajuda i et va engendrar. Digues si tens alguna objecció contra les d'entre nosaltres que regulem el matrimoni.» Cap, hauria de respondre. «O contra les d'entre nosaltres que després del naixement regulem la criança i l'educació dels infants, en la qual tu també vas ser format? No tenien raó les lleis que tenen cura de l'educació quan van ordenar al teu pare que t'instruís en música i gimnàstica?» Tenien raó, hauria de respondre.
+CRITÓ. Això mateix, per Zeus, Sòcrates.
 
-## 51b–51c
-«Doncs bé, ja que vas néixer i vas ser criat i educat per nosaltres, pots negar que ets fill nostre i servent nostre, com ho van ser els teus pares abans que tu? I si això és cert, no estàs en igualtat de condicions amb nosaltres. Ni pots pensar que tens dret a fer-nos el que nosaltres et fem a tu. Tindries dret a colpejar o injuriar o fer qualsevol altre mal al teu pare o al teu amo, si en tinguessis un, perquè t'hagi colpejat o injuriat? No ho diries. I perquè nosaltres creiem just destruir-te, creus que tens dret a destruir-nos a nosaltres i a la teva pàtria?»
+SÒCRATES. I què passaria si les lleis ens diguessin: «Sòcrates, és que també havíem convingut això tu i nosaltres, o bé que t'atindries a les sentències que dictés la ciutat?» I si ens estranyéssim de les seves paraules, potser dirien: «Sòcrates, no t'estranyis del que diem i respon, ja que tu mateix tens el costum de servir-te de preguntes i respostes. Vinga, doncs: què ens retreus a nosaltres
 
-«Ets tu, que dius preocupar-te per la veritable virtut, tan savi que se t'ha escapat que la pàtria és més venerable i més sagrada que la mare i el pare i tots els avantpassats, i ocupa un lloc més alt tant davant dels déus com davant dels homes assenyats? I que cal respectar i obeir i apaivagar la pàtria quan s'irrita, encara més que el pare? I o bé persuadir-la o bé fer el que ordeni, i patir en silenci si mana patir alguna cosa, tant si cal ser colpejat com empresonat, tant si ens porta a la guerra per ser ferit o morir: cal fer-ho, i la justícia és així. I no cal cedir ni retirar-se ni abandonar el propi lloc, sinó que a la guerra, al tribunal i a tot arreu cal fer el que ordeni la ciutat i la pàtria, o persuadir-la sobre allò que és just. Però fer violència no és lícit ni a la mare ni al pare, i encara menys a la pàtria.»
+## 50d
 
-Què direm davant d'això, Critó? Que les lleis diuen la veritat o no?
-**CRITÓ.** A mi em sembla que sí.
+i a la ciutat, per intentar destruir-nos? No som nosaltres, primer de tot, les que et vam engendrar? No va ser gràcies a nosaltres que el teu pare es va casar amb la teva mare i et va donar la vida? Digues, doncs: tens res a retreure a aquelles de nosaltres que regulen el matrimoni, com si no estiguessin ben fetes?» «No, no els retrec res», diria jo. I a les que regulen la criança i l'educació de qui neix, en la qual tu mateix vas ser educat? O és que no disposaven bé les lleis que, d'entre nosaltres, se n'ocupaven, quan prescrivien al teu pare que tu, en…
 
-## 51d–51e
-**SÒCRATES.** «Considera, doncs, Sòcrates», podrien dir les lleis, «si nosaltres diem la veritat en això: que no és just el que intentes fer-nos ara. Perquè nosaltres, que t'hem engendrat, criat, educat, i t'hem donat part de tot el que hem pogut, proclamem a tot atenès, mitjançant la llibertat que li concedim, que si quan ha arribat a l'edat adulta i ha vist com funciona la ciutat i ens ha conegut a nosaltres, les lleis, no li agrada, pot anar-se'n on vulgui i endur-se els seus béns.
+## 50e
+
+… Que t'eduqués en la música i la gimnàstica[20]? «Feien bé», diria jo. Doncs bé. Ara que has nascut, t'has criat i t'has educat, podries dir, d'entrada, que no eres criatura i esclau nostre, tu i els teus avantpassats? I si és així, creus que tens els mateixos drets que nosaltres? Creus que és just que ens tornis tot allò que nosaltres intentem fer-te?
+
+O és que davant del teu pare, o d'un amo si n'haguessis tingut, no tenies els mateixos drets, de manera que poguessis tornar-li tot el que et fes? No et pertocava, si t'insultava,
+
+## 51a
+
+replicar-li, ni, si et pegava, tornar-li el cop, ni moltes altres coses semblants. I amb la pàtria i les lleis, en canvi, sí que t'estarà permès? Si nosaltres intentem destruir-te perquè creiem que és just, tu, al teu torn, intentaràs destruir tant com puguis les lleis i la pàtria? I diràs que, fent això, obres amb justícia, tu, que de debò et preocupes per la virtut? O ets tan savi que se t'ha passat per alt que la pàtria és més honorable, més venerable i més sagrada que la mare, el pare i tots els altres avantpassats.
+
+## 51b
+
+i és tinguda en més gran consideració tant pels déus com pels homes de seny; i que cal venerar la pàtria, obeir-la i aplacar-la quan s'irrita, més que no pas un pare; i o bé convèncer-la o bé fer el que mani[21], i sofrir en silenci el que ens ordeni sofrir, tant si es tracta de ser apallissat com de ser encadenat; i que, si ens porta a la guerra a ser-hi ferits o a morir-hi, cal fer-ho, perquè això és el que demana la justícia; i que no s'ha de cedir, ni recular, ni abandonar el lloc a la formació[T][22], sinó que a la guerra, al tribunal i arreu cal fer el que manin la
+
+## 51c
+
+ciutat i la pàtria, o bé convèncer-les per les vies que la justícia permet; i que fer violència contra la mare o el pare és una impietat[T], i molt més encara contra la pàtria? Què respondrem a això, Critó? Que les Lleis diuen la veritat, o no?
+
+CRITÓ. A mi em sembla que sí.
+
+SÒCRATES. «Considera, doncs, Sòcrates», potser dirien les Lleis, si diem la veritat quan afirmem que no és just el que ara intentes fer-nos. Perquè nosaltres, que t'hem engendrat, criat i educat, i t'hem fet partícip de tot allò que vam ser capaces.
+
+## 51d
+
+… De tots els béns que teníem al nostre abast, a tu i a tots els altres ciutadans, tot i així proclamem que hem donat a qualsevol atenès que ho vulgui aquest dret: un cop ha passat l'examen de ciutadania[T][23] i ha conegut els afers de la ciutat i ens ha conegut a nosaltres, les lleis, si no som del seu grat, pot agafar el que és seu i anar-se'n on vulgui. I cap de nosaltres, les lleis, no s'hi interposa ni ho prohibeix. Si algú de vosaltres vol anar a una colònia, perquè no li agradem ni nosaltres ni la ciutat, o vol establir-se en algun altre lloc com a meteco[T].
+
+## 51e
+
+pot anar-se'n allà on vulgui, amb tots els seus béns. Però qui de vosaltres es quedi, veient de quina manera impartim justícia i governem la ciutat en tota la resta, d'aquest ja diem que amb els fets s'ha compromès amb nosaltres a fer tot allò que li manem. I de qui no obeeix, diem que comet una injustícia per tres raons: perquè no obeeix els qui l'hem engendrat, perquè no obeeix els qui l'hem criat, i perquè, havent-se compromès a obeir-nos, ni ens obeeix ni ens convenç, quan alguna cosa no la fem bé.
 
 ## 52a
-Cap de nosaltres, les lleis, li ho impedirà ni s'hi oposarà. Qualsevol que no estigui content amb nosaltres i la ciutat, i vulgui emigrar a una colònia o a qualsevol altre lloc, pot anar on vulgui conservant les seves propietats. Però aquell que, havent vist com administrem la justícia i governem l'estat, es queda, ha contret un compromís implícit d'obeir les nostres ordres.
+
+tot i que nosaltres li ho proposem i no li imposem amb duresa que faci el que manem, sinó que li deixem triar entre dues coses, convèncer-nos o obeir, ell no fa ni l'una ni l'altra.
+
+Doncs bé, Sòcrates, diem que tu també quedaràs exposat a aquestes acusacions si fas el que tens al cap, i de fet més que la majoria dels atenesos. I si jo els preguntés: «I per què?», potser m'ho retraurien amb raó, dient que, més que gairebé cap altre atenès, jo m'he compromès amb elles en aquest pacte. Perquè em dirien:
 
 ## 52b
-I qui ens desobeeix, mantenim, és triplement culpable: primer, perquè en desobeir-nos desobeeix els seus pares; segon, perquè nosaltres som les autores de la seva educació; tercer, perquè havent acordat obeir-nos no ens obeeix ni ens convenç que les nostres ordres siguin injustes. I nosaltres no imposem brutalment les nostres ordres, sinó que li donem l'alternativa d'obeir o de convèncer-nos; i ell no fa ni l'una cosa ni l'altra.»
+
+Sòcrates, tenim proves de pes que t'agradàvem, nosaltres i la ciutat. Mai no t'hi hauries quedat més que cap altre atenès si no t'hagués agradat més que a ningú. Mai no en vas sortir per assistir a un festival, tret d'una sola vegada a l'Istme[24], ni per anar enlloc més, si no era en campanya[25]. No vas fer mai cap altre viatge, com fa la resta de la gent, ni vas tenir mai ganes de conèixer una altra ciutat ni unes altres lleis, sinó que nosaltres.
 
 ## 52c
-«Aquestes són les acusacions a les quals, com dèiem, tu, Sòcrates, estaràs exposat si realitzes les teves intencions; tu, per sobre de tots els atenesos.» Suposa que jo preguntés per què jo més que cap altre. Podrien reprovar-me justament que jo, per sobre de tots els homes, he reconegut l'acord.
+
+… Et bastàvem nosaltres i la nostra ciutat. Tan decididament ens havies triat i t'havies compromès a viure com a ciutadà sota la nostra autoritat que, entre altres coses, fins i tot hi vas tenir fills, perquè la ciutat t'agradava. A més, en el mateix judici hauries pogut proposar l'exili com a pena[26], si ho haguessis volgut. Així hauries fet aleshores, amb el consentiment de la ciutat, allò que ara intentes fer contra la seva voluntat. Però tu, aleshores, presumies de no indignar-te si havies de morir, i preferies, com deies, la mort a l'exili. Ara, en canvi, ni t'avergonyeixes d'aquelles paraules ni tens cap respecte per nosaltres, les lleis: intentes destruir-nos, i fas.
 
 ## 52d
-«Hi ha una prova clara», dirien, «Sòcrates, que nosaltres i la ciutat no et desplaíem. De tots els atenesos, tu has estat el resident més constant de la ciutat, que, com que mai no la deixes, se suposa que estimes. Mai no has sortit de la ciutat, ni per veure els jocs, excepte una vegada a l'Istme, ni a cap altre lloc si no era en servei militar; ni has viatjat com fan els altres homes.
+
+el que faria l'esclau més vil, provant d'escapolir-te i trencant els pactes i els acords que vas fer amb nosaltres de viure com a ciutadà sota la nostra autoritat. Primer de tot, doncs, respon-nos això mateix: diem la veritat o no quan afirmem que et vas comprometre, amb fets i no pas de paraula, a viure com a ciutadà sota la nostra autoritat?
+
+Què hi direm, Critó? Què hi podem fer, sinó estar-hi d'acord?
+
+CRITÓ. — Per força, Sòcrates.
 
 ## 52e
-No has tingut cap curiositat per conèixer altres estats o les seves lleis: els teus afectes no anaven més enllà de nosaltres i el nostre estat. Érem les teves preferides, i vas acceptar el nostre govern; i aquí, en aquesta ciutat, vas engendrar els teus fills, que és una prova de la teva satisfacció. A més, durant el judici, si haguessis volgut, podries haver fixat la pena en el desterrament; l'estat que ara es nega a deixar-te anar t'hauria deixat marxar aleshores.
+
+SÒCRATES. — Què fas, doncs —dirien—, sinó transgredir els pactes i els acords que vas fer amb nosaltres? I no els vas acordar per força, ni enganyat, ni obligat a decidir en poc temps. Vas tenir setanta anys[27] per pensar-hi, i durant tot aquest temps podies anar-te'n si no t'agradàvem o si els acords no et semblaven justos.
+
+Però tu no vas preferir ni Lacedemònia ni Creta[28], de les quals sempre dius que tenen bones lleis, ni cap altra.
 
 ## 53a
-Però tu vas fer veure que preferíes la mort a l'exili, i que no tenies cap por de morir. I ara has oblidat aquests bells sentiments, i no ens respectes a nosaltres, les lleis, de les quals ets el destructor; i fas el que només faria un esclau miserable: fugir i donar l'esquena als compromisos i acords que vas fer com a ciutadà. I primer de tot, respon aquesta pregunta: tenim raó quan diem que vas acordar ser governat per nosaltres en fets, i no només de paraula? És cert o no?» Com respondrem, Critó? No hem d'assentir?
-**CRITÓ.** No tenim més remei, Sòcrates.
+
+ciutat grega o bàrbara. Al contrari, has sortit de la ciutat menys que els coixos, els cecs i els altres invàlids. Tant t'agradaven, més que a cap altre atenès, la ciutat i també nosaltres, les Lleis, és clar: perquè a qui li pot agradar una ciutat sense lleis? I ara no et mantindràs fidel al que vas acordar? Sí que ho faràs, si ens fas cas, Sòcrates, i així no faràs el ridícul fugint de la ciutat. Perquè pensa-hi bé: si transgredeixes aquests acords i hi faltes en algun punt, quin bé et faràs a tu mateix o als teus amics íntims.
 
 ## 53b
-**SÒCRATES.** «Doncs», diran, «tu, Sòcrates, estàs trencant els pactes i acords que vas fer amb nosaltres a consciència, no pas amb pressa ni sota cap coacció ni engany, sinó després de tenir setanta anys per pensar-hi, durant els quals eres lliure de marxar de la ciutat si nosaltres no t'agradàvem o si els nostres acords et semblaven injustos. Tenies l'opció, i podries haver anat a Lacedemònia o a Creta, que sovint lloes pel seu bon govern, o a qualsevol altre estat grec o estranger.
+
+teus. Que els teus amics íntims correran el risc de ser desterrats ells també, i de quedar-se sense ciutat o perdre el patrimoni, és gairebé evident. I tu mateix, si primer te'n vas a alguna de les ciutats més properes, a Tebes o a Mègara[29] (totes dues estan ben governades), hi arribaràs com a enemic de la seva constitució, Sòcrates. Tots els qui vetllen per les seves ciutats et miraran de reüll i et tindran per corruptor de les lleis. I confirmaràs l'opinió dels jutges, de manera que semblarà que van dictar amb raó la
 
 ## 53c
-Tu, per sobre de tots els atenesos, semblaves tan enamorat de la ciutat —és a dir, de nosaltres, les seves lleis (i qui estimaria una ciutat sense lleis?)— que mai no te'n vas moure: els coixos, els cecs i els mancats no hi estaven més arrelats que tu. I ara fuges i faltes als teus compromisos. No ho facis, Sòcrates, si vols seguir el nostre consell; no et facis ridícul escapant de la ciutat.»
+
+sentència. Perquè qui és corruptor de les lleis, ben segur que semblarà també corruptor de joves[30] i d'homes sense seny. Fugiràs, doncs, de les ciutats ben governades i dels homes més mesurats? I, si fas això, et pagarà la pena viure? O bé t'hi acostaràs i tindràs la desvergonyiment de conversar-hi… I amb quins raonaments, Sòcrates? Amb els mateixos d'aquí, que la virtut i la justícia són el més valuós per als homes, i també les institucions i les lleis? I no creus que semblaria indecorós
 
 ## 53d
-«Perquè considera: si transgredisses i erressis d'aquesta manera, quin bé faries ni a tu ni als teus amics? Que els teus amics seran desterrats i privats de ciutadania, o perdran les seves propietats, és gairebé segur. I tu, si fugissis a alguna de les ciutats veïnes, com ara Tebes o Mègara —ambdues ben governades—, hi arribaràs com un enemic, Sòcrates.
+
+… Que l'afer de Sòcrates semblarà vergonyós? Cal creure que sí. O potser marxaràs d'aquí i te n'aniràs a Tessàlia, a casa dels amics de Critó? Allà, és clar, és on hi ha més desordre i més disbauxa[31]. I potser els agradaria sentir-te explicar com et vas escapar de la presó d'una manera tan ridícula: posant-te alguna disfressa, o tapant-te amb una pellissa, o amb qualsevol d'aquestes coses que solen fer servir els fugitius, i amb el teu aspecte ben canviat. Però que tu, un home vell, a qui, com és
 
 ## 53e
-El seu govern estarà contra tu, i tots els ciutadans patriòtics et miraran de reüll com a subversiu de les lleis, i confirmaràs en la ment dels jutges la justícia de la seva pròpia condemna. Perquè el corruptor de les lleis és més que probable que sigui també un corruptor de la joventut i dels ignorants. Fugiràs de les ciutats ben ordenades i dels homes virtuosos? I val la pena viure en aquestes condicions?
+
+natural, li queda poc temps de vida, hagis gosat desitjar viure amb una avidesa tan mesquina, trepitjant les lleis més sagrades, no hi haurà ningú que t'ho digui? Potser no, si no molestes ningú. Altrament, Sòcrates, n'hauràs de sentir moltes, i ben indignes de tu. Viuràs, doncs, fent la gara-gara a tothom i servint-los com un esclau… I fent què, sinó banquetejar a Tessàlia, com si haguessis anat a Tessàlia convidat a un banquet?
+
+SÒ. I aquells raonaments sobre
 
 ## 54a
-O t'hi acostaràs sense vergonya i els parlaràs, Sòcrates? I què els diràs? El que dius aquí, que la virtut i la justícia i les institucions i les lleis són les coses millors entre els homes? No creus que seria indecent? Hauries de creure-ho. Però si marxes de les ciutats ben governades i te'n vas als amics de Critó a Tessàlia, on hi ha gran desordre i llicència, potser trobaran molt divertit sentir la història de la teva fugida de la presó, amb tots els detalls còmics de com et van disfressar amb una pell de cabra o qualsevol altre vestit, i et van transformar com es fa amb els fugitius.
+
+la justícia i les altres virtuts, què se'n farà? O és pels teus fills que vols viure, per criar-los i educar-los? I doncs? Te'ls enduràs a Tessàlia per criar-los i educar-los allà, i en faràs estrangers perquè també gaudeixin d'aquest privilegi? O no, sinó que, si es queden aquí, es criaran i s'educaran millor només perquè tu siguis viu, encara que no siguis amb ells? Perquè ja se'n faran càrrec els teus amics. I què? Si te'n vas a Tessàlia, se'n faran càrrec, però si te'n vas a l'Hades, no se'n faran càrrec? Si els qui diuen que són amics teus
 
 ## 54b
-Però no hi haurà ningú que et recordi que, a la teva edat, no et va fer vergonya violar les lleis més sagrades per un miserable desig de viure una mica més? Potser no, si no els molestes; però si s'enfaden, sentiràs moltes coses degradants: viuràs com un adulador de tothom i un servent de tots els homes. I què faràs? Menjar i beure a Tessàlia, com si haguessis anat a l'estranger per fer un sopar. I on seran els teus bells discursos sobre la justícia i la virtut?
+
+serveixen de res, cal creure que sí que se'n faran càrrec. Vinga, Sòcrates, fes-nos cas a nosaltres, que t'hem criat: no posis els fills, ni la vida, ni cap altra cosa per davant del que és just. Així, quan arribis a l'Hades, podràs al·legar tot això en defensa teva davant dels qui hi governen[32]. Perquè, si fas això, ni aquí no en trauràs cap profit, ni tu ni cap dels teus, ni seràs més just ni més pietós; ni tampoc no hi guanyaràs res quan arribis allà. Ara, si te'n vas, te'n vas com a víctima d'una injustícia,
 
 ## 54c
-Dius que vols viure pels teus fills, per criar-los i educar-los. Però els portaràs a Tessàlia i els privaràs de la ciutadania atenesa? És aquest el benefici que els conferiràs? O tens la impressió que seran més ben cuidats i educats aquí si tu ets viu, encara que absent, perquè els teus amics en tindran cura? Si ets a Tessàlia en tindran cura, i si ets a l'altre món no? Si els qui es diuen amics teus valen alguna cosa, segur que sí.»
+
+si te'n vas, no serà per obra nostra, de les Lleis, sinó per obra dels homes. Però si te'n vas d'aquesta manera tan vergonyosa, retornant injustícia per injustícia i mal per mal, violant els acords i els pactes que vas fer amb nosaltres i fent mal als qui menys calia, a tu mateix, als amics, a la pàtria i a nosaltres, et farem sentir la nostra ira mentre visquis. I allà, les nostres germanes, les lleis de l'Hades, no t'acolliran amb benevolència, perquè sabran que també vas intentar destruir-nos, en la mesura que depenia de tu. Així, doncs, que no et
 
 ## 54d
-«Escolta'ns, doncs, Sòcrates, a nosaltres que t'hem criat. No pensis primer en la vida i els fills, i després en la justícia, sinó primer en la justícia, perquè puguis presentar-te justificat davant dels senyors del món subterrani. Perquè ni tu ni cap dels teus sereu més feliços, ni més sants, ni més justos en aquesta vida, ni més feliços en l'altra, si fas el que Critó et demana. Ara te'n vas innocent, víctima no de les lleis sinó dels homes.
+
+convenci Critó de fer el que ell diu en comptes del que diem nosaltres.
+
+Tingues, per cert, estimat amic Critó, que és això el que em sembla sentir, com els qui són presos pel deliri coribàntic[33] creuen sentir les flautes. Dins meu brunzeix el ressò d'aquestes paraules i no em deixa sentir res més. Sàpigues, doncs, que, pel que ara em sembla, si dius res en contra, parlaràs en va. Tanmateix, si creus que pots aconseguir alguna cosa més, parla.
+
+CRITÓ. Però, Sòcrates, no tinc res a dir.
 
 ## 54e
-Però si fuges, retornant el mal per mal i la injustícia per injustícia, trencant els teus pactes i acords amb nosaltres, i fent mal a aquells a qui menys hauries de fer-ne mal —a tu mateix, als teus amics, a la teva pàtria i a nosaltres—, ens enfadarem amb tu mentre visquis, i les nostres germanes, les lleis del món subterrani, et rebran com un enemic, perquè sabran que has fet tot el possible per destruir-nos. Escolta'ns, doncs, i no facis cas de Critó.»
 
-Aquestes paraules, estimat amic Critó, has de saber que les sento, tal com els coribants[^2] senten les flautes, i dins meu ressonen amb tal força que no puc escoltar res més. Sàpigues que si vols convèncer-me del contrari, perdràs el temps. Tanmateix, si creus que pots aconseguir alguna cosa, parla.
-**CRITÓ.** No tinc res a dir, Sòcrates.
-**SÒCRATES.** Doncs bé, Critó, fem-ho així, ja que així ens guia el déu.
+SÒCRATES. Deixa-ho estar, doncs, Critó, i seguim aquest camí, ja que és el camí que ens indica el déu[34].
 
 ---
 
-## Notes
-
-[^1]: Referència a la *Ilíada* d'Homer (IX, 363). Aquil·les amenaça d'abandonar Troia i tornar a Ftia, la seva terra natal. Sòcrates interpreta el somni com una profecia de la seva mort al tercer dia: «Ftia» representa el seu retorn final, no a una terra sinó a l'altre món.
-
-[^2]: Els coribants eren sacerdots de la deessa Cíbele que celebraven rituals frenètics amb música de flautes i tambors. Sòcrates compara l'efecte de l'argument de les Lleis amb el trànsit místic induït per la música dels coribants: un cop l'has sentida, no pots sentir res més.
-
----
-
-*Traducció basada en la versió anglesa de Benjamin Jowett (domini públic).*
-*Revisada i adaptada al català normatiu per Biblioteca Arion.*
+*Traducció de domini públic.*

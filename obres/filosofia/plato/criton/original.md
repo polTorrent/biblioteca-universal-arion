@@ -1,6 +1,5 @@
 # Κρίτων
 **Autor:** Πλάτων (Plató)
-**Font:** [Perseus Digital Library — Platonis Opera, ed. Burnet (1905)](https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0059/tlg003/tlg0059.tlg003.perseus-grc2.xml)
 **Llengua:** grec antic
 
 ---

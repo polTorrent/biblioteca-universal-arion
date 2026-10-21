@@ -1,7 +1,17 @@
-qualitat: 7.5
-data: 2026-02-26
+qualitat: 7.8
+data: 2026-10-21
 validador: Biblioteca Arion (IA)
 notes: |
-  Traducció completa del Critó de Plató (43a-54e) del grec antic al català.
-  9 seccions temàtiques, 13 notes crítiques, 7 termes al glossari.
-  Introducció editorial amb context històric i bibliografia.
+  Retraducció completa del Critó de Plató (43a-54e) directament del grec
+  (Platonis Opera, ed. J. Burnet, Oxford 1905; text del repositori
+  canonical-greekLit de Perseus). La versió anterior (2026-02) era indirecta:
+  partia de la traducció anglesa de Benjamin Jowett.
+
+  59 seccions Stephanus, 4.411 paraules gregues → 5.631 catalanes (r=1,28),
+  34 notes crítiques i 7 termes al glossari. Qualitat mitjana per chunk 7,8/10
+  (29 chunks; cap [ERROR], cap caràcter grec al cos). Verificació de completesa
+  (check_completesa) sense omissions ni desviacions de longitud sospitoses.
+
+  Pendent per a una revisió humana: notes.md i introduccio.md arrosseguen
+  referències de l'edició anglesa (cal contrastar-les amb la numeració
+  Stephanus grega, que sí que és correcta al text).

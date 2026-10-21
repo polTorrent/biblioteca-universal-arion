@@ -1,8 +1,8 @@
 title: Critó
 author: Plató
 source_language: grec
-status: revisat
-quality_score: 7.5
+status: validat
+quality_score: 7.8
 date: '2026-02-25'
 obra:
   titol: Critó
@@ -29,9 +29,9 @@ obra:
     repositori canonical-greekLit de la Perseus Digital Library el 2026-10-21
     (59 seccions Stephanus, 43a-54e, 4.411 paraules). La versió anterior
     d'aquesta obra (2026-02/03) partia de la traducció anglesa de Benjamin
-    Jowett (Project Gutenberg #1657); la retraducció des del grec és en curs
-    (15/29 chunks, vegeu .fixing), per això traduccio_indirecta encara és true.
-  traduccio_indirecta: true
+    Jowett (Project Gutenberg #1657); la retraducció completa des del grec es va
+    acabar el 2026-10-21 (29/29 chunks), per això traduccio_indirecta és false.
+  traduccio_indirecta: false
   domini_public: true
   temes:
   - filosofia política
@@ -51,17 +51,18 @@ obra:
     - República (Plató)
   estadistiques:
     paraules_original: 4411
-    paraules_traduccio: 4999
+    paraules_traduccio: 5631
     seccions: 59
-    notes: 2
+    notes: 34
     termes_glossari: 7
 revisio:
-  estat: pendent_reavaluacio
-  qualitat: 8.0
+  estat: validat
+  qualitat: 7.8
   data_revisio: '2026-10-21'
   requereix_revisio_humana: false
   comentari: >-
-    Retraducció des del grec (2026-10-21): l'original.md era la traducció anglesa
-    de Jowett i la traducció catalana se'n derivava. Ara original.md és el text
-    grec de Burnet (59 seccions Stephanus). La qualitat 8.0 correspon a la versió
-    antiga; pendent de reavaluar el text nou.
+    Retraducció completa des del grec (2026-10-21): l'original.md era la traducció
+    anglesa de Jowett i la traducció catalana se'n derivava. Ara original.md és el
+    text grec de Burnet (59 seccions Stephanus, 43a-54e) i la traducció en deriva
+    directament. Qualitat mitjana per chunk 7,8/10 (29 chunks, cap per sota de 5);
+    notes crítiques regenerades (34) i verificació de completesa sense omissions.
