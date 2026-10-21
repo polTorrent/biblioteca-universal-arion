@@ -49,3 +49,27 @@ publicar una traducció amb marques d'error
 - **Propera execució:** tornar a llançar el pipeline sobre l'obra (ruta absoluta) per
   acabar els 150 chunks pendents quan la quota hagi resetejat (12:00). No cal cap acció
   manual addicional.
+
+## Execució 2026-10-21 (millora contínua, 10:00-10:21)
+- Represa amb `timeout 5400`; la caché ha passat de **126 a 135 chunks** (chunk_1..135
+  continus, cap amb `[ERROR:]`). Qualitat mitjana dels chunks nous dins la norma.
+- La subscripció ha tocat el límit de sessió a les **10:16** («resets 1pm»); els chunks
+  136-205 han fallat amb 429 i el pipeline ha sortit igualment amb
+  «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA».
+- **Incidència (corregida, tercer cop):** la fusió ha tornat a sobreescriure
+  `traduccio.md` amb només els 135 chunks (199.349 B, tallat a mitja narració), el
+  ValidadorFinal ha dit «✗ 2 ERRORS CRÍTICS — No es pot publicar» i el pipeline ha
+  esborrat aquest `.needs_fix`.
+  - `traduccio.md` **restaurat a `HEAD`** (301.608 B).
+  - Aquest `.needs_fix` restaurat i ampliat.
+  - `.pipeline_state.json` reparat: `fase_actual=traduccio`, `fases_completades`
+    només fins a `chunking`, `completats=chunk_1..135`, `pendents=chunk_136..205`
+    (l'estat havia quedat marcat com a 205/205 i `fase_actual=anotacio`, cosa que
+    hauria saltat la traducció dels 70 chunks que falten).
+- **Problema de fons pendent:** el pipeline marca com a completats chunks que han
+  fallat per 429 i, tot i la validació crítica, publica el fitxer parcial. Cal que
+  `_guardar_traduccio_chunk`/estat no comptin els 429 com a fets i que la fusió no
+  sobreescrigui `traduccio.md` si falta cap chunk (vegeu `references/pipeline-chunks-tallats.md`).
+- **Propera execució:** tornar a llançar el pipeline (ruta absoluta) després del reset
+  de les 13:00 per acabar els 70 chunks pendents. Objectiu: 205/205 abans de retraduir
+  i validar.
