@@ -1,58 +1,71 @@
-REVISIÓ PENDENT — avaluació global 6,0/10 (<7): NO es valida
+REVISIÓ PENDENT — passada de correcció feta (2026-10-22); avaluació global 5,4/10 (<7): NO es valida
 
-## Estat (2026-10-15, 11:20)
-- Execució de millora contínua: represa del Pipeline V2 sobre la sessió del
-  2026-10-15 (34/37 chunks recuperats de la caché, fragmentació coincident).
-  S'han retraduït i refinat els 3 chunks que quedaven per sota (33, 36 i 37):
-  passen de 7,0/6,0/6,0 a 7,0/7,0/7,0.
-- `traduccio.md`: 54.613 caràcters / 9.248 paraules. Sense `[ERROR:`, sense
-  blocs de metadades del refinador, sense anglès ni castellà pendent.
-- L'obra és COMPLETA: els 95 marcadors de secció `[N.M]` de la traducció
-  coincideixen un a un amb els de l'original (48.430 caràcters); el final
-  (cita de Plató sobre els atenesos) coincideix amb el final de l'original.
-- Ràtio de paraules 1,23x (9.248 / 7.528) — sana.
+## Estat (2026-10-22, 01:35)
+- `traduccio.md`: 9.268 paraules / 53,5k caràcters, **95/95 marcadors `[N.M]`** coincidents
+  amb `original.md` (48,5k caràcters), sense `[ERROR:]`, sense blocs de metadades, ràtio 1,23x.
+- `build.py`: OK (97 obres, 71 EPUBs) — el text nou no trenca el generador.
+- Avaluació dimensional de l'obra sencera (subscripció, cost €0):
+  **GLOBAL 5,4/10** — Fidelitat 6,0 · Veu 6,0 · Fluïdesa 4,3/4,4.
+  Logs: `/tmp/delsublim-avaluacio-global3.log`, `/tmp/delsublim-fluidesa-post2.log`.
 
-## Avaluació global (AvaluadorDimensional, subscripció Claude, cost 0)
-- Puntuació global: 6,0/10 → REQUEREIX REFINAMENT
-  · Fidelitat 7,0/10 (pes 25%) · Veu de l'autor 7,0/10 (pes 40%)
-  · Fluïdesa 4,1/10 (pes 35%)
-- Llindar de publicació: 7,0. NO es valida.
-- `validador_final`: 84,4%, 1 error crític → `quality_score` (metadata.yml
-  encara té `revisio.qualitat: 5.25`, de març de 2026).
+## Fet en aquesta execució
+1. **Ortografia i tipografia**: `pueril·litat`→`puerilitat`, `ténen`→`tenen`,
+   `grávides`→`grèvides`, `astucia`→`astúcia` (2), `l''*Odissea*`→`l'*Odissea*`.
+2. **Cometes**: les 14 cometes rectes de 16.4/17.2/18.1 convertides a « » (i les internes
+   a “ ”); eliminada una parella «» buida; **tancada la citació de Hesíode de 13.4**, que
+   quedava oberta (ara 69 « = 69 »).
+3. **Modismes i calcs**: «van begudíssims»→«van ben beguts», «Mires, amic?»→«Veus, amic?»,
+   «com si ja fa temps que els tinguessin sabuts»→«com si ja ho sabessin de feia temps»,
+   «a un pèl de la mort van portats»→«són a un pèl de la mort», «per ell mateix»→«per si mateix»,
+   «treus l'ànima al cos»→«arrenques l'ànima del cos», «afeccions»→«aficions»,
+   «d'aquí d'allà»→«amunt i avall», «tan implacable a descobrir»→«a l'hora de descobrir».
+4. **Sintaxi**: anacolut de 2.3 reescrit; «Als quals tots va enterrar…» (16.4) desfet;
+   enumeració coixa de 8.1; «Companya de les virtuts…» (11.1) reescrit;
+   «actuar amb astúcia mitjançant esquemes» → «…mitjançant figures».
+5. **Truncaments**: 1.2/1.3 i 14.1/14.2 (frase partida pel marcador) reunides;
+   15.8 («que l'Orestes que diu.») refer a «què és el que diu l'Orestes:» —la citació
+   d'Eurípides que segueix ja hi era—; 15.3 tancada amb elisions (la font grega hi arriba tallada).
+6. **Estructura**: afegits els encapçalaments que faltaven (Capítol 4, 11, 12, 14);
+   `[14.14]`→`[14.1]` (errata de numeració que ve de la font Perseus).
+7. **Terminologia unificada**: `esquemes`→`figures` (σχήματα, cap. 17),
+   `hipèrbats`→`hipèrbatons`, `Ajax`→`Àiax`, `atenencs`→`atenesos`.
 
-## Diagnòstic de la fluïdesa (4,1)
-La puntuació baixa la dominen heurístiques sorolloses, no defectes reals:
-- LanguageTool: 10 «errors» amb `puntuacio_normativa 0.0/10` (la fórmula cau
-  de cop a partir de 10 marques). 6 de les 10 són el mateix fals positiu
-  `barbarisme: «cada» → «cada»` (el suggeriment és idèntic al text). La resta
-  són preferències estilístiques legítimes: «allò persuasiu» → «el persuasiu»,
-  «allò sobrehumà» → «el sobrehumà», «feta carbó» → «fet carbó».
-- Detector de calcs: 9 marques, gairebé totes preferències i no errors:
-  `connector_llati` («Així doncs», «certament»), `participi_pesat`,
-  `negacio_doble`, `fals_amic` («assumir»).
-- Puntuació LLM de fluïdesa: 7,0 — el mateix avaluador va registrar la
-  inconsistència («Puntuació inconsistent: LLM=7.0, calculada=5.0»).
+## Pendent real (per què no arriba a 7)
+1. **Fluïdesa 4,3** — defectes que queden (llista de l'avaluador): períodes llargs i literals
+   als capítols 16-23 (17.1, 17.3, 20.2); «en paral·lel sobre el mateix pla amb els colors»
+   (17.3); «com una associació» (20.1); «no sols… sinó també» (18.1); article personal
+   inconsistent («en Demòstenes», «en Eupòlis», «Èsquil»): unificar a «en»/«n'»
+   (davant de vocal la forma correcta és «N'Èsquil»).
+2. **Fidelitat 6,0** — cal revisió passatge a passatge dels capítols 16-23, més literals.
+   No hi ha cap omissió detectada (`check_completesa.py`).
+3. **`pre_supervisio.py --no-llm`** dona fals positiu de completesa (58,6 %: compara bytes
+   i l'original grec té moltes línies buides). No fer-ne cas.
 
-## Pendent
-1. Passada de fluïdesa focalitzada (o decisió humana sobre el soroll de les
-   heurístiques). Senyals reals a revisar, pocs: `si` → `sí`, `es` → `se`,
-   `han` → `hem`, `assumir` (fals amic), `feta carbó` → `fet carbó`.
-2. Reavaluar i, si arriba a ≥7, actualitzar `revisio.qualitat` de `metadata.yml`
-   i crear `.validated`.
-3. `introduccio.md` no existeix (avís del validador; no crític).
-4. `pre_supervisio.py --json --no-llm` dona falsos positius coneguts:
-   `completion_pct 58,6` (compara bytes i l'original grec té moltes línies
-   buides) i «...» que són elisions legítimes.
-
-## Nota metodològica
-`ContextAvaluacio.max_chars` val 8.000: l'avaluació dimensional només veu els
-primers 8.000 caràcters de la traducció (≈ capítols 1–2.3). Per avaluar obres
-senceres caldria apujar aquest límit o avaluar per blocs.
+## ⚠️ PROBLEMA SISTÈMIC DEL MESURADOR (afecta totes les obres en consolidació)
+- `AgentConfig.max_tokens` val **4096** (`sistema/traduccio/agents/base_agent.py:177`).
+  L'avaluador de fluïdesa retorna una llista llarga de problemes i **xoca amb el límit**:
+  la resposta queda tallada, `extract_json_from_text` falla i el codi cau al fallback
+  `return AvaluacioFluidesa(puntuacio=resultat_detector.puntuacio_fluidesa)`.
+  Resultat: la fluïdesa **no s'avalua** i s'hereta la del detector de calcs (5,5 en lloc
+  de 4,3). El log ho diu: «No s'ha pogut parsejar JSON del LLM, usant només detector
+  automàtic» (`/tmp/delsublim-avaluacio-global3.log`). Amb `max_tokens=16000` el mateix
+  text sí que es parseja i dona 4,3-4,4.
+- El detector de calcs penalitza construccions correctes: marca `cada` (suggeriment
+  idèntic, 6 cops), `allò + adjectiu` (5), `feta carbó` (concorda amb «la casa»),
+  `fora de si`, `han` (subjecte plural: «molts… han treballat»), `assumir`.
+  Amb ≥8 marques la puntuació base queda **capada a 5,0** de manera estructural.
+- La fidelitat és inestable entre execucions (7,0 → 6,0 sobre el mateix text).
+- **Decisió per a en Pol**: apujar `max_tokens` de l'avaluador (i no fer fallback
+  silenciós) i revisar les regles `ARION_BARBARISME`, `ALLO_ADJECTIU` i
+  `CONCORDANCES_PARTICIPI_NOM`. Mentre no es faci, cap obra d'aquest registre arriba
+  honestament a 7.
 
 ## Historial
 - 2026-10-15 05:50: retraducció completa (37/37) interrompuda pel límit de sessió.
 - 2026-10-15 09:07: represa, 37/37 chunks, neta però sense refinament ni avaluació.
-- 2026-10-15 11:20: refinats els chunks 33/36/37 + avaluació global 6,0/10.
+- 2026-10-15 11:20: refinats els chunks 33/36/37 + avaluació global 6,0/10 (amb fallback).
+- 2026-10-22 01:35: passada de correcció dirigida (7 blocs d'esmenes); global 5,4/10 amb
+  la fluïdesa avaluada de veritat. Es manté `.needs_fix`.
 
-- Data de supervisió: 2026-10-15
-- Model: claude-sonnet-4-6
+- Data de supervisió: 2026-10-22
+- Model: claude (avaluació, subscripció) + deepseek-v4-1-flash (orquestració)
