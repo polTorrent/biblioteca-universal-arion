@@ -1,25 +1,295 @@
 {
-  "traduccions": {},
+  "traduccions": {
+    "ορθρος βαθυς": {
+      "original": "ὄρθρος βαθύς",
+      "traduccio": "trenc d'alba, encara fosc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δεσμωτηριον": {
+      "original": "δεσμωτήριον",
+      "traduccio": "presó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φυλαξ": {
+      "original": "φύλαξ",
+      "traduccio": "guarda, carceller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ευεργετεω": {
+      "original": "εὐεργετέω",
+      "traduccio": "fer favors, afavorir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ευδαιμονιζω": {
+      "original": "εὐδαιμονίζω",
+      "traduccio": "tenir per feliç, considerar benaurat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τροπος": {
+      "original": "τρόπος",
+      "traduccio": "caràcter, manera de ser",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "συμφορα": {
+      "original": "συμφορά",
+      "traduccio": "desgràcia, infortuni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τυχη": {
+      "original": "τύχη",
+      "traduccio": "sort, fortuna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πλημμελης": {
+      "original": "πλημμελής",
+      "traduccio": "desafinat, fora de to; impropi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αγανακτεω": {
+      "original": "ἀγανακτέω",
+      "traduccio": "indignar-se, revoltar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "επιτηδειος": {
+      "original": "ἐπιτήδειος",
+      "traduccio": "amic íntim, persona propera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πλοιον (εκ δηλου)": {
+      "original": "πλοῖον (ἐκ Δήλου)",
+      "traduccio": "la nau (de Delos)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ενυπνιον": {
+      "original": "ἐνύπνιον",
+      "traduccio": "somni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ιματιον": {
+      "original": "ἱμάτιον",
+      "traduccio": "mantell, vestit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δαιμονιος (ω δαιμονιε)": {
+      "original": "δαιμόνιος (ὦ δαιμόνιε)",
+      "traduccio": "estimat, admirable (vocatiu afectuós)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μακαριος (ω μακαριε)": {
+      "original": "μακάριος (ὦ μακάριε)",
+      "traduccio": "benaurat, bon amic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δοξα": {
+      "original": "δόξα",
+      "traduccio": "opinió; reputació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "οι πολλοι": {
+      "original": "οἱ πολλοί",
+      "traduccio": "la majoria, la gent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "επιεικης": {
+      "original": "ἐπιεικής",
+      "traduccio": "assenyat, persona de seny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "διαβαλλω": {
+      "original": "διαβάλλω",
+      "traduccio": "calumniar, desacreditar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φρονιμος / αφρων": {
+      "original": "φρόνιμος / ἄφρων",
+      "traduccio": "assenyat, prudent / insensat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "συκοφαντης": {
+      "original": "συκοφάντης",
+      "traduccio": "delator (sicofanta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ουσια": {
+      "original": "οὐσία",
+      "traduccio": "patrimoni, béns",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "χρηματα": {
+      "original": "χρήματα",
+      "traduccio": "diners, riqueses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δικαιος": {
+      "original": "δίκαιος",
+      "traduccio": "just; obligat per justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "κινδυνος / κινδυνευω": {
+      "original": "κίνδυνος / κινδυνεύω",
+      "traduccio": "perill, risc / córrer el risc; semblar que",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "σωζω (σωθητι)": {
+      "original": "σῴζω (σώθητι)",
+      "traduccio": "salvar; salvar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "οι τουτων κυριοι": {
+      "original": "οἱ τούτων κύριοι",
+      "traduccio": "els qui en tenen la potestat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μα τον δια": {
+      "original": "μὰ τὸν Δία",
+      "traduccio": "per Zeus!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "θεοι (τοις θεοις φιλον)": {
+      "original": "θεοί (τοῖς θεοῖς φίλον)",
+      "traduccio": "els déus (si així plau als déus)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φιλος": {
+      "original": "φίλος",
+      "traduccio": "amic; estimat, grat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τελευταω (τον βιον)": {
+      "original": "τελευτάω (τὸν βίον)",
+      "traduccio": "acabar la vida, morir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": {
-    "autor_bio": "Plató (Πλάτων) (428/427 a.C. - 348/347 a.C.), Atenes, Àtica. Filòsof grec, deixeble de Sòcrates i mestre d'Aristòtil, fundador de l'Acadèmia d'Atenes. Va desenvolupar la teoria de les Idees i va crear el gènere del diàleg filosòfic. Va influir profundament en el pensament occidental durant més de dos mil·lennis.",
-    "context_historic": "Atenes del segle V-IV a.C., època de crisi després de la Guerra del Peloponès i la mort de Sòcrates. Transició de la democràcia atenenca a l'hegemonia macedònica",
-    "context_obra": "Κρίτων (Kritón) (385-380 a.C. aproximadament) - Diàleg sòcràtic de joventut, diàleg ètic. Escrit com a part del cicle de diàlegs sobre els últims dies de Sòcrates, després de l'Apologia i abans del Fedó",
+    "autor_bio": "Plató (Πλάτων), fill d'Aristó i Perictione; segons una tradició tardana (Diògenes Laerci III, 4) el seu nom de naixement era Aristocles, dada que es considera incerta (c. 428/427 a.C. - 348/347 a.C.), Atenes (algunes fonts antigues esmenten Egina, dada incerta). Filòsof atenès d'una família aristocràtica i deixeble de Sòcrates fins a la mort d'aquest el 399 a.C. Després va viatjar per Mègara, possiblement Egipte i Cirene, i per la Magna Grècia i Sicília, on va conèixer els pitagòrics i va tenir relació amb la cort de Siracusa (Dionís I i Dionís II). Cap al 387 a.C. va fundar l'Acadèmia a Atenes, on va ensenyar fins a la seva mort.",
+    "context_historic": "Plató es forma durant la Guerra del Peloponès (431-404 a.C.) i viu la derrota d'Atenes, el govern oligàrquic dels Trenta Tirans (404-403 a.C.), en què participaven parents seus com Crítias i Càrmides, i la restauració democràtica. Aquesta democràcia restaurada va processar i condemnar a mort Sòcrates el 399 a.C. per impietat i corrupció dels joves. Durant el segle IV a.C. Atenes intenta refer el seu poder polític, mentre floreixen la retòrica (Isòcrates), la sofística i les escoles socràtiques.",
+    "context_obra": "Κρίτων (Kritōn); subtítol transmès per la tradició (classificació de Trasil·le): ἢ περὶ πρακτέου, «o sobre el que cal fer», de gènere ἠθικός (Incerta. Considerat un dels diàlegs primerencs o «socràtics», compost probablement després del 399 a.C. i abans del primer viatge a Sicília (c. 388/387 a.C.). L'acció dramàtica se situa a la presó d'Atenes, a trenc d'alba, dos dies abans de l'execució de Sòcrates (399 a.C.).) - Diàleg filosòfic de forma dramàtica directa, sense narrador; ètica i filosofia política. El diàleg forma una seqüència dramàtica amb l'Eutifró, l'Apologia i el Fedó sobre el procés i la mort de Sòcrates. L'execució es va ajornar perquè la nau sagrada enviada a Delos, en commemoració de Teseu, encara no havia tornat, i durant aquest període no es podia executar ningú (cf. Fedó 58a-c). Critó, amic de la mateixa edat i del mateix dem que Sòcrates, li proposa fugir a Tessàlia amb ajut econòmic dels amics. L'obra no està dedicada a ningú. Probablement es va escriure per defensar la memòria de Sòcrates: mostra que va refusar la fugida per coherència amb els seus principis, i respon a qui acusava els seus amics de no haver-lo salvat i a qui el presentava com a enemic de la ciutat i de les lleis.",
     "influencies": [
-      "Sòcrates",
-      "Heràclit",
-      "Parmènides",
-      "Pitàgores",
-      "tradició òrfica"
+      "Sòcrates (mestre i protagonista dels diàlegs)",
+      "Parmènides i l'escola eleàtica",
+      "Heràclit i el seu deixeble Cràtil (segons Aristòtil, Metafísica A 6)",
+      "Pitagorisme (Arquites de Tàrent)",
+      "Els sofistes (Protàgores, Gòrgias, Pròdic, Hípies), sovint com a adversaris dialèctics",
+      "Homer i la poesia tràgica",
+      "Mim siracusà de Sofró (segons la tradició antiga, com a model del diàleg dramàtic)"
     ],
     "temes_principals": [
-      "obligació moral vers les lleis",
-      "justícia i injustícia",
-      "amistat i lleialtat",
-      "coherència ètica",
-      "obediència civil"
+      "La justícia i la prohibició absoluta de cometre injustícia, fins i tot com a resposta a una injustícia rebuda (rebuig de la retribució)",
+      "L'obligació del ciutadà envers les lleis i la ciutat: el pacte o acord tàcit (ὁμολογία, συνθῆκαι) i el principi de «persuadir o obeir»",
+      "L'opinió de la majoria davant l'opinió de l'expert (ὁ ἐπαΐων) en qüestions morals",
+      "No es tracta de viure, sinó de viure bé (τὸ εὖ ζῆν), és a dir, amb bellesa i justícia",
+      "L'amistat, la reputació i la responsabilitat envers els fills"
     ]
   },
-  "notes_pendents": []
+  "notes_pendents": [
+    "[H] Personatge històric: Sòcrates (469-399 a.C.), filòsof atenès condemnat a mort",
+    "[H] Personatge històric: Critó d'Alopece, amic ric de Sòcrates, coetani i del mateix dem",
+    "[H] Personatge històric: Les Lleis (οἱ νόμοι) i la comunitat de la ciutat (τὸ κοινὸν τῆς πόλεως), personificades",
+    "[H] Personatge històric: Símmias de Tebes, deixeble que ha portat diners per a la fugida (45b)",
+    "[H] Personatge històric: Cebes de Tebes, deixeble que també ofereix diners (45b)",
+    "[H] Personatge històric: Els fills de Sòcrates (esmentats sense nom; s'anomenen en altres obres: Lamprocles, Sofronisc, Menexen)",
+    "[H] Personatge històric: Els hostes o amics de Critó a Tessàlia (45c)",
+    "[H] Personatge històric: El guardià de la presó (ὁ τοῦ δεσμωτηρίου φύλαξ)",
+    "[H] Personatge històric: Aquil·les (implícit en la cita homèrica del somni, Ilíada IX 363)",
+    "[H] Personatge històric: Els acusadors i jutges de Sòcrates (aludits, sense nom: Mèlet, Ànit, Licó)",
+    "[C] Referència cultural: La nau sagrada de Delos (theoria) i la prohibició d'executar ningú fins que tornava; el seu pas pel cap Súnion (43d)",
+    "[C] Referència cultural: El somni amb la cita de la Ilíada IX 363 («el tercer dia arribaries a la fèrtil Ftia») i el càlcul dels dies fins a l'execució",
+    "[C] Referència cultural: La presó d'Atenes (δεσμωτήριον) i el costum de subornar els guardians",
+    "[C] Referència cultural: El procés de Sòcrates del 399 a.C. i la contraproposta de pena (Apologia 37c-38b): Sòcrates podia haver proposat l'exili",
+    "[C] Referència cultural: La δοκιμασία: l'examen d'accés a la ciutadania en arribar a la majoria d'edat i la llibertat d'emigrar amb els béns (51d)",
+    "[C] Referència cultural: Els sicofants (συκοφάνται), delators professionals d'Atenes (45a)",
+    "[C] Referència cultural: Tessàlia com a terra de desordre i luxe (ἀταξία καὶ ἀκολασία, 53d)",
+    "[C] Referència cultural: Esparta i Creta com a ciutats de bones lleis; Tebes i Mègara com a ciutats veïnes ben governades (52e, 53b)",
+    "[C] Referència cultural: Les campanyes militars de Sòcrates (Potidea, Delion, Amfípolis) i el fet que no sortís d'Atenes; alguns manuscrits esmenten un viatge a l'Istme (52b, passatge discutit)",
+    "[C] Referència cultural: L'Hades i les lleis germanes del món subterrani (54c)",
+    "[C] Referència cultural: Els coribants i el seu ritu extàtic amb música de flautes (54d)",
+    "[C] Referència cultural: La disguisa de l'esclau o de pastor (pell de cabra, διφθέρα) per fugir (53d)",
+    "[C] Referència cultural: L'educació tradicional atenesa: música i gimnàstica (50d)",
+    "[T] Terme tècnic: ἀδικεῖν / ἀδικία (cometre injustícia / injustícia)",
+    "[T] Terme tècnic: ἀνταδικεῖν (tornar injustícia per injustícia)",
+    "[T] Terme tècnic: ἀντικακουργεῖν (tornar mal per mal)",
+    "[T] Terme tècnic: δίκαιον / δικαιοσύνη (just / justícia)",
+    "[T] Terme tècnic: νόμοι (lleis), aquí personificades",
+    "[T] Terme tècnic: πόλις (ciutat) i τὸ κοινὸν τῆς πόλεως",
+    "[T] Terme tècnic: ὁμολογία / ὁμολογεῖν (acord, convenir)",
+    "[T] Terme tècnic: συνθῆκαι (pactes, convencions)",
+    "[T] Terme tècnic: πείθειν ἢ ποιεῖν («persuadir o fer el que mana la ciutat»)",
+    "[T] Terme tècnic: δόξα τῶν πολλῶν (opinió de la majoria)",
+    "[T] Terme tècnic: ὁ ἐπαΐων (l'entès, l'expert)",
+    "[T] Terme tècnic: λόγος (raonament, argument), cf. 46b: seguir el λόγος que sembla millor",
+    "[T] Terme tècnic: τὸ εὖ ζῆν (viure bé) = καλῶς καὶ δικαίως ζῆν",
+    "[T] Terme tècnic: ἀρετή (excel·lència, virtut)",
+    "[T] Terme tècnic: δίκη / δίκαι (sentència, judici, causa)",
+    "[T] Terme tècnic: τὸ δαιμόνιον (no apareix al Critó; útil per a la coherència terminològica de la tetralogia)",
+    "[T] Terme tècnic: ψυχή (no s'anomena explícitament: el text parla d'«allò en nosaltres que la justícia millora», 47e-48a)",
+    "[T] Terme tècnic: φυγή (fugida, exili)",
+    "[T] Terme tècnic: πατρίς (pàtria), més venerable que pare i mare (51a-b)"
+  ]
 }
