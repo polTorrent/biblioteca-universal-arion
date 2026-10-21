@@ -1,0 +1,27 @@
+data: 2026-10-21
+puntuacio: 7.2/10
+supervisor: Hermes (millora contínua) — Pipeline V2 + ValidadorFinal
+
+dimensions:
+  fidelitat: 7.2/10 (mitjana dels 205 chunks, AvaluadorSimple)
+  estructura: 9.03/10 (28/31 checks del validador final)
+  completesa: 1.061 (ratio paraules trad/orig; check_completesa sense omissions)
+  format: 8.5/10 (capçal duplicat de la fusió corregit; sense marques [ERROR:])
+  glossari: 30 termes
+  metadata: 9.5/10 (qualitat, estadístiques i avaluació actualitzades)
+
+correccions_aplicades:
+  - Represa de la traducció: 186 → 205/205 chunks (19 pendents acabats)
+  - Eliminat el capçal duplicat «# El llibre de la selva» que la fusió havia repetit
+  - metadata.yml: qualitat 6.71 → 7.2, estadístiques reals i avaluació del 2026-10-21
+  - Creat introduccio.md (estudi introductori)
+
+millores_recomanades:
+  - 2 paràgrafs molt llargs (línies de 2.770 i 2.164 caràcters) sense salts interns
+  - Alguns termes del glossari (Kaa, Hathi, Mother Wolf) apareixen amb la forma catalana
+    (Mare Llop) i el comprovador els marca com a no trobats: revisar les formes del glossari
+  - 4 blocs de línies en blanc excessives
+
+observacions:
+  - Traducció completa dels set relats i dels poemes, feta amb la subscripció Claude (cost €0)
+  - Els avisos del validador són de forma, no de contingut; cap error crític

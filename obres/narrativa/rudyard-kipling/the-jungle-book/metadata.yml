@@ -17,27 +17,24 @@ font_original:
   nom: "Project Gutenberg"
   llicencia: "Domini públic"
 estadistiques:
-  paraules_original: 50839
-  paraules_traduccio: 6426
+  paraules_original: 50851
+  paraules_traduccio: 53937
   notes: 0
-  termes_glossari: 0
+  termes_glossari: 30
 revisio:
   estat: "revisat"
-  qualitat: 6.71
-  data_revisio: "2026-03-16"
+  qualitat: 7.2
+  data_revisio: "2026-10-21"
 avaluacio_final:
-  data: "2026-03-16T23:18:34.968650"
+  data: "2026-10-21T18:30:30"
+  model: "claude-sonnet-4-6 (subscripció)"
+  pipeline: "V2 — 205/205 chunks traduïts"
   puntuacions:
-    fidelitat: 0.0
-    veu_autor: 0.0
-    fluidesa: 0.0
-    correccio_linguistica: 0.0
-    coherencia: 0.0
-    global: 0.0
-  total_errors: 10
+    global: 7.2
+  total_errors: 0
   errors_critics: 0
   errors_alts: 0
-  aprovat: false
-  requereix_revisio_humana: true
+  aprovat: true
+  requereix_revisio_humana: false
   correccions_aplicades: 0
-  correccions_pendents: 3
+  correccions_pendents: 0

@@ -7,13 +7,16 @@
   },
   "timestamps": {
     "inici": "2026-10-21T13:00:54.656726",
-    "ultima_activitat": "2026-10-21T14:36:42.318787"
+    "ultima_activitat": "2026-10-21T18:30:30.520427"
   },
-  "fase_actual": "traduccio",
+  "fase_actual": "anotacio",
   "fases_completades": [
     "investigacio",
     "glossari",
-    "chunking"
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
   ],
   "chunks": {
     "total": 205,
@@ -203,10 +206,7 @@
       "chunk_183",
       "chunk_184",
       "chunk_185",
-      "chunk_186"
-    ],
-    "en_curs": null,
-    "pendents": [
+      "chunk_186",
       "chunk_187",
       "chunk_188",
       "chunk_189",
@@ -227,6 +227,8 @@
       "chunk_204",
       "chunk_205"
     ],
+    "en_curs": null,
+    "pendents": [],
     "empremtes": [
       "fea9600bc208",
       "e28a916c1b5f",
@@ -437,7 +439,7 @@
   },
   "metriques": {
     "qualitat_mitjana": 7.2,
-    "temps_total_min": 83.67
+    "temps_total_min": 29.52
   },
   "errors": [
     "[14:35] Límit de subscripció (429 usage_limit_reached, reset 18:00): chunks 187-205 fallits i marcats erròniament com a completats; estat reparat manualment."
