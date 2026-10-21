@@ -73,3 +73,30 @@ publicar una traducció amb marques d'error
 - **Propera execució:** tornar a llançar el pipeline (ruta absoluta) després del reset
   de les 13:00 per acabar els 70 chunks pendents. Objectiu: 205/205 abans de retraduir
   i validar.
+
+## Execució 2026-10-21b (millora contínua, 13:13-14:36)
+- **Estat de partida reparat:** el `.pipeline_state.json` desat ahir tenia `chunks.en_curs`
+  com a llista buida (`[]`) i el model pydantic l'espera com a `str | None`, així que
+  **el pipeline el va rebutjar** («1 validation error for EstatPipelineData`) i va
+  reiniciar la sessió des de la fase d'investigació, retraduint des del chunk_1.
+  S'ha aturat l'execució, s'ha corregit `en_curs` a `null` i s'ha verificat que
+  l'estat carrega (`135/205`). **Lliçó:** qualsevol reparació manual de l'estat ha de
+  deixar `en_curs` a `null`, mai a `[]`.
+- **Represa correcta:** chunks 1-135 recuperats de la caché (empremtes de fragmentació
+  idèntiques, 205/205) i traduïts els chunks **136-186** (51 de nous, qualitat 7-8).
+- **Caché:** 135 → **186 chunks**, cap amb `[ERROR:]`.
+- **Límit de subscripció a les 14:35** («resets 6pm»): els chunks **187-205** han fallat
+  amb 429 i, com les vegades anteriors, el pipeline els ha marcat com a completats,
+  ha fusionat i ha sobreescrit `traduccio.md` (186/205 chunks, 272 KB, **sense** marques
+  d'error però amb el final de l'últim relat tallat) i ha esborrat aquest `.needs_fix`.
+- **Reparació:** `traduccio.md` restaurat a `HEAD` (md5 `15fc0d36…`, 191 marques
+  `[ERROR:]`); `.needs_fix` restaurat i ampliat; `.pipeline_state.json` reparat amb
+  `en_curs=null`, `completats=chunk_1..186`, `pendents=chunk_187..205`.
+- **Propera execució (després del reset de les 18:00):** relançar el pipeline sobre
+  l'obra (ruta absoluta) per traduir els **19 chunks que falten**. Amb 205/205 la fusió
+  donarà el text complet i es podrà validar i publicar. Després: `build.py --clean`,
+  `.validated` i commit.
+- **Bug de fons (4a repetició):** el pipeline compta els 429 com a chunks fets i publica
+  la fusió parcial. Cal arreglar-ho al codi (`_guardar_traduccio_chunk`/estat i la fusió
+  no han de sobreescriure `traduccio.md` si falta cap chunk). Mentre no estigui arreglat,
+  cada execució que toqui el límit obliga a aquesta reparació manual.

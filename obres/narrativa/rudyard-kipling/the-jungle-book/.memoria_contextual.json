@@ -1,57 +1,15 @@
 {
   "traduccions": {
-    "madness / dewanee": {
-      "original": "madness / dewanee",
-      "traduccio": "follia (dewanee)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "disgrace": {
-      "original": "disgrace",
-      "traduccio": "deshonra",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "luck / unlucky": {
-      "original": "luck / unlucky",
-      "traduccio": "sort / mal averany",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "pride and power": {
-      "original": "pride and power",
-      "traduccio": "orgull i poder",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "mischief": {
-      "original": "mischief",
-      "traduccio": "malifeta",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "noble": {
-      "original": "noble",
-      "traduccio": "noble",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "mean (person)": {
-      "original": "mean (person)",
-      "traduccio": "humil / de baixa condició",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "law of the jungle": {
-      "original": "Law of the Jungle",
+    "law of the jungle / jungle law": {
+      "original": "Law of the Jungle / Jungle Law",
       "traduccio": "Llei de la Jungla",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pack": {
+      "original": "Pack",
+      "traduccio": "manada",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -63,23 +21,9 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "pack": {
-      "original": "pack",
-      "traduccio": "manada",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "right / due warning": {
-      "original": "right / due warning",
-      "traduccio": "dret / avís degut",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
     "hunting grounds / quarters": {
       "original": "hunting grounds / quarters",
-      "traduccio": "territori de caça / territori",
+      "traduccio": "terrenys de caça / territori",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -93,21 +37,56 @@
     },
     "villagers": {
       "original": "villagers",
-      "traduccio": "vilatans",
+      "traduccio": "vilatans / gent del poble",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "the big one": {
-      "original": "the Big One",
-      "traduccio": "el Gran",
+    "dewanee": {
+      "original": "dewanee",
+      "traduccio": "dewanee (la bogeria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "to compliment children to their faces": {
+      "original": "to compliment children to their faces",
+      "traduccio": "lloar els infants a la cara",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "the children of kings are men from the beginning": {
+      "original": "the children of kings are men from the beginning",
+      "traduccio": "els fills dels reis són homes des del principi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "good hunting / good luck go with you": {
+      "original": "Good hunting / Good luck go with you",
+      "traduccio": "Bona caça / Que la sort t'acompanyi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "game": {
+      "original": "game",
+      "traduccio": "caça (animals que es cacen)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hydrophobia": {
+      "original": "hydrophobia",
+      "traduccio": "hidrofòbia (ràbia)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
     "byre": {
       "original": "byre",
-      "traduccio": "estable de vaques",
+      "traduccio": "estable de vaques / vaqueria",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -115,13 +94,6 @@
     "hut": {
       "original": "hut",
       "traduccio": "cabana",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "cave": {
-      "original": "cave",
-      "traduccio": "cau",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -135,49 +107,35 @@
     },
     "cattle": {
       "original": "cattle",
-      "traduccio": "bestiar",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "game": {
-      "original": "game",
-      "traduccio": "caça",
+      "traduccio": "bestiar boví",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
     "rubbish-heaps": {
       "original": "rubbish-heaps",
-      "traduccio": "femers",
+      "traduccio": "munts d'escombraries / femers",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moon (next moon)": {
+      "original": "moon (next moon)",
+      "traduccio": "lluna (mes lunar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "threshold": {
+      "original": "threshold",
+      "traduccio": "llindar",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
     "buck": {
       "original": "buck",
-      "traduccio": "mascle de cérvol",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "hydrophobia": {
-      "original": "hydrophobia",
-      "traduccio": "hidrofòbia",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "miles": {
-      "original": "miles",
-      "traduccio": "milles",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "moon": {
-      "original": "moon",
-      "traduccio": "lluna (mes)",
+      "traduccio": "mascle de cérvol (o d'antílop)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -189,16 +147,9 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "scour": {
-      "original": "scour",
-      "traduccio": "batre",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "jungle": {
-      "original": "jungle",
-      "traduccio": "jungla",
+    "jackal": {
+      "original": "jackal",
+      "traduccio": "xacal",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -207,71 +158,67 @@
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": {
-    "autor_bio": "Joseph Rudyard Kipling (30 de desembre de 1865 - 18 de gener de 1936), Bombai (Índia britànica); mort a Londres (Anglaterra). Nascut a Bombai de pares anglesos (John Lockwood Kipling, artista i il·lustrador, i Alice Macdonald), va passar els primers anys a l'Índia i als sis va ser enviat a Anglaterra per a la seva educació (Southsea, després United Services College a Westward Ho!). Va tornar a l'Índia el 1882 com a periodista (Civil and Military Gazette, Lahore; The Pioneer, Allahabad) i va esdevenir un dels autors més populars de l'Imperi Britànic. Va viure uns anys a Vermont (EUA, 1892-1896), on va escriure Els llibres de la selva, i va rebre el Premi Nobel de Literatura el 1907, essent el primer escriptor en llengua anglesa guardonat i el més jove en rebre'l fins aleshores.",
-    "context_historic": "Època victoriana tardana i eduardiana, en el punt àlgid de l'Imperi Britànic. L'Índia estava sota el domini directe de la Corona (British Raj, des de 1858) i Kipling en va ser un testimoni i defensor ideològic, cosa que ha generat debat crític posterior (postcolonialisme; Orwell el va qualificar de 'profeta de l'imperialisme'). Les seves obres reflecteixen l'ordre imperial, la idea de deure i de 'Llei', així com l'interès victorià per la història natural, l'evolució darwinista i l'aventura.",
-    "context_obra": "The Jungle Book (1894). Conté set contes: 'Mowgli's Brothers', 'Kaa's Hunting', '\"Tiger! Tiger!\"', 'The White Seal', '\"Rikki-Tikki-Tavi\"', 'Toomai of the Elephants' i 'Her Majesty's Servants', cadascun amb un poema d'obertura o de tancament. (1892-1894 (principalment a Vermont, EUA); publicació en volum el maig de 1894 (Macmillan, Londres). Alguns contes es van publicar prèviament en revistes (St. Nicholas Magazine, McClure's, Pall Mall Gazette). 'In the Rukh' (1893) és un relat anterior que ja presenta Mowgli adult.) - Literatura infantil i juvenil; col·lecció de contes d'animals i fàbules amb elements d'aventura i alegoria moral. Cal notar que els contes de Mowgli (tres) alternen amb altres de tema independent ('The White Seal', 'Rikki-Tikki-Tavi', 'Toomai of the Elephants', 'Her Majesty's Servants').. Escrita durant l'estada de Kipling a Brattleboro (Vermont), poc després del seu matrimoni amb Caroline Balestier (1892), com a recreació nostàlgica de l'Índia de la seva infantesa. Hi va influir un conte de Kipling anterior ('In the Rukh') i, segons ell mateix a 'Something of Myself' (1937), la idea del nen criat per llops. Inicialment pensada per a un públic infantil (la seva filla Josephine va néixer el 1892), però amb voluntat de lectura també adulta. El 1895 va seguir 'The Second Jungle Book'. Dedicatòria: no es pot afirmar amb seguretat per a tota l'edició; incert.",
+    "autor_bio": "Joseph Rudyard Kipling (30 de desembre de 1865 - 18 de gener de 1936), Bombai (Índia britànica); mort a Londres, Anglaterra. Nascut a Bombai de pares britànics (John Lockwood Kipling, artista i il·lustrador, i Alice Macdonald), va passar-hi la primera infantesa i, als cinc anys, fou enviat a Anglaterra, on va viure uns anys difícils amb una família d'acollida (episodi que evoca a «Baa Baa, Black Sheep»). Va tornar a l'Índia el 1882 i va treballar com a periodista a Lahore i Allahabad, on va publicar els primers relats. Va viure uns anys a Vermont (1892-1896), on va escriure Els llibres de la selva, i el 1907 va rebre el Premi Nobel de Literatura, essent el primer escriptor de llengua anglesa i el més jove (41 anys) a obtenir-lo.",
+    "context_historic": "Època victoriana tardana i eduardiana, en el apogeu de l'Imperi Britànic. L'Índia estava sota el Raj britànic (govern directe de la Corona des de 1858, després de la revolta de 1857). Kipling és una figura vinculada a l'imperialisme, la qual cosa ha generat debat crític posterior (cf. «The White Man's Burden», 1899, i les lectures postcolonials d'Edward Said a «Culture and Imperialism»). Cal tenir present la tensió entre la seva profunda familiaritat amb la cultura índia i la seva visió imperial de l'ordre i la llei.",
+    "context_obra": "The Jungle Book (1893-1894 (els relats van aparèixer en revistes com St. Nicholas Magazine, McClure's Magazine i Pall Mall Gazette); recopilats en volum el 1894. Escrit principalment a Brattleboro (Vermont, EUA). Continuat amb «The Second Jungle Book» (1895).) - Recull de relats breus en prosa amb poemes intercalats; literatura infantil i juvenil, faula i narrativa d'aventures amb animals parlants. Kipling va escriure els relats durant la seva estada a Vermont, evocant records de la seva infantesa a l'Índia. Hi va influir també la seva lectura de textos sobre l'Índia central, com els relats de la regió de Seoni, i, segons alguns estudiosos, «Rann the Kite» de Charles Roberts-Godfrey i altres fonts. Cal assenyalar que només els tres relats de Mowgli són estrictament sobre la selva (Mowgli's Brothers, Kaa's Hunting, «Tiger! Tiger!»); els altres són independents (The White Seal, Rikki-Tikki-Tavi, Toomai of the Elephants, Her Majesty's Servants). Part dels relats inclouen elements per a un públic infantil, entre ells la seva filla Josephine. La dedicatòria precisa és incerta; convé verificar-la en l'edició crítica.",
     "influencies": [
-      "Tradició oral i contes populars indis (Panchatantra, contes de Jataka, folklore indi)",
-      "Fàbula esòpica i literatura de bestiari",
-      "Bíblia (versió del rei Jaume) i cadències litúrgiques anglicanes",
-      "Poesia victoriana i prerafaelita (entorn familiar i lligams amb Burne-Jones)",
-      "Darwinisme i història natural victoriana",
-      "Literatura d'aventures (Robert Louis Stevenson, Bret Harte, Mark Twain)",
-      "Lectura de Plutarc/clàssics i ideal de 'Llei' i disciplina del Scoutisme i la cultura imperial (hi ha influència posterior en el moviment Scout i Cub Scouts)"
+      "Tradició de la faula i el bestiari (Esop, Jean de La Fontaine, Panchatantra i Jataka)",
+      "Folklore indi i tradicions orals que va conèixer en la infantesa (serventes i cuidadors indis)",
+      "Literatura victoriana (Dickens, Browning, Robert Louis Stevenson)",
+      "Periodisme i relat curt anglo-indi, també influït per Bret Harte i Mark Twain",
+      "Bíblia i himnodia anglicana (ritmes i cadències dels seus versos)",
+      "Educació artística familiar al voltant del seu pare, John Lockwood Kipling"
     ],
     "temes_principals": [
-      "La Llei de la Selva: ordre, disciplina, llinatge i responsabilitat col·lectiva",
-      "Identitat i pertinença: l'infant entre dos mons (humà i animal) i el desarrelament",
-      "Educació i iniciació: aprenentatge del llenguatge, de les 'Master Words' i de la supervivència",
-      "Relació entre natura i civilització; l'humà com a mestre i com a amenaça",
-      "Valor, lleialtat i justícia enfront de la tirania i la violència (Shere Khan, Tabaqui)",
-      "Ideologia imperial i autoritat (lectura crítica moderna)"
+      "La Llei de la Selva: ordre, disciplina, obediència i reciprocitat social",
+      "Identitat i pertinença: Mowgli entre el món humà i el món animal",
+      "Educació i iniciació: aprenentatge i maduració del protagonista",
+      "Relació entre humans i natura; conflicte entre civilització i món salvatge",
+      "Coratge, lleialtat i amistat (Baloo, Bagheera, el Llop Pare)",
+      "Jerarquia, lideratge i el paper de la comunitat (la Manada, el Consell)"
     ]
   },
   "notes_pendents": [
-    "[H] Personatge històric: Mowgli (la 'granota', nen humà)",
-    "[H] Personatge històric: Bagheera (pantera negra)",
-    "[H] Personatge històric: Baloo (os, mestre de la Llei)",
-    "[H] Personatge històric: Akela (llop solitari, líder de la manada)",
-    "[H] Personatge històric: Shere Khan (tigre coix, antagonista)",
-    "[H] Personatge històric: Kaa (pitó de roca)",
-    "[H] Personatge històric: Raksha / Mare Lloba i Pare Llop",
-    "[H] Personatge històric: Tabaqui (xacal)",
-    "[H] Personatge històric: Hathi (elefant, el més antic)",
-    "[H] Personatge històric: Bandar-log (poble dels micos)",
-    "[H] Personatge històric: Messua i el seu marit (humans del poble)",
-    "[H] Personatge històric: Rikki-Tikki-Tavi (mangosta), Nag i Nagaina (cobres), Darzee (ocell sastre), Chuchundra (rata almesquera), Teddy i la seva família",
-    "[H] Personatge històric: Kotick (el segell blanc), Sea Catch, Matkah",
-    "[H] Personatge històric: Kala Nag, Little Toomai (Toomai de Kala Nag), Big Toomai, Petersen Sahib, Machua Appa",
-    "[H] Personatge històric: Shiv (Xiva) en el poema 'Shiv and the Grasshopper'",
-    "[H] Personatge històric: Animals militars (camell, mul, bou, elefants) a 'Her Majesty's Servants'; Vicerei i Emir d'Afganistan",
-    "[C] Referència cultural: L'Índia colonial britànica (British Raj) i el domini anglo-indi",
-    "[C] Referència cultural: Seeonee (regió de Seoni, Madhya Pradesh): ambientació geogràfica de la manada",
-    "[C] Referència cultural: La Llei de la Selva i les 'Master Words' ('We be of one blood, ye and I')",
-    "[C] Referència cultural: Tradició hindú: Xiva (Shiv) i la divinitat; 'Kala Nag' i la cultura dels elefants",
-    "[C] Referència cultural: Els cipaios (sepoys) i l'exèrcit britànic a l'Índia; l'Emir d'Afganistan (cap. 'Her Majesty's Servants')",
-    "[C] Referència cultural: Els Pribilof (illes de Sant Pau i Sant Jordi, Alaska) i la caça de pells de foca",
-    "[C] Referència cultural: Moral victoriana i ideal imperial del 'deure' (White Man's Burden, 1899, poema posterior)",
-    "[C] Referència cultural: El tema del nen salvatge i criat per animals (paral·lels amb Rómul i Rem, Enkidu, Tarzan posterior)",
-    "[C] Referència cultural: El Consell de la Roca (Council Rock) i la Festa del Consell de la Manada",
-    "[C] Referència cultural: Els 'Bandar-log' i la crítica dels que no tenen llei (interpretacions al·legòriques)",
-    "[C] Referència cultural: Lloc de composició: Naulakha, Vermont (Brattleboro)",
-    "[T] Terme tècnic: Bandar-log (hindi: 'poble dels micos')",
-    "[T] Terme tècnic: Sahib (títol de respecte als europeus)",
-    "[T] Terme tècnic: Mahout / mahaut (conductor d'elefants)",
-    "[T] Terme tècnic: Kheddah / khedda (cadeny per capturar elefants)",
-    "[T] Terme tècnic: Jungle / Rukh (selva, bosc reservat)",
-    "[T] Terme tècnic: Kala Nag ('serp negra', nom d'un elefant)",
-    "[T] Terme tècnic: Man-cub (cadell d'home)",
-    "[T] Terme tècnic: Free People (Poble Lliure, els llops)",
-    "[T] Terme tècnic: Master Words (paraules mestres)",
-    "[T] Terme tècnic: Gaur (bisó indi), sambhur (cérvol), nilghai, dhole (gos salvatge), tahr",
-    "[T] Terme tècnic: Ankus (agulla per conduir elefants)",
-    "[T] Terme tècnic: Panchayat (consell de poble)",
-    "[T] Terme tècnic: Mongoose (mangosta), cobra",
-    "[T] Terme tècnic: Law of the Jungle (Llei de la Selva)",
-    "[T] Terme tècnic: Termes hindi/urdú: 'jungli', 'Ahi', 'Ikki', 'Mang', 'Chil'",
-    "[T] Terme tècnic: Arcaismes anglesos (thee/thou/ye) com a marca de registre",
-    "[T] Terme tècnic: Cal decidir una política de noms propis d'animals (traduir o mantenir): Baloo, Bagheera, Akela, Kaa, Shere Khan"
+    "[H] Personatge històric: Mowgli (el «cadell d'home»)",
+    "[H] Personatge històric: Baloo (l'os, mestre de la Llei de la Selva)",
+    "[H] Personatge històric: Bagheera (la pantera negra)",
+    "[H] Personatge històric: Shere Khan (el tigre coix)",
+    "[H] Personatge històric: Akela (el llop solitari, cap de la Manada de Seeonee)",
+    "[H] Personatge històric: Raksha (la mare lloba) i el Llop Pare",
+    "[H] Personatge històric: Kaa (la gran serp pitó)",
+    "[H] Personatge històric: Tabaqui (el xacal)",
+    "[H] Personatge històric: Hathi (l'elefant, savi de la selva)",
+    "[H] Personatge històric: Bandar-log (el poble dels micos)",
+    "[H] Personatge històric: Messua i el seu marit (humans que acullen Mowgli)",
+    "[H] Personatge històric: Kotick (la foca blanca)",
+    "[H] Personatge històric: Rikki-Tikki-Tavi (la mangosta), Nag i Nagaina (cobres), Darzee (el sastre), Teddy i la seva família",
+    "[H] Personatge històric: Little Toomai (Toomai dels Elefants) i Kala Nag",
+    "[H] Personatge històric: Petersen Sahib (cap dels caçadors d'elefants)",
+    "[C] Referència cultural: L'Índia britànica (Raj) i el context colonial",
+    "[C] Referència cultural: Regió de Seoni (Madhya Pradesh, Índia central), escenari de la Manada",
+    "[C] Referència cultural: Tradicions de la faula índia (Panchatantra, Jataka) i el folklore local",
+    "[C] Referència cultural: El «Consell de la Roca» i l'organització de la Manada",
+    "[C] Referència cultural: Cultura de l'elefant en l'Índia: mahouts, el Keddah (recinte de captura) i la dansa dels elefants",
+    "[C] Referència cultural: El Rei Cobra i el culte a les serps; la mangosta en el folklore indi",
+    "[C] Referència cultural: Foques de Bering i la indústria de la pell de foca (The White Seal; Illes Pribilof, Alaska)",
+    "[C] Referència cultural: Déu Shiva (Shiv) i la mitologia hindú",
+    "[C] Referència cultural: El Govern colonial i l'exèrcit de l'Índia (Her Majesty's Servants)",
+    "[C] Referència cultural: Escoltisme i moviment dels Wolf Cubs",
+    "[T] Terme tècnic: Llei de la Selva (Law of the Jungle)",
+    "[T] Terme tècnic: Consell de la Roca (Council Rock)",
+    "[T] Terme tècnic: Manada (Pack)",
+    "[T] Terme tècnic: Cadell d'home (man-cub)",
+    "[T] Terme tècnic: Mots de passada (Master Words / «We be of one blood, ye and I»)",
+    "[T] Terme tècnic: Bandar-log (hindi: «poble dels micos»)",
+    "[T] Terme tècnic: Sahib (hindi/urdú: senyor, títol de respecte)",
+    "[T] Terme tècnic: Mahout (conductor d'elefants)",
+    "[T] Terme tècnic: Keddah / Khedda (recinte per capturar elefants)",
+    "[T] Terme tècnic: Dhole (llop vermell asiàtic, depredador col·lectiu)",
+    "[T] Terme tècnic: Tabaqui (hindi: «llepaplats»)",
+    "[T] Terme tècnic: Mowgli (nom inventat per Kipling; sovint glossat com «granota», incert)",
+    "[T] Terme tècnic: Shere Khan (persa/hindi: «tigre senyor»)",
+    "[T] Terme tècnic: Raksha (sànscrit: «protecció»; incert com a etimologia precisa)",
+    "[T] Terme tècnic: Bagheera (hindi: «tigre»; incert com a etimologia precisa)",
+    "[T] Terme tècnic: Kaa (nom onomatopeic o inventat; etimologia incerta)"
   ]
 }
