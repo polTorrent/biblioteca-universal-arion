@@ -78,3 +78,18 @@ publicar una traducció amb marques d'error
 - `traduccio.md` NO s'ha tocat (290.007 B, 17/03/2026); còpia a `/tmp/traduccio.nietzsche.*.bak`.
 - Proper pas: reprendre a partir de les 19:00 (reset de la subscripció) amb
   `python3 sistema/traduccio/traduir_pipeline.py <ABS_OBRA>`. Falten 370 chunks.
+
+## Represa 2026-10-22 (19:01-19:59) — 35 chunks nous, aturada per 429 (reset 00:00)
+- Quota `FREE` a les 19:00 i `opus` verificat amb una crida real; el `429 usage_limit_reached`
+  («resets 12am») ha arribat al chunk 83.
+- Caché: **50 → 85** de 420 chunks, cap marca d'error; `traduccio.md` NO s'ha tocat
+  (290.007 B, 17/03/2026). Còpia: `/tmp/traduccio.nietzsche.1792688448.bak`.
+- Empremtes de fragmentació (420) intactes → la caché es reaprofita entre sessions.
+- ⚠️ `EstatPipeline.iniciar_chunk` treu el chunk de `pendents` i, si la crida falla, no l'hi
+  torna: després del 429 la llista havia quedat en 145 (chunks 276-420) i els 83-275 havien
+  desaparegut de la cua. No es perd res (el pipeline retradueix els que no tenen text desat,
+  vegeu `pipeline_v2.py:1034`), però l'estat s'ha reparat a mà: `completats` = 85 claus de la
+  caché, `pendents` = `chunk_83`…`chunk_420` no desats (335), `en_curs` = None.
+  Còpia de l'estat antic: `/tmp/nietzsche-state-repair-1792692000.json`.
+- Falten **335 chunks** (≈12 h de còmput, cost €0). Propera represa quan la quota es refaci
+  (00:00 Europe/Madrid): `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`.
