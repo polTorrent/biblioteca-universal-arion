@@ -24,5 +24,28 @@ publicar una traducció amb marques d'error
 2. Comprovar que no queda cap `[ERROR:` ni cap bloc de metadades.
 3. `python3 sistema/web/build.py --clean` i validar amb `.validated`.
 
-## Data de supervisió: 2026-10-14
+## Represa 2026-10-22 (12:02) — aturada per límit de subscripció
+- Còpia de `traduccio.md` (290.007 B, intacte): `/tmp/traduccio.nietzsche.1792663327.bak`.
+- Diagnòstic de la corrupció: la traducció cobreix només el **14 %** de l'original
+  (12.285 paraules de 85.836). El log de l'execució que la va produir diu literalment
+  `"You're out of extra usage · resets 10am"`: totes les crides van retornar buit i les
+  marques `[ERROR:]` es van desar. No és un defecte del text traduït, és text que falta.
+- Represa amb el pipeline (`opus`, subscripció): **420 chunks** detectats; se n'han
+  traduït i desat **32** (caché `.chunks_traduïts.json`, cap marca d'error) abans que el
+  CLI tornés `429 usage_limit_reached` («resets 2pm»). Queden **388 chunks pendents**.
+- ⚠️ **Perill detectat i corregit**: en fallar una crida, `EstatPipeline` marcava el chunk
+  com a `completat` igualment. L'estat havia arribat a 153 «completats» amb només 32
+  textos a la caché; una represa hauria saltat 121 chunks i hauria publicat l'obra amb
+  forats silenciosos. S'ha filtrat `chunks.completats` a les claus que existeixen a la
+  caché (32) i `chunks.pendents` a les 388 restants. Còpia de l'estat antic:
+  `/tmp/nietzsche-state.*.json`. **Convé arreglar-ho al codi** (no marcar com a
+  completat un chunk que no s'ha pogut desar).
+- `sistema/desenvolupament/quota-probe.py` va retornar `FREE` a les 12:00 amb una crida
+  `haiku`; les crides `opus` ja estaven esgotades. La sonda no és fiable per decidir si
+  es pot encetar una traducció gran: caldria provar amb el model de traducció.
+- Proper pas: reprendre amb `python3 sistema/traduccio/traduir_pipeline.py <ABS_OBRA>`
+  quan la quota s'hagi refet (~14:00). Cada sessió sosté ~150 chunks; falten unes 3.
+  En acabar: comprovar 0 `[ERROR:]`, ràtio de paraules ≈ 1,2-1,4, avaluació ≥ 7 i `.validated`.
+
+## Data de supervisió: 2026-10-22
 ## Model: deepseek-v4-1-flash
