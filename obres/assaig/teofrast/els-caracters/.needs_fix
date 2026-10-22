@@ -1,0 +1,55 @@
+REVISIÓ PENDENT — esmenes dirigides aplicades (50); avaluació global 6,63/10 (<7): NO es valida
+
+## Estat (2026-10-22, 11:30)
+- `traduccio.md`: 47.196 caràcters / 8.711 paraules / 30 capítols (I-XXX) + proemi, sense
+  `[ERROR:]`, sense blocs de metadades, cometes compensades (97 « = 97 »).
+- `pre_supervisio.py --json --no-llm`: `real_errors: 0`, `payment_errors: 0`. Només els
+  falsos positius coneguts («Placeholder '...'», camps `title`/`author` de l'esquema).
+- **Avaluació dimensional de l'obra sencera** (`sistema/scripts/avalua_obra_sencera.py`,
+  opus, subscripció, cost €0): **GLOBAL 6,63/10** — Fidelitat **8,0** · Veu **8,0** ·
+  Fluïdesa **4,1**. Logs: `/tmp/teofrast-avaluacio.log` (abans: 5,78) i
+  `/tmp/teofrast-avaluacio2.log` (després).
+
+## Fet en aquesta execució (50 esmenes, sense retraduir)
+La caché és completa i el text era bo; no calia pipeline, sinó correcció dirigida amb les
+prescripcions de l'avaluador.
+1. **Fidelitat (21 esmenes)**: restaurada la clàusula de 20.8 que havia desaparegut
+   («que és agradable i que és desagradable…»), renumerats 20.9/20.10; suprimida la glossa
+   «de les Danaides»; 6.2 («que l'insultin els poderosos», datiu d'agent); 17.2 (persona
+   coherent: «M'has escatimat el brou i el vinet, no convidant-me a sopar»); 19.2
+   («fer passar un fill suposat dins la seva nissaga»); 24.3 («demana que se'n recordin»);
+   26.5 («Ingrat és el paper del qui reparteix i dona»); 28.2 («fent-ne la genealogia com
+   els genealogistes», «li diuen “la bonica”, Crinocòrax»); 28.3; 2.3; 9.8; 13.3
+   («insisteix i acaba refutat»); 24.2; 30.20; 8.14 («mentides»); 13.1 (sense «aparent»);
+   16.4 («serp rogenca», sense glossa incrustada); 20.9 («tonell foradat»).
+2. **Terminologia**: VI «De la temeritat» («el temerari», ἀπόνοια ≠ ἀναισχυντία de IX);
+   XXII «De la manca de liberalitat» (ἀνελευθερία ≠ αἰσχροκέρδεια de XXX); XXX es manté
+   «De l'avarícia sòrdida».
+3. **Veu de l'autor**: 8.8 («es lamenta —no us podeu imaginar amb quina versemblança—»);
+   8.6 («n'ha sortit un bon brou»); 23.3/23.4 («fer tot aquest soroll», «haurien hagut de
+   filosofar una mica més»); 15.2 («No m'emprenyis!», Πράγματά μοι μὴ πάρεχε); 19.11
+   («encerta l'escanciador»); 1.6; 14.5; definicions sense «semblaria/semblarà ser».
+4. **Normativa**: `dóna`→`dona` (12), `és hàbil a`/`és propens a`→`és capaç de` (δεινός),
+   `capaç de emprar/usar`→`d'emprar/d'usar`, `esperons` masculí, `esquerdada`, `Bota`,
+   `oxidades`, `eructa`, `efebs`, `saladeries`, `s'avergonyeix`, `l'ha trepitjat`,
+   `un borrissol`, `un estalvi`, `se li asseu al costat`.
+
+## Pendent
+1. **La fluïdesa (4,1) és el bloqueig, i no és del text**: el detector de calcs dona 37
+   marques per trets legítims (gerundis, «certament», doble negació, «demanar») i, amb
+   ≥8 marques, la puntuació base queda **capada a 5,0** de manera estructural; a més,
+   LanguageTool marca el fals positiu `«cada» → cada`. Amb fidelitat 8,0 i veu 8,0, el
+   màxim assolible amb fluïdesa 4,1 és 6,63. **Decisió per a en Pol**: revisar les regles
+   `ARION_CALCS` (gerundi/connector llatí/doble negació) i el mapa LanguageTool→nota;
+   mentre no es faci, cap obra d'aquest registre arriba honestament a 7.
+2. Quan la puntuació arribi a ≥7: actualitzar `revisio.qualitat` de `metadata.yml` i crear
+   `.validated` (format dels existents).
+3. `metadata.yml` encara diu `revisio.qualitat: 8.0` (del 2026-03-20) i no té
+   `avaluacio_final`; no s'ha tocat per no publicar una nota que no s'ha verificat.
+
+## Referències
+- Còpia: `/tmp/traduccio.teofrast.1792660328.bak` (text de `HEAD`).
+- Logs: `/tmp/teofrast-avaluacio.log` (5,78 · 7,0/7,0/3,5) i `/tmp/teofrast-avaluacio2.log`
+  (6,63 · 8,0/8,0/4,1).
+- Data de supervisió: 2026-10-22 · Models: claude-opus-4-7 (avaluació, subscripció, €0);
+  esmenes aplicades per l'orquestrador (deepseek-v4-1-flash).
