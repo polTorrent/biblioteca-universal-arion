@@ -45,23 +45,23 @@ Simó, Sòsia
 
 SIMÓ. Vosaltres, porteu això a dins. Feu via. —Sòsia,
 vine un moment: et vull dir quatre paraules.
-SÒSIA. Considera-ho dit. Vols que tot quedi ben enllestit, oi?
+SOSIA. Considera-ho dit. Vols que tot quedi ben enllestit, oi?
 SIMÓ. No, és una altra cosa.
-SÒSIA. Doncs què més pot fer per tu el meu ofici?
+SOSIA. Doncs què més pot fer per tu el meu ofici?
 
 SIMÓ. Per a això que preparo no cal cap ofici,
 sinó les qualitats que sempre he sabut veure en tu:
 lleialtat i discreció.
-SÒSIA. Digues, t'escolto.
+SOSIA. Digues, t'escolto.
 
 SIMÓ. Des que et vaig comprar, de petitó, ja saps
 que has estat sempre esclau a casa meva amb justícia i bondat.
 D'esclau et vaig fer lliure,
 perquè servies amb noblesa;
 i et vaig pagar el preu més alt que podia.
-SÒSIA. Ho tinc present.
+SOSIA. Ho tinc present.
 SIMÓ. No me'n desdic.
-SÒSIA. M'alegro, Simó, si t'he fet o et faig res que t'agradi,
+SOSIA. M'alegro, Simó, si t'he fet o et faig res que t'agradi,
 i t'estic agraït que ho valoris així.
 Però una cosa em sap greu: aquest recordatori…
 
@@ -69,105 +69,123 @@ Però una cosa em sap greu: aquest recordatori…
 
 Au, digues-m'ho en una paraula: què vols de mi?
 
-SIMO. Ho faré. Primer de tot, t'ho adverteixo: això que tu creus que són noces, no ho són pas de debò.
+SIMÓ. Ho faré. Primer de tot, t'ho adverteixo: això que tu creus que són noces, no ho són pas de debò.
 
 SOSIA. I per què ho fas veure, doncs?
 
-SIMO. Ho sabràs tot des del principi. Així coneixeràs la vida del meu fill i els meus plans, i veuràs què vull que facis tu en tot això.
+SIMÓ. Ho sabràs tot des del principi. Així coneixeràs la vida del meu fill i els meus plans, i veuràs què vull que facis tu en tot això.
 
 Quan el noi va deixar enrere l'efebia, Sosia, va poder viure amb més llibertat. (Abans, amb l'edat, la por i el mestre pel mig, com hauries pogut conèixer el seu caràcter?)
 
 SOSIA. Això mateix.
 
-SIMO. Quasi tots els joves fan el mateix: es lliuren a alguna afició. Uns crien cavalls, uns altres tenen gossos de caça, uns altres freqüenten els filòsofs. Ell no es donava a cap d'aquestes coses més que a les altres, i, tanmateix, a totes hi posava un interès moderat. I jo, content.
+SIMÓ. Quasi tots els joves fan el mateix: es lliuren a alguna afició. Uns crien cavalls, uns altres tenen gossos de caça, uns altres freqüenten els filòsofs. Ell no es donava a cap d'aquestes coses més que a les altres, i, tanmateix, a totes hi posava un interès moderat. I jo, content.
 
 SOSIA. I amb raó! Penso que el més útil en aquesta vida és això: res de massa.
 
-SIMO. Vivia així: ho suportava tot amb bon humor i paciència. S'avenia amb aquells amb qui es trobava, es plegava als seus gustos, no contradeia ningú i mai no es posava per damunt dels altres. Així és com et guanyes, sense despertar enveges, lloances i amics de la teva mena.
+SIMÓ. Vivia així: ho suportava tot amb bon humor i paciència. S'avenia amb aquells amb qui es trobava, es plegava als seus gustos, no contradeia ningú i mai no es posava per damunt dels altres. Així és com et guanyes, sense despertar enveges, lloances i amics de la teva mena.
 
-SO. Viu amb seny, ell. Ara com ara, la complaença fa amics; la veritat, enemics.
+SOSIA. Viu amb seny, ell. Ara com ara, la complaença fa amics; la veritat, enemics.
 
-SI. Mentrestant, fa tres anys, una dona va venir d'Andros a viure al veïnat. La misèria i el poc cas que li feien els parents l'hi havien empès. Era d'una bellesa fora de sèrie i estava en plena flor.
+SIMÓ. Mentrestant, fa tres anys, una dona va venir d'Andros a viure al veïnat. La misèria i el poc cas que li feien els parents l'hi havien empès. Era d'una bellesa fora de sèrie i estava en plena flor.
 
-SO. Ai, em temo que aquesta Andriana ens portarà algun disgust!
+SOSIA. Ai, em temo que aquesta Andriana ens portarà algun disgust!
 
-SI. Al principi vivia honestament, amb poca cosa i molta feina, i es guanyava el pa amb la llana i el teler. Però van arribar els pretendents, un i després un altre, amb la butxaca oberta. I ja se sap com som tots: de la feina al vici, el pas és curt. Va acceptar el tracte i es va fer un ofici del guany fàcil.
+SIMÓ. Al principi vivia honestament, amb poca cosa i molta feina, i es guanyava el pa amb la llana i el teler. Però van arribar els pretendents, un i després un altre, amb la butxaca oberta. I ja se sap com som tots: de la feina al vici, el pas és curt. Va acceptar el tracte i es va fer un ofici del guany fàcil.
 
 Resulta que els qui aleshores li feien la cort, com sol passar, hi van endur el meu fill perquè es quedés amb ells. Jo, de seguida, em vaig dir: «Això és clar: l'han pescat. Ja el tenen.» Cada matí vigilava els seus criats, quan entraven o sortien, i els preguntava: «Ei, noi, digues, si et plau, ahir, qui va estar amb la Crísida?» Aquest era el nom de l'Andriana.
 
-SO. Ho entenc.
+SOSIA. Ho entenc.
 
-SI. Em deien Fedre, o Clínia, o Nicerat, perquè els tres la festejaven alhora. «I Pànfil, què?» «Què havia de fer? Va pagar la seva part i va sopar.» Jo m'alegrava. L'endemà, la mateixa història: ho tornava a preguntar, i no n'esbrinava res que fes referència a Pànfil.
+SIMÓ. Em deien Fedre, o Clínia, o Nicerat, perquè els tres la festejaven alhora. «I Pàmfil, què?» «Què havia de fer? Va pagar la seva part i va sopar.» Jo m'alegrava. L'endemà, la mateixa història: ho tornava a preguntar, i no n'esbrinava res que fes referència a Pàmfil.
 
 ... que res pogués fer-lo recular. Jo ho trobava prou provat, i un gran exemple de seny: perquè qui es troba amb caràcters d'aquesta mena i, tot i així, no se'n deixa remoure l'ànim, ja pot dir-se que sap posar mesura a la seva pròpia vida.
 
 Quan jo estava content amb tot això, tothom, a una sola veu, deia meravelles del meu fill i lloava la meva sort, de tenir un fill amb un tarannà així. Per què allargar-ho? Empès per aquesta anomenada, Cremes va venir ell mateix a trobar-me per oferir-me la seva filla única, amb un dot esplèndid, perquè es casés amb el meu fill. Em va semblar bé: vaig donar la paraula, i aquell mateix dia es va fixar la data de les noces.
 
-SÒSIA. I què ho impedeix, que es facin de debò? SIMÓ. Ara ho sabràs.
+SOSIA. I què ho impedeix, que es facin de debò?
 
-Pocs dies després d'aquests tractes, es mor la veïna, la Crisis. SÒSIA. Oh, quina sort! M'has tret un pes de sobre: tenia por d'aquesta Crisis. SIMÓ. Llavors el meu fill va ser-hi sovint, amb els qui havien festejat la Crisis; s'ocupava del funeral amb ells, trist, i de vegades fins i tot ploriquejava. Allò em va agradar. Pensava: «Aquest, per un tracte de no res, se'n dol com si fos de la família. I si ell mateix l'hagués estimat? Què no em farà a mi, que sóc el seu pare?» Tot això ho donava per propi d'un caràcter humà...
+SIMÓ. Ara ho sabràs.
+
+Pocs dies després d'aquests tractes, es mor la veïna, la Crisis.
+
+SOSIA. Oh, quina sort! M'has tret un pes de sobre: tenia por d'aquesta Crisis.
+
+SIMÓ. Llavors el meu fill va ser-hi sovint, amb els qui havien festejat la Crisis; s'ocupava del funeral amb ells, trist, i de vegades fins i tot ploriquejava. Allò em va agradar. Pensava: «Aquest, per un tracte de no res, se'n dol com si fos de la família. I si ell mateix l'hagués estimat? Què no em farà a mi, que sóc el seu pare?» Tot això ho donava per propi d'un caràcter humà...
 
 … I atencions d'un esperit bo i amable. Per què m'hi entretinc?
 
 Jo mateix, per ella, també vaig a l'enterrament, sense sospitar encara res de dolent.
-SÒ. Què vol dir això? SI. Ja ho sabràs.
+SOSIA. Què vol dir això?
+
+SIMÓ. Ja ho sabràs.
 
 Treuen el cos i anem darrere seu. Mentrestant, entre les dones que hi havia, veig per casualitat una noia jove, de bellesa…
-SÒ. Bonica, suposo. SI. I d'un posat, Sòsia, tan modest, tan encantador, que no se'n pot demanar més.
+SOSIA. Bonica, suposo.
+
+SIMÓ. I d'un posat, Sòsia, tan modest, tan encantador, que no se'n pot demanar més.
 
 Com que em va semblar que plorava més que cap de les altres, i que era també la de figura més digna i d'aire més noble, m'acosto a les criades i els pregunto qui és. Em diuen que és la germana de Críside.
 
 Se'm va glaçar l'ànim a l'acte. Ai! Així era això: d'aquí vénen les llàgrimes, aquesta és la compassió.
-SÒ. Quina por que em fa, on aneu a parar! SI. Mentrestant el comboi avança; el seguim; arribem al sepulcre; la posen a la pira; es plora.
+SOSIA. Quina por que em fa, on aneu a parar!
+
+SIMÓ. Mentrestant el comboi avança; el seguim; arribem al sepulcre; la posen a la pira; es plora.
 
 En això, aquesta germana que t'he dit s'acosta al foc amb massa imprudència, posant-s'hi en perill.
 
-Llavors Pànfil, fora de si, descobreix l'amor que tan bé havia dissimulat i amagat: corre cap a ella, l'agafa per la cintura i li diu:
-«Glicèria meva, què fas? Per què vas a perdre't?»
+Llavors Pàmfil, fora de si, descobreix l'amor que tan bé havia dissimulat i amagat: corre cap a ella, l'agafa per la cintura i li diu:
+«Glícera meva, què fas? Per què vas a perdre't?»
 
 Llavors ella, amb tanta naturalitat que qualsevol hauria endevinat que era un amor de molt temps,
 
 es va llançar als seus braços plorant, i amb quina confiança!
 
-SO. Què dius ara? SI. Me'n torno enfadat, i amb el cor adolorit;
+SOSIA. Què dius ara?
+
+SIMÓ. Me'n torno enfadat, i amb el cor adolorit;
 
 i no tinc prou motiu per renyar-lo. Em diria:
 
 «Què he fet? Quin mal he fet, ni quin retret mereixo, pare?
 
 Aquella dona que es volia llançar al foc, l'he aturada,
-140
 
-l'he salvada.» Parla com cal, sí. SO. Tens raó;
+l'he salvada.» Parla com cal, sí.
+
+SOSIA. Tens raó;
 
 perquè si renyes el qui ha salvat una vida,
 
 què hauràs de fer amb el qui t'hagi fet mal o dany?
 
-SI. L'endemà em ve Cremes, cridant:
+SIMÓ. L'endemà em ve Cremes, cridant:
 
-«Quina indignitat! Pànfil s'ha casat amb aquesta forastera!»
-145
+«Quina indignitat! Pàmfil s'ha casat amb aquesta forastera!»
 
 I jo, erre que erre, que no, que no era veritat. Ell, que sí.
 
 Al final me'n vaig anar tal com ho faria qui
 
-li digués que no li donarà la filla. SO. I tu al teu fill no...? SI. Ni això
+li digués que no li donarà la filla.
 
-no és motiu prou fort per renyar-lo. SO. Com és això? Explica'm.
-150
+SOSIA. I tu al teu fill no...?
 
-SI. «Tu mateix, pare, vas posar-hi el límit:
+SIMÓ. Ni això
+
+no és motiu prou fort per renyar-lo.
+
+SOSIA. Com és això? Explica'm.
+
+SIMÓ. «Tu mateix, pare, vas posar-hi el límit:
 
 ja s'acosta el dia que hauré de viure al gust dels altres;
 
 deixa'm ara, mentrestant, viure al meu.»
 
-SO. Doncs quin motiu et queda per renyar-lo?
+SOSIA. Doncs quin motiu et queda per renyar-lo?
 
-SI. Si per culpa d'aquest amor no vol casar-se,
-155
+SIMÓ. Si per culpa d'aquest amor no vol casar-se,
 
 és l'ofensa que primer cal fer-li notar;
 
@@ -179,61 +197,65 @@ I de passada, si aquell canalla d'en Davos té algun pla, que el gasti ara, ara 
 
 Jo m'imagino que hi posarà mans i peus, a tota màquina, i més per fer-me la guitza a mi que per complaure el noi.
 
-SO. Per què?
-SI. Encara ho preguntes? Mal cap, mal cor. I si algun dia l'enxampo...
+SOSIA. Per què?
+SIMÓ. Encara ho preguntes? Mal cap, mal cor. I si algun dia l'enxampo...
 
 Però, per què gastar paraules? Si surt com jo vull, i en Pàmfil no m'hi posa cap pega, em queda en Cremes, que he de convèncer. I espero que ho aconseguiré.
 
 Ara et toca a tu: fes veure com cal que aquest casament va de debò. Espanta en Davos. Vigila el meu fill: què fa, quins plans munta amb ell.
-SO. Entesos. Ja m'en cuidaré.
-SI. Entrem ja, va: passa, que et segueixo.
+SOSIA. Entesos. Ja m'en cuidaré.
+SIMÓ. Entrem ja, va: passa, que et segueixo.
 
 Simó, Davos
 
-SI. No hi ha dubte que el fill no vol casar-se. Fa un moment he vist que en Davos se n'espantava, quan ha sentit que hi hauria casament. Però mira, ara surt ell mateix.
+SIMÓ. No hi ha dubte que el fill no vol casar-se. Fa un moment he vist que en Davos se n'espantava, quan ha sentit que hi hauria casament. Però mira, ara surt ell mateix.
 
-DA. Em feia estrany que això acabés així. I la bonhomia de l'amo sempre em feia por: on aniria a parar?
+DAVOS. Em feia estrany que això acabés així. I la bonhomia de l'amo sempre em feia por: on aniria a parar?
 Ell, quan va saber que al fill no el casarien, no va dir ni piu a cap de nosaltres, ni s'ho va prendre a mal.
 
-SI. Doncs ara sí que ho farà. I, em sembla, a tu et sortirà car.
+SIMÓ. Doncs ara sí que ho farà. I, em sembla, a tu et sortirà car.
 
-DA. (a part) Ho volia així: que ens deixéssim endur per una alegria falsa, sense sospitar res, i que, ara que ja no teníem por i ens estàvem relaxant, ens caigués a sobre, perquè no tinguéssim temps de pensar com espatllar el casament. Quina murrieria!
-SI. Què diu, aquest bergant?
-DA. És l'amo, i no l'havia vist venir.
-SI. Davus.
-DA. Hem! Què hi ha?
-SI. Vine aquí.
-DA. (a part) Què vol, ara, aquest?
-SI. Què dius?
-DA. De què?
-SI. I encara ho preguntes?
+DAVOS. (a part) Ho volia així: que ens deixéssim endur per una alegria falsa, sense sospitar res, i que, ara que ja no teníem por i ens estàvem relaxant, ens caigués a sobre, perquè no tinguéssim temps de pensar com espatllar el casament. Quina murrieria!
+SIMÓ. Què diu, aquest bergant?
+DAVOS. És l'amo, i no l'havia vist venir.
+SIMÓ. Davos.
+DAVOS. Hem! Què hi ha?
+SIMÓ. Vine aquí.
+DAVOS. (a part) Què vol, ara, aquest?
+SIMÓ. Què dius?
+DAVOS. De què?
+SIMÓ. I encara ho preguntes?
 Corre el rumor que el meu fill està enamorat.
-DA. Ja, i això al poble li importa, és clar.
-SI. M'escoltes o no?
-DA. I tant que sí!
-SI. Però anar ara a escorcollar això no és de pares justos; perquè el que va fer abans no és cosa meva. Mentre l'edat ho va permetre, el vaig deixar fer i que en tingués prou. Però avui comença una altra vida i demana una altra manera de fer. Des d'ara et demano, o si vols t'ho exigeixo, Davus, que el noi torni ja al bon camí.
+DAVOS. Ja, i això al poble li importa, és clar.
+SIMÓ. M'escoltes o no?
+DAVOS. I tant que sí!
+SIMÓ. Però anar ara a escorcollar això no és de pares justos; perquè el que va fer abans no és cosa meva. Mentre l'edat ho va permetre, el vaig deixar fer i que en tingués prou. Però avui comença una altra vida i demana una altra manera de fer. Des d'ara et demano, o si vols t'ho exigeixo, Davos, que el noi torni ja al bon camí.
 Per què ho dic? Tots els enamorats es prenen molt malament que els casin.
-DA. Això diuen.
-SI. I si, a més, algú es deixa aconsellar per un mal mestre, sol empènyer l'ànim ja malalt cap al mal camí.
-DA. Per Hèrcules, jo no t'entenc.
-SI. No? Com, no?
-DA. No. Jo sóc Davus, no Èdip.
-SI. Vols que et digui clar i català tot el que encara em queda per dir?
-DA. I tant, és clar.
+DAVOS. Això diuen.
+SIMÓ. I si, a més, algú es deixa aconsellar per un mal mestre, sol empènyer l'ànim ja malalt cap al mal camí.
+DAVOS. Per Hèrcules, jo no t'entenc.
+SIMÓ. No? Com, no?
+DAVOS. No. Jo sóc Davos, no Èdip.
+SIMÓ. Vols que et digui clar i català tot el que encara em queda per dir?
+DAVOS. I tant, és clar.
 
 SIMÓ. Si avui, a propòsit d'aquestes noces, intentes fer-me ni que sigui la més petita trampa perquè no se celebrin, o vols lluir-te i fer veure com n'ets, d'espavilat, et faré estovar a garrotades i et tancaré al molí, Davos, fins que rebentis. I amb aquesta condició: que si algun dia et trec d'allà, el molí el faré rodar jo en lloc teu.
 
-I què? Ho has entès? O encara no t'ha entrat ni això? DAVOS. I tant, i ben entès! Ho has dit tan clar i català que no t'has embolicat gens.
+I què? Ho has entès? O encara no t'ha entrat ni això?
+
+DAVOS. I tant, i ben entès! Ho has dit tan clar i català que no t'has embolicat gens.
 
 SIMÓ. Qualsevol cosa, abans que deixar-me enganyar en això.
 
-DAVOS. Home, no diguis aquestes coses, si et plau! SIMÓ. Te'n rius? A mi no m'enganyes, no. Però t'ho dic: no facis cap imprudència, i després no vinguis dient que no t'havia avisat. Compte!
+DAVOS. Home, no diguis aquestes coses, si et plau!
 
-DAVOS (sol). Au, Davos, ara no hi ha lloc per a la mandra ni per al descuit, ara que he sentit què pensa el vell d'aquestes noces. Si no hi posem remei amb astúcia, ens enfonsaran, a mi o a l'amo. I no sé què fer: ajudo en Pànfil o faig cas al vell? Si abandono en Pànfil, temo per la seva vida; si l'ajudo, temo les amenaces de l'altre, i a aquest és ben difícil d'enganyar-lo. Per començar, ja s'ha assabentat d'aquest amor. Em vigila de prop i amb mala llet, per si a les noces li faig alguna trampa. Si se n'adona, estic perdut; o si li roda pel cap, ja haurà trobat un pretext.
+SIMÓ. Te'n rius? A mi no m'enganyes, no. Però t'ho dic: no facis cap imprudència, i després no vinguis dient que no t'havia avisat. Compte!
+
+DAVOS(sol). Au, Davos, ara no hi ha lloc per a la mandra ni per al descuit, ara que he sentit què pensa el vell d'aquestes noces. Si no hi posem remei amb astúcia, ens enfonsaran, a mi o a l'amo. I no sé què fer: ajudo en Pàmfil o faig cas al vell? Si abandono en Pàmfil, temo per la seva vida; si l'ajudo, temo les amenaces de l'altre, i a aquest és ben difícil d'enganyar-lo. Per començar, ja s'ha assabentat d'aquest amor. Em vigila de prop i amb hostilitat, per si a les noces li faig alguna trampa. Si se n'adona, estic perdut; o si li roda pel cap, ja haurà trobat un pretext.
 
 Amb dret o sense, em tirarà de cap al molí.
 
-I com si això fos poc, encara em cau al damunt una altra desgràcia: aquesta Andria, tant si és la dona com si és l'amiga, està embarassada del Pànfil.
+I com si això fos poc, encara em cau al damunt una altra desgràcia: aquesta Andria, tant si és la dona com si és l'amiga, està embarassada del Pàmfil.
 
 Val la pena sentir quina barra que tenen
 
@@ -249,13 +271,13 @@ mercader, que va naufragar prop de l'illa d'Andros
 
 i s'hi va morir.» I que allà el pare de Críside
 
-la va recollir, òrfena i petita, quan el mar l'havia deixat a la platja. Contes!
+la va recollir, òrfena i petita. Contes!
 
-Redéu, a mi no m'ho sembla gens, de veritat. I ells, en canvi, s'hi han encaterinat, amb l'invent.
+Per Pòl·lux, a mi no m'ho sembla gens, de veritat. I ells, en canvi, s'hi han encaterinat, amb l'invent.
 
 Mira, la Mísis surt de casa seva. Jo me'n vaig cap al fòrum a
 
-buscar el Pànfil, que no vull que el pare el pesqui desprevingut amb aquest afer.
+buscar el Pàmfil, que no vull que el pare el pesqui desprevingut amb aquest afer.
 
 Mísis
 
@@ -272,7 +294,7 @@ només perquè són companyes de copes! Déus, us ho demano:
 feu que aquesta pareixi sense problemes, i que l'altra la pifi amb qualsevol altra!
 
 MÍSIS (a part)
-Però, què li passa a Pànfil, que el veig tan esverat? Tinc por del que pugui ser.
+Però, què li passa a Pàmfil, que el veig tan esverat? Tinc por del que pugui ser.
 Esperaré a veure si tot aquest enrenou porta alguna mala nova.
 
 PÀNFIL, MÍSIS
@@ -302,7 +324,7 @@ Aquestes paraules m'han deixat morta de por.
 PÀNFIL
 I del pare, què n'he de dir? Ah...
 
-Tractar una cosa tan greu amb tanta deixadesa! Ara mateix, passant per la plaça, em diu, així, de passada: «Avui t'has de casar, Pànfil. Prepara't i torna a casa.» A mi em va sonar com un «Corre, vés a penjar-te!».
+Tractar una cosa tan greu amb tanta deixadesa! Ara mateix, passant per la plaça, em diu, així, de passada: «Avui t'has de casar, Pàmfil. Prepara't i torna a casa.» A mi em va sonar com un «Corre, vés a penjar-te!».
 
 Em vaig quedar de pedra. Creus que vaig poder dir ni una paraula? O alguna excusa, encara que fos ximple, falsa, injusta? Res. Em vaig quedar mut.
 
@@ -310,33 +332,33 @@ Si ho hagués sabut abans, què faria, si ara algú m'ho preguntés? Alguna cosa
 
 Tantes preocupacions m'assetgen, i cadascuna em tira cap a un costat: l'amor, la llàstima que em fa ella, el neguit de les noces. I després, el respecte al pare, que fins ara m'ha deixat fer sempre tot el que m'ha vingut de gust, amb tanta bonhomia. I jo m'hi he d'oposar? Ai, pobre de mi! No sé què fer.
 
-MÍSIS (a part): Pobra de mi! Tinc por d'on anirà a parar aquest «no sé què fer». Ara, però, cal i molt que parli amb ell o que li digui alguna cosa d'ella, a la seva cara. Mentre l'ànim dubta, un no res l'empeny cap aquí o cap allà.
+MÍSIS(a part). Pobra de mi! Tinc por d'on anirà a parar aquest «no sé què fer». Ara, però, cal i molt que parli amb ell o que li digui alguna cosa d'ella, a la seva cara. Mentre l'ànim dubta, un no res l'empeny cap aquí o cap allà.
 
-PÀNFIL: Qui parla, aquí? Mísis! Salut.
+PÀMFIL. Qui parla, aquí? Mísis! Salut.
 
-MÍSIS: Ai, Pànfil, salut!
+MÍSIS. Ai, Pàmfil, salut!
 
-PÀNFIL: I ella, com està?
+PÀMFIL. I ella, com està?
 
-MÍSIS: I ho preguntes? Té dolors de part, la pobra, i està amb l'ai al cor per això de les noces. El dia...
+MÍSIS. I ho preguntes? Té dolors de part, la pobra, i està amb l'ai al cor per això de les noces. El dia...
 
 perquè fa temps que li tenen apalabrades les noces. I ara el que tem és això: que tu l'abandonis.
 
-PÀMFIL: Jo? Intentar una cosa així?
+PÀMFIL. Jo? Intentar una cosa així?
 
 Jo, deixar que a causa meva enganyin aquella pobra noia, ella que em va confiar el cor i tota la seva vida, ella que he estimat de tot cor, com si fos la meva dona? Jo, deixar que la misèria li faci canviar de manera de ser, a ella, que ha estat educada i criada tan bé, amb tanta decència?
 
 No ho faré.
 
-MÍSIS: Jo no ho temeria pas, si només depengués de tu. Però cal que sàpigues resistir les pressions.
+MÍSIS. Jo no ho temeria pas, si només depengués de tu. Però cal que sàpigues resistir les pressions.
 
-PÀMFIL: Tan covard em creus? I a sobre, tan desagraït, tan inhumà, tan salvatge, que ni el costum, ni l'amor, ni la vergonya no em moguin ni em facin recordar que he de ser fidel a la paraula donada?
+PÀMFIL. Tan covard em creus? I a sobre, tan desagraït, tan inhumà, tan salvatge, que ni el costum, ni l'amor, ni la vergonya no em moguin ni em facin recordar que he de ser fidel a la paraula donada?
 
-MÍSIS: Només sé això: que ella es mereixia que no t'oblidessis d'ella.
+MÍSIS. Només sé això: que ella es mereixia que no t'oblidessis d'ella.
 
-PÀMFIL: Que me'n recordés? Oh, Mísis, Mísis! Encara ara tinc gravades dins l'ànim les paraules de Crísida sobre Glícera. Quan ja és a punt de morir, em crida. M'hi acosto. Vosaltres, apartades; ens quedem sols. Comença:
+PÀMFIL. Que me'n recordés? Oh, Mísis, Mísis! Encara ara tinc gravades dins l'ànim les paraules de Crísida sobre Glícera. Quan ja és a punt de morir, em crida. M'hi acosto. Vosaltres, apartades; ens quedem sols. Comença:
 
-«»Pàmfil, fill meu, ja veus la seva bellesa i la seva edat, i no se't amaga com de poc li serveixen ara totes dues, per mantenir-se honrada i per defensar els seus interessos. Per això et suplico, per aquesta mà dreta i pel teu geni tutelar, per la teva lleialtat i pel seu desemparament.
+“Pàmfil, fill meu, ja veus la seva bellesa i la seva edat, i no se't amaga com de poc li serveixen ara totes dues, per mantenir-se honrada i per defensar els seus interessos. Per això et suplico, per aquesta mà dreta i pel teu geni tutelar, per la teva lleialtat i pel seu desemparament.
 
 Et conjuro que no l'apartis de tu ni l'abandonis.
 
@@ -344,85 +366,165 @@ Si t'he estimat com un germà,
 si ella només t'ha tingut a tu per sobre de tothom,
 o si t'ha estat sempre complaent en tot,
 a ella et dono per marit, per amic, per protector, per pare;
-tots aquests béns nostres te'ls deixo i els poso sota la teva lleialtat.«»
+tots aquests béns nostres te'ls deixo i els poso sota la teva lleialtat.”
 
 M'agafa la mà i hi posa la d'ella; i a l'instant la mort se l'emporta.
-L'he acceptada, i com a tal la guardaré. MY. Així ho espero, sí.
+L'he acceptada, i com a tal la guardaré.
 
-PA. Però per què la deixes? MY. Vaig a cridar la llevadora.
+MÍSIS. Així ho espero, sí.
 
-PA. Afanya't. I escolta... Ni una paraula de les noces, ull viu, no fos cas que això, a sobre de la malaltia... MY. Ho tinc present.
+PÀMFIL. Però per què la deixes?
+
+MÍSIS. Vaig a cridar la llevadora.
+
+PÀMFIL. Afanya't. I escolta... Ni una paraula de les noces, ull viu, no fos cas que això, a sobre de la malaltia...
+
+MÍSIS. Ho tinc present.
 
 ACTE II
 
-Carí, Nyap, Pàmfil
+Carí, Bírria, Pàmfil
 
-CH. Què dius, Nyap? Que avui la casen amb Pàmfil? BY. Tal com ho sents.
+CARÍ. Què dius, Bírria? Que avui la casen amb Pàmfil?
 
-CH. Com ho saps? BY. Ara mateix, a la plaça, ho he sentit dir a Davos. CH. Pobre de mi!
+BÍRRIA. Tal com ho sents.
+
+CARÍ. Com ho saps?
+
+BÍRRIA. Ara mateix, a la plaça, ho he sentit dir a Davos.
+
+CARÍ. Pobre de mi!
 
 Fins ara, l'ànim se m'havia mantingut tens entre l'esperança i la por;
 ara que m'han pres l'esperança, s'ha quedat atordit, rendit de tanta angoixa.
 
-BY. Per Pòl·lux, Carí, ja que no pot ser això que vols,
-vulgues allò que pot ser. CH. No vull res més que Filumena. BY. Ah,
+BÍRRIA. Per Pòl·lux, Carí, ja que no pot ser això que vols,
+vulgues allò que pot ser.
+
+CARÍ. No vull res més que Filumena.
+
+BÍRRIA. Ah,
 
 quant millor fóra que et posessis a treure't aquest amor del cap…
 
 que no pas dir coses que només t'encenen més el desig, i debades!
 
-CH. Quan estem sans, tots donem bons consells als malalts. Si fossis al meu lloc, ho veuries d'una altra manera.
-BY. Bé, bé, com vulguis.
-CH. Però veig en Pàmfil. Estic decidit a provar-ho tot abans de deixar-hi la pell.
-BY. Què fa, aquest?
+CARÍ. Quan estem sans, tots donem bons consells als malalts. Si fossis al meu lloc, ho veuries d'una altra manera.
+BÍRRIA. Bé, bé, com vulguis.
+CARÍ. Però veig en Pàmfil. Estic decidit a provar-ho tot abans de deixar-hi la pell.
+BÍRRIA. Què fa, aquest?
 
-CH. Li ho demanaré a ell mateix, el pregaré, li explicaré el meu amor. Crec que aconseguiré que, almenys, em concedeixi uns quants dies abans de les noces. Mentrestant, passarà alguna cosa, espero.
-BY. Això d'«alguna cosa» no vol dir res.
-CH. Birrias, què et sembla? Hi vaig?
-BY. I tant! Si no n'arrenques res, que almenys et prengui per un amant que només espera el moment, quan es casi amb ella.
+CARÍ. Li ho demanaré a ell mateix, el pregaré, li explicaré el meu amor. Crec que aconseguiré que, almenys, em concedeixi uns quants dies abans de les noces. Mentrestant, passarà alguna cosa, espero.
+BÍRRIA. Això d'«alguna cosa» no vol dir res.
+CARÍ. Birrias, què et sembla? Hi vaig?
+BÍRRIA. I tant! Si no n'arrenques res, que almenys et prengui per un amant que només espera el moment, quan es casi amb ella.
 
-CH. Ves-te'n al dimoni amb aquestes sospites, bergant!
+CARÍ. Ves-te'n al dimoni amb aquestes sospites, bergant!
 
-PA. Veig en Carí. Salut.
-CH. Ah, Pàmfil, salut! Vinc a tu buscant esperança, salvació, ajuda, consell.
-PA. Mira, ni et puc aconsellar ni tinc manera d'ajudar-te. Però, què et passa?
-CH. Et cases avui?
-PA. Això diuen.
-CH. Pàmfil, si ho fas, avui em veus per darrera vegada.
-PA. I això, per què?
-CH. Ai, pobre de mi! No m'atreveixo a dir-ho. Digues-ho tu, Birrias, et prego.
-BY. Ho diré jo.
-PA. Què hi ha?
-BY. Aquest està enamorat de la teva promesa.
-PA. Doncs aquest no pensa pas com jo. Vinga, digues-m'ho, tu...
+PÀMFIL. Veig en Carí. Salut.
+CARÍ. Ah, Pàmfil, salut! Vinc a tu buscant esperança, salvació, ajuda, consell.
+PÀMFIL. Mira, ni et puc aconsellar ni tinc manera d'ajudar-te. Però, què et passa?
+CARÍ. Et cases avui?
+PÀMFIL. Això diuen.
+CARÍ. Pàmfil, si ho fas, avui em veus per darrera vegada.
+PÀMFIL. I això, per què?
+CARÍ. Ai, pobre de mi! No m'atreveixo a dir-ho. Digues-ho tu, Birrias, et prego.
+BÍRRIA. Ho diré jo.
+PÀMFIL. Què hi ha?
+BÍRRIA. Aquest està enamorat de la teva promesa.
+PÀMFIL. Doncs aquest no pensa pas com jo. Vinga, digues-m'ho, tu...
 
 … A mi:
 
-Que hi va haver res més entre tu i ella, Carí? CA. Ai, Pànfil, res de res. PA. Tant de bo! CA. Ara et prego, per la nostra amistat i pel meu amor, que, de primer, no te'n casis. PA. Faré tot el que pugui. CA. Però si no pot ser, o si aquestes noces et fan il·lusió... PA. Il·lusió! CA. ... ajorna-les almenys uns quants dies, que me n'aniré a qualsevol lloc per no veure-ho. PA. Escolta'm ara: Carí, no crec pas que sigui propi d'un home lliure, quan no ha fet cap mèrit, exigir que se li agraeixi com un favor. Jo vull escapar d'aquestes noces molt més del que tu vols aconseguir-les. CA. M'has tornat l'ànim. PA. Ara, si pots fer alguna cosa, tu o en Birri, maquineu-ho, inventeu-ho, busqueu la manera perquè te la donin; jo miraré que a mi no me la donin. CA. Amb això en tinc prou. PA. Ara sí que veig en Davos just a temps: confio en el seu consell. CA. Però tu, per Hèrcules, no em serveixes per a res, llevat de dir-me el que no cal saber. Vols fer el favor de marxar d'aquí? BI. I tant, i de gust.
+Que hi va haver res més entre tu i ella, Carí?
+
+CARÍ. Ai, Pàmfil, res de res.
+
+PÀMFIL. Tant de bo!
+
+CARÍ. Ara et prego, per la nostra amistat i pel meu amor, que, de primer, no te'n casis.
+
+PÀMFIL. Faré tot el que pugui.
+
+CARÍ. Però si no pot ser, o si aquestes noces et fan il·lusió...
+
+PÀMFIL. Il·lusió!
+
+CARÍ. ... ajorna-les almenys uns quants dies, que me n'aniré a qualsevol lloc per no veure-ho.
+
+PÀMFIL. Escolta'm ara: Carí, no crec pas que sigui propi d'un home lliure, quan no ha fet cap mèrit, exigir que se li agraeixi com un favor. Jo vull escapar d'aquestes noces molt més del que tu vols aconseguir-les.
+
+CARÍ. M'has tornat l'ànim.
+
+PÀMFIL. Ara, si pots fer alguna cosa, tu o el Bírria, maquineu-ho, inventeu-ho, busqueu la manera perquè te la donin; jo miraré que a mi no me la donin.
+
+CARÍ. Amb això en tinc prou.
+
+PÀMFIL. Ara sí que veig en Davos just a temps: confio en el seu consell.
+
+CARÍ. Però tu, per Hèrcules, no em serveixes per a res, llevat de dir-me el que no cal saber. Vols fer el favor de marxar d'aquí?
+
+BÍRRIA. I tant, i de gust.
 
 DAVOS, CARÍ, PÀNFIL
 
-DA. Déus del cel, quines bones notícies que porto! Però on trobaré en Pànfil, per treure-li la por que ara té i omplir-li el cor d'alegria? CA. Està content per alguna cosa, no sé què. PA. No és res: encara no s'ha assabentat d'aquestes desgràcies.
+DAVOS. Déus del cel, quines bones notícies que porto! Però on trobaré en Pàmfil, per treure-li la por que ara té i omplir-li el cor d'alegria?
 
-DAV. Qui em penso ara que, si ja s'ha assabentat que li tenen les noces a punt...
+CARÍ. Està content per alguna cosa, no sé què.
 
-CAR. L'has sentit, tu? DAV. ... que, mig mort, em va buscant per tot el poble.
+PÀMFIL. No és res: encara no s'ha assabentat d'aquestes desgràcies.
 
-Però on el buscaré? Per on començo? CAR. Què esperes a parlar-li?
+DAVOS. Qui em penso ara que, si ja s'ha assabentat que li tenen les noces a punt...
 
-DAV. Ja ho tinc. PÀN. Dau, vine aquí, atura't. DAV. Qui és, l'home que em...? Ah, Pànfil! Justament a tu et buscava. Ei, Carí! Els dos alhora, quina sort: és a vosaltres que vull.
+CARÍ. L'has sentit, tu?
 
-PÀN. Dau, estic perdut. DAV. Escolta'm, home, escolta. CAR. Sóc mort. DAV. Sé de què tens por.
+DAVOS. ... que, mig mort, em va buscant per tot el poble.
 
-PÀN. Per Hèrcules, jo em jugo la vida, i tant. DAV. I tu, ja sé què et passa.
+Però on el buscaré? Per on començo?
 
-PÀN. Les noces... DAV. Si ja ho sé! PÀN. Avui... DAV. M'atabales, i ja ho entenc!
+CARÍ. Què esperes a parlar-li?
 
-Tu tens por de casar-te amb ella; i tu, en canvi, que s'hi casi. CAR. Ho has endevinat.
+DAVOS. Ja ho tinc.
 
-PÀN. Just això. DAV. Doncs just això no té cap perill: mira'm a mi.
+PÀMFIL. Dau, vine aquí, atura't.
 
-PÀN. Et prego que em treguis d'aquest ensurt com més aviat millor, pobre de mi. DAV. Au, ja et trec d'aquest neguit: Cremes ja no et dóna la seva filla. PÀN. Com ho saps? DAV. Ho sé.
+DAVOS. Qui és, l'home que em...? Ah, Pàmfil! Justament a tu et buscava. Ei, Carí! Els dos alhora, quina sort: és a vosaltres que vull.
+
+PÀMFIL. Dau, estic perdut.
+
+DAVOS. Escolta'm, home, escolta.
+
+CARÍ. Sóc mort.
+
+DAVOS. Sé de què tens por.
+
+PÀMFIL. Per Hèrcules, jo em jugo la vida, i tant.
+
+DAVOS. I tu, ja sé què et passa.
+
+PÀMFIL. Les noces...
+
+DAVOS. Si ja ho sé!
+
+PÀMFIL. Avui...
+
+DAVOS. M'atabales, i ja ho entenc!
+
+Tu tens por de casar-te amb ella; i tu, en canvi, que s'hi casi.
+
+CARÍ. Ho has endevinat.
+
+PÀMFIL. Just això.
+
+DAVOS. Doncs just això no té cap perill: mira'm a mi.
+
+PÀMFIL. Et prego que em treguis d'aquest ensurt com més aviat millor, pobre de mi.
+
+DAVOS. Au, ja et trec d'aquest neguit: Cremes ja no et dóna la seva filla.
+
+PÀMFIL. Com ho saps?
+
+DAVOS. Ho sé.
 
 El teu pare m'ha agafat fa un moment: diu que avui et casa, i un munt de coses més que ara no toca explicar.
 
@@ -430,58 +532,102 @@ Tot seguit he corregut cap a tu, i he anat de dret a la plaça per dir-t'ho.
 
 Quan no t'hi he trobat, he pujat a un indret ben alt,
 
-DA. Miro al voltant: enlloc. Per casualitat, hi veig el Nyap, el criat d'aquest;
+DAVOS. Miro al voltant: enlloc. Per casualitat, hi veig el Bírria, el criat d'aquest;
 
 li pregunto: diu que no l'ha vist. Em sap greu; rumio què puc fer.
 
 I quan ja tornava, rumiant-ho, de cop em ve una sospita: «Ei, quatre queviures de no res; ell, amb una cara llarga; unes noces de sobte:
 
-això no lliga.» PA. I on vols anar a parar? DA. Jo, de seguida, cap a casa del Cremes.
+això no lliga.»
+
+PÀMFIL. I on vols anar a parar?
+
+DAVOS. Jo, de seguida, cap a casa del Cremes.
 
 Quan hi arribo, ni una ànima davant la porta: això ja m'alegra.
 
-CH. Ben dit. PA. Continua. DA. M'espero. Mentrestant, no veig entrar ningú.
+CARÍ. Ben dit.
+
+PÀMFIL. Continua.
+
+DAVOS. M'espero. Mentrestant, no veig entrar ningú.
 
 No veig sortir ningú. Ni una matrona dins la casa,
 
-cap guarniment, cap enrenou. M'hi acosto i miro a dins. PA. Ho sé:
+cap guarniment, cap enrenou. M'hi acosto i miro a dins.
 
-bon senyal. DA. I et sembla que això és cosa de noces?
+PÀMFIL. Ho sé:
 
-PA. Em penso que no, Davus. DA. Què és això de «em penso»? No ho agafes bé:
+bon senyal.
+
+DAVOS. I et sembla que això és cosa de noces?
+
+PÀMFIL. Em penso que no, Davos.
+
+DAVOS. Què és això de «em penso»? No ho agafes bé:
 
 és segur i ben segur. I encara, en marxar, em trobo el criat del Cremes:
 
 duia verdura i peixets menuts, per quatre rals, per al sopar del vell.
 
-CH. Avui m'he salvat, Davus, gràcies a tu. DA. Doncs no, gens ni mica.
+CARÍ. Avui m'he salvat, Davos, gràcies a tu.
 
-CH. Com així? A aquest, la noia, segur que no la hi dóna. DA. Que n'ets, de ximple!
+DAVOS. Doncs no, gens ni mica.
+
+CARÍ. Com així? A aquest, la noia, segur que no la hi dóna.
+
+DAVOS. Que n'ets, de ximple!
 
 Com si, per no donar-la a aquest, tu l'haguessis de prendre per esposa per força!
 
-Si no t'espavilis, si no vas a suplicar i a fer la gara-gara als amics del vell... CH. Bon consell:
+Si no t'espavilis, si no vas a suplicar i a fer la gara-gara als amics del vell...
+
+CARÍ. Bon consell:
 
 hi aniré, tot i que, per Hèrcules, aquesta esperança ja m'ha enganyat més d'una vegada. Adéu.
 
 PÀMFIL, DAVOS
 
-PÀM. Què vol, doncs, el meu pare? Per què fa veure que s'enfada? DAV. Ara t'ho explico.
+PÀMFIL. Què vol, doncs, el meu pare? Per què fa veure que s'enfada?
+
+DAVOS. Ara t'ho explico.
 
 Si ara s'enfadés perquè Cremes no et dona la filla, ell mateix ja es consideraria ofès, i amb raó, abans d'haver vist què en penses, tu, del casament.
 
-Però si ets tu qui diu que no et cases, et tirarà la culpa a sobre, i llavors sí que s'armarà. PÀM. Ho aguantaré tot. DAV. És el teu pare, Pàmfil, i això és difícil. I ella no té ningú al món. Trobarà qualsevol excusa, dit i fet, per foragitar-la de la ciutat. PÀM. Foragitar-la? DAV. De seguida.
+Però si ets tu qui diu que no et cases, et tirarà la culpa a sobre, i llavors sí que s'armarà.
 
-PÀM. Digues, doncs, què he de fer, Davos? DAV. Digues que et cases. PÀM.
-Què dius ara?! DAV. Què passa?
+PÀMFIL. Ho aguantaré tot.
 
-PÀM. Jo, dir-ho? DAV. I per què no? PÀM. Ni parlar-ne. DAV. No diguis que no.
+DAVOS. És el teu pare, Pàmfil, i això és difícil. I ella no té ningú al món. Trobarà qualsevol excusa, dit i fet, per foragitar-la de la ciutat.
 
-PÀM. No m'ho aconsellis. DAV. Mira què en sortirà.
+PÀMFIL. Foragitar-la?
 
-PÀM. Perquè em tanquin la porta d'ella i m'encadenin a aquest casament! DAV. Que no, home.
+DAVOS. De seguida.
 
-Jo ho veig així: el pare et dirà "vull que et casis avui mateix"; tu diràs "em casaré".
+PÀMFIL. Digues, doncs, què he de fer, Davos?
+
+DAVOS. Digues que et cases.
+Què dius ara?!
+
+DAVOS. Què passa?
+
+PÀMFIL. Jo, dir-ho?
+
+DAVOS. I per què no?
+
+PÀMFIL. Ni parlar-ne.
+
+DAVOS. No diguis que no.
+
+PÀMFIL. No m'ho aconsellis.
+
+DAVOS. Mira què en sortirà.
+
+PÀMFIL. Perquè em tanquin la porta d'ella i m'encadenin a aquest casament!
+
+DAVOS. Que no, home.
+
+Jo ho veig així: el pare et dirà “vull que et casis avui mateix”; tu diràs “em casaré”.
 
 I ara digue'm, de què et podrà renyar? Així li desfàs tots els plans, que ara estan ben lligats, i els deixes en l'aire sense cap risc. Perquè no hi ha dubte que Cremes no et donarà la filla. I per això tu no has d'afluixar
 
@@ -493,139 +639,165 @@ Perquè potser penses: «Ja me la trauré de sobre fàcilment, amb aquests costu
 
 En canvi, si veu que t'ho prens bé, faràs que se'n despreocupi; ell, sense pressa, en buscarà una altra, i mentrestant ja haurà passat alguna cosa bona.
 
-PÀMFIL: Ho creus, això? DAVOS: Que sí, no hi ha dubte. PÀMFIL: Vigila on em fiques.
+PÀMFIL. Ho creus, això?
 
-DAVOS: Vols callar d'una vegada?
+DAVOS. Que sí, no hi ha dubte.
 
-PÀMFIL: Doncs ho diré. Però cal anar amb compte que no s'assabenti que tinc un fill d'ella.
+PÀMFIL. Vigila on em fiques.
 
-Perquè li vaig prometre que el reconeixeria i el criaria. DAVOS: Quina gosadia! PÀMFIL: Ella em va suplicar que li donés aquesta paraula, perquè estigués segura que no l'abandonaria.
+DAVOS. Vols callar d'una vegada?
 
-DAVOS: Ja s'arreglarà. Però el teu pare ja és aquí. Vigila que no et vegi trist.
+PÀMFIL. Doncs ho diré. Però cal anar amb compte que no s'assabenti que tinc un fill d'ella.
+
+Perquè li vaig prometre que el reconeixeria i el criaria.
+
+DAVOS. Quina gosadia!
+
+PÀMFIL. Ella em va suplicar que li donés aquesta paraula, perquè estigués segura que no l'abandonaria.
+
+DAVOS. Ja s'arreglarà. Però el teu pare ja és aquí. Vigila que no et vegi trist.
 
 SIMÓ, DAVOS, PÀMFIL
 
-SIMÓ: Torno a veure què fan i quins plans es duen entre mans.
+SIMÓ. Torno a veure què fan i quins plans es duen entre mans.
 
-DAVOS: Ara aquest no dubta que et negaràs a casar-te. Ve amb la lliçó apresa, després de rumiar-s'ho tot sol en algun racó. Es pensa que ha trobat un argument per fer-te ajornar el casament. Així que tu, mantingues el cap fred.
+DAVOS. Ara aquest no dubta que et negaràs a casar-te. Ve amb la lliçó apresa, després de rumiar-s'ho tot sol en algun racó. Es pensa que ha trobat un argument per fer-te ajornar el casament. Així que tu, mantingues el cap fred.
 
-PÀMFIL: Tant de bo que pugui, Davos! DAVOS: Fes-me cas, Pàmfil, t'ho dic de debò: avui el teu pare no et dirà ni una paraula més sobre això.
+PÀMFIL. Tant de bo que pugui, Davos!
+
+DAVOS. Fes-me cas, Pàmfil, t'ho dic de debò: avui el teu pare no et dirà ni una paraula més sobre això.
 
 … Que només cal una paraula: si dius que et cases.
 
-Nyap, Simó, Davos, Pànfil
+Bírria, Simó, Davos, Pàmfil
 
-BIR. L'amo m'ha manat que ho deixi tot i que vigili avui en Pànfil, per saber què pensa fer amb el casament. Per això ara segueixo aquest que ve. Ara que ho dic, ja el tinc aquí mateix, amb en Davos! Au, ull viu.
+BÍRRIA. L'amo m'ha manat que ho deixi tot i que vigili avui en Pàmfil, per saber què pensa fer amb el casament. Per això ara segueixo aquest que ve. Ara que ho dic, ja el tinc aquí mateix, amb en Davos! Au, ull viu.
 
-SIM. Ja us veig, ja, tots dos.
-DAV. Ep, atent! (a Pànfil)
-SIM. Pànfil.
-DAV. Gira't cap a ell, com si no t'ho esperessis.
-PÀN. Ah! Pare!
-DAV. Molt bé.
-SIM. Avui vull que et casis, ja t'ho he dit.
-BIR. (a part) Ara sí que tremolo pel nostre bàndol: què respondrà, aquest?
-PÀN. Ni en això ni en res no et posaré mai cap pega.
-BIR. Ai!
-DAV. S'ha quedat mut.
-BIR. Què ha dit?
-SIM. Fas el que toca, i de bon grat, quan et demano això.
-DAV. Què, no ho deia jo?
-BIR. (a part) Pel que sento, l'amo es queda sense dona.
-SIM. Au, entra ja, que quan et necessitin no et facis esperar.
-PÀN. Vaig.
+SIMÓ. Ja us veig, ja, tots dos.
+DAVOS. Ep, atent! (a Pàmfil)
+SIMÓ. Pàmfil.
+DAVOS. Gira't cap a ell, com si no t'ho esperessis.
+PÀMFIL. Ah! Pare!
+DAVOS. Molt bé.
+SIMÓ. Avui vull que et casis, ja t'ho he dit.
+BÍRRIA. (a part) Ara sí que tremolo pel nostre bàndol: què respondrà, aquest?
+PÀMFIL. Ni en això ni en res no et posaré mai cap pega.
+BÍRRIA. Ai!
+DAVOS. S'ha quedat mut.
+BÍRRIA. Què ha dit?
+SIMÓ. Fas el que toca, i de bon grat, quan et demano això.
+DAVOS. Què, no ho deia jo?
+BÍRRIA. (a part) Pel que sento, l'amo es queda sense dona.
+SIMÓ. Au, entra ja, que quan et necessitin no et facis esperar.
+PÀMFIL. Vaig.
 
-BIR. (sol) No te'n pots fiar de ningú, per a res! Com diu la dita, i tothom ho repeteix: cadascú vol per a ell el millor, abans que per als altres. Jo l'he vista, la noia: recordo que era ben maca. Per això disculpo més en Pànfil, si als somnis ha preferit abraçar-la a ella que no pas l'altre. Ho aniré a dir a l'amo, que a canvi d'aquesta mala notícia ja em donarà la seva!
+BÍRRIA. (sol) No te'n pots fiar de ningú, per a res! Com diu la dita, i tothom ho repeteix: cadascú vol per a ell el millor, abans que per als altres. Jo l'he vista, la noia: recordo que era ben maca. Per això disculpo més en Pàmfil, si als somnis ha preferit abraçar-la a ella que no pas l'altre. Ho aniré a dir a l'amo, que a canvi d'aquesta mala notícia ja em donarà la seva!
 
 Davos, Simó
 
-DA. Ara aquest es pensa que li porto alguna martingala sota el braç
+DAVOS. Ara aquest es pensa que li porto alguna martingala sota el braç
 i que m'he quedat aquí plantat per això.
 
-SI. Què conta, en Davos? DA. Res de particular, ara per ara.
+SIMÓ. Què conta, en Davos?
 
-SI. Res? Ep! DA. Res de res. SI. I jo que n'esperava alguna cosa!
-435
-DA. Li ha sortit a la contra, ho veig: això el rosega.
+DAVOS. Res de particular, ara per ara.
 
-SI. Em dius la veritat? DA. No hi ha res més fàcil.
+SIMÓ. Res? Ep!
 
-SI. Que potser aquest casament li fa nosa
+DAVOS. Res de res.
+
+SIMÓ. I jo que n'esperava alguna cosa!
+DAVOS. Li ha sortit a la contra, ho veig: això el rosega.
+
+SIMÓ. Em dius la veritat?
+
+DAVOS. No hi ha res més fàcil.
+
+SIMÓ. Que potser aquest casament li fa nosa
 per culpa del tracte amb aquella forastera?
 
-DA. Res, per Hèrcules! O, si de cas, serà un neguit
+DAVOS. Res, per Hèrcules! O, si de cas, serà un neguit
 de dos dies o tres: m'entens? I després, passat.
-440
 Il·lús: ell mateix ho ha rumiat com cal.
 
-SI. Fa bé. DA. Mentre va poder i l'edat li ho va permetre,
+SIMÓ. Fa bé.
+
+DAVOS. Mentre va poder i l'edat li ho va permetre,
 va estimar; però d'amagat. I va vigilar que això
 no li fes mai mala fama, com escau a un home de pro.
-445
 Ara cal una esposa, i ja té el cap a l'esposa.
 
-SI. A mi em va semblar un xic capficat.
+SIMÓ. A mi em va semblar un xic capficat.
 
-DA. No és per això, no; és que està enfadat amb tu.
+DAVOS. No és per això, no; és que està enfadat amb tu.
 
-SI. Per què? DA. Una criaturada. SI. Quina?
-DA. Res. SI. Au, digues,
+SIMÓ. Per què?
+
+DAVOS. Una criaturada.
+
+SIMÓ. Quina?
+DAVOS. Res.
+
+SIMÓ. Au, digues,
 què és?
 
-DA. Diu que gastes massa poc. SI. Jo? DA. Tu.
-450
+DAVOS. Diu que gastes massa poc.
+
+SIMÓ. Jo?
+
+DAVOS. Tu.
 «Amb prou feines —diu— s'han comprat per al banquet deu dracmes:
 
-No sembla que vulgui donar muller al seu fill.
+No sembla que vulgui donar muller al seu fill.»
 «A qui dels meus companys d'anys convidaré a sopar, ara, en primer lloc?», diu. I, ja que s'ha de dir, tu també ets massa tacany: no t'ho aprovo.
 
-SI. Calla.
+SIMÓ. Calla.
 
-DA. (a part) L'he sacsejat.
+DAVOS. (a part) L'he sacsejat.
 
-SI. Ja miraré jo que tot això es faci com cal.
+SIMÓ. Ja miraré jo que tot això es faci com cal.
 (a part) Què deu ser tot això? Quines intencions té, aquest vell murri? Perquè, si aquí hi ha algun embolic, mira, aquell n'és el cap.
 
 ACTE III
 
-Mísis, Simó, Davos, Lèsbia (Glicèri)
+Mísis, Simó, Davos, Lèsbia (Glícera)
 
-MY. Sí, per Pòl·lux, la cosa és tal com dius, Lèsbia: no és fàcil de trobar un home fidel a una dona.
+MÍSIS. Sí, per Pòl·lux, la cosa és tal com dius, Lèsbia: no és fàcil de trobar un home fidel a una dona.
 
-SI. (a part) Aquesta serventa és de l'Andria.
+SIMÓ. (a part) Aquesta serventa és de l'Andria.
 
-DA. (a part) Què dius ara? Doncs sí, ho és.
+DAVOS. (a part) Què dius ara? Doncs sí, ho és.
 
-MY. Però aquest Pàmfil...
+MÍSIS. Però aquest Pàmfil...
 
-SI. Què diu?
+SIMÓ. Què diu?
 
-MY. ... li va donar la seva paraula.
+MÍSIS. ... li va donar la seva paraula.
 
-SI. Ah!
+SIMÓ. Ah!
 
-DA. Tant de bo aquest s'hagués quedat sord, o ella muda!
+DAVOS. Tant de bo aquest s'hagués quedat sord, o ella muda!
 
-MY. Perquè ha manat que es crii tot el que ella tingui.
+MÍSIS. Perquè ha manat que es crii tot el que ella tingui.
 
-SI. Oh, Júpiter! Què sento! Estic perdut, si això que diu és veritat.
+SIMÓ. Oh, Júpiter! Què sento! Estic perdut, si això que diu és veritat.
 
-LI. Em parles d'un jove de molt bon caràcter.
+LÈSBIA. Em parles d'un jove de molt bon caràcter.
 
-MY. El millor. Però vine amb mi, entrem, que no la facis esperar.
+MÍSIS. El millor. Però vine amb mi, entrem, que no la facis esperar.
 
-LI. Et segueixo.
+LÈSBIA. Et segueixo.
 
-DA. (a part) Quin remei trobaré, ara, per a aquest mal?
+DAVOS. (a part) Quin remei trobaré, ara, per a aquest mal?
 
-SI. (a part) I això, què és? Tan boig està? D'una forastera? Ja ho sé: ah, per fi me n'adono, talòs de mi!
+SIMÓ. (a part) I això, què és? Tan boig està? D'una forastera? Ja ho sé: ah, per fi me n'adono, talòs de mi!
 
-DA. (a part) Què diu que ha notat, aquest?
+DAVOS. (a part) Què diu que ha notat, aquest?
 
 SIMÓ. Ja tenim aquí la primera trampa d'aquest:
 fan veure que està de part, a veure si així espanten Cremes.
 
-GLICÈRIA. (des de dins) Juno Lucina, ajuda'm! Salva'm, te'n suplico!
+GLÍCERA. (des de dins) Juno Lucina, ajuda'm! Salva'm, te'n suplico!
 
 SIMÓ. Caram, tan aviat? Quin ridícul! Tot just m'ha sentit plantat davant la porta i ja s'afanya. No t'ha quadrat gaire bé el moment, Davos.
 
@@ -695,23 +867,22 @@ SIMÓ. Només sé una cosa: que aquí ningú no ha parit.
 DAVOS. Això ho has entès bé; però, tot i això, aviat portaran un nen aquí, davant la porta.
 
 Això ja t'ho dic d'ara, amo, perquè ho sàpigues: passarà.
-Que després no em vinguis dient que és cosa d'un pla o d'una trampa del Davus.
+Que després no em vinguis dient que és cosa d'un pla o d'una trampa del Davos.
 Vull que aquesta sospita teva quedi ben lluny de mi.
-510
-SI. I d'on ho treus, això? DA. Ho he sentit, i m'ho crec. Hi ha moltes coses que quadren alhora,
+SIMÓ. I d'on ho treus, això?
+
+DAVOS. Ho he sentit, i m'ho crec. Hi ha moltes coses que quadren alhora,
 per això ara dic el que dic. Abans ja va deixar anar que estava prenyada del Pàmfil:
 i va resultar que era mentida. Ara, que veu que a casa es preparen les noces,
 ha enviat de seguida una serventa a buscar la llevadora, i que porti també un nen.
-515
 Si això no es fa, si no veus el nen, les noces no s'aturen de cap manera.
-SI. Què dius? Si t'havies adonat que pensaven fer-ho,
+SIMÓ. Què dius? Si t'havies adonat que pensaven fer-ho,
 per què no ho vas dir de seguida al Pàmfil?
-DA. I qui l'ha arrencat d'aquella, sinó jo? Tots sabem
+DAVOS. I qui l'ha arrencat d'aquella, sinó jo? Tots sabem
 fins a quin punt es moria per ella; ara es vol casar.
-520
 En fi, deixa'm això a mi. Tu, però, continua preparant aquestes noces
 tal com fas, i espero que els déus ens hi ajudin.
-SI. Au, entra a casa: espera'm allà i prepara el que calgui preparar.
+SIMÓ. Au, entra a casa: espera'm allà i prepara el que calgui preparar.
 
 (Sol, a part.)
 Ara com ara no m'ha acabat de convèncer;
@@ -747,16 +918,24 @@ Si els convé a tots dos que es casin, fes que la vinguin a buscar.
 
 però si d'això en surt més mal que bé
 per a l'un i per a l'altre, et prego que miris pel bé comú,
-com si ella fos filla teva i jo fos el pare de Pànfil.
+com si ella fos filla teva i jo fos el pare de Pàmfil.
 
 SIMÓ. Ho vull així, Cremes, i així et demano que es faci,
-i no t'ho demanaria si la situació mateixa no m'hi empenyés. CREMES. Què passa?
+i no t'ho demanaria si la situació mateixa no m'hi empenyés.
 
-SIMÓ. La Glícera i el meu fill s'han barallat. CREMES. Ja ho sé.
+CREMES. Què passa?
 
-SIMÓ. Tan fort, que tinc l'esperança que es separin. CREMES. Ves, quines històries!
+SIMÓ. La Glícera i el meu fill s'han barallat.
 
-SIMÓ. Et juro que és ben cert. CREMES. Doncs et diré una cosa, per Hèrcules:
+CREMES. Ja ho sé.
+
+SIMÓ. Tan fort, que tinc l'esperança que es separin.
+
+CREMES. Ves, quines històries!
+
+SIMÓ. Et juro que és ben cert.
+
+CREMES. Doncs et diré una cosa, per Hèrcules:
 
 les baralles d'enamorats fan renéixer l'amor.
 
@@ -792,15 +971,19 @@ Primer de tot, li tornaràs el fill a un amic,
 
 i et trobaràs un gendre segur i un marit per a la teva filla.
 
-CH. Bé, d'acord. Si estàs convençut que això et convé,
+CARÍ. Bé, d'acord. Si estàs convençut que això et convé,
 
 no vull que per culpa meva perdis cap avantatge.
 
-SI. T'he estimat sempre per sobre de tot, Cremes, i amb motiu.
+SIMÓ. T'he estimat sempre per sobre de tot, Cremes, i amb motiu.
 
-CH. Escolta... SI. Què? CH. I com saps que ara estan renyits?
+CARÍ. Escolta...
 
-SI. Me'l va dir el mateix en Davos, que és de la seva confiança;
+SIMÓ. Què?
+
+CARÍ. I com saps que ara estan renyits?
+
+SIMÓ. Me'l va dir el mateix en Davos, que és de la seva confiança;
 
 i m'aconsella que avanci les noces tant com pugui.
 
@@ -812,43 +995,89 @@ Ah, però si el tinc aquí, que ja surt!
 
 Davos, Simó, Cremes
 
-DA. Anava cap a tu. SI. Què passa?
+DAVOS. Anava cap a tu.
 
-DA. Per què no van a buscar la núvia? Ja es fa tard. SI. Has sentit?
+SIMÓ. Què passa?
+
+DAVOS. Per què no van a buscar la núvia? Ja es fa tard.
+
+SIMÓ. Has sentit?
 
 Fa una estona, Davos, tenia por que em fessis el mateix
 
 que fa la majoria dels esclaus: enredar-me amb trampes
 
-perquè el fill està enamorat. DA. Jo, fer això? SI. Ho vaig creure,
+perquè el fill està enamorat.
 
-i, de por que tenia, us vaig amagar això que ara us diré. DA. Què? SI. Ho sabràs;
+DAVOS. Jo, fer això?
 
-és que ja gairebé em fio de tu. DA. Per fi saps de quin peu calço?
+SIMÓ. Ho vaig creure,
 
-SIMO. No hi havia d'haver cap casament. DAVUS. Què? Cap? SIMO. Només ho vaig fer veure per posar-vos a prova. DAVUS. Què dius? SIMO. Això, tal com ho sents. DAVUS. Això sí que és bo! Mai no m'ho hauria imaginat. Vaja, quin pla més sagaç!
+i, de por que tenia, us vaig amagar això que ara us diré.
 
-SIMO. Escolta: quan et vaig fer entrar, just aquí em surt a l'encontre. DAVUS. (a part) Ui! Ens han enxampat?   590
+DAVOS. Què?
 
-SIMO. I li explico el que tu m'havies explicat a mi.
+SIMÓ. Ho sabràs;
 
-DAVUS. Què sento, ara? SIMO. Li demano que em doni la filla, i amb prou feines me la dona. DAVUS. (a part) Estic perdut. SIMO. Ep! Què has dit? DAVUS. Que ha anat de primera, dic. SIMO. Per part d'ell, ja no hi ha cap retard.
+és que ja gairebé em fio de tu.
 
-CARÍ. Aniré a casa, diré que ho preparin, i us ho vinc a dir.--
+DAVOS. Per fi saps de quin peu calço?
 
-SIMO. Et prego, Davus, ja que tu tot sol has aconseguit aquest casament,    595
+SIMÓ. No hi havia d'haver cap casament.
 
-DAVUS. Jo tot sol, sí, sí. SIMO. posa-hi tot l'esforç per endreçar-me també el fill.
+DAVOS. Què? Cap?
 
-DAVUS. Ho faré, ho juro, amb tot l'afany. SIMO. Ara és el moment, mentre té l'ànim tan trasbalsat.
+SIMÓ. Només ho vaig fer veure per posar-vos a prova.
 
-DAVUS. Tranquil, amo. SIMO. Au, doncs, i ara on és? DAVUS. Seria estrany que no fos a casa.
+DAVOS. Què dius?
 
-SIMO. Hi aniré, i li diré el mateix que t'he dit a tu.-- DAVUS. (sol)
+SIMÓ. Això, tal com ho sents.
+
+DAVOS. Això sí que és bo! Mai no m'ho hauria imaginat. Vaja, quin pla més sagaç!
+
+SIMÓ. Escolta: quan et vaig fer entrar, just aquí em surt a l'encontre.
+
+DAVOS. (a part) Ui! Ens han enxampat?
+
+SIMÓ. I li explico el que tu m'havies explicat a mi.
+
+DAVOS. Què sento, ara?
+
+SIMÓ. Li demano que em doni la filla, i amb prou feines me la dona.
+
+DAVOS. (a part) Estic perdut.
+
+SIMÓ. Ep! Què has dit?
+
+DAVOS. Que ha anat de primera, dic.
+
+SIMÓ. Per part d'ell, ja no hi ha cap retard.
+
+CREMES. Aniré a casa, diré que ho preparin, i us ho vinc a dir.--
+
+SIMÓ. Et prego, Davos, ja que tu tot sol has aconseguit aquest casament,
+
+DAVOS. Jo tot sol, sí, sí.
+
+SIMÓ. Posa-hi tot l'esforç per endreçar-me també el fill.
+
+DAVOS. Ho faré, ho juro, amb tot l'afany.
+
+SIMÓ. Ara és el moment, mentre té l'ànim tan trasbalsat.
+
+DAVOS. Tranquil, amo.
+
+SIMÓ. Au, doncs, i ara on és?
+
+DAVOS. Seria estrany que no fos a casa.
+
+SIMÓ. Hi aniré, i li diré el mateix que t'he dit a tu.--
+
+DAVOS. (sol)
 
 Estic perdut.
 
-Per què no me'n vaig de dret al molí?   600
+Per què no me'n vaig de dret al molí?
 
 No hi ha lloc per a cap súplica: ho he espatllat tot.
 
@@ -865,32 +1094,56 @@ Tant de bo tingués aquí alguna cosa per llançar-m'hi de cap!
 
 PÀMFIL, DAVOS
 
-PÀMFIL: On és aquell malvat que m'ha arruïnat? DAVOS: Estic perdut.
-PÀMFIL: I reconec que m'ho tinc ben merescut, ja que sóc tan inútil, tan buit de seny.
+PÀMFIL. On és aquell malvat que m'ha arruïnat?
+
+DAVOS. Estic perdut.
+PÀMFIL. I reconec que m'ho tinc ben merescut, ja que sóc tan inútil, tan buit de seny.
 
 I jo, que havia confiat la meva sort a un bufó com aquest!
 
 Pago car la meva estupidesa. Però ell no se'n sortirà pas impune.
 
-DAVOS: Em sembla que d'ara endavant ja estaré a cobert, si ara m'escapo d'aquesta.
+DAVOS. Em sembla que d'ara endavant ja estaré a cobert, si ara m'escapo d'aquesta.
 
-PÀMFIL: I ara, què li dic al pare? Ara dir que no vull, jo, que fa un moment he promès que em casaria? Amb quina cara m'atreviria a fer-ho?
+PÀMFIL. I ara, què li dic al pare? Ara dir que no vull, jo, que fa un moment he promès que em casaria? Amb quina cara m'atreviria a fer-ho?
 
-I ara no sé què fer. DAVOS: Ni jo tampoc, i mira que m'hi esforço.
+I ara no sé què fer.
+
+DAVOS. Ni jo tampoc, i mira que m'hi esforço.
 
 Diré que ja trobaré alguna cosa, a veure si així allargo una mica aquest mal tràngol.
 
-PÀMFIL: Ah! DAVOS: M'ha vist! PÀMFIL: Ei, tu, escolta, bon home, què dius? Que no veus que, amb els teus consells, m'has deixat en un bon destret?
+PÀMFIL. Ah!
 
-DAVOS: Ja ho arreglaré, ja. PÀMFIL: Tu, arreglar-ho? DAVOS: Sens dubte, Pàmfil.
+DAVOS. M'ha vist!
 
-PÀMFIL: Igual que abans, vaja. DAVOS: Que no, que espero fer-ho millor. PÀMFIL: Sí, home, ja pots esperar que et cregui,
+PÀMFIL. Ei, tu, escolta, bon home, què dius? Que no veus que, amb els teus consells, m'has deixat en un bon destret?
+
+DAVOS. Ja ho arreglaré, ja.
+
+PÀMFIL. Tu, arreglar-ho?
+
+DAVOS. Sens dubte, Pàmfil.
+
+PÀMFIL. Igual que abans, vaja.
+
+DAVOS. Que no, que espero fer-ho millor.
+
+PÀMFIL. Sí, home, ja pots esperar que et cregui,
 
 Penjat! Tu, adobar un afer enredat i perdut? Mira en qui he anat a confiar! Tu, que avui m'has tret d'una situació tranquil·líssima i m'has llançat de cap a les noces!
 
-No t'ho vaig dir, que acabaria passant? DAVOS. Sí, ho vas dir. PÀMFIL. I què et mereixes? DAVOS. La creu.
+No t'ho vaig dir, que acabaria passant?
 
-Però deixa'm un moment que em recobri: ja trobaré alguna sortida. PÀMFIL. Ai, pobre de mi, que no tinc temps de fer-te pagar com voldria! Perquè ara el moment em demana que miri per mi, no que em venji de tu.
+DAVOS. Sí, ho vas dir.
+
+PÀMFIL. I què et mereixes?
+
+DAVOS. La creu.
+
+Però deixa'm un moment que em recobri: ja trobaré alguna sortida.
+
+PÀMFIL. Ai, pobre de mi, que no tinc temps de fer-te pagar com voldria! Perquè ara el moment em demana que miri per mi, no que em venji de tu.
 
 ACTE IV
 
@@ -902,55 +1155,69 @@ Però què faig? Vaig a trobar-lo i li demano comptes d'aquest greuge?
 
 Que li'n faci passar de tots colors? I algú dirà: «No hi guanyaràs res.» I tant que sí! Almenys l'hauré empipat de debò i m'hauré tret el gust.
 
-PA. Carí, sense pensar, ens he perdut, a tu i a mi, si els déus no ens miren amb bons ulls.
+PÀMFIL. Carí, sense pensar, ens he perdut, a tu i a mi, si els déus no ens miren amb bons ulls.
 
-CH. Sense pensar, dius? Per fi has trobat una excusa! Has faltat a la paraula.
+CARÍ. Sense pensar, dius? Per fi has trobat una excusa! Has faltat a la paraula.
 
-PA. Què vol dir això de «per fi»?
+PÀMFIL. Què vol dir això de «per fi»?
 
-CH. Encara vols enredar-me amb aquestes paraules?
+CARÍ. Encara vols enredar-me amb aquestes paraules?
 
-PA. Què vols dir?
+PÀMFIL. Què vols dir?
 
-CH. Que tan bon punt et vaig dir que n'estava enamorat, ella t'ha agradat a tu també.
+CARÍ. Que tan bon punt et vaig dir que n'estava enamorat, ella t'ha agradat a tu també.
 
 Pobre de mi, que he jutjat el teu cor pel meu!
 
-PA. T'equivoques.
+PÀMFIL. T'equivoques.
 
-CH. No et bastava aquesta alegria, que et calia fer-me il·lusions, a mi, un enamorat, i enganyar-me amb falses esperances?
+CARÍ. No et bastava aquesta alegria, que et calia fer-me il·lusions, a mi, un enamorat, i enganyar-me amb falses esperances?
 
 Queda-te-la, doncs.
 
-PA. Quedar-me-la? Ai, tu no saps en quins embolics em trobo, pobre de mi, ni quins maldecaps m'ha muntat aquest penjat meu amb les seves traces!
+PÀMFIL. Quedar-me-la? Ai, tu no saps en quins embolics em trobo, pobre de mi, ni quins maldecaps m'ha muntat aquest penjat meu amb les seves traces!
 
-CH. I què té d'estrany que prengui exemple de tu?
+CARÍ. I què té d'estrany que prengui exemple de tu?
 
-PA. No ho diries, si em coneguessis a mi o sabessis del meu amor.
+PÀMFIL. No ho diries, si em coneguessis a mi o sabessis del meu amor.
 
-CH. Ja ho sé: fa una estona t'has barallat amb el teu pare, i ara ell està enfadat amb tu per això, i avui no ha pogut obligar-te a casar-te amb ella.
+CARÍ. Ja ho sé: fa una estona t'has barallat amb el teu pare, i ara ell està enfadat amb tu per això, i avui no ha pogut obligar-te a casar-te amb ella.
 
-PA. Ca! Encara més: perquè vegis com en saps de poc, de les meves penes... Ningú no em preparava cap casament, ni ningú no em volia donar ara la seva filla.
+PÀMFIL. Ca! Encara més: perquè vegis com en saps de poc, de les meves penes... Ningú no em preparava cap casament, ni ningú no em volia donar ara la seva filla.
 
-CARI. Ja ho sé: t'hi has obligat tu mateix, de ben bon grat. PÀNFIL. Espera,
+CARÍ. Ja ho sé: t'hi has obligat tu mateix, de ben bon grat.
 
-encara no ho saps. CARI. Sí que ho sé: et casaràs amb ella.
+PÀMFIL. Espera,
 
-PÀNFIL. Per què em mates així? Escolta això: no va parar mai
+encara no ho saps.
+
+CARÍ. Sí que ho sé: et casaràs amb ella.
+
+PÀMFIL. Per què em mates així? Escolta això: no va parar mai
 
 d'insistir perquè li digués al pare que me'n casaria;
 
 em va convèncer, em va suplicar, fins que em va fer cedir.
 
-CARI. Qui ha estat? PÀNFIL. Davo... CARI. Davo?
+CARÍ. Qui ha estat?
 
-PÀNFIL. Ell ho va enredar tot. CARI. I per què?
+PÀMFIL. Davos...
 
-PÀNFIL. No ho sé;
+CARÍ. Davos?
+
+PÀMFIL. Ell ho va enredar tot.
+
+CARÍ. I per què?
+
+PÀMFIL. No ho sé;
 
 si no és que els déus devien estar ben enfadats amb mi, per fer-li cas.
 
-CARI. Això és veritat, Davo? DAVO. Veritat. CARI. Collons!
+CARÍ. Això és veritat, Davos?
+
+DAVOS. Veritat.
+
+CARÍ. Hem!
 
 Què dius ara? Canalla!
 
@@ -960,19 +1227,21 @@ Digue'm: si tots els enemics volguessin empènyer-lo
 
 a casar-se, quin altre consell li haurien donat, sinó aquest?
 
-DAVO. M'he deixat enganyar, sí, però no m'he cansat. PÀNFIL. Ja ho veig.
+DAVOS. M'he deixat enganyar, sí, però no m'he cansat.
 
-DAVO. Per aquí no ha anat bé; ho provarem per un altre camí.
+PÀMFIL. Ja ho veig.
+
+DAVOS. Per aquí no ha anat bé; ho provarem per un altre camí.
 
 Tret que pensis que, com que al principi no ha sortit gaire bé,
 
 ja no es pot posar remei a aquest mal.
 
-PÀNFIL. Tot al contrari! De fet, em crec prou que, si t'hi poses,
+PÀMFIL. Tot al contrari! De fet, em crec prou que, si t'hi poses,
 
 d'un sol casament me'n faràs dos.
 
-DAVO. Pànfil, això és el que et dec com a esclau:
+DAVOS. Pàmfil, això és el que et dec com a esclau:
 
 esforçar-me amb mans i peus, nit i dia,
 
@@ -980,113 +1249,169 @@ jugar-me la vida, mentre et sigui útil.
 
 I tu, si alguna cosa surt contra tot pronòstic, has de perdonar-me.
 
-DAVOS: El que faig no em surt gaire bé, però hi poso tot l'esforç.
+DAVOS. El que faig no em surt gaire bé, però hi poso tot l'esforç.
 
 O millor: busca-ho tu mateix i deixa'm anar.
-680
 
-PÀMFIL: Prou que ho vull! Torna'm al lloc d'on em vas treure.
+PÀMFIL. Prou que ho vull! Torna'm al lloc d'on em vas treure.
 
-DAVOS: Ho faré.
+DAVOS. Ho faré.
 
-PÀMFIL: Doncs que sigui ara mateix, que ho necessito.
+PÀMFIL. Doncs que sigui ara mateix, que ho necessito.
 
-DAVOS: Ep... Espera, que ha grinyolat la porta de casa de la Glícera.
+DAVOS. Ep... Espera, que ha grinyolat la porta de casa de la Glícera.
 
-PÀMFIL: Això no et toca.
+PÀMFIL. Això no et toca.
 
-DAVOS: Només miro.
+DAVOS. Només miro.
 
-PÀMFIL: Ah, ara per fi?
+PÀMFIL. Ah, ara per fi?
 
-DAVOS: Doncs ara mateix et trobo la solució.
+DAVOS. Doncs ara mateix et trobo la solució.
 
 MÍSIS, PÀMFIL, CARI, DAVOS
 
-MÍSIS: Allà on sigui, jo ja faré que et trobin el teu Pàmfil i te'l duré fins aquí. Tu, vida meva, no et rosequis.
-685
+MÍSIS. Allà on sigui, jo ja faré que et trobin el teu Pàmfil i te'l duré fins aquí. Tu, vida meva, no et rosequis.
 
-PÀMFIL: Mísis!
+PÀMFIL. Mísis!
 
-MÍSIS: Qui és? Ai, Pàmfil, just a temps arribes!
+MÍSIS. Qui és? Ai, Pàmfil, just a temps arribes!
 
-PÀMFIL: Què passa?
+PÀMFIL. Què passa?
 
-MÍSIS: M'ha encarregat que et demani, si l'estimes, que vagis a veure-la de seguida. Diu que et vol veure.
+MÍSIS. M'ha encarregat que et demani, si l'estimes, que vagis a veure-la de seguida. Diu que et vol veure.
 
-PÀMFIL: Ai, estic perdut! Aquest mal torna a rebrotar.
+PÀMFIL. Ai, estic perdut! Aquest mal torna a rebrotar.
 
 Així ens turmenten, a ella i a mi, pobres de nosaltres, per culpa teva! Em fan venir per casar-me perquè ha notat que m'estan preparant les noces.
-690
 
-CARI: Que fàcil hauria estat de tenir-ho tot en calma, si ell s'hagués estat quiet!
+CARÍ. Que fàcil hauria estat de tenir-ho tot en calma, si ell s'hagués estat quiet!
 
-DAVOS: Vinga, si aquest no s'enfurisma prou pel seu compte, atia'l!
+DAVOS. Vinga, si aquest no s'enfurisma prou pel seu compte, atia'l!
 
-MÍSIS: I tant que sí, i per això la pobra ara està enfonsada en la pena.
+MÍSIS. I tant que sí, i per això la pobra ara està enfonsada en la pena.
 
-PÀMFIL: Mísis, et juro per tots els déus que mai no l'abandonaré, ni que hagués de tenir tots els homes del món per enemics.
-695
+PÀMFIL. Mísis, et juro per tots els déus que mai no l'abandonaré, ni que hagués de tenir tots els homes del món per enemics.
 
 L'he desitjada i l'he aconseguida: ens avenim de caràcter. Que se'n vagin a la porra, els qui ens volen separar! A aquesta, només la mort me l'arrencarà.
 
-MÍSIS. Em torna l'ànima al cos. PÀMFIL. Cap oracle d'Apol·lo[^1] no és més cert que això.
+MÍSIS. Em torna l'ànima al cos.
+
+PÀMFIL. Cap oracle d'Apol·lo[^1] no és més cert que això.
 
 Si pogués ser que el pare no cregués que la culpa és meva...
 
 Voldria que aquest casament no se celebrés; però si no pot ser, faré el que em resulta més fàcil: que cregui que sóc jo qui ho ha espatllat.
 
-Com em veus? CARINO. Desgraciat, igual que jo. DAVOS. Estic buscant un pla. PÀMFIL. Tu sí que ets valent!
+Com em veus?
 
-Ja sé què vols fer. DAVOS. Aquesta vegada t'ho arreglaré, ben segur.
+CARÍ. Desgraciat, igual que jo.
 
-PÀMFIL. Cal fer-ho ara mateix. DAVOS. Que ja el tinc! CARINO. Què és? DAVOS. És per a ell, no per a tu; que no t'hi enganyis.
+DAVOS. Estic buscant un pla.
 
-CARINO. Em conformo. PÀMFIL. I què faràs? Digues! DAVOS. Tinc por que el dia se'm faci curt per fer-ho. No et pensis que ara estic per explicar-t'ho.
+PÀMFIL. Tu sí que ets valent!
+
+Ja sé què vols fer.
+
+DAVOS. Aquesta vegada t'ho arreglaré, ben segur.
+
+PÀMFIL. Cal fer-ho ara mateix.
+
+DAVOS. Que ja el tinc!
+
+CARÍ. Què és?
+
+DAVOS. És per a ell, no per a tu; que no t'hi enganyis.
+
+CARÍ. Em conformo.
+
+PÀMFIL. I què faràs? Digues!
+
+DAVOS. Tinc por que el dia se'm faci curt per fer-ho. No et pensis que ara estic per explicar-t'ho.
 
 Així que feu cap enllà, que m'esteu destorbant.
 
-PÀMFIL. Jo vaig a veure-la. -- DAVOS. I tu què? On vas? CARINO. Vols que et digui la veritat? DAVOS. I tant! Au, ja comença el rotllo!
+PÀMFIL. Jo vaig a veure-la. --
 
-CARINO. I jo, què? Què serà de mi?
+DAVOS. I tu què? On vas?
+
+CARÍ. Vols que et digui la veritat?
+
+DAVOS. I tant!: aquí comença el meu relat.
+
+CARÍ. I jo, què? Què serà de mi?
 
 DAVOS. Ep, tu, quina barra que tens! No en tens prou que et guanyi un diaet de pròrroga, amb tot el que li allargo el casament?
 
-CARINO. Davos, però, tanmateix... DAVOS. Què hi ha, doncs?
+CARÍ. Davos, però, tanmateix...
 
-CH. Perquè m'hi casi. DA. Quina ximpleria! CH. Mira de passar per casa, si pots, per si hi ha res.
+DAVOS. Què hi ha, doncs?
 
-DA. I què hi he d'anar a fer? No tinc res. CH. Però per si de cas. DA. Au, hi aniré. CH. Si cal res, seré a casa.-- DA. Tu, Mysis, mentre surto, espera'm aquí un moment.
+CARÍ. Perquè m'hi casi.
 
-MY. I això, per què? DA. Cal fer-ho així. MY. Afanya't. DA. Torno en un tres i no res, t'ho dic.
+DAVOS. Quina ximpleria!
+
+CARÍ. Mira de passar per casa, si pots, per si hi ha res.
+
+DAVOS. I què hi he d'anar a fer? No tinc res.
+
+CARÍ. Però per si de cas.
+
+DAVOS. Au, hi aniré.
+
+CARÍ. Si cal res, seré a casa.--
+
+DAVOS. Tu, Mysis, mentre surto, espera'm aquí un moment.
+
+MÍSIS. I això, per què?
+
+DAVOS. Cal fer-ho així.
+
+MÍSIS. Afanya't.
+
+DAVOS. Torno en un tres i no res, t'ho dic.
 
 Mysis, Davos
 
-MY. No hi ha res segur per a ningú! Per tots els déus! Jo que pensava que aquest Pàmfil ho era tot per a la mestressa: amic, enamorat, un home sempre a punt, en qualsevol ocasió. I ara, pobra de mi, quina feinada que ens ve per culpa d'ell! Ben mirat, ens en ve més mal que bé.
+MÍSIS. No hi ha res segur per a ningú! Per tots els déus! Jo que pensava que aquest Pàmfil ho era tot per a la mestressa: amic, enamorat, un home sempre a punt, en qualsevol ocasió. I ara, pobra de mi, quina feinada que ens ve per culpa d'ell! Ben mirat, ens en ve més mal que bé.
 
 Però surt Davos. Escolta, home, què és això, per favor? On vas amb el nen?
 
-DA. Mysis, ara necessito que em tinguis a punt la memòria i l'astúcia, en aquest embolic.
+DAVOS. Mysis, ara necessito que em tinguis a punt la memòria i l'astúcia, en aquest embolic.
 
-MY. I què penses fer? DA. Agafa'm el nen, de pressa, i deixa'l davant de la nostra porta. MY. Per favor, a terra?
+MÍSIS. I què penses fer?
 
-DA. Agafa unes revetlles d'aquest altar i posa-les a sota. MY. I per què no ho fas tu mateix?
+DAVOS. Agafa'm el nen, de pressa, i deixa'l davant de la nostra porta.
 
-DA. Perquè, si l'amo em fa jurar que no l'he deixat jo, pugui jurar-ho amb la consciència ben neta. MY. Ja ho entenc. Mira per on, ara t'ha vingut un escrúpol religiós nou! Dóna-m'ho.
+MÍSIS. Per favor, a terra?
 
-DA. Mou-te, va, més de pressa, que així entendràs el que faig.
+DAVOS. Agafa unes revetlles d'aquest altar i posa-les a sota.
 
-Per Júpiter! MI. Què passa? DA. Ve el pare de la promesa.
+MÍSIS. I per què no ho fas tu mateix?
+
+DAVOS. Perquè, si l'amo em fa jurar que no l'he deixat jo, pugui jurar-ho amb la consciència ben neta.
+
+MÍSIS. Ja ho entenc. Mira per on, ara t'ha vingut un escrúpol religiós nou! Dóna-m'ho.
+
+DAVOS. Mou-te, va, més de pressa, que així entendràs el que faig.
+
+Per Júpiter!
+
+MÍSIS. Què passa?
+
+DAVOS. Ve el pare de la promesa.
 
 Descarto el pla que primer m'havia ficat al cap.
 
-MI. No sé què dius. DA. Jo també faré veure que arribo
+MÍSIS. No sé què dius.
+
+DAVOS. Jo també faré veure que arribo
 
 d'aquí, per la dreta. Tu, per seguir-me el fil,
 
 ara miraràs de dir el que calgui, quan calgui.
 
-MI. Jo no entenc què vols fer; però si hi ha res
+MÍSIS. Jo no entenc què vols fer; però si hi ha res
 
 en què us pugui ajudar, o tu hi veus més clar que jo,
 
@@ -1094,66 +1419,104 @@ em quedaré, perquè no sigui jo qui us fiqui pals a les rodes.
 
 Cremes, Mísis, Davos
 
-CR. Torno, ja que he comprat tot el que feia falta
+CRITÓ. Torno, ja que he comprat tot el que feia falta
 
 per a les noces de la filla, a fi de fer-lo avisar. Però això què és?
 
-Un nen, per Hèrcules! Dona, l'has deixat tu, aquí? MI. I aquell, on és?
+Un nen, per Hèrcules! Dona, l'has deixat tu, aquí?
 
-CR. No em respons? MI. No és enlloc. Pobra de mi!
+MÍSIS. I aquell, on és?
 
-M'ha plantat, l'home, i se n'ha anat. DA. Déus meus,
+CRITÓ. No em respons?
 
-quin merder, a la plaça! Quanta gent que es baralla!
+MÍSIS. No és enlloc. Pobra de mi!
 
-I el blat, carissim. (No sé què més dir.)
+M'ha plantat, l'home, i se n'ha anat.
 
-MI. Per què em deixes aquí sola, per favor? DA. Ei, i això, quina comèdia és?
+DAVOS. Déus meus,
+
+quina gentada, a la plaça! I com s'hi barallen, els homes!
+
+I el blat és ben car. (No sé què més dir.)
+
+MÍSIS. Per què em deixes aquí sola, per favor?
+
+DAVOS. Ei, i això, quina comèdia és?
 
 Eh, Mísis, d'on ha sortit, aquest nen? Qui l'ha portat aquí?
 
-MI. Que et trobes bé, que em preguntes això? DA. I a qui ho he de preguntar, doncs,
+MÍSIS. Que et trobes bé, que em preguntes això?
 
-si aquí no hi veig ningú més? CR. Em pregunto d'on ha sortit.
+DAVOS. I a qui ho he de preguntar, doncs,
 
-DA. Em diràs el que et pregunto? MY. Ai! DA. Aparta't cap a la dreta.
+si aquí no hi veig ningú més?
 
-MY. Deliris! Que no ets tu qui...? DA. Si em dius una sola paraula fora del que et pregunto: compte!
+CRITÓ. Em pregunto d'on ha sortit.
 
-M'insultes? D'on surt, això? Digues-ho clar. MY. De casa nostra. DA. Ha, ha!
+DAVOS. Em diràs el que et pregunto?
+
+MÍSIS. Ai!
+
+DAVOS. Aparta't cap a la dreta.
+
+MÍSIS. Deliris! Que no ets tu qui...?
+
+DAVOS. Si em dius una sola paraula fora del que et pregunto: compte!
+
+M'insultes? D'on surt, això? Digues-ho clar.
+
+MÍSIS. De casa nostra.
+
+DAVOS. Ha, ha!
 
 I ara! No és pas d'estranyar que una fresca sigui tan descarada!
-CH. Aquesta serventa és d'Andros, pel que veig.
+CARÍ. Aquesta serventa és d'Andros, pel que veig.
 
-DA. Tan babaus us semblem, que us en rieu així de nosaltres?
-CH. Arribo a temps.
+DAVOS. Tan babaus us semblem, que us en rieu així de nosaltres?
+CARÍ. Arribo a temps.
 
-DA. Vinga, afanya't a treure el nen de davant la porta.
+DAVOS. Vinga, afanya't a treure el nen de davant la porta.
 
 Espera! Compte de moure't d'aquí!
 
-MY. Que els déus t'arrenquin de soca-rel! Quina por que em fas, pobra de mi!
+MÍSIS. Que els déus t'arrenquin de soca-rel! Quina por que em fas, pobra de mi!
 
-DA. Et parlo a tu, o què? MY. Què vols? DA. I encara ho preguntes?
+DAVOS. Et parlo a tu, o què?
+
+MÍSIS. Què vols?
+
+DAVOS. I encara ho preguntes?
 
 Vinga, de qui és el nen que has deixat aquí? Digues.
 
-MY. Que no ho saps? DA. Deixa estar el que sé: digues el que et pregunto.
+MÍSIS. Que no ho saps?
 
-MY. Vostre. DA. Quin dels nostres? MY. De Pàmfil.
-DA. Eh? Què? De Pàmfil?
+DAVOS. Deixa estar el que sé: digues el que et pregunto.
 
-MY. Com, que no ho és? CH. Vaig fer ben fet de fugir sempre d'aquest casament.
+MÍSIS. Vostre.
 
-DA. Quin crim, i s'ha de castigar! MY. Per què crides tant?
+DAVOS. Quin dels nostres?
 
-DA. Aquell que ahir al vespre vaig veure que portaven a casa vostra?
+MÍSIS. De Pàmfil.
+DAVOS. Eh? Què? De Pàmfil?
 
-MY. Mira que n'és, d'atrevit, aquest home! DA. Que sí! Vaig veure Càntara amb la panxa ben embuatada.
+MÍSIS. Com, que no ho és?
 
-MY. Gràcies als déus: al part hi havia unes quantes dones lliures.
+CARÍ. Vaig fer ben fet de fugir sempre d'aquest casament.
 
-DAVUS. Ella no sap per qui es fa tot això!
+DAVOS. Quin crim, i s'ha de castigar!
+
+MÍSIS. Per què crides tant?
+
+DAVOS. Aquell que ahir al vespre vaig veure que portaven a casa vostra?
+
+MÍSIS. Mira que n'és, d'atrevit, aquest home!
+
+DAVOS. Que sí! Vaig veure Càntara amb la panxa ben embuatada.
+
+MÍSIS. Gràcies als déus: al part hi havia unes quantes dones lliures.
+
+DAVOS. Ella no sap per qui es fa tot això!
 
 «Si en Cremes veu un nen abandonat davant de casa,
 
@@ -1161,7 +1524,7 @@ no li donarà la filla.» Doncs encara la hi donarà amb més motiu!
 
 CREMES. (apart) Això sí que no ho farà!
 
-DAVUS. I ara, perquè ho sàpigues:
+DAVOS. I ara, perquè ho sàpigues:
 
 si no t'emportes el nen de seguida, el faré rodolar enmig del carrer
 
@@ -1169,65 +1532,81 @@ i a tu et faré rodolar allà mateix, pel fang.
 
 MÍSIS. Tu no vas sobri, home!
 
-DAVUS. Un engany n'empeny un altre. Ja sento xiuxiuejar
+DAVOS. Un engany n'empeny un altre. Ja sento xiuxiuejar
 
 que aquesta és ciutadana d'Atenes.
 
 CREMES. (apart) Ei!
 
-DAVUS. «Obligat per les lleis, se la casarà.»
+DAVOS. «Obligat per les lleis, se la casarà.»
 
 MÍSIS. Ai, per favor! Que no és ciutadana?
 
 CREMES. (apart) Sense adonar-me'n, per poc no faig un ridícul espantós!
 
-DAVUS. (fent-se el sorprès) Qui parla aquí? Ah, Cremes! Arribes just a temps. Escolta.
+DAVOS. (fent-se el sorprès) Qui parla aquí? Ah, Cremes! Arribes just a temps. Escolta.
 
 CREMES. Ja ho he sentit tot.
 
-DAVUS. Tot això, tu?
+DAVOS. Tot això, tu?
 
 CREMES. Sí, t'ho dic: des del principi.
 
-DAVUS. Que ho has sentit, de debò? Quina canallada!
+DAVOS. Que ho has sentit, de debò? Quina canallada!
 
 Que se l'enduguin d'aquí i la posin al turment ara mateix!
 
-Aquí el tens, l'home! I no et pensis que en Davus es deixa enredar.
+Aquí el tens, l'home! I no et pensis que en Davos es deixa enredar.
 
 MÍSIS. Pobra de mi! No he dit res de fals, bon senyor.
 
 CREMES. Ja sé de què va tot. En Simó és a dins?
 
-DAVUS. Hi és.
+DAVOS. Hi és.
 
 MÍSIS. No em toquis, malvat! Si no li explico tot això a la Glícera...
 
-DAVUS. Ep, beneita! Que no saps què ha passat?
+DAVOS. Ep, beneita! Que no saps què ha passat?
 
 MÍSIS. I com vols que ho sàpiga?
 
-DAU. Aquest és el sogre. D'una altra manera no hauria pogut saber el que volíem que sabés. MISIS. Ja m'ho hauries pogut dir abans!
+DAVOS. Aquest és el sogre. D'una altra manera no hauria pogut saber el que volíem que sabés.
 
-DAU. I tu creus que hi ha poca diferència entre fer-ho tot de cor, tal com et surt, i fer-ho amb intenció?
+MÍSIS. Ja m'ho hauries pogut dir abans!
 
-CRITÓ. Diuen que en aquest carrer va viure la Crisis, la que va preferir fer fortuna aquí d'una manera poc honrosa abans que viure pobra a la seva terra amb honra. Amb la seva mort, els seus béns van anar a parar a mi, com a hereu legal. Però veig gent a qui preguntar. Bon dia! MISIS. Redéu, a qui tinc al davant! Però si és en Critó, el cosí de la Crisis! Ell mateix. CRITÓ. Misis, hola! MISIS. Hola, Critó.
+DAVOS. I tu creus que hi ha poca diferència entre fer-ho tot de cor, tal com et surt, i fer-ho amb intenció?
 
-CRITÓ. Així, la Crisis...? Ai! MISIS. Sí, i tant, a nosaltres, pobres, ens va deixar perdudes.
+CRITÓ. Diuen que en aquest carrer va viure la Crisis, la que va preferir fer fortuna aquí d'una manera poc honrosa abans que viure pobra a la seva terra amb honra. Amb la seva mort, els seus béns van anar a parar a mi, com a hereu legal. Però veig gent a qui preguntar. Bon dia!
 
-CRITÓ. I vosaltres, què? Com us van les coses aquí? Bé, oi? MISIS. Nosaltres? Tirant, com diuen, ja que no es pot viure com un voldria.
+MÍSIS. Per Pòl·lux, a qui tinc al davant! Però si és en Critó, el cosí de la Crisis! Ell mateix.
 
-CRITÓ. I la Glicèria? Ja ha trobat els seus pares? MISIS. Tant de bo! CRITÓ. Què, encara no? No hi he vingut amb bon averany. Mira, si ho hagués sabut, mai no hi hauria posat els peus. Sempre es va dir que era germana seva, i com a tal ha viscut aquí. Ara ella s'ha quedat amb tot el que era de la Crisis. Jo sóc un foraster, i veient com els ha anat als altres, ja sé que anar a plets no em sortiria ni fàcil ni a compte. A més, penso
+CRITÓ. Mísis, hola!
+
+MÍSIS. Hola, Critó.
+
+CRITÓ. Així, la Crisis...? Ai!
+
+MÍSIS. Sí, i tant, a nosaltres, pobres, ens va deixar perdudes.
+
+CRITÓ. I vosaltres, què? Com us van les coses aquí? Bé, oi?
+
+MÍSIS. Nosaltres? Tirant, com diuen, ja que no es pot viure com un voldria.
+
+CRITÓ. I la Glícera? Ja ha trobat els seus pares?
+
+MÍSIS. Tant de bo!
+
+CRITÓ. Què, encara no? No hi he vingut amb bon averany. Mira, si ho hagués sabut, mai no hi hauria posat els peus. Sempre es va dir que era germana seva, i com a tal ha viscut aquí. Ara ella s'ha quedat amb tot el que era de la Crisis. Jo sóc un foraster, i veient com els ha anat als altres, ja sé que anar a plets no em sortiria ni fàcil ni a compte. A més, penso
 
 ... que ja té algú, un amic i un defensor. Perquè va marxar d'allà quan ja era força grandeta. I em titllarien de calumniador, de pelacanyes a l'aguait d'una herència. A més, a ella no li vull prendre res.
 
 MÍSIS. Oh, quin hoste excel·lent! Per Pòl·lux, Crit, ets dels d'abans!
 
-CRIT. Porta'm amb ella, ja que sóc aquí. Vull veure-la.
+CRITÓ. Porta'm amb ella, ja que sóc aquí. Vull veure-la.
 
 MÍSIS. I tant.
 
-DAU. Els seguiré. Ara no vull que el vell em vegi.
+DAVOS. Els seguiré. Ara no vull que el vell em vegi.
 
 ACTE V
 
@@ -1245,46 +1624,63 @@ SIMÓ. Quins greuges?
 
 CREMES. I encara ho preguntes? M'has empès a donar la meva filla a un jovenet que té el cor posat en una altra i que no vol ni sentir parlar de casar-se. M'has fet posar-la en un embolic i en unes noces que ningú sap com acabaran, perquè jo guarís el teu fill a costa del seu patiment.
 
-CR. Ho has aconseguit: ho vaig intentar mentre es va poder. Ara ja no es pot: t'ho hauràs d'empassar.
+CRITÓ. Ho has aconseguit: ho vaig intentar mentre es va poder. Ara ja no es pot: t'ho hauràs d'empassar.
 Diuen que ella és d'aquí, ciutadana; i el nen ja ha nascut. Deixa'ns en pau.
-SI. Pels déus, t'ho suplico: no et deixis convèncer per aquells
+SIMÓ. Pels déus, t'ho suplico: no et deixis convèncer per aquells
 a qui més convé que ell sigui el pitjor possible.
-835
 Tot això s'ho han inventat i engegat pel casament.
 Quan els prenguin el motiu pel qual ho fan, ho deixaran córrer.
-CR. T'equivoques: jo mateix he vist la serventa que discutia amb en Davos.
-SI. Ja ho sé. CR. Però amb cara de debò, quan cap dels dos no s'havia adonat que jo hi era.
-SI. Ho crec; en Davos ja m'havia avisat fa una estona que ho farien.
-840
+CRITÓ. T'equivoques: jo mateix he vist la serventa que discutia amb en Davos.
+SIMÓ. Ja ho sé.
+
+CRITÓ. Però amb cara de debò, quan cap dels dos no s'havia adonat que jo hi era.
+SIMÓ. Ho crec; en Davos ja m'havia avisat fa una estona que ho farien.
 I avui m'he descuidat de dir-te no sé què, i tenia ganes de dir-t'ho.
 
 Davos Cremes Simó Dromó
 
-DA. Ara, tranquils d'una vegada: això ho mano jo. CR. Vaja, aquí el tens, en Davos!
-SI. D'on surt? DA. Amb el meu ajut i el de l'hoste. SI. Quin mal és aquest?
-DA. Mai no havia vist arribar un home en un moment més oportú. SI. Bandarra! De qui parla tan bé, aquest? DA. Ja està tot arreglat. SI. A què espero per parlar-li?
-845
-DA. És l'amo: què faig? SI. Ah, salut, bon home. DA. Ah, en Simó! I el nostre Cremes! Dins ja ho tenim tot a punt. SI. Ho has dut molt bé.
+DAVOS. Ara, tranquils d'una vegada: això ho mano jo.
+
+CRITÓ. Vaja, aquí el tens, en Davos!
+SIMÓ. D'on surt?
+
+DAVOS. Amb el meu ajut i el de l'hoste.
+
+SIMÓ. Quin mal és aquest?
+DAVOS. Mai no havia vist arribar un home en un moment més oportú.
+
+SIMÓ. Bandarra! De qui parla tan bé, aquest?
+
+DAVOS. Ja està tot arreglat.
+
+SIMÓ. A què espero per parlar-li?
+DAVOS. És l'amo: què faig?
+
+SIMÓ. Ah, salut, bon home.
+
+DAVOS. Ah, en Simó! I el nostre Cremes! Dins ja ho tenim tot a punt.
+
+SIMÓ. Ho has dut molt bé.
 
 DAVOS. Quan vulguis, fes-lo venir.
-SIMO. Molt bé, sí senyor; només faltava això.
+SIMÓ. Molt bé, sí senyor; només faltava això.
 
 I tu, respon-me: què hi pintes, aquí dins?
 DAVOS. Jo?
-SIMO. Sí.
+SIMÓ. Sí.
 
 DAVOS. Jo?
-SIMO. Tu, tu. 
+SIMÓ. Tu, tu.
 DAVOS. Fa un moment que he entrat.
-SIMO. Com si t'ho preguntés per saber des de quan!
+SIMÓ. Com si t'ho preguntés per saber des de quan!
 
 DAVOS. Amb el teu fill.
-SIMO. Que és dins, en Pànfil? Pobre de mi, quin turment!
+SIMÓ. Que és dins, en Pàmfil? Pobre de mi, quin turment!
 
 Escolta, bandarra: no havies dit tu que entre ells hi havia enemistat?
 
 DAVOS. I n'hi ha.
-SIMO. Doncs, què hi fa, aquí?
+SIMÓ. Doncs, què hi fa, aquí?
 CREMES. I què vols que hi faci? Es discuteix amb ella.
 
 DAVOS. Au, Cremes, que ara sentiràs una cosa que és una indignitat, i de la meva boca!
@@ -1293,132 +1689,150 @@ Ha vingut un vell, no sé qui, fa un moment. Mira'l, tot segur de si mateix, un 
 
 Si li veies la cara, diries que val un imperi.
 
-Té una severitat greu al rostre, i en les paraules, la confiança dels qui no menteixen.
+Té una severitat greu al rostre, i en les paraules, la bona fe.
 
-SIMO. I què ve a dir, ara?
+SIMÓ. I què ve a dir, ara?
 DAVOS. Res, jo només repeteixo el que li he sentit dir.
 
-SIMO. Vinga, què diu?
+SIMÓ. Vinga, què diu?
 DAVOS. Que la Glícera, ell sap que és ciutadana d'Atenes.
-SIMO. Ha!
+SIMÓ. Ha!
 
 Dromo! Dromo!
 DAVOS. Què hi ha?
-SIMO. Dromo!
+SIMÓ. Dromo!
 DAVOS. Escolta.
-SIMO. Com diguis una paraula més...! Dromo!
+SIMÓ. Com diguis una paraula més...! Dromo!
 
 DAVOS. Escolta, per favor.
-DROMO. Què mana?
-SIMO. Alça'l en pes i endu-te'l dins, com més de pressa millor.
+DROMÓ. Què mana?
+SIMÓ. Alça'l en pes i endu-te'l dins, com més de pressa millor.
 
-DROMO. A qui?
-SIMO. A en Davos.
+DROMÓ. A qui?
+SIMÓ. A en Davos.
 DAVOS. I per què?
-SIMO. Perquè em dóna la gana. Endu-te'l, et dic!
+SIMÓ. Perquè em dóna la gana. Endu-te'l, et dic!
 
 DAVOS. Què he fet?
-SIMO. Endu-te'l!
+SIMÓ. Endu-te'l!
 
-DA. Si trobes que t'he dit una sola mentida, mata'm. SI. No vull sentir res.
+DAVOS. Si trobes que t'he dit una sola mentida, mata'm.
 
-DR. Ja et faré entrar en raó, jo. DA. I si resulta que és veritat? SI. Igualment.
+SIMÓ. No vull sentir res.
+
+DROMÓ. Ja et faré entrar en raó, jo.
+
+DAVOS. I si resulta que és veritat?
+
+SIMÓ. Igualment.
 
 Vigila que quedi ben lligat, m'has sentit? Lliga'l de mans i peus, ben fort.
 
 Ara mateix, au! Per Déu, avui, si encara sóc viu, et faré veure què costa d'enganyar l'amo; i a ell, què costa d'enganyar el seu pare.
 
-CH. Ai, no t'hi posis tan furiós. SI. Ah, Cremes, vet aquí l'amor d'un fill! No et faig llàstima? Haver de patir tant per un fill així!
+CARÍ. Ai, no t'hi posis tan furiós.
+
+SIMÓ. Ah, Cremes, vet aquí l'amor d'un fill! No et faig llàstima? Haver de patir tant per un fill així!
 
 Vinga, Pàmfil, surt! Surt, Pàmfil! No et fa gens de vergonya?
 
 PÀMFIL, SIMÓ, CREMES
 
-PA. Qui em vol? Estic perdut, és el pare. SI. Què dius, tu, el pitjor de tots...? CH. Eh, digues més aviat el que importa, i deixa estar els insults.
+PÀMFIL. Qui em vol? Estic perdut, és el pare.
 
-SI. Com si es pogués dir res de més greu contra aquest! Digues, doncs: és ciutadana, la Glícera? PA. Això diuen. SI. «Això diuen»? Quina barra més gran! Pensa què diu? Li sap greu el que ha fet? Mira si a la cara se li veu enlloc un senyal de vergonya! Que pugui ser tan tossut que, contra el costum i la llei dels ciutadans, i contra la voluntat del pare, s'obstini, tanmateix, a quedar-se-la, i amb la deshonra més gran!
+SIMÓ. Què dius, tu, el pitjor de tots...?
 
-PA. Ai, pobre de mi! SI. Ah, només ara te n'adones, Pàmfil?
+CARÍ. Eh, digues més aviat el que importa, i deixa estar els insults.
 
-SIMÓ: Ja ho deies, ja, i bé que t'hi vas posar: ho volies aconseguir fos com fos, i aquell mateix dia el proverbi es va complir en tu.
+SIMÓ. Com si es pogués dir res de més greu contra aquest! Digues, doncs: és ciutadana, la Glícera?
 
-Però, a què ve tot això? Per què em turmento? Per què em consumeixo? Per què em foto mala sang, ara que sóc vell, per les bogeries d'aquest? Per pagar jo les seves culpes?... Au, que s'ho quedi tot, que visqui amb ella i que li vagi bé.
+PÀMFIL. Això diuen.
 
-PÀNFIL: Pare meu!
+SIMÓ. «Això diuen»? Quina barra més gran! Pensa què diu? Li sap greu el que ha fet? Mira si a la cara se li veu enlloc un senyal de vergonya! Que pugui ser tan tossut que, contra el costum i la llei dels ciutadans, i contra la voluntat del pare, s'obstini, tanmateix, a quedar-se-la, i amb la deshonra més gran!
 
-SIMÓ: Ara em dius «pare meu»? Com si tu necessitessis aquest pare! Casa, dona, fills: ho has aconseguit tot contra la voluntat del teu pare. I ja has trobat qui jura que aquesta noia és ciutadana. Ho has aconseguit.
+PÀMFIL. Ai, pobre de mi!
 
-PÀNFIL: Pare, puc dir-te quatre paraules?
+SIMÓ. Ah, només ara te n'adones, Pàmfil?
 
-SIMÓ: I què em pots dir, tu?
+SIMÓ. Ja ho deies, ja, i bé que t'hi vas posar: ho volies aconseguir fos com fos, i aquell mateix dia el proverbi es va complir en tu.
 
-CREMES: Escolta'l igualment, Simó.
+Però, a què ve tot això? Per què em turmento? Per què em consumeixo? Per què em neguitejo la vellesa per la follia d'aquest? Per pagar jo les seves culpes?... Au, que s'ho quedi tot, que visqui amb ella i que li vagi bé.
 
-SIMÓ: Que l'escolti jo? Què he d'escoltar, Cremes?
+PÀMFIL. Pare meu!
 
-CREMES: Que parli, almenys.
+SIMÓ. Ara em dius «pare meu»? Com si tu necessitessis aquest pare! Casa, dona, fills: ho has aconseguit tot contra la voluntat del teu pare. I ja has trobat qui jura que aquesta noia és ciutadana. Ho has aconseguit.
 
-SIMÓ: Au, que parli. Ho permeto.
+PÀMFIL. Pare, puc dir-te quatre paraules?
 
-PÀNFIL: Jo reconec que l'estimo. Si això és una culpa, també ho reconec. Pare, em poso a les teves mans: carrega'm el que vulguis, mana. Vols que em casi? Vols que la deixi? Ho duré com pugui. Només et demano això: que no creguis que he enviat jo aquest vell. Deixa'm aclarir-ho i portar-lo aquí, davant teu.
+SIMÓ. I què em pots dir, tu?
 
-SIMÓ: Portar-lo?
+CREMES. Escolta'l igualment, Simó.
 
-PÀNFIL: Deixa'm, pare.
+SIMÓ. Que l'escolti jo? Què he d'escoltar, Cremes?
 
-CREMES: El que demana és just. Fes-li aquest favor.
+CREMES. Que parli, almenys.
 
-PÀNFIL: Deixa que et convenci.
+SIMÓ. Au, que parli. Ho permeto.
 
-SIMÓ: Ho permeto. El que vulguis, Cremes, mentre no descobreixi que aquest m'ha enganyat.
+PÀMFIL. Jo reconec que l'estimo. Si això és una culpa, també ho reconec. Pare, em poso a les teves mans: carrega'm el que vulguis, mana. Vols que em casi? Vols que la deixi? Ho duré com pugui. Només et demano això: que no creguis que he enviat jo aquest vell. Deixa'm aclarir-ho i portar-lo aquí, davant teu.
 
-CRE. Per una falta grossa, a un pare ja li val un càstig lleu.
+SIMÓ. Portar-lo?
 
-Critó, Cremes, Simó, Pànfil
+PÀMFIL. Deixa'm, pare.
 
-CRI. Deixa d'insistir. Qualsevol d'aquestes raons m'empeny a fer-ho: tu, o que és la veritat, o que ho vull per la mateixa Glícera.
+CREMES. El que demana és just. Fes-li aquest favor.
 
-CRE. Però si és Critó, l'andri! Sí, sí, és ell, no hi ha dubte.
+PÀMFIL. Deixa que et convenci.
 
-CRI. Salut, Cremes.
+SIMÓ. Ho permeto. El que vulguis, Cremes, mentre no descobreixi que aquest m'ha enganyat.
 
-CRE. I tu per Atenes? Si no hi véns mai!
+CREMES. Per una falta grossa, a un pare ja li val un càstig lleu.
 
-CRI. Ja ho veus, coses de la vida. Però, aquest és Simó?
+Critó, Cremes, Simó, Pàmfil
 
-CRE. Aquest mateix.
+CRITÓ. Deixa d'insistir. Qualsevol d'aquestes raons m'empeny a fer-ho: tu, o que és la veritat, o que ho vull per la mateixa Glícera.
 
-CRI. Simó...
+CREMES. Però si és Critó, l'andri! Sí, sí, és ell, no hi ha dubte.
 
-SIM. Em busques a mi? Escolta, tu: que dius que Glícera és ciutadana d'aquí?
+CRITÓ. Salut, Cremes.
 
-CRI. I tu ho neges?
+CREMES. I tu per Atenes? Si no hi véns mai!
 
-SIM. Així que véns ben preparat, eh?
+CRITÓ. Ja ho veus, coses de la vida. Però, aquest és Simó?
 
-CRI. Preparat? I per què?
+CREMES. Aquest mateix.
 
-SIM. I encara ho preguntes? Et penses que et sortiràs amb la teva? Tu, aquí, a uns joves sense experiència, educats en llibertat, els atrauràs a l'engany? A força d'afalacs i promeses els tens embabiecats?
+CRITÓ. Simó...
 
-CRI. Estàs boig?
+SIMÓ. Em busques a mi? Escolta, tu: que dius que Glícera és ciutadana d'aquí?
 
-SIM. I encara vas i els enganxes uns amors de meuca a unes noces?
+CRITÓ. I tu ho neges?
 
-PÀN. (a part) Estic perdut! Tinc por que l'home no aguanti el tipus.
+SIMÓ. Així que véns ben preparat, eh?
 
-CRE. Simó, si coneguessis prou bé aquest home, no pensaries així: és una bona persona.
+CRITÓ. Preparat? I per què?
 
-SIM. Aquest, una bona persona? Mira que bé que li ha vingut! Arribar just avui, el dia de les noces, i abans mai! Naturalment! Ja pots fer-li cas, a aquest, Cremes!
+SIMÓ. I encara ho preguntes? Et penses que et sortiràs amb la teva? Tu, aquí, a uns joves sense experiència, educats en llibertat, els atrauràs a l'engany? A força d'afalacs i promeses els tens embabiecats?
 
-PÀN. (a part) Si no tingués por del pare, a aquest li'n diria jo quatre de ben dites.
+CRITÓ. Estàs boig?
 
-SIM. Estafador!
+SIMÓ. I encara vas i els enganxes uns amors de meuca a unes noces?
 
-CRI. Com?
+PÀMFIL. (a part) Estic perdut! Tinc por que l'home no aguanti el tipus.
 
-CRE. Critó, ell és així. Deixa-ho córrer.
+CREMES. Simó, si coneguessis prou bé aquest home, no pensaries així: és una bona persona.
 
-CRI. Que faci el que vulgui...
+SIMÓ. Aquest, una bona persona? Mira que bé que li ha vingut! Arribar just avui, el dia de les noces, i abans mai! Naturalment! Ja pots fer-li cas, a aquest, Cremes!
+
+PÀMFIL. (a part) Si no tingués por del pare, a aquest li'n diria jo quatre de ben dites.
+
+SIMÓ. Estafador!
+
+CRITÓ. Com?
+
+CREMES. Critó, ell és així. Deixa-ho córrer.
+
+CRITÓ. Que faci el que vulgui...
 
 ... qui sigui.
 
@@ -1430,201 +1844,290 @@ Perquè això que dic, si ho he sentit veritat o mentida, ho podem saber ara mat
 
 Fa temps, un home de l'Àtica, després d'un naufragi, va anar a parar a Andros, i amb ell aquesta nena, ben petita. Llavors ell, sense un cèntim, es va adreçar primer, per casualitat, al pare de Crísis.
 
-SI. Ja ha començat el conte.
+SIMÓ. Ja ha començat el conte.
 
-CH. Deixa'l.
+CARÍ. Deixa'l.
 
-CR. Ah, sí? Així m'interromp?
+CRITÓ. Ah, sí? Així m'interromp?
 
-CH. Continua.
+CARÍ. Continua.
 
-CR. Tu...
+CRITÓ. Tu...
 
 Aquell que el va acollir era parent meu. Allà vaig sentir dir-li a ell mateix que era de l'Àtica. Allà va morir.
 
-CH. I com es deia?
+CARÍ. I com es deia?
 
-CR. El nom? Així, de cop? Fània? Redéu, ara sí que...! Però sí, pels déus, crec que era Fània. D'això n'estic segur: deia que era de Ramnunt.
+CRITÓ. El nom? Així, de cop? Fània? Per Pòl·lux, ara sí que...! Però sí, pels déus, crec que era Fània. D'això n'estic segur: deia que era de Ramnunt.
 
-CH. Oh, Júpiter!
+CARÍ. Oh, Júpiter!
 
-CR. Això mateix, Cremes, ho van sentir llavors molts altres a Andros.
+CRITÓ. Això mateix, Cremes, ho van sentir llavors molts altres a Andros.
 
-CH. Tant de bo sigui el que espero! Escolta, digues-me: i la nena, llavors? Deia que era filla seva?
+CARÍ. Tant de bo sigui el que espero! Escolta, digues-me: i la nena, llavors? Deia que era filla seva?
 
-CR. No.
+CRITÓ. No.
 
-CH. De qui, doncs?
+CARÍ. De qui, doncs?
 
-CR. De la seva neboda... de la filla del seu germà.
+CRITÓ. De la seva neboda... de la filla del seu germà.
 
-CH. Doncs és meva, segur!
+CARÍ. Doncs és meva, segur!
 
-CR. Què dius?
+CRITÓ. Què dius?
 
-SI. I tu, què dius?
+SIMÓ. I tu, què dius?
 
-PA. Obre bé les orelles, Pànfil!
+PÀMFIL. Obre bé les orelles, Pàmfil!
 
-SI. Com pots creure-t'ho?
+SIMÓ. Com pots creure-t'ho?
 
-CH. Aquell Fània era el meu germà.
+CARÍ. Aquell Fània era el meu germà.
 
-SI. Ja el coneixia, sí.
+SIMÓ. Ja el coneixia, sí.
 
-CH. Fugint de la guerra d'aquí, va marxar cap a l'Àsia per seguir-me a mi:
+CARÍ. Fugint de la guerra d'aquí, va marxar cap a l'Àsia per seguir-me a mi:
 
 i aquest va tenir por de deixar-la sola.~ Des d'aleshores, ara és la primera vegada que sento què se'n va fer.
 
-PA. Amb prou feines sé on sóc: tinc l'ànim tan trasbalsat de por, d'esperança, d'alegria, d'embadaliment davant una sort tan gran i tan de sobte!
+PÀMFIL. Amb prou feines sé on sóc: tinc l'ànim tan trasbalsat de por, d'esperança, d'alegria, d'embadaliment davant una sort tan gran i tan de sobte!
 
-SI. M'alegro moltíssim que hagin trobat la teva. PA. Ho crec, pare.
+SIMÓ. M'alegro moltíssim que hagin trobat la teva.
 
-CH. Però encara em queda un escrúpol que no em deixa tranquil. PA. Amb tants escrúpols mereixes que et detestin: li busques tres peus al gat! CR. Què vol dir, això?
+PÀMFIL. Ho crec, pare.
 
-CH. El nom no quadra. CR. Per Hèrcules, sí: de petita en tenia un altre. CH. Quin, Critó?
+CARÍ. Però encara em queda un escrúpol que no em deixa tranquil.
 
-Te'n recordes, potser? CR. Això mateix estic provant de fer. PA. I jo hauria de deixar que la memòria d'aquest home s'interposi en la meva felicitat, quan hi puc posar remei jo mateix?
+PÀMFIL. Amb tants escrúpols mereixes que et detestin: li busques tres peus al gat!
 
-Ei, Cremes, el que busques és Pasíbula. CH. Ella mateixa! CR. És ella!
+CRITÓ. Què vol dir, això?
 
-PA. Li ho he sentit a ella mateixa mil vegades. SI. Cremes, suposo que tens, per cert, que tots ens n'alegrem. CH. Que els déus m'ajudin, ho crec. PA. I pel que fa a la resta, pare...
+CARÍ. El nom no quadra.
 
-SI. Fa estona que les mateixes circumstàncies m'han reconciliat amb ell. PA. Quin bon pare que tinc!
+CRITÓ. Per Hèrcules, sí: de petita en tenia un altre.
 
-I quant a l'esposa, Cremes, no hi canvia res, tal com la tinc? CH. Per part meva, no hi ha cap inconvenient,
+CARÍ. Quin, Critó?
 
-si el pare no hi diu res més. PA. Això, és clar. SI. Naturalment. CH. El dot, Pànfil, és…
+Te'n recordes, potser?
 
-deu talents. PÀMFIL: Els accepto. CARI: Vaig a veure la meva filla. Ei, vine amb mi, Crit;
+CRITÓ. Això mateix estic provant de fer.
 
-que jo no la conec, crec.-- SIMÓ: I per què no manes que la portin aquí?
+PÀMFIL. I jo hauria de deixar que la memòria d'aquest home s'interposi en la meva felicitat, quan hi puc posar remei jo mateix?
 
-PÀMFIL: Tens raó: ara mateix li ho encarrego al Davo. SIMÓ: No pot ser.
+Ei, Cremes, el que busques és Pasíbula.
 
-PÀMFIL: Per què? SIMÓ: Perquè té una altra feina que li toca més de prop, i més important. PÀMFIL: Quina? SIMÓ: Està lligat.
+CARÍ. Ella mateixa!
 
-PÀMFIL: Pare, no està ben lligat. SIMÓ: Jo no ho vaig ordenar pas així. PÀMFIL: Mana que el deslliguin, t'ho demano.     955
+CRITÓ. És ella!
 
-SIMÓ: Va, d'acord. PÀMFIL: Però de pressa. SIMÓ: Entro. PÀMFIL: Oh, quin dia més feliç i més afortunat!
+PÀMFIL. Li ho he sentit a ella mateixa mil vegades.
+
+SIMÓ. Cremes, suposo que tens, per cert, que tots ens n'alegrem.
+
+CARÍ. Que els déus m'ajudin, ho crec.
+
+PÀMFIL. I pel que fa a la resta, pare...
+
+SIMÓ. Fa estona que les mateixes circumstàncies m'han reconciliat amb ell.
+
+PÀMFIL. Quin bon pare que tinc!
+
+I quant a l'esposa, Cremes, no hi canvia res, tal com la tinc?
+
+CARÍ. Per part meva, no hi ha cap inconvenient,
+
+si el pare no hi diu res més.
+
+PÀMFIL. Això, és clar.
+
+SIMÓ. Naturalment.
+
+CARÍ. El dot, Pàmfil, és…
+
+deu talents.
+
+PÀMFIL. Els accepto.
+
+CREMES. Vaig a veure la meva filla. Ei, vine amb mi, Crit;
+
+que jo no la conec, crec.--
+
+SIMÓ. I per què no manes que la portin aquí?
+
+PÀMFIL. Tens raó: ara mateix li ho encarrego al Davos.
+
+SIMÓ. No pot ser.
+
+PÀMFIL. Per què?
+
+SIMÓ. Perquè té una altra feina que li toca més de prop, i més important.
+
+PÀMFIL. Quina?
+
+SIMÓ. Està lligat.
+
+PÀMFIL. Pare, no està ben lligat.
+
+SIMÓ. Jo no ho vaig ordenar pas així.
+
+PÀMFIL. Mana que el deslliguin, t'ho demano.
+
+SIMÓ. Va, d'acord.
+
+PÀMFIL. Però de pressa.
+
+SIMÓ. Entro.
+
+PÀMFIL. Oh, quin dia més feliç i més afortunat!
 
 CARI, PÀMFIL, DAVO
 
-CARI: Vaig a veure què fa el Pàmfil. I mira, vet-lo aquí. PÀMFIL: Potser algú pensarà
+CARÍ. Vaig a veure què fa el Pàmfil. I mira, vet-lo aquí.
+
+PÀMFIL. Potser algú pensarà
 
 que això que dic no m'ho crec ni jo, però ara a mi m'agrada que sigui veritat.
 
 Jo crec que la vida dels déus és eterna per això:
 
 perquè els seus plaers són només seus; i és que a mi la immortalitat
-960
 
 m'ha caigut en sort, si cap disgust no ve a espatllar aquesta alegria.
 
 Però a qui voldria tenir ara al davant, més que a ningú, per explicar-li tot això?
 
-CARI: Quina alegria és aquesta? PÀMFIL: Veig el Davo. No n'hi ha cap altre
+CARÍ. Quina alegria és aquesta?
+
+PÀMFIL. Veig el Davos. No n'hi ha cap altre
 
 que preferiria; perquè sé que és l'únic que compartirà de tot cor la meva alegria.
 
-DAVO: On deu ser, el Pàmfil? PÀMFIL: Davo! DAVO: Qui és? PÀMFIL: Sóc jo.   965
+DAVOS. On deu ser, el Pàmfil?
 
-DAVUS. Pàmfil!
+PÀMFIL. Davos!
 
-PÀMFIL. No saps què m'ha passat. DAVUS. No, però sé què m'ha passat a mi.
+DAVOS. Qui és?
 
-PÀMFIL. I jo també ho sé. DAVUS. Com passa sempre, tu has sabut la meva desgràcia abans que jo la teva sort.
+PÀMFIL. Sóc jo.
 
-PÀMFIL. La meva Glícera ha trobat els seus pares. DAVUS. Quina sort! CARINO. Ah!
+DAVOS. Pàmfil!
 
-PÀMFIL. El pare és un gran amic nostre. DAVUS. Qui? PÀMFIL. Cremes. DAVUS. Això sí que és una bona nova!
+PÀMFIL. No saps què m'ha passat.
 
-PÀMFIL. I no hi haurà cap demora a fer-la la meva esposa. CARINO. Que potser somia, despert, el que tant desitjava? PÀMFIL. I pel que fa al nen, Davus... DAVUS. Ai, deixa-ho estar! L'únic a qui estimen els déus és ell. CARINO. Estic salvat, si tot això és veritat. Li parlaré. PÀMFIL. Qui és, aquest? Carino, arribes just a temps.
+DAVOS. No, però sé què m'ha passat a mi.
 
-CARINO. M'alegro per tu. PÀMFIL. Ho has sentit? CARINO. Tot. Vinga, tingues-me present ara que et va tot bé. Ara Cremes és de la teva banda: sé que farà tot el que vulguis.
+PÀMFIL. I jo també ho sé.
 
-PÀMFIL. Ho recordo. Però esperar que surti es faria massa llarg. Vine per aquí, amb mi: ara és a dins, a casa de Glícera. I tu, Davus, torna a casa, afanya't, fes venir d'aquí gent que se l'emporti. Què hi fas, aquí plantat? Què esperes? DAVUS. Vaig.
+DAVOS. Com passa sempre, tu has sabut la meva desgràcia abans que jo la teva sort.
+
+PÀMFIL. La meva Glícera ha trobat els seus pares.
+
+DAVOS. Quina sort!
+
+CARÍ. Ah!
+
+PÀMFIL. El pare és un gran amic nostre.
+
+DAVOS. Qui?
+
+PÀMFIL. Cremes.
+
+DAVOS. Això sí que és una bona nova!
+
+PÀMFIL. I no hi haurà cap demora a fer-la la meva esposa.
+
+CARÍ. Que potser somia, despert, el que tant desitjava?
+
+PÀMFIL. I pel que fa al nen, Davos...
+
+DAVOS. Ai, deixa-ho estar! L'únic a qui estimen els déus és ell.
+
+CARÍ. Estic salvat, si tot això és veritat. Li parlaré.
+
+PÀMFIL. Qui és, aquest? Carí, arribes just a temps.
+
+CARÍ. M'alegro per tu.
+
+PÀMFIL. Ho has sentit?
+
+CARÍ. Tot. Vinga, tingues-me present ara que et va tot bé. Ara Cremes és de la teva banda: sé que farà tot el que vulguis.
+
+PÀMFIL. Ho recordo. Però esperar que surti es faria massa llarg. Vine per aquí, amb mi: ara és a dins, a casa de Glícera. I tu, Davos, torna a casa, afanya't, fes venir d'aquí gent que se l'emporti. Què hi fas, aquí plantat? Què esperes?
+
+DAVOS. Vaig.
 
 No espereu que surtin cap aquí: a dins es faran els esponsals; a dins s'enllestirà tot el que quedi per fer. CANTOR. Aplaudiu!
 
 UN ALTRE FINAL, APÒCRIF
-977a
 
-PÀM. Ho recordo. I mira, just com volia, el vell surt de casa.
-977a
+PÀMFIL. Ho recordo. I mira, just com volia, el vell surt de casa.
 
-CAR. m o
-978a
+CARÍ. m o
 
-CAR.
-979a
+CARÍ.
 
 Pàmfil, Carí, Cremes, Davos
 
-PÀM. T'esperava: tinc un assumpte teu que vull tractar amb tu.
-980a
+PÀMFIL. T'esperava: tinc un assumpte teu que vull tractar amb tu.
 
 M'he afanyat perquè no puguis dir que m'he oblidat de la teva altra filla.
-981a
 
-Crec que t'he trobat un marit digne de tu i d'ella. CAR. Ai,
-982a
+Crec que t'he trobat un marit digne de tu i d'ella.
+
+CARÍ. Ai,
 
 estic perdut, Davos! Ara la sort decideix el meu amor i la meva vida.
-983a
 
-CRE. Aquest partit no em vindria de nou, Pàmfil; l'hauria pogut acceptar abans, si hagués volgut.
-984a
+CREMES. Aquest partit no em vindria de nou, Pàmfil; l'hauria pogut acceptar abans, si hagués volgut.
 
-CAR. Estic acabat, Davos. DAV. Espera. CAR. Sóc home mort. CRE. T'explicaré per què no ho vaig voler:
-985a
+CARÍ. Estic acabat, Davos.
 
-no pas perquè no el volgués de cap manera per parent... CAR. Ep!
-DAV.
-Calla. 986a
+DAVOS. Espera.
 
-CRE. Sinó que l'amistat nostra, la que ens han transmès els nostres pares,
-987a
+CARÍ. Sóc home mort.
+
+CREMES. T'explicaré per què no ho vaig voler:
+
+no pas perquè no el volgués de cap manera per parent...
+
+CARÍ. Ep!
+DAVOS.
+Calla.
+
+CREMES. Sinó que l'amistat nostra, la que ens han transmès els nostres pares,
 
 vaig voler que arribés als fills, si més no en part, i més gran.
-988a
 
 Ara que l'ocasió i la fortuna m'han permès complaure-us a tots dos,
-989a
 
-que es faci. PÀM. Molt ben fet. DAV. Acosta't i dona-li les gràcies.
-CAR.
-990a
+que es faci.
+
+PÀMFIL. Molt ben fet.
+
+DAVOS. Acosta't i dona-li les gràcies.
+CARÍ.
 
 Déu te guard, Cremes, el més estimat de tots els meus amics.
-991a
 
 Això m'alegra tant com allò que desitjo,
-992a
 
 que espero de tu i et demano amb tot l'afany:
-993a
 
 veure que per a tu continuo sent el que sempre he estat.
-994a
 
-CRE. Carí, segons a què dediquis l'ànim i l'esforç,
-995a
+CREMES. Carí, segons a què dediquis l'ànim i l'esforç,
 
 així se't jutjarà.
-996a
 
 Pots comprovar que és així amb el meu cas:
-997a
 
 encara que per a tu era un estrany, jo ja sabia qui eres.
-998a
 
-CAR. Així és. CRE. Et prometo la meva filla Filumena
-999a
+CARÍ. Així és.
+
+CREMES. Et prometo la meva filla Filumena
 
 com a esposa, i sis talents de dot.
-1000a
 
 Terenci
 

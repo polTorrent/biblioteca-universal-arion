@@ -20,30 +20,32 @@ obra:
 seccions: 5
 estadistiques:
   paraules_original: 9405
-  paraules_traduccio: 12914
+  paraules_traduccio: 12849
   notes: 15
   termes_glossari: 23
 revisio:
   estat: revisat
-  qualitat: 4.2
-  data_revisio: '2026-10-16'
+  qualitat: 5.02
+  data_revisio: '2026-10-22'
   comentari: >-
     Retraducció completa (53/53 chunks, Pipeline V2, 2026-10-16), sense marques d'error.
-    Avaluació dimensional global 4,2/10 (fidelitat 7,0 · veu 5,0 · fluïdesa 3,5; la fluïdesa
-    està dominada per heurístiques sorolloses). NO validada: pendent una passada de veu i
-    de fluïdesa (vegeu .needs_fix).
+    Passada de veu i format el 2026-10-22: etiquetes de locutor unificades (una forma per
+    personatge, sense sigles llatines), una rèplica per paràgraf, noms unificats
+    (Pàmfil, Davos, Glícera, Bírria) i registre clàssic. Avaluació dimensional global
+    5,02/10 (fidelitat 6,0 · veu 6,0 · fluïdesa 3,2). NO validada: vegeu .needs_fix.
 avaluacio_final:
-  data: '2026-10-16'
+  data: '2026-10-22'
   model: claude-opus-4-7
   puntuacions:
-    fidelitat: 7.0
-    veu_autor: 5.0
-    fluidesa: 3.5
-    global: 4.23
+    fidelitat: 6.0
+    veu_autor: 6.0
+    fluidesa: 3.2
+    global: 5.02
   aprovat: false
   requereix_revisio_humana: true
   notes: >-
     Avaluació dimensional de l'obra sencera (AvaluadorDimensional, subscripció Claude, cost 0).
-    La dimensió de fluïdesa (3,5) rep penalitzacions d'heurístiques sorolloses (LanguageTool i
-    detector de calcs); la de veu (5,0) sí que assenyala defectes reals.
+    La veu puja de 5,0 a 6,0 després d'unificar locutors i registre. La fidelitat es mou
+    entre 7,0 i 6,0 segons l'execució sobre el mateix text (mesurador inestable). La fluïdesa
+    (3,2) rep penalitzacions d'heurístiques sorolloses (LanguageTool i detector de calcs).
 

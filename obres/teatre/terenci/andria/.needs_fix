@@ -1,63 +1,81 @@
-ALT — Retraducció completa feta (53/53 chunks, sense marques d'error), però avaluació global 4,2/10 (<7): NO es valida
+ALT — Passada de veu i format feta (2026-10-22); avaluació global 5,02/10 (<7): NO es valida
 
-## Estat (2026-10-16, 06:45)
-- Retraducció COMPLETA amb el Pipeline V2 (claude-opus-4-7, subscripció Claude, cost €0),
-  represa de la sessió interrompuda el 2026-10-16 a les 03:34 pel límit de sessió.
-  Execucions: 06:03-06:10 (chunks 50-53: 8/8/8/7), 06:15-06:20 (chunks 20/21/42: 8/5/9),
-  06:25-06:31 (chunk 21 refet: 8). Resultat: **53/53 chunks aprovats**, mitjana 8,0/10.
-- `traduccio.md`: 69.829 caràcters / 12.914 paraules / 1.655 línies. **0 marques `[ERROR:]`**
-  (la versió de `HEAD` en tenia 11), 0 blocs de metadades del refinador, sense anglès ni
-  castellà pendent.
-- Completesa verificada: el text arriba fins al darrer vers de l'original («alter exitus»,
-  marcador 1000a, «Terenci»); `check_completesa.py` → «Sense omissions confirmades»;
-  ràtio de paraules 1,37x (12.914 / 9.405).
+## Estat (2026-10-22, 04:20)
+- `traduccio.md`: 12.849 paraules / 69.051 caràcters / 2.137 línies, **778 rèpliques amb
+  etiqueta de locutor** i una sola forma per personatge. Cap `[ERROR:]`, cap bloc de
+  metadades, cap etiqueta no canònica, cometes compensades (27 « / 27 »), ràtio 1,35x.
+- Avaluació dimensional de l'obra sencera (AvaluadorDimensional, subscripció Claude, cost €0;
+  log `/tmp/andria-avaluacio.log`): **GLOBAL 5,02/10** — Fidelitat 6,0 · Veu **6,0**
+  (abans 5,0) · Fluïdesa 3,2.
 - `pre_supervisio.py --json --no-llm`: `real_errors: 0`, `payment_errors: 0`,
-  decisió `SUPERVISAR` («Traducció 120,9% completada — només supervisió»).
-- Anti-al·lucinació (mostreig contra l'original): «hinc illae lacrumae» (v. 126) →
-  «d'aquí vénen les llàgrimes, aquesta és la compassió»; «Davo' sum, non Oedipus» (v. 449) →
-  «Jo sóc Davus, no Èdip»; el pròleg, la revelació de Cremes i el dot de sis talents hi són.
+  `completion_pct 124,3`, decisió SUPERVISAR. («metadata.yml falta camp: title/author» i el
+  «Placeholder '...'» són falsos positius coneguts: l'esquema és `obra.titol`/`obra.autor`.)
 
-## Avaluació dimensional de l'obra SENCERA (max_chars = len(text)+1000)
-- GLOBAL **4,23/10 → NO es valida**. Fidelitat 7,0 · Veu de l'autor 5,0 · Fluïdesa 3,5.
-- Prioritats de l'avaluador: 1) veu de l'autor, 2) fidelitat, 3) fluïdesa.
-- Llegiu la fluïdesa amb cautela (mateix patró que `tacit/germania` i `pseudo-longi/del-sublim`):
-  LanguageTool, 5 avisos → penalització normativa ×0,9, i el detector de calcs, 21 marques →
-  «penalització SEVERA». **4 dels 5 avisos de LanguageTool són el mateix fals positiu**:
-  «casi» assenyalat com a barbarisme quan al text és la forma verbal correcta («que es casi»,
-  «que s'hi casi», «m'hi casi», línies 382/421/1057/1363).
-- La puntuació de veu (5,0) sí que assenyala defectes reals (vegeu «Pendent»).
+## Fet en aquesta execució (2026-10-22, 03:50-04:20)
+1. **Etiquetes de locutor unificades.** 37 variants (SI/SIM/SIMO, SO/SÒ/SÒSIA, DA/DAV/DAVO/
+   DAVUS/DAU, PA/PÀN/PÀM/PÀNFIL, CH/CA/CAR/CARI/CARINO, BY/BIR/BI, MY/MI/MISIS, CR/CRI/CRIT,
+   CRE/CHR, LI, DR, GL…) reduïdes a 12 formes canòniques: SIMÓ, SOSIA, DAVOS, PÀMFIL, CARÍ,
+   BÍRRIA, MÍSIS, CREMES, CRITÓ, LÈSBIA, GLÍCERA, DROMÓ. 774 etiquetes normalitzades.
+   (El llatí distingeix CR. = Crito i CHR. = Chremes; la traducció ho confonia.)
+2. **Rèpliques separades.** Les línies que duien dues o més veus enganxades («SI. Què dius
+   ara? DA. …») partides en una rèplica per paràgraf: 85 amb etiquetes incrustades + 7 amb
+   etiquetes duplicades + 164 en total després de normalitzar.
+3. **Noms unificats**: `Pànfil`→`Pàmfil` (25), `Davus`/`Davo`→`Davos` (16), `Glicèria`/
+   `Glicèri`→`Glícera` (3), **`Nyap`→`Bírria`** (4, era un nom inventat), `Misis`→`Mísis`,
+   `Carino`→`Carí`, `en Birri`→`el Bírria`. `glossari.yml` actualitzat (Glycerium→Glícera,
+   Davus→Davos).
+4. **Atribucions verificades contra el llatí**: «CARÍ. Aniré a casa…» → **CREMES**
+   (`CH. domum modo ibo, ut adparetur dicam`, v. 592) i «CARÍ. Vaig a veure la meva filla…
+   vine amb mi, Crit» → **CREMES** (`CH. propero ad filiam`, v. 950).
+5. **Registre clàssic** (cada canvi ancorat al llatí): `Collons!`→`Hem!` (`hem`);
+   «quin merder, a la plaça! Quanta gent que es baralla!»→«quina gentada, a la plaça! I com
+   s'hi barallen, els homes!» (`quid turbaest apud forum! quid illi hominum litigant!`);
+   «I el blat, carissim»→«i el blat és ben car» (`annona carast`); «amb mala llet»→«amb
+   hostilitat» (`infensus`); «em foto mala sang…»→«em neguitejo la vellesa per la follia
+   d'aquest» (`quor meam senectutem huius sollicito amentia`); «Au, ja comença el rotllo!»
+   →«aquí comença el meu relat» (`narrationis incipit mi initium`); `Redéu`→`Per Pòl·lux` (3).
+6. **Afegits suprimits**: «quan el mar l'havia deixat a la platja» (el llatí només diu
+   `patrem recepisse orbam parvam`, v. 220) i «la confiança dels qui no menteixen»→«la bona
+   fe» (`in verbis fides`, v. 855).
+7. **Tipografia**: les cometes dobles trencades de la citació de Crísida («»…«») → “ ”;
+   4 cometes rectes de v. 328 → “ ”; la citació oberta de v. 361 tancada; `DAVOS(sol)` →
+   `DAVOS (sol)`.
+8. **Números de vers de la Latin Library** (43 línies soltes + 6 enganxats al text, del tipus
+   `525, però`) eliminats: eren irregulars i no aportaven cap referència usable.
 
-## Verificacions que descarten falsos positius
-- La línia «CAR. m o» (1566) **no és un artefacte**: l'original porta «CH. m o» (línia 2494,
-  fragment corrupte de la Latin Library). Les 43 línies que són només un número de vers
-  («977a», «140»…) reprodueixen els marcadors de l'original (173), que hi són de manera
-  irregular perquè la font numera només alguns blocs.
-- `pre_supervisio` marca «Placeholder trobat: '...'»: les el·lipsis són legítimes (diàleg
-  interromput).
-- `validador_final`: l'únic error crític que queda és `quality_score` (metadata amb
-  `revisio.qualitat: 6.2`, de març de 2026) — no és un defecte del text.
+## Pendent (per què no arriba a 7)
+1. **Fidelitat 6,0 (era 7,0).** El mesurador és inestable: el mateix text dona 7,0 o 6,0
+   segons l'execució (passa igual a `pseudo-longi/del-sublim`). L'avaluador d'aquesta
+   execució demana paronomàsies (v. 218, 249, 386, 912), asíndeton (v. 334), sentències
+   (v. 126, 298, 555) i uns quants calcs.
+2. **Fluïdesa 3,2 amb sostre estructural.** LanguageTool dona 4 avisos de «casi» que són la
+   forma verbal correcta («que es casi»), i el detector de calcs capa la base a 5,0 amb ≥8
+   marques. Mateix problema que `horaci/odes` i `del-sublim`: `max_tokens` de l'avaluador a
+   4096 + regles massa agressives.
+3. **Resta per polir**: `Il·lús:` (v. 442, cal decidir amb el llatí); `CARÍ. m o` (fragment
+   `CH. m o` de la font, és legítim); el `~` del text; els «...» que tallen tirades d'un
+   mateix personatge (vv. 43-44, 113-114, 324-325, 411, 813, 919); `d'greuges`→`de greuges`,
+   `m'en`→`me'n`, `suplicaris`→`supliquessis`, `apart`→`a part`, `revetlles`→`rams de
+   verbena`, `Es discuteix`→`Discuteix`; accents (`sóc`→`soc`, `vénen`→`venen`,
+   `dóna`→`dona`); la cantica de Carí (vv. 625-638) en versos curts.
+4. **Atribucions restants.** La font (Latin Library) fa servir `CH.` tant per a Carí com per
+   a Cremes, i no hi ha alineació fiable amb la traducció (la transferència seqüencial dona
+   230/344 desacords, perquè el traductor va fragmentar les rèpliques). Cal resoldre-les una
+   a una amb el context de l'escena.
 
-## Pendent (propera execució: passada de veu, NO cal retraduir)
-La caché és completa i la fidelitat és 7,0: no cal tornar a traduir, cal polir el text.
-1. **Unificar noms i etiquetes de locutor**: «Nyap» → «Bírria» (línies 358, 360, 433, 516);
-   una sola forma per a Davos, Pàmfil, Carí, Cremes, Mísis, Glícera i treure les sigles
-   llatines (SI/SO/CH/BY/MY).
-2. **Atribucions de locutor**: v. 594 «CARÍ. Aniré a casa…» → «CREMES»;
-   v. 951 «CARÍ: Vaig a veure la meva filla…» → «CREMES».
-3. **Afegits explicatius no presents a l'original** (l'avaluador en cita): «quan el mar
-   l'havia deixat a la platja», «la confiança dels qui no menteixen», «l'agafa per la cintura».
-4. **Registre massa col·loquial**: «Collons!», «merder», «em foto mala sang», «mala llet»,
-   «Au, ja comença el rotllo!» → alternatives més clàssiques (l'avaluador en proposa).
-5. **Numeració i format de vers**: decidir si es conserven els números de vers (avui n'hi ha 43
-   de solts) i, si es conserven, fer-ho de manera uniforme; valorar l'alineació vers a vers.
-6. Quan la puntuació arribi a ≥ 7: actualitzar `revisio.qualitat` de `metadata.yml` i crear
-   `.validated`.
+## Fals positiu documentat (no s'ha tocat)
+- «l'agafa per la cintura» (v. 129) **sí** que és al llatí: `adcurrit; mediam mulierem
+  complectitur` (v. 128). L'avaluador el citava com a afegit; no ho és.
 
 ## Historial
 - 2026-10-16 03:34: retraducció (49/53) aturada pel límit de sessió; es va restaurar
   `traduccio.md` a la versió de `HEAD` i es va conservar la caché.
 - 2026-10-16 06:31: represa completada, 53/53 chunks, `traduccio.md` reescrit net.
-- 2026-10-16 06:45: avaluació dimensional global 4,23/10 → es manté aquest fitxer i no es valida.
+- 2026-10-16 06:45: avaluació dimensional global 4,23/10 (7,0 · 5,0 · 3,5) → es manté aquest
+  fitxer i no es valida.
+- 2026-10-22 03:50-04:20: passada de veu i format (etiquetes, rèpliques, noms, registre,
+  afegits, tipografia, números de vers) → **5,02/10** (6,0 · 6,0 · 3,2). `.needs_fix` es manté.
 
-- Data de supervisió: 2026-10-16
-- Model: claude-opus-4-7 (traducció, subscripció, cost €0)
+- Data de supervisió: 2026-10-22
+- Models: claude-opus-4-7 (avaluació, subscripció, cost €0); esmenes aplicades pel supervisor
+  a partir de les correccions prescrites per l'avaluador i verificades contra el llatí.
