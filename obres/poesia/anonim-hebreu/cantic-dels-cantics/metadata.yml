@@ -14,15 +14,17 @@ obra:
     en la tradició jueva com cristiana. Un dels textos poètics més
     bells i influents de la literatura universal.
   categoria: poesia
+  genere: poesia
   font: Sefaria.org — Miqra According to the Masorah (CC BY-SA)
   font_original: https://www.sefaria.org/Song_of_Songs.1?lang=he
 seccions: 8
 estadistiques:
-  paraules_original: 1342
-  paraules_traduccio: 2850
+  paraules_original: 1332
+  paraules_traduccio: 2609
+  versets: 117
   notes: 12
   termes_glossari: 24
 revisio:
-  estat: revisat
-  qualitat: 7.5
-  data_revisio: '2026-03-17'
+  estat: validat
+  qualitat: 7.7
+  data_revisio: '2026-10-22'

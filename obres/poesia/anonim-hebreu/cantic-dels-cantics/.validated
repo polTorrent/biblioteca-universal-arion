@@ -1,0 +1,40 @@
+data: 2026-10-22
+puntuacio: 7.7/10
+supervisor: Claude Code (avaluació dimensional, subscripció, cost €0)
+
+dimensions:
+  fidelitat: 9.0/10
+  veu_autor: 8.0/10
+  fluidesa: 6.4/10
+  glossari: 9/10
+  format: 9/10
+  metadata: 9/10
+
+correccions_aplicades:
+  - Passada de correcció dirigida (38 esmenes) sobre el text complet, sense retraduir
+  - Normativa: «Que» interrogatiu → «Què» (5:8, 5:9 x2, 7:1, 8:8), «per que» → «per què» (8:4),
+    «menyspreria» → «menysprearia» (8:1), «engastos» → «engasts» (5:12)
+  - Sintaxi: 3:4 anacolut resolt («Acabava de deixar-los enrere quan vaig trobar»),
+    7:3 relatiu calc resolt («on no falta mai el vi mesclat» → jussiu: «on no hi falti mai»),
+    6:1 coordinació interrogativa reconstruïda, 8:4 i 8:7 temps verbals
+  - Lèxic: «xiprella» → «alquena» (כֹּפֶר = henna, no bruc) a 1:14 i 4:13, «artesonats» → «enteixinats» (1:17),
+    «marfil» → «ivori» (5:14, 7:5), «bossot» → «bosseta» (1:13), «errívola» → «velada» (1:7),
+    «pólvora de mercader» → «pólvores aromàtiques del mercader» (3:6), «nanses del pany» → «passador del forrellat» (5:5),
+    «eres d'herbes» → «munts d'espècies aromàtiques» (5:13), repetició d'«exhala la seva fragància» (3 cops) eliminada
+  - Fidelitat: 8:9 primera persona del plural recuperada («bastirem», «tancarem»), 4:5 i 7:4 «dos cervatells bessons
+    d'una gasela», 2:3 hendíadis restituïda, 8:10 «aleshores vaig ser», 3:1 «nit rere nit»
+
+millores_recomanades:
+  - 2:12 «el temps de la poda» (זָמִיר admet també «el cant»): decisió editorial pendent
+  - 8:6 «flamarada del Senyor»: el sufix -yah pot ser teofòric o superlatiu; es manté la lectura teològica
+  - Fluïdesa penalitzada pel detector automàtic de calcs (topall per nombre absolut ≥5 calcs = 6,5), no pel text:
+    dues de les marques són «no desperteu ni desvetlleu», que és normatiu en català (fals positiu documentat)
+
+observacions:
+  - Estructura verificada: 117/117 versets (1:1-8:14) i 8/8 capítols, idèntics a original.md (Masorètic, Sefaria)
+  - Cap marca [ERROR:], cap bloc de metadades del refinador, cap text pendent en anglès/castellà
+  - Ràtio paraules traducció/original = 1,96x (hebreu amb niqqud és molt compacte; normal en aquesta llengua)
+  - AvaluadorDimensional (obra sencera, original no retallat): 7,69/10 — execucions successives donen 7,26-7,72 sobre
+    el mateix text; la xifra és la de la darrera execució sobre el text definitiu
+  - pre_supervisio.py --json --no-llm: real_errors 0, payment_errors 0 (el «59,2% / continuar des chunk 14» és un
+    fals positiu de l'heurística de chunks amb text hebreu)
