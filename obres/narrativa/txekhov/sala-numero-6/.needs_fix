@@ -1,0 +1,86 @@
+ALT — Esmenes aplicades (46) i avaluació honesta 6,17/10. El bloqueig per arribar a 7 ja NO és el text: és el mesurador.
+
+## Estat (2026-10-22, 09:55)
+- `traduccio.md`: 20.878 paraules / 787 línies / 19 capítols (XIX = XIX de `original.md`),
+  sense `[ERROR:]`, sense blocs de metadades, ràtio 0,97x.
+- **Avaluació dimensional de l'obra sencera** (AvaluadorDimensional, opus, subscripció, cost €0,
+  original SENCER — vegeu §3): **6,42/10** amb `sistema/scripts/avalua_obra_sencera.py` —
+  Fidelitat **9,0** · Veu **7,0** · Fluïdesa **3,9**. Log: `/tmp/sala6-avaluacio-global4.log`.
+  La passada anterior va donar 6,17 (8,0 · 7,0 · 3,9): la fidelitat oscil·la ±1 punt entre
+  execucions sobre el mateix text; la fluïdesa, en canvi, està clavada per sota de 4.
+- Abans de les esmenes d'aquesta execució: 6,27 (8,0 · 7,0 · 4,2). La diferència de 0,1 és
+  soroll del subavaluador de fluïdesa, no una regressió del text.
+- `pre_supervisio.py --json --no-llm`: cap error real; només l'avís que l'anotació no es va
+  generar (el CLI expira amb l'obra sencera) i els falsos positius d'esquema de `metadata.yml`.
+
+## Fet en aquesta execució (46 esmenes sobre el text, sense retraduir)
+La caché és completa (40/40) i la fidelitat ja era 8,0: no calia pipeline, sinó correcció dirigida.
+1. **Noms propis unificats** (38 substitucions): `Iefímitx`→`Efímitx` (19), `Andreï`→`Andrei` (9),
+   `Mihaïl`→`Mikhaïl` (9), `Daruixka`→`Dariuixka` (4), `Averianitx`→`Averiànitx` (20),
+   `Khobótov`→`Khobotov` (13), `Serguèitx`→`Serguéitx` (2), `Moissèika`/`Moisseika`→`Moiseika` (2).
+2. **Unitats de distància**: `cent cinquanta uersts` i `vint verstes` → `milles` (el text font
+   anglès diu sempre «miles»; «verst» no hi apareix ni una vegada).
+3. **Càrrecs de l'hospital**: `oficial de jutjat`→`uixer de tribunal`; `administrador`/`ecònom`→
+   `intendent`; `ama de claus`→`ecònoma`.
+4. **Fidelitat al text font**: «Però de cop el va envair una angoixa» → «…un desig»
+   (`overcome with desire`); `obsequiositat`→`disposició a servir`; «Quan, en un futur llunyà…» →
+   «Esperi que, en un futur llunyà…» (`Wait till`); «covés el llibre amb el doctor» → «rumiés amb
+   el doctor sobre el llibre» (`brooding over the book`); «Sí, el prenc» → «Sí, ja ho crec»;
+   «ha perdut el nord» → «ha perdut el cap del tot» (`gone clean off his chump`).
+5. **Normativa**: `dóna`→`dona` (3), `sóc`→`soc` (10), `vénen`→`venen` (2) — diacrítics suprimits
+   per l'Ortografia de l'IEC (2017), verificat amb LanguageTool; `Felicite'm`→`Feliciti'm`;
+   `es acomiadava`→`s'acomiadava`; `la fàstic`→`el fàstic`; `Al sortir`→`En sortir`;
+   `pels altres`→`per als altres`; `ten pietat`→`tingues pietat`; `amb mal modo`→`de males
+   maneres`; `estranyar-se'n`→`estranyar-se`; eliminada la redundància «és a dir, en altres
+   paraules»; `faldilles de la bata`→`faldons`; `va gronxar el cap`→`va moure el cap`;
+   `gormand`→`gastrònom`; `Rebuda la resposta`→`Quan va haver respost`; dos «amb un to com si»
+   desemmarcats; `Collonut!`→`Excel·lent!`.
+   Còpia prèvia: `/tmp/traduccio.sala6.*.bak`. Script de la passada:
+   `~/.hermes/cache/scratch/fix_sala6.py` (cada esmena amb recompte verificat).
+
+## Per què no arriba a 7 — el mesurador, no el text (verificat avui, reproduïble)
+1. **`utils/corrector_linguistic.py:121` — regla d'identitat `"cada": "cada"`.** Marca cada
+   «cada» del text com a barbarisme (severitat 6,0) amb la mateixa paraula com a suggeriment:
+   **20 dels 76 errors** que compta LanguageTool en aquesta obra són aquest fals positiu.
+2. **`utils/corrector_linguistic.py:324-335` — `_calcular_puntuacio` penalitza el RECOMPTE
+   absolut**, no la densitat: `penalitzacio = sum(severitat)*0,1`, amb `factor = 1` per a
+   qualsevol text de ≥200 paraules. Amb 76 marques → `10 - 45,6 = 0,0/10`. Com que la fluïdesa
+   final és `base*0,55 + detector*0,25 + LT*0,20`, un 0,0 de LanguageTool costa 2 punts sencers:
+   **cap obra de més de 200 paraules amb ≥17 marques (gairebé totes falsos positius de regles com
+   `TORBAR_TROBAR_SEMPRE`, `PASSAR_SE_TEMPS`, `CREUARSE_TROBARSE`, `ARION_BARBARISME`) pot passar
+   de ~4,5 de fluïdesa**, i per tant de ~6,5 de nota global. Afecta igual `horaci/odes`,
+   `pseudo-longi/del-sublim`, `terenci/andria`, `lucreci` i `tacit/germania`.
+   Proposta: penalitzar per densitat (per 1.000 paraules, amb sostre), treure les regles
+   d'identitat i revisar les que marquen català correcte («cada», «ni…ni», «no…ni»).
+3. **`sistema/traduccio/agents/v2/avaluador_dimensional.py:169` i `:320` — el retall
+   `text_original[:context.max_chars]`**. El límit es calcula sovint sobre la traducció, i com que
+   l'original anglès té MÉS caràcters que la traducció catalana, desapareix el final de l'original.
+   L'avaluador ho llegeix com a text afegit: la primera avaluació d'aquesta obra va dictaminar
+   **fidelitat 0,0 i global 3,87** amb dues «ALERTA AL·LUCINACIÓ» (el capítol XIX sencer «no
+   existeix a l'original proporcionat», quan hi és des de la línia 2318 d'`original.md`). Amb
+   `max_chars = max(len(original), len(traducció)) + 1000` → fidelitat 8,0 i global 6,27.
+   `refinador_iteratiu.py:377` fa servir el valor per defecte (8.000 caràcters), així que el
+   mateix efecte pot falsejar el refinament de chunks llargs.
+   Eina reproduïble: `sistema/scripts/avalua_obra_sencera.py <ABS_OBRA> [model]`.
+
+## Proper pas (decisió de codi, per a en Pol)
+Aplicar (1)-(3) —són tres canvis petits i localitzats— i tornar a avaluar aquesta obra i les cinc
+del registre bloquejat. Si la nota honesta arriba a ≥7: `revisio.qualitat` a `metadata.yml` +
+`.validated`. Mentre no es faci, cap passada de text mou la nota.
+
+## Falsos positius coneguts (no tocar)
+- `metadata.yml falta camp: title/author/source_language/category` — l'esquema és
+  `obra.titol`/`obra.autor`.
+- «Anotació no generada: el CLI ha expirat (600 s) amb l'obra sencera» — `notes.md` i
+  `glossari.yml` (15 termes) existeixen i són coherents amb el text.
+
+## Historial
+- 2026-10-22 (matí): retraducció completa 40/40 chunks, mitjana dimensional per chunk 8,20;
+  anotació expirada per timeout.
+- 2026-10-22 09:00-09:56: primera avaluació de l'obra sencera (3,87, amb l'original truncat) →
+  detectat el truncament → 6,27 amb l'original sencer → 46 esmenes de text → 6,17 (8,0 · 7,0 · 3,9).
+
+- Data de supervisió: 2026-10-22
+- Models: claude-opus-4-7 (avaluació, subscripció, cost €0); esmenes aplicades per l'orquestrador
+  (deepseek-v4-1-flash) a partir de les correccions prescrites per l'avaluador i verificades
+  contra l'original anglès.

@@ -21,11 +21,11 @@ En total hi ha cinc malalts. Només un és d'estament noble; els altres són tot
 
 I de tots els habitants de la sala núm. 6, és l'únic a qui es deixa sortir del pavelló, i fins i tot del pati, al carrer. Fa anys que gaudeix d'aquest privilegi, probablement perquè és un vell habitant de l'hospital, un innocent quiet i inofensiu, el bufó de la ciutat, on la gent està acostumada a veure'l envoltat de nens i de gossos. Amb la bata esparracada, un gorro de dormir ridícul i les sabatilles, de vegades amb les cames nues i fins i tot sense pantalons, va pels carrers, s'atura a les portes i a les botigues i demana un copec. En un lloc li donen una mica de kvas, en un altre un tros de pa, en un altre un copec, de manera que sol tornar a la sala sentint-se ric i ben alimentat. Nikita li pren tot el que porta i se'n queda. El soldat ho fa bruscament, girant les butxaques del jueu del revés amb ràbia i prenent Déu per testimoni que no el deixarà tornar al carrer, i que per a ell no hi ha res al món pitjor que una infracció del reglament.
 
-A Moiseika li agrada fer-se útil. Dóna aigua als companys, els tapa quan dormen; a cadascun li promet de portar-li un copec i de fer-li un gorro nou; amb una cullera dóna de menjar al veí de l'esquerra, que és paralític. Ho fa així, no per compassió ni per cap consideració humanitària, sinó per imitació, dominat sense adonar-se'n per Gromov, el veí de la dreta.
+A Moiseika li agrada fer-se útil. Dóna aigua als companys, els tapa quan dormen; a cadascun li promet de portar-li un copec i de fer-li un gorro nou; amb una cullera dona de menjar al veí de l'esquerra, que és paralític. Ho fa així, no per compassió ni per cap consideració humanitària, sinó per imitació, dominat sense adonar-se'n per Gromov, el veí de la dreta.
 
-Ivan Dmítritx Gromov, un home de trenta-tres anys, noble de naixement, que ha estat uixer de tribunal i secretari provincial, pateix de mania persecutòria. O bé jeu arraulit al llit, o bé camina d'un racó a l'altre, com si fes exercici; molt rarament s'asseu. Està sempre excitat, neguitós i tens per una mena d'espera vaga i indefinida. N'hi ha prou amb un lleu cruixit al rebedor o amb un crit al pati perquè alci el cap i es posi a escoltar: si vénen a buscar-lo, si el busquen. I en aquests moments el rostre se li omple d'una inquietud i una aversió extremes.
+Ivan Dmítritx Gromov, un home de trenta-tres anys, noble de naixement, que ha estat uixer de tribunal i secretari provincial, pateix de mania persecutòria. O bé jeu arraulit al llit, o bé camina d'un racó a l'altre, com si fes exercici; molt rarament s'asseu. Està sempre excitat, neguitós i tens per una mena d'espera vaga i indefinida. N'hi ha prou amb un lleu cruixit al rebedor o amb un crit al pati perquè alci el cap i es posi a escoltar: si venen a buscar-lo, si el busquen. I en aquests moments el rostre se li omple d'una inquietud i una aversió extremes.
 
-M'agrada la seva cara ampla, de pòmuls alts, sempre pàl·lida i desolada. Hi veig reflectida, com en un mirall, una ànima turmentada pel conflicte i per un terror de fa temps. Les ganyotes que fa són estranyes i anormals, però els trets delicats que el sofriment profund i sincer li ha dibuixat al rostre revelen intel·ligència i seny, i als ulls hi té una llum càlida i sana. M'agrada l'home mateix, cortès, sempre disposat a fer un favor i extraordinàriament afable amb tothom, llevat de Nikita. Quan algú deixa caure un botó o una cullera, s'aixeca del llit d'un salt i ho recull. Cada dia dóna els bons dies als companys, i quan se'n va a dormir els desitja bona nit.
+M'agrada la seva cara ampla, de pòmuls alts, sempre pàl·lida i desolada. Hi veig reflectida, com en un mirall, una ànima turmentada pel conflicte i per un terror de fa temps. Les ganyotes que fa són estranyes i anormals, però els trets delicats que el sofriment profund i sincer li ha dibuixat al rostre revelen intel·ligència i seny, i als ulls hi té una llum càlida i sana. M'agrada l'home mateix, cortès, sempre disposat a fer un favor i extraordinàriament afable amb tothom, llevat de Nikita. Quan algú deixa caure un botó o una cullera, s'aixeca del llit d'un salt i ho recull. Cada dia dona els bons dies als companys, i quan se'n va a dormir els desitja bona nit.
 
 A més d'aquesta excitació contínua i de les ganyotes, la seva follia es manifesta també d'una altra manera. De vegades, al vespre, s'embolica amb la bata i, tremolant de cap a peus, amb les dents que li repiquen, es posa a caminar de pressa d'un racó a l'altre, entre els llits. Sembla que té una febre molt alta. Només de veure com s'atura de cop i mira els companys, es nota que es mor de ganes de dir-los alguna cosa molt important. Però deu pensar que no l'escoltaran o que no l'entendran, perquè sacseja el cap, impacient, i continua el vaivé. Aviat, però, el desig de parlar s'imposa a qualsevol altra consideració. Llavors es deixa anar i parla amb fervor i passió. El seu discurs és desordenat i febril com un deliri, sense lligam, i no sempre s'entén. Però en les paraules i en la veu s'hi endevina alguna cosa extremadament bella. Quan parla, hi reconeixes alhora el foll i l'home. És difícil de posar sobre el paper el parlar d'aquest foll. Parla de la vilesa dels homes, de la violència que trepitja la justícia, de la vida magnífica que un dia regnarà a la terra, de les reixes de les finestres, que a cada moment li recorden l'estupidesa i la crueltat dels opressors. En surt un popurri desordenat i incoherent de temes vells, però que encara no han passat de moda.
 
@@ -35,17 +35,17 @@ Fa uns dotze o quinze anys, vivia a casa seva, al carrer principal de la ciutat,
 
 Fins aleshores, mentre el pare vivia, Ivan Dmítritx estudiava a la Universitat de Sant Petersburg. Rebia una pensió de seixanta o setanta rubles al mes i no tenia ni idea de què era la pobresa. Ara havia de capgirar de dalt a baix la seva vida. Es passava el dia, del matí al vespre, donant classes per quatre rals i fent feina de copista, i amb tot plegat passava gana, ja que tot el que guanyava ho enviava a la mare per mantenir-la. Ivan Dmítritx no va poder suportar aquella vida. Va perdre l'ànim i les forces i, deixant la universitat, se'n va tornar a casa.
 
-Allà, gràcies a unes influències, va aconseguir una plaça de mestre a l'escola de districte, però no es va entendre amb els companys, els alumnes no el volien i al cap de poc la va deixar. Va morir la mare. Durant sis mesos va estar sense feina i no va menjar res més que pa i aigua; després es va fer oficial de jutjat. Va conservar aquest càrrec fins que el van acomiadar per la malaltia.
+Allà, gràcies a unes influències, va aconseguir una plaça de mestre a l'escola de districte, però no es va entendre amb els companys, els alumnes no el volien i al cap de poc la va deixar. Va morir la mare. Durant sis mesos va estar sense feina i no va menjar res més que pa i aigua; després es va fer uixer de tribunal. Va conservar aquest càrrec fins que el van acomiadar per la malaltia.
 
 Ni tan sols de jove, quan era estudiant, havia fet mai la impressió d'estar del tot sa. Sempre havia estat pàl·lid, prim, propens a refredar-se; menjava poc i dormia malament. Una sola copa de vi li pujava al cap i el posava histèric. Sempre sentia la necessitat de tractar amb la gent, però, pel seu caràcter irritable i desconfiat, no va intimar mai gaire amb ningú i no tenia amics. Parlava sempre amb menyspreu dels seus conciutadans: deia que la seva ignorància grollera i la seva vida endormiscada, de bèstia, li semblaven repugnants i abominables. Parlava amb una veu de tenor forta, acalorada, i sempre o bé amb ràbia i indignació, o bé amb admiració i entusiasme, i sempre amb una sinceritat total. Fos quin fos el tema de conversa, ell el duia sempre al mateix punt: que a la ciutat la vida era avorrida i sufocant; que la societat no tenia cap interès elevat i arrossegava una vida grisa i sense sentit, amanida de violència, de llibertinatge groller i d'hipocresia; que els canalles anaven ben alimentats i ben vestits, mentre els homes honrats vivien al dia; que feien falta escoles, un diari local progressista, un teatre, conferències públiques, l'enllaç de les forces intel·lectuals; que la societat havia de veure els seus defectes i horroritzar-se'n. Quan jutjava la gent, carregava les tintes i feia servir només el blanc i el negre, sense cap matís; per a ell la humanitat es dividia en honrats i canalles, i entremig no hi havia res. De les dones i de l'amor parlava sempre amb passió i entusiasme, però mai no havia estat enamorat.
 
-Malgrat la duresa dels seus judicis i la seva nerviositat, l'estimaven, i a les seves esquenes l'anomenaven afectuosament Vània. La seva delicadesa natural, la seva obsequiositat, la seva educació, la seva puresa moral, i també el seu abric gastat, el seu aspecte feble i les desgràcies de la família, despertaven una sensació bondadosa, càlida i dolorosa. A més, era instruït i llegit; segons la manera de pensar dels ciutadans, ho sabia tot, i als seus ulls era una mena d'enciclopèdia ambulant.
+Malgrat la duresa dels seus judicis i la seva nerviositat, l'estimaven, i a les seves esquenes l'anomenaven afectuosament Vània. La seva delicadesa natural, la seva disposició a servir, la seva educació, la seva puresa moral, i també el seu abric gastat, el seu aspecte feble i les desgràcies de la família, despertaven una sensació bondadosa, càlida i dolorosa. A més, era instruït i llegit; segons la manera de pensar dels ciutadans, ho sabia tot, i als seus ulls era una mena d'enciclopèdia ambulant.
 
 Havia llegit moltíssim. Se'l veia al club, assegut, estirant-se nerviosament la barba i fullejant revistes i llibres; i per la cara es notava que no llegia, sinó que devorava les pàgines sense donar-se temps de mastegar el que llegia. Cal suposar que la lectura era una de les seves manies malaltisses, perquè es llançava amb la mateixa avidesa damunt de qualsevol cosa que li caigués a les mans, fins i tot els diaris i els calendaris de l'any passat. A casa llegia sempre ajagut.
 
 ## III
 
-Un matí de tardor, Ivan Dmítritx, amb el coll del capot aixecat, xipollejant pel fang, anava per carrerons i carrers de darrere a casa d'un artesà, a cobrar uns diners que li devien. Estava de mal humor, com sempre al matí. En un dels carrerons es va creuar amb dos presos amb grillons i quatre soldats amb fusells que els custodiaven. Ivan Dmítritx s'havia trobat molt sovint amb presos, i sempre li havien despertat compassió i malestar; però aquesta vegada la trobada li va fer una impressió estranya, peculiar. De cop, sense saber per què, li va semblar que també a ell el podien posar als grillons i endur-se'l així pel fang fins a la presó. Després de visitar l'artesà, tornant cap a casa, va trobar a prop de correus un comissari de policia conegut seu, que el va saludar i va caminar uns quants passos al seu costat, i, sense saber per què, això li va semblar sospitós. A casa, tot el dia no va poder treure's del cap els presos ni els soldats amb els fusells, i una inquietud interior inexplicable li impedia llegir i concentrar-se. Al vespre no va encendre el llum, i de nit no va poder dormir: no parava de pensar que podien detenir-lo, posar-li els grillons i tancar-lo a la presó. No sabia de cap mal que hagués fet, i podia estar segur que tampoc en el futur no cometria mai cap assassinat, cap incendi ni cap robatori; però, no és fàcil cometre un delicte sense voler, sense adonar-se'n? I no és sempre possible el fals testimoni i, al capdavall, l'error judicial? No debades l'experiència secular del poble senzill ensenya que ningú no n'està a cobert, ni de la misèria ni de la presó. Amb la manera com es porten ara els processos, l'error judicial és molt possible, i no hi ha de què estranyar-se'n. Les persones que tenen una relació oficial, professional, amb el sofriment dels altres —jutges, policies, metges— amb el temps, a còpia d'habituar-s'hi, es tornen tan insensibles que, encara que ho volguessin, no poden adoptar amb els seus clients cap altra actitud que la formal; en això no es diferencien en res del pagès que al corral degolla xais i vedells i no s'adona de la sang. Amb aquesta actitud formal i sense ànima davant la persona, el jutge només necessita una cosa: temps. Amb això en té prou per privar un innocent de tots els drets i condemnar-lo a treballs forçats. Només el temps que cal per complir unes quantes formalitats, que és el que el jutge cobra per fer, i després —tot s'ha acabat. Ja pots buscar, llavors, justícia i empara en aquesta ciutadeta bruta i miserable, a cent cinquanta milles de l'estació de ferrocarril més propera! I, de fet, no és absurd fins i tot pensar en la justícia, quan la societat accepta qualsevol violència com una necessitat racional i coherent, i qualsevol acte de clemència —per exemple, una sentència absolutòria— provoca una explosió de ressentiment i d'ànsia de venjança?
+Un matí de tardor, Ivan Dmítritx, amb el coll del capot aixecat, xipollejant pel fang, anava per carrerons i carrers de darrere a casa d'un artesà, a cobrar uns diners que li devien. Estava de mal humor, com sempre al matí. En un dels carrerons es va creuar amb dos presos amb grillons i quatre soldats amb fusells que els custodiaven. Ivan Dmítritx s'havia trobat molt sovint amb presos, i sempre li havien despertat compassió i malestar; però aquesta vegada la trobada li va fer una impressió estranya, peculiar. De cop, sense saber per què, li va semblar que també a ell el podien posar als grillons i endur-se'l així pel fang fins a la presó. Després de visitar l'artesà, tornant cap a casa, va trobar a prop de correus un comissari de policia conegut seu, que el va saludar i va caminar uns quants passos al seu costat, i, sense saber per què, això li va semblar sospitós. A casa, tot el dia no va poder treure's del cap els presos ni els soldats amb els fusells, i una inquietud interior inexplicable li impedia llegir i concentrar-se. Al vespre no va encendre el llum, i de nit no va poder dormir: no parava de pensar que podien detenir-lo, posar-li els grillons i tancar-lo a la presó. No sabia de cap mal que hagués fet, i podia estar segur que tampoc en el futur no cometria mai cap assassinat, cap incendi ni cap robatori; però, no és fàcil cometre un delicte sense voler, sense adonar-se'n? I no és sempre possible el fals testimoni i, al capdavall, l'error judicial? No debades l'experiència secular del poble senzill ensenya que ningú no n'està a cobert, ni de la misèria ni de la presó. Amb la manera com es porten ara els processos, l'error judicial és molt possible, i no hi ha de què estranyar-se. Les persones que tenen una relació oficial, professional, amb el sofriment dels altres —jutges, policies, metges— amb el temps, a còpia d'habituar-s'hi, es tornen tan insensibles que, encara que ho volguessin, no poden adoptar amb els seus clients cap altra actitud que la formal; en això no es diferencien en res del pagès que al corral degolla xais i vedells i no s'adona de la sang. Amb aquesta actitud formal i sense ànima davant la persona, el jutge només necessita una cosa: temps. Amb això en té prou per privar un innocent de tots els drets i condemnar-lo a treballs forçats. Només el temps que cal per complir unes quantes formalitats, que és el que el jutge cobra per fer, i després —tot s'ha acabat. Ja pots buscar, llavors, justícia i empara en aquesta ciutadeta bruta i miserable, a cent cinquanta milles de l'estació de ferrocarril més propera! I, de fet, no és absurd fins i tot pensar en la justícia, quan la societat accepta qualsevol violència com una necessitat racional i coherent, i qualsevol acte de clemència —per exemple, una sentència absolutòria— provoca una explosió de ressentiment i d'ànsia de venjança?
 
 L'endemà al matí Ivan Dmítritx es va llevar del llit espantat, amb la suor freda al front, plenament convençut que en qualsevol moment podien detenir-lo. Si els pensaments foscos del dia abans l'havien perseguit tant de temps, devia haver-hi alguna veritat en ells. Certament, no li haurien pogut venir al cap sense cap fonament.
 
@@ -67,13 +67,13 @@ Nikita, que és qui ha de netejar-lo, el pega brutalment, amb totes les forces, 
 
 El cinquè i últim habitant de la sala núm. 6 és un home d'estament menestral que havia estat classificador a correus: un homenet ros i prim, de cara bonàssa però una mica murri. A jutjar per la mirada clara i alegre dels seus ulls, serens i intel·ligents, deu portar al cap algun pensament agradable i guardar un secret important i plaent. Sota el coixí i sota el matalàs té una cosa que no ensenya a ningú, no per por que li la prenguin i li la robin, sinó per vergonya. De vegades s'acosta a la finestra, gira l'esquena als companys, es posa alguna cosa al pit i, abaixant el cap, la mira. Si en aquell moment algú s'hi acosta, es torba tot i s'arrenca del pit allò que tenia. Però no costa gaire d'endevinar el seu secret.
 
-—Felicite'm —diu sovint a Ivan Dmítritx—. M'han concedit l'orde de Sant Estanislau de segona classe, amb l'estel. La segona classe amb estel només es dóna a estrangers, però per alguna raó volen fer una excepció amb mi —diu somrient i arronsant les espatlles, desconcertat—. Confesso que això no m'ho esperava.
+—Feliciti'm —diu sovint a Ivan Dmítritx—. M'han concedit l'orde de Sant Estanislau de segona classe, amb l'estel. La segona classe amb estel només es dona a estrangers, però per alguna raó volen fer una excepció amb mi —diu somrient i arronsant les espatlles, desconcertat—. Confesso que això no m'ho esperava.
 
 —Jo d'aquestes coses no hi entenc res —respon Ivan Dmítritx, malhumorat.
 
 —Però sap què aconseguiré tard o d'hora? —insisteix l'antic classificador, entornant els ulls amb murrieria—. Segur que rebré l'«Estrella Polar» sueca. Aquest sí que és un orde pel qual val la pena esforçar-se: una creu blanca amb una cinta negra. És molt bonic.
 
-Potser enlloc més la vida no és tan monòtona com en aquest pavelló. Al matí, els malalts, tret del paralític i del pagès gras, es renten a l'entrada en una tina grossa i s'eixuguen amb les faldilles de la bata d'hospital. Després beuen te en gots de llauna que Nikita els porta de l'edifici principal. A cadascú li'n toca un got. Al migdia mengen sopa de col agra i gra bullit, i al vespre sopen el gra que ha sobrat del dinar. Entremig s'estiren al llit, dormen, miren per la finestra i van d'un racó a l'altre. I així cada dia. Fins i tot l'antic classificador parla sempre dels mateixos ordes.
+Potser enlloc més la vida no és tan monòtona com en aquest pavelló. Al matí, els malalts, tret del paralític i del pagès gras, es renten a l'entrada en una tina grossa i s'eixuguen amb els faldons de la bata d'hospital. Després beuen te en gots de llauna que Nikita els porta de l'edifici principal. A cadascú li'n toca un got. Al migdia mengen sopa de col agra i gra bullit, i al vespre sopen el gra que ha sobrat del dinar. Entremig s'estiren al llit, dormen, miren per la finestra i van d'un racó a l'altre. I així cada dia. Fins i tot l'antic classificador parla sempre dels mateixos ordes.
 
 A la sala núm. 6 poques vegades s'hi veuen cares noves. Fa temps que el doctor no hi ingressa cap malalt mental nou, i en aquest món són pocs els qui tenen afició a visitar manicomis. Cada dos mesos hi apareix Semion Lazàritx, el barber. Com talla els cabells als malalts, com l'ajuda Nikita i quin esvalot s'apodera dels bojos cada cop que arriba el barber, begut i somrient, no ho descriurem.
 
@@ -97,9 +97,9 @@ Quan Andrei Efímitx va arribar a la ciutat per fer-se càrrec del lloc, la «in
 
 Després de donar-hi un cop d'ull, Andrei Efímitx va arribar a la conclusió que l'hospital era una institució immoral i summament perjudicial per a la salut dels ciutadans. A parer seu, el més assenyat que es podia fer era deixar anar els malalts i tancar-lo. Però va pensar que la seva voluntat sola no bastava per fer-ho, i que a més seria inútil: si la brutícia física i moral desapareixia d'un lloc, només es traslladaria a un altre; calia esperar que s'assequés per si sola. A més, si la gent obre un hospital i el suporta, deu ser perquè el necessita; la superstició i totes les porqueries i abominacions de la vida quotidiana eren necessàries, ja que amb el temps acabaven donant alguna cosa de sensat, com el fem es converteix en terra negra. No hi havia res al món tan bo que no tingués alguna cosa de lleig en el seu origen.
 
-Quan va entrar en funcions, Andrei Efímitx, pel que semblava, no es va amoïnar gaire per les irregularitats de l'hospital. Només va demanar als infermers i a les infermeres que no dormissin a les sales, i va fer instal·lar dos armaris per a l'instrumental; l'administrador, l'ama de claus, el practicant i l'erisipela van continuar tal com eren.
+Quan va entrar en funcions, Andrei Efímitx, pel que semblava, no es va amoïnar gaire per les irregularitats de l'hospital. Només va demanar als infermers i a les infermeres que no dormissin a les sales, i va fer instal·lar dos armaris per a l'instrumental; l'intendent, l'ecònoma, el practicant i l'erisipela van continuar tal com eren.
 
-Andrei Efímitx estimava intensament la intel·ligència i l'honradesa, però no tenia prou voluntat ni confiança en el seu dret d'organitzar al seu voltant una vida intel·ligent i honrada. No sabia manar, ni prohibir, ni insistir. Era com si hagués fet el vot de no alçar mai la veu i de no fer servir mai l'imperatiu. Li costava dir «Aneu a buscar» o «Porteu»; quan volia menjar, tossia amb timidesa i deia a la cuinera: «I el te?…» o «I el dinar?…». Acomiadar l'administrador, dir-li que deixés de robar o suprimir d'una vegada aquell càrrec paràsit i innecessari, ho tenia del tot per sobre de les seves forces. Quan l'enganyaven o l'afalagaven, o li portaven a signar comptes que sabia falsejats, es posava vermell com un cranc i se sentia culpable, però signava igualment. Quan els malalts es queixaven de gana o de la rudesa de les infermeres, es torbava i murmurava amb aire culpable: «Bé, bé, ja ho miraré més endavant… Segurament hi ha algun malentès…»
+Andrei Efímitx estimava intensament la intel·ligència i l'honradesa, però no tenia prou voluntat ni confiança en el seu dret d'organitzar al seu voltant una vida intel·ligent i honrada. No sabia manar, ni prohibir, ni insistir. Era com si hagués fet el vot de no alçar mai la veu i de no fer servir mai l'imperatiu. Li costava dir «Aneu a buscar» o «Porteu»; quan volia menjar, tossia amb timidesa i deia a la cuinera: «I el te?…» o «I el dinar?…». Acomiadar l'intendent, dir-li que deixés de robar o suprimir d'una vegada aquell càrrec paràsit i innecessari, ho tenia del tot per sobre de les seves forces. Quan l'enganyaven o l'afalagaven, o li portaven a signar comptes que sabia falsejats, es posava vermell com un cranc i se sentia culpable, però signava igualment. Quan els malalts es queixaven de gana o de la rudesa de les infermeres, es torbava i murmurava amb aire culpable: «Bé, bé, ja ho miraré més endavant… Segurament hi ha algun malentès…»
 
 Al principi, Andrei Efímitx va treballar amb molt de zel. Visitava malalts cada dia, de bon matí fins a l'hora de dinar, feia operacions i fins i tot assistia parts. Les senyores deien d'ell que era atent i que tenia bon ull per al diagnòstic, sobretot de malalties de dones i de criatures. Però amb el temps la feina el va anar cansant, sense cap mena de dubte, per la monotonia i per la inutilitat tan evident. Avui es visiten trenta malalts, demà ja en són trenta-cinc, l'endemà quaranta, i així dia rere dia, any rere any, mentre la mortalitat a la ciutat no baixa i els malalts no deixen de venir. Ajudar de debò quaranta malalts entre el matí i l'hora de dinar és físicament impossible; per tant, només podia acabar en engany. Si en un any es visitaven dotze mil malalts, vist amb senzillesa, volia dir que dotze mil persones havien estat enganyades. Ingressar els casos greus a les sales i tractar-los segons els principis de la ciència també era impossible, perquè hi havia principis, però no hi havia ciència. I si deixava la filosofia de banda i seguia les normes al peu de la lletra, com feien els altres metges, calia sobretot neteja i ventilació en lloc de brutícia, aliments sans en lloc d'un brou de col agra pudent, i bons ajudants en lloc de lladres. I, ben mirat, per què impedir que la gent es mori, si la mort és el final normal i legítim de tothom? Què se'n treu, que un botiguer o un oficinista visqui cinc o deu anys més? Si l'objectiu de la medicina és alleujar el sofriment amb remeis, la pregunta s'imposa: per què alleujar-lo? Primer, perquè diuen que el sofriment porta l'home a la perfecció. I segon, perquè si la humanitat aprèn de debò a alleujar els seus patiments amb pastilles i gotes, abandonarà del tot la religió i la filosofia, on fins ara no només ha trobat protecció contra tota mena de mals, sinó fins i tot la felicitat. Puixkin va patir dolors terribles abans de morir; el pobre Heine va estar uns quants anys paralitzat. Per què, doncs, no hauria d'estar malalt algun Andrei Efímitx o alguna Matriona Savíxxna, si les seves vides no tenien res d'important i haurien estat del tot buides, com la vida d'una amiba, si no fos pel sofriment?
 
@@ -119,27 +119,27 @@ Andrei Efímitx no feia mai cap operació durant la consulta; feia temps que ho 
 
 Aviat el cansaven la timidesa dels malalts i les seves explicacions embolicades, la proximitat del devot Serguei Serguéitx, els retrats de les parets i les seves pròpies preguntes, les mateixes que feia de vint anys ençà. I se n'anava després de veure cinc o sis malalts. Els altres els atenia l'ajudant quan ell no hi era.
 
-Amb el plaer de pensar que, gràcies a Déu, ara no tenia consulta particular i que ningú no l'interrompria, Andrei Iefímitx s'asseia a taula tot just arribar a casa i agafava un llibre. Llegia molt i sempre amb delit. La meitat del sou se n'anava en llibres, i de les sis habitacions de la casa, tres eren plenes de llibres i de revistes velles. Els que més li agradaven eren els d'història i de filosofia; l'única publicació de medicina a què estava subscrit era _El Metge_, que sempre començava per les últimes pàgines. Podia llegir durant hores seguides, sense parar ni cansar-se. No llegia tan de pressa ni d'una revolada com feia abans Ivan Dmítritx, sinó amb calma i atenció, aturant-se sovint en un passatge que li agradava o que no acabava d'entendre. Al costat dels llibres hi havia sempre una garrafa de vodka, i al seu costat, damunt del tapet de drap verd, sense plat, un cogombre salat o una poma en salmorra. Cada mitja hora s'abocava una copa de vodka i se la bevia sense treure els ulls del llibre. Després, sense mirar, buscava el cogombre a les palpentes i en mossegava un tros.
+Amb el plaer de pensar que, gràcies a Déu, ara no tenia consulta particular i que ningú no l'interrompria, Andrei Efímitx s'asseia a taula tot just arribar a casa i agafava un llibre. Llegia molt i sempre amb delit. La meitat del sou se n'anava en llibres, i de les sis habitacions de la casa, tres eren plenes de llibres i de revistes velles. Els que més li agradaven eren els d'història i de filosofia; l'única publicació de medicina a què estava subscrit era _El Metge_, que sempre començava per les últimes pàgines. Podia llegir durant hores seguides, sense parar ni cansar-se. No llegia tan de pressa ni d'una revolada com feia abans Ivan Dmítritx, sinó amb calma i atenció, aturant-se sovint en un passatge que li agradava o que no acabava d'entendre. Al costat dels llibres hi havia sempre una garrafa de vodka, i al seu costat, damunt del tapet de drap verd, sense plat, un cogombre salat o una poma en salmorra. Cada mitja hora s'abocava una copa de vodka i se la bevia sense treure els ulls del llibre. Després, sense mirar, buscava el cogombre a les palpentes i en mossegava un tros.
 
 A les tres s'acostava amb precaució a la porta de la cuina, tossia i deia:
 
 —Dariuixka, què hi ha per dinar?...
 
-Després de dinar —un dinar més aviat pobre i servit sense gaire cura—, Andrei Iefímitx anava amunt i avall per les habitacions amb els braços plegats, pensant. El rellotge tocava les quatre, després les cinc, i ell continuava caminant i pensant. De tant en tant la porta de la cuina cruixia i hi apareixia la cara vermella i endormiscada de la Dariuixka.
+Després de dinar —un dinar més aviat pobre i servit sense gaire cura—, Andrei Efímitx anava amunt i avall per les habitacions amb els braços plegats, pensant. El rellotge tocava les quatre, després les cinc, i ell continuava caminant i pensant. De tant en tant la porta de la cuina cruixia i hi apareixia la cara vermella i endormiscada de la Dariuixka.
 
-—Andrei Iefímitx, no és hora de la cervesa? —preguntava ella, preocupada.
+—Andrei Efímitx, no és hora de la cervesa? —preguntava ella, preocupada.
 
 —No, encara no... —responia ell—. Esperaré una mica... Esperaré una mica...
 
-Cap al vespre venia el director de correus, Mikhaïl Averiànitx, l'única persona de la ciutat la companyia de la qual no avorria Andrei Iefímitx. Mikhaïl Averiànitx havia estat un terratinent molt ric i havia servit a la cavalleria, però s'havia arruïnat, i la misèria l'havia obligat a posar-se a Correus ja d'edat avançada. Tenia un aspecte sa i vigorós, unes patilles grises ben poblades, maneres d'home refinat i una veu forta i agradable. Era bonàs i sensible, però de geni viu. Quan algú a l'oficina protestava, mostrava el seu desacord o fins i tot començava a discutir, Mikhaïl Averiànitx es posava vermell com un tomàquet, tremolava de cap a peus i cridava amb veu de tro: «Silenci!». Per això feia temps que Correus tenia fama de ser un lloc on feia por anar. Mikhaïl Averiànitx estimava i respectava Andrei Iefímitx per la seva cultura i per l'altesa del seu esperit; als altres habitants de la ciutat els tractava amb displicència, com si fossin subordinats seus.
+Cap al vespre venia el director de correus, Mikhaïl Averiànitx, l'única persona de la ciutat la companyia de la qual no avorria Andrei Efímitx. Mikhaïl Averiànitx havia estat un terratinent molt ric i havia servit a la cavalleria, però s'havia arruïnat, i la misèria l'havia obligat a posar-se a Correus ja d'edat avançada. Tenia un aspecte sa i vigorós, unes patilles grises ben poblades, maneres d'home refinat i una veu forta i agradable. Era bonàs i sensible, però de geni viu. Quan algú a l'oficina protestava, mostrava el seu desacord o fins i tot començava a discutir, Mikhaïl Averiànitx es posava vermell com un tomàquet, tremolava de cap a peus i cridava amb veu de tro: «Silenci!». Per això feia temps que Correus tenia fama de ser un lloc on feia por anar. Mikhaïl Averiànitx estimava i respectava Andrei Efímitx per la seva cultura i per l'altesa del seu esperit; als altres habitants de la ciutat els tractava amb displicència, com si fossin subordinats seus.
 
-—Aquí em teniu —deia en entrar a casa d'Andrei Iefímitx—. Bona tarda, estimat amic! Segur que ja n'esteu fart, de mi, oi?
+—Aquí em teniu —deia en entrar a casa d'Andrei Efímitx—. Bona tarda, estimat amic! Segur que ja n'esteu fart, de mi, oi?
 
 —Al contrari, n'estic encantat —va dir el metge—. Sempre em fa goig de veure-us.
 
 Els dos amics s'asseien al sofà del despatx i durant una estona fumaven en silenci.
 
-—Dariuixka, i la cervesa? —deia Andrei Iefímitx.
+—Dariuixka, i la cervesa? —deia Andrei Efímitx.
 
 Es bevien la primera ampolla encara sense parlar: el metge, capficat, i Mikhaïl Averiànitx amb la cara alegre i animada, com un home que té alguna cosa molt interessant per explicar. Sempre era el metge qui començava la conversa.
 
@@ -161,27 +161,27 @@ I es posava a explicar com de sana, d'entretinguda i d'interessant havia estat l
 
 «I com bevíem! I com menjàvem! I quins liberals tan desfermats que érem!»
 
-Andreï Iefímitx l'escoltava sense sentir-lo; sorbia la cervesa, absort en els seus pensaments.
+Andrei Efímitx l'escoltava sense sentir-lo; sorbia la cervesa, absort en els seus pensaments.
 
-«Sovint somnio en gent intel·lectual i en converses amb ells», va dir de sobte, interrompent Mihaïl Averiànitx. «El meu pare em va donar una educació excel·lent, però, sota la influència de les idees dels anys seixanta, em va obligar a fer-me metge. Crec que, si aleshores no l'hagués obeït, ara em trobaria en ple cor del moviment intel·lectual. Probablement seria membre d'alguna universitat. És clar que també l'intel·lecte és passatger, no pas etern, però ja sap per què li tinc aquesta debilitat. La vida és una trampa irritant. Quan un home que pensa arriba a la maduresa i assoleix la plena consciència, no pot evitar de sentir-se dins d'una trampa de la qual no hi ha sortida. De fet, unes circumstàncies fortuïtes el criden, sense que ell triï, del no-res a la vida... per què? Intenta descobrir el sentit i la finalitat de la seva existència, però no li diuen res, o li diuen absurds. Truca i no li obren. Li arriba la mort, també sense que ell triï. I així, com a la presó els homes units per la desgràcia comuna se senten més alleujats quan estan junts, tampoc no s'adverteix la trampa de la vida quan es troben persones inclinades a l'anàlisi i a la generalització, i passen el temps intercanviant idees altives i lliures. En aquest sentit, l'intel·lecte és una font de gaudi que res no pot substituir.»
+«Sovint somnio en gent intel·lectual i en converses amb ells», va dir de sobte, interrompent Mikhaïl Averiànitx. «El meu pare em va donar una educació excel·lent, però, sota la influència de les idees dels anys seixanta, em va obligar a fer-me metge. Crec que, si aleshores no l'hagués obeït, ara em trobaria en ple cor del moviment intel·lectual. Probablement seria membre d'alguna universitat. És clar que també l'intel·lecte és passatger, no pas etern, però ja sap per què li tinc aquesta debilitat. La vida és una trampa irritant. Quan un home que pensa arriba a la maduresa i assoleix la plena consciència, no pot evitar de sentir-se dins d'una trampa de la qual no hi ha sortida. De fet, unes circumstàncies fortuïtes el criden, sense que ell triï, del no-res a la vida... per què? Intenta descobrir el sentit i la finalitat de la seva existència, però no li diuen res, o li diuen absurds. Truca i no li obren. Li arriba la mort, també sense que ell triï. I així, com a la presó els homes units per la desgràcia comuna se senten més alleujats quan estan junts, tampoc no s'adverteix la trampa de la vida quan es troben persones inclinades a l'anàlisi i a la generalització, i passen el temps intercanviant idees altives i lliures. En aquest sentit, l'intel·lecte és una font de gaudi que res no pot substituir.»
 
 «Ben cert.»
 
-Sense mirar el seu amic a la cara, Andrei Efímitx continuava, a poc a poc i amb pauses, parlant de la gent intel·lectual i de les converses amb ells, i Mihaïl Averiànitx l'escoltava amb atenció i assentia: «Ben cert.»
+Sense mirar el seu amic a la cara, Andrei Efímitx continuava, a poc a poc i amb pauses, parlant de la gent intel·lectual i de les converses amb ells, i Mikhaïl Averiànitx l'escoltava amb atenció i assentia: «Ben cert.»
 
 «I vostè no creu en la immortalitat de l'ànima?», li preguntava de sobte.
 
-«No, benvolgut Mihaïl Averiànitx. No hi crec, ni tinc cap motiu per creure-hi.»
+«No, benvolgut Mikhaïl Averiànitx. No hi crec, ni tinc cap motiu per creure-hi.»
 
 «He de confessar que jo també en dubto. I, tanmateix, tinc la sensació que no moriré mai. Ai, penso: "Vell carcamal, ja és hora que et morissis!" Però dins l'ànima hi ha una veueta que diu: "No t'ho creguis; no moriràs."»
 
-Passades les nou, Mihaïl Averiànitx se n'anava. Mentre es posava l'abric de pell al rebedor, deia amb un sospir:
+Passades les nou, Mikhaïl Averiànitx se n'anava. Mentre es posava l'abric de pell al rebedor, deia amb un sospir:
 
 «Però, de debò, a quin racó de món ens ha dut el destí! I el pitjor de tot és haver de morir aquí. Ai!...»
 
 ## VII
 
-Després d'acompanyar l'amic a la porta, Andrei Efímitx tornava a seure a la taula i es posava a llegir. La quietud del vespre, i més tard de la nit, no la trencava cap soroll. Semblava que el temps s'hagués aturat i covés el llibre amb el doctor, i que al món no existís res més que els llibres i la llàntia de pantalla verda. La cara tosca, de pagès, del doctor s'il·luminava a poc a poc amb un somriure de delit i d'entusiasme davant els progressos de l'intel·lecte humà. Ai, per què l'home no és immortal?, pensava. Per a què serveixen els centres del cervell i les circumvolucions, per a què la vista, la parla, la consciència de si mateix, el geni, si tot ha d'anar a parar a la terra? Si al capdavall s'ha de refredar amb l'escorça terrestre i després ha de volar durant milions d'anys al voltant del sol, sense sentit ni objectiu? Per a fer-ho no calia pas treure del no-res l'home, amb el seu intel·lecte elevat, gairebé diví, per a tornar-lo després fang, com si fos una burla. La transmutació de les substàncies! Però quina covardia, consolar-se amb aquest succedani barat de la immortalitat! Els processos inconscients de la natura són inferiors fins i tot a l'estupidesa de l'home. En l'estupidesa hi ha, si més no, consciència i voluntat; en aquells processos, en canvi, no hi ha absolutament res. Només el covard, que té més por de la mort que no pas dignitat, es pot consolar pensant que algun dia el seu cos tornarà a viure en l'herba, en les pedres, en el gripau. Cercar la pròpia immortalitat en la transmutació de les substàncies és tan estrany com profetitzar un futur brillant per a l'estoig quan un violí preciós s'ha trencat i ha quedat inservible.
+Després d'acompanyar l'amic a la porta, Andrei Efímitx tornava a seure a la taula i es posava a llegir. La quietud del vespre, i més tard de la nit, no la trencava cap soroll. Semblava que el temps s'hagués aturat i que rumiés amb el doctor sobre el llibre, i que al món no existís res més que els llibres i la llàntia de pantalla verda. La cara tosca, de pagès, del doctor s'il·luminava a poc a poc amb un somriure de delit i d'entusiasme davant els progressos de l'intel·lecte humà. Ai, per què l'home no és immortal?, pensava. Per a què serveixen els centres del cervell i les circumvolucions, per a què la vista, la parla, la consciència de si mateix, el geni, si tot ha d'anar a parar a la terra? Si al capdavall s'ha de refredar amb l'escorça terrestre i després ha de volar durant milions d'anys al voltant del sol, sense sentit ni objectiu? Per a fer-ho no calia pas treure del no-res l'home, amb el seu intel·lecte elevat, gairebé diví, per a tornar-lo després fang, com si fos una burla. La transmutació de les substàncies! Però quina covardia, consolar-se amb aquest succedani barat de la immortalitat! Els processos inconscients de la natura són inferiors fins i tot a l'estupidesa de l'home. En l'estupidesa hi ha, si més no, consciència i voluntat; en aquells processos, en canvi, no hi ha absolutament res. Només el covard, que té més por de la mort que no pas dignitat, es pot consolar pensant que algun dia el seu cos tornarà a viure en l'herba, en les pedres, en el gripau. Cercar la pròpia immortalitat en la transmutació de les substàncies és tan estrany com profetitzar un futur brillant per a l'estoig quan un violí preciós s'ha trencat i ha quedat inservible.
 
 Quan el rellotge feia les hores, Andrei Efímitx es reclinava a la cadira i tancava els ulls per pensar una estona. I, sota la influència de les belles idees que havia llegit, sense adonar-se'n evocava el passat i el present. El passat era odiós; millor no pensar-hi. I el present era igual que el passat. Sabia que, en el mateix moment que els seus pensaments flotaven amb la terra freda al voltant del sol, a l'edifici principal, vora casa seva, hi havia gent que patia entre la malaltia i la immundícia. Potser algú no podia dormir i feia la guerra als insectes, algú s'infectava d'erisipela o gemegava per un embenat massa estret. Potser els malalts jugaven a cartes amb les infermeres i bevien vodka. Segons l'informe anual, dotze mil persones havien estat enganyades. Tot l'hospital es sostenia, com vint anys enrere, sobre el robatori, la brutícia, els escàndols, les xafarderies i un curanderisme groller. I, com abans, era una institució immoral, summament nociva per a la salut dels habitants. Sabia que Nikita pegava als malalts darrere les finestres amb reixes de la sala núm. 6, i que Moiseika recorria cada dia la ciutat demanant caritat.
 
@@ -191,19 +191,19 @@ La psiquiatria, amb la seva classificació moderna de les malalties mentals i el
 
 —Però, després de tot, què hi fa? —es preguntava l'Andrei Efímitx, obrint els ulls—. Hi ha el sistema antisèptic, hi ha Koch, hi ha Pasteur, però la realitat de fons no ha canviat gens: la malaltia i la mortalitat continuen sent les mateixes. Als bojos els organitzen balls i festes, però tot i així no els deixen anar. Per tant, tot és ximpleria i vanitat, i entre la millor clínica de Viena i el meu hospital no hi ha cap diferència real.
 
-Però l'abatiment i un sentiment semblant a l'enveja no el deixaven restar indiferent. Devia ser pel cansament. El cap, pesant, se li va ensorrar sobre el llibre. Es va posar les mans sota la cara perquè fos més tou, i va pensar: «Serveixo en una institució perniciosa i cobro un sou de gent a qui enganyo. No sóc honrat, però és que jo, per mi mateix, no sóc res. Només sóc una part d'un mal social inevitable: tots els funcionaris d'aquí són perniciosos i cobren el sou per no fer res... Així que de la meva deshonestedat no en tinc la culpa jo, sinó l'època... Si hagués nascut dos-cents anys més tard, hauria estat diferent...»
+Però l'abatiment i un sentiment semblant a l'enveja no el deixaven restar indiferent. Devia ser pel cansament. El cap, pesant, se li va ensorrar sobre el llibre. Es va posar les mans sota la cara perquè fos més tou, i va pensar: «Serveixo en una institució perniciosa i cobro un sou de gent a qui enganyo. No soc honrat, però és que jo, per mi mateix, no soc res. Només soc una part d'un mal social inevitable: tots els funcionaris d'aquí són perniciosos i cobren el sou per no fer res... Així que de la meva deshonestedat no en tinc la culpa jo, sinó l'època... Si hagués nascut dos-cents anys més tard, hauria estat diferent...»
 
 Quan van tocar les tres, apagava la llàntia i se n'anava al dormitori. No tenia son.
 
 ## VIII
 
-Dos anys abans, el zemstvo, en un moment de liberalisme, havia decidit assignar tres-cents rubles l'any per pagar un servei mèdic addicional a la ciutat fins que s'obrís l'hospital del zemstvo. Per ajudar Andrei Efímitx van fer venir el metge del districte, Ievgueni Fiódorovitx Khobotov. Era un home molt jove, que encara no havia fet els trenta, alt i moreno, de pòmuls amples i ulls petits. Els seus avantpassats devien venir d'alguna de les moltes ètnies no russes de l'Imperi. Va arribar a la ciutat sense un ral, amb una maleta petita i una dona jove de faccions corrents a qui anomenava la seva cuinera. La dona tenia un nen de pit. Ievgueni Fiódorovitx anava amb gorra de visera i botes altes, i a l'hivern es posava una pelliça. Es va fer molt amic de Serguei Serguèitx, l'ajudant mèdic, i del tresorer, però es mantenia apartat dels altres funcionaris i, no se sap per què, els anomenava aristòcrates. A casa només tenia un llibre: «Les darreres receptes de la clínica de Viena per a l'any 1881». Quan anava a veure un malalt, sempre se l'emportava. Al vespre jugava a billar al club; les cartes no li agradaven. Quan parlava, li agradava molt fer servir expressions com «un sidral que no s'acaba», «coba de beata», «deixeu-vos de punyetes…».
+Dos anys abans, el zemstvo, en un moment de liberalisme, havia decidit assignar tres-cents rubles l'any per pagar un servei mèdic addicional a la ciutat fins que s'obrís l'hospital del zemstvo. Per ajudar Andrei Efímitx van fer venir el metge del districte, Ievgueni Fiódorovitx Khobotov. Era un home molt jove, que encara no havia fet els trenta, alt i moreno, de pòmuls amples i ulls petits. Els seus avantpassats devien venir d'alguna de les moltes ètnies no russes de l'Imperi. Va arribar a la ciutat sense un ral, amb una maleta petita i una dona jove de faccions corrents a qui anomenava la seva cuinera. La dona tenia un nen de pit. Ievgueni Fiódorovitx anava amb gorra de visera i botes altes, i a l'hivern es posava una pelliça. Es va fer molt amic de Serguei Serguéitx, l'ajudant mèdic, i del tresorer, però es mantenia apartat dels altres funcionaris i, no se sap per què, els anomenava aristòcrates. A casa només tenia un llibre: «Les darreres receptes de la clínica de Viena per a l'any 1881». Quan anava a veure un malalt, sempre se l'emportava. Al vespre jugava a billar al club; les cartes no li agradaven. Quan parlava, li agradava molt fer servir expressions com «un sidral que no s'acaba», «coba de beata», «deixeu-vos de punyetes…».
 
 Visitava l'hospital dues vegades per setmana, feia la ronda de les sales i atenia els malalts ambulatoris. L'absència total d'antisèpsia i les ventoses l'indignaven, però no hi va introduir cap sistema nou, perquè temia ofendre Andrei Efímitx. Considerava el seu col·lega un vell murri, sospitava que tenia una bona fortuna i l'envejava en secret. Li hauria vingut de gust ocupar el seu lloc.
 
 ## IX
 
-Un vespre de primavera, cap a finals de març, quan ja no quedava neu a terra i els estornells cantaven al jardí de l'hospital, el metge va sortir a acompanyar fins a la porta el seu amic, el cap de correus. Just aleshores entrava al pati el jueu Moissèika, que tornava amb el seu botí. No portava gorra, i als peus nus duia unes galoges; a la mà, una bosseta de monedes de coure.
+Un vespre de primavera, cap a finals de març, quan ja no quedava neu a terra i els estornells cantaven al jardí de l'hospital, el metge va sortir a acompanyar fins a la porta el seu amic, el cap de correus. Just aleshores entrava al pati el jueu Moiseika, que tornava amb el seu botí. No portava gorra, i als peus nus duia unes galoges; a la mà, una bosseta de monedes de coure.
 
 —Doneu-me un copec! —va dir al metge, somrient i tremolant de fred.
 
@@ -235,13 +235,13 @@ Andrei Efímitx, en sentir-ho, va mirar cap a la sala des del vestíbul i va pre
 
 —Perquè està malalt.
 
-—Sí, estic malalt. Però vostè sap que desenes, centenars de bojos van pel món en llibertat només perquè la seva ignorància no sap distingir-los dels sans. Per què hem d'estar tancats aquí jo i aquests desgraciats, com a bocs expiatoris pels altres? Vostè, el seu ajudant, l'ecònom i tota la xusma del seu hospital són, moralment, infinitament inferiors a qualsevol de nosaltres. Per què, doncs, ens tanquen a nosaltres i no a ells? On és la lògica?
+—Sí, estic malalt. Però vostè sap que desenes, centenars de bojos van pel món en llibertat només perquè la seva ignorància no sap distingir-los dels sans. Per què hem d'estar tancats aquí jo i aquests desgraciats, com a bocs expiatoris per als altres? Vostè, el seu ajudant, l'intendent i tota la xusma del seu hospital són, moralment, infinitament inferiors a qualsevol de nosaltres. Per què, doncs, ens tanquen a nosaltres i no a ells? On és la lògica?
 
 —Aquí la moral i la lògica no hi compten, tot depèn de l'atzar. Qui està tancat, s'hi ha de quedar, i qui no ho està, pot anar lliure, i ja està. Que jo sigui metge i vostè un malalt mental no té res de moral ni de lògica: només és pura casualitat.
 
 —Aquestes bajanades no les entenc... —va dir Ivan Dmítritx amb veu sorda, i es va asseure al llit.
 
-Moisseika, a qui Nikita no s'atrevia a escorcollar davant del doctor, va estendre sobre el llit trossets de pa, paperets i ossets, i, tremolant encara de fred, va començar a dir ràpidament, amb to de cantarella, alguna cosa en jiddisch. Probablement s'imaginava que havia obert una botiga.
+Moiseika, a qui Nikita no s'atrevia a escorcollar davant del doctor, va estendre sobre el llit trossets de pa, paperets i ossets, i, tremolant encara de fred, va començar a dir ràpidament, amb to de cantarella, alguna cosa en jiddisch. Probablement s'imaginava que havia obert una botiga.
 
 —Deixi'm sortir —va dir Ivan Dmítritx, i la veu li tremolava.
 
@@ -259,7 +259,7 @@ A Andrei Efímitx li agradaven la veu d'Ivan Dmítritx i la seva cara jove i int
 
 —No serveix a ningú.
 
-—Mentre hi hagi presons i manicomis, hi ha d'haver algú tancat. Si no és vostè, sóc jo. Si no sóc jo, serà un tercer. Quan, en un futur llunyà, ja no hi hagi ni presons ni manicomis, no hi haurà reixes a les finestres ni bates d'hospital. Naturalment, aquest temps arribarà tard o d'hora.
+—Mentre hi hagi presons i manicomis, hi ha d'haver algú tancat. Si no és vostè, soc jo. Si no soc jo, serà un tercer. Esperi que, en un futur llunyà, ja no hi hagi ni presons ni manicomis, no hi haurà reixes a les finestres ni bates d'hospital. Naturalment, aquest temps arribarà tard o d'hora.
 
 Ivan Dmítritx va somriure irònicament.
 
@@ -269,7 +269,7 @@ Amb els ulls guspirejants, Ivan Dmítritx es va aixecar i, estenent les mans cap
 
 —Des de darrere d'aquestes reixes us beneeixo! Visca la veritat i la justícia! M'alegro!
 
-—No hi veig cap motiu especial per alegrar-me'n —va dir Andreï Efímitx, que va trobar teatral el gest d'Ivan Dmítritx, tot i que li havia agradat molt—. Ja no hi haurà presons ni manicomis, i la veritat, tal com acaba de dir, triomfarà; però la realitat de les coses, ja ho sap, no canviarà, les lleis de la natura seguiran sent les mateixes. La gent patirà, envellirà i morirà igual que ara. Per magnífica que sigui l'alba que il·lumini la seva vida, al capdavall, el clavaran dins d'un taüt i el llançaran a un forat.
+—No hi veig cap motiu especial per alegrar-me'n —va dir Andrei Efímitx, que va trobar teatral el gest d'Ivan Dmítritx, tot i que li havia agradat molt—. Ja no hi haurà presons ni manicomis, i la veritat, tal com acaba de dir, triomfarà; però la realitat de les coses, ja ho sap, no canviarà, les lleis de la natura seguiran sent les mateixes. La gent patirà, envellirà i morirà igual que ara. Per magnífica que sigui l'alba que il·lumini la seva vida, al capdavall, el clavaran dins d'un taüt i el llançaran a un forat.
 
 —I la immortalitat?
 
@@ -277,7 +277,7 @@ Amb els ulls guspirejants, Ivan Dmítritx es va aixecar i, estenent les mans cap
 
 —Vostè no hi creu, però jo sí. Algú, Dostoievski o Voltaire, va dir que si Déu no existís, els homes l'haurien inventat. I jo crec fermament que, si no hi ha immortalitat, tard o d'hora el gran intel·lecte de l'home l'inventarà.
 
-—Ben dit —va observar Andreï Efímitx, somrient de plaer—. Està bé que tingui fe. Amb una creença així es pot viure feliç fins i tot tancat entre quatre parets. Ha fet estudis, suposo?
+—Ben dit —va observar Andrei Efímitx, somrient de plaer—. Està bé que tingui fe. Amb una creença així es pot viure feliç fins i tot tancat entre quatre parets. Ha fet estudis, suposo?
 
 —Sí, vaig anar a la universitat, però no vaig acabar els estudis.
 
@@ -287,7 +287,7 @@ Amb els ulls guspirejants, Ivan Dmítritx es va aixecar i, estenent les mans cap
 
 Va caminar amunt i avall per la sala, neguitós, i va dir abaixant la veu:
 
-—Quan somio, em persegueixen fantasmes. Em vénen persones, sento veus i música, i m'imagino que camino pels boscos o vora el mar, i tinc unes ganes tan apassionades de moviment, d'interessos... Vinga, digui'm, quines notícies hi ha? —va preguntar Ivan Dmítritx—. Què passa?
+—Quan somio, em persegueixen fantasmes. Em venen persones, sento veus i música, i m'imagino que camino pels boscos o vora el mar, i tinc unes ganes tan apassionades de moviment, d'interessos... Vinga, digui'm, quines notícies hi ha? —va preguntar Ivan Dmítritx—. Què passa?
 
 —Vol saber de la ciutat o en general?
 
@@ -303,48 +303,48 @@ Va caminar amunt i avall per la sala, neguitós, i va dir abaixant la veu:
 
 A la sala ja era fosc. El doctor es va aixecar i, dret, es va posar a explicar què s'escrivia a l'estranger i a Rússia, i quina era la tendència del pensament en aquell moment. Ivan Dmítritx l'escoltava amb atenció i li feia preguntes, però de sobte, com si s'hagués recordat d'alguna cosa terrible, es va agafar el cap amb les mans i es va tombar al llit d'esquena al doctor.
 
-—Què té? —va preguntar Andrei Iefímitx.
+—Què té? —va preguntar Andrei Efímitx.
 
-—No sentirà ni una paraula més de la meva boca —va dir Ivan Dmítritx amb mal modo—. Deixi'm en pau.
+—No sentirà ni una paraula més de la meva boca —va dir Ivan Dmítritx de males maneres—. Deixi'm en pau.
 
 —Per què?
 
 —Li ho dic: deixi'm en pau. Per quin dimoni s'hi encabota?
 
-Andrei Iefímitx va arronsar les espatlles, va sospirar i va sortir. Mentre travessava el vestíbul, va dir:
+Andrei Efímitx va arronsar les espatlles, va sospirar i va sortir. Mentre travessava el vestíbul, va dir:
 
 —Nikita, podríeu netejar una mica aquí... Fa una pudor de tancat terrible.
 
 —Sí, senyoria.
 
-«Quin jove més agradable!», pensava Andrei Iefímitx tornant cap a casa seva. «En tots els anys que fa que visc aquí, crec que és el primer amb qui es pot parlar. Sap raonar i s'interessa just pel que cal.»
+«Quin jove més agradable!», pensava Andrei Efímitx tornant cap a casa seva. «En tots els anys que fa que visc aquí, crec que és el primer amb qui es pot parlar. Sap raonar i s'interessa just pel que cal.»
 
 Mentre llegia, i més tard, quan ja anava a dormir, no va parar de pensar en Ivan Dmítritx. L'endemà, en despertar-se, va recordar que el dia abans havia conegut un home intel·ligent i interessant, i va decidir tornar-lo a veure tan aviat com pogués.
 
 ## X
 Ivan Dmítritx estava ajagut en la mateixa posició que el dia abans: el cap agafat amb les dues mans i les cames arronsades. No se li veia la cara.
 
-—Bon dia, amic meu —va dir Andrei Iefímitx—. No dorm, oi?
+—Bon dia, amic meu —va dir Andrei Efímitx—. No dorm, oi?
 
-—En primer lloc, no sóc amic seu —va articular Ivan Dmítritx dins el coixí—, i, en segon lloc, no s'esforci, que no en trauria ni una paraula.
+—En primer lloc, no soc amic seu —va articular Ivan Dmítritx dins el coixí—, i, en segon lloc, no s'esforci, que no en trauria ni una paraula.
 
-—Quin cas —va murmurar Andrei Iefímitx, desconcertat—. Ahir vam parlar tan tranquils, i de cop, no sé per què, es va ofendre i va deixar la conversa a mitges... Potser em vaig expressar malament, o potser vaig deixar anar alguna idea que no lliga amb les seves conviccions...
+—Quin cas —va murmurar Andrei Efímitx, desconcertat—. Ahir vam parlar tan tranquils, i de cop, no sé per què, es va ofendre i va deixar la conversa a mitges... Potser em vaig expressar malament, o potser vaig deixar anar alguna idea que no lliga amb les seves conviccions...
 
 —Sí, ja ho crec, una idea de les bones! —va dir Ivan Dmítritx, que s'havia assegut i mirava el doctor amb ironia i inquietud. Tenia els ulls vermells—. Vagi a espiar i a sondejar a un altre lloc, que aquí no li serveix de res. Ja vaig saber ahir a què havia vingut.
 
 —Quina fantasia més estranya —va riure el doctor—. Així, doncs, vostè em pren per un espia?
 
-—Sí, el prenc... Un espia, o un metge a qui han encarregat de provar-me; tant se val...
+—Sí, ja ho crec... Un espia, o un metge a qui han encarregat de provar-me; tant se val...
 
 —Escolti, perdoni, però quin home més estrafolari que és, de debò!
 
-El doctor es va asseure a l'escambell, al costat del llit, i va gronxar el cap amb reprovació.
+El doctor es va asseure a l'escambell, al costat del llit, i va moure el cap amb reprovació.
 
 —Però suposem que té raó —va dir—, suposem que jo intento enganyar-lo a traïció perquè digui alguna cosa i després denunciar-lo a la policia. L'arrestarien i el jutjarien. Però, estaria pitjor, jutjat i a la presó, que no pas aquí? Si l'envien desterrat a un poblament, o fins i tot a treballs forçats, seria pitjor que estar tancat en aquesta sala? Em sembla que no seria pitjor... Doncs de què té por?
 
 Aquestes paraules van fer efecte, evidentment, a Ivan Dmítritx. Es va asseure tranquil·lament.
 
-Eren entre les quatre i les cinc de la tarda, l'hora en què Andrei Efímitx solia passejar amunt i avall per les seves habitacions i la Daruixka li preguntava si no era hora de la cervesa. Feia un dia serè i clar.
+Eren entre les quatre i les cinc de la tarda, l'hora en què Andrei Efímitx solia passejar amunt i avall per les seves habitacions i la Dariuixka li preguntava si no era hora de la cervesa. Feia un dia serè i clar.
 
 —He sortit a passejar després de dinar i he vingut a parar aquí, com veu —va dir el doctor—. Ja és primavera de debò.
 
@@ -374,11 +374,11 @@ Després de l'excitació del dia abans, estava esgotat i abatut, i parlava a con
 
 —No. Es pot ser insensible al fred, com a qualsevol altre dolor. Marc Aureli diu: «El dolor és una idea vívida del dolor; fes un esforç de voluntat per canviar aquesta idea, descarta-la, deixa de queixar-te, i el dolor desapareixerà.» Això és cert. L'home savi, o simplement l'home reflexiu i assenyat, es distingeix precisament pel seu menyspreu del sofriment; sempre està content i no s'estranya de res.
 
-—Doncs sóc un idiota, perquè pateixo, estic descontent i m'estranya la vilesa de la gent.
+—Doncs soc un idiota, perquè pateixo, estic descontent i m'estranya la vilesa de la gent.
 
 —S'equivoca. Si hi reflexionés més, entendria com és d'insignificant tot aquest món exterior que ens agita. Cal esforçar-se per comprendre la vida, i en això hi ha la felicitat veritable.
 
-–Comprensió… –va repetir Ivan Dmítritx arrufant les celles–. Externa, interna… Perdoneu, però no ho entenc. Només sé una cosa –va dir, aixecant-se i mirant el doctor amb ràbia–. Només sé que Déu m'ha fet de sang calenta i de nervis, sí, senyor! I si el teixit orgànic és capaç de viure, ha de reaccionar a tot estímul. I jo hi reacciono! Al dolor, responc amb llàgrimes i crits; a la vilesa, amb indignació; a la porqueria, amb fàstic. Això, al meu parer, és precisament el que es diu viure. Com més baix és l'organisme, menys sensible és, i més feblement reacciona a l'estímul; i com més alt, més viva i més enèrgica és la seva resposta a la realitat. Com és que no ho sabeu, això? Un doctor, i no saber aquestes ximpleries! Per menysprear el sofriment, per estar sempre content, per no estranyar-se de res, cal arribar a aquest estat –i Ivan Dmítritx va assenyalar el camperol, que era una pasta de greix–, o bé encallir-se de tant patir, fins a perdre tota sensibilitat al dolor; és a dir, en altres paraules, deixar de viure. Heu de perdonar-me, jo no sóc cap savi ni cap filòsof –va continuar Ivan Dmítritx, irritat–, i d'aquestes coses no hi entenc res. No sóc capaç de raonar.
+–Comprensió… –va repetir Ivan Dmítritx arrufant les celles–. Externa, interna… Perdoneu, però no ho entenc. Només sé una cosa –va dir, aixecant-se i mirant el doctor amb ràbia–. Només sé que Déu m'ha fet de sang calenta i de nervis, sí, senyor! I si el teixit orgànic és capaç de viure, ha de reaccionar a tot estímul. I jo hi reacciono! Al dolor, responc amb llàgrimes i crits; a la vilesa, amb indignació; a la porqueria, amb fàstic. Això, al meu parer, és precisament el que es diu viure. Com més baix és l'organisme, menys sensible és, i més feblement reacciona a l'estímul; i com més alt, més viva i més enèrgica és la seva resposta a la realitat. Com és que no ho sabeu, això? Un doctor, i no saber aquestes ximpleries! Per menysprear el sofriment, per estar sempre content, per no estranyar-se de res, cal arribar a aquest estat –i Ivan Dmítritx va assenyalar el camperol, que era una pasta de greix–, o bé encallir-se de tant patir, fins a perdre tota sensibilitat al dolor; és a dir, deixar de viure. Heu de perdonar-me, jo no soc cap savi ni cap filòsof –va continuar Ivan Dmítritx, irritat–, i d'aquestes coses no hi entenc res. No soc capaç de raonar.
 
 –Al contrari, el vostre raonament és excel·lent.
 
@@ -392,7 +392,7 @@ Ivan Dmítritx va riure i es va asseure.
 
 —Admetem que la pau i el contentament de l'home no són fora d'ell, sinó dins seu —va dir—, admetem que cal menysprear el sofriment i no estranyar-se de res. Però, amb quin dret predica vostè aquesta teoria? És un savi? Un filòsof?
 
-—No, no sóc filòsof, però tothom l'hauria de predicar, perquè és raonable.
+—No, no soc filòsof, però tothom l'hauria de predicar, perquè és raonable.
 
 —No, jo vull saber amb quina autoritat s'atribueix competència per a jutjar la «comprensió», el menyspreu del sofriment i tota la resta. Ha sofert mai? Té idea de què és sofrir? Permeti'm que li ho pregunti: el van pegar mai de petit?
 
@@ -410,7 +410,7 @@ Ivan Dmítritx va riure i es va asseure.
 
 La conversa va durar una hora més o menys, i es veu que va deixar una empremta profunda en Andrei Efímitx. Va començar a anar a la sala cada dia. Hi anava al matí i després de dinar, i sovint el vespre el trobava encara parlant amb Ivan Dmítritx. Al principi, Ivan Dmítritx es mantenia a distància, sospitava que tenia males intencions i li mostrava obertament la seva hostilitat. Però després s'hi va acostumar, i la brusquedat d'abans es va convertir en una ironia condescendent.
 
-Aviat es va saber per tot l'hospital que el doctor Andrei Efímitx s'havia aficionat a visitar la sala núm. 6. Ningú, ni Serguei Serguéievitx, ni Nikita, ni les infermeres, no podia entendre per què hi anava, per què s'hi estava hores i hores, de què hi parlava ni per què no receptava res. El seu comportament semblava estrany. Sovint Mikhaïl Averianitx no el trobava a casa, cosa que mai no havia passat abans, i Dariuixka estava molt neguitosa, perquè el doctor ara es prenia la cervesa a qualsevol hora, i de vegades fins i tot arribava tard a dinar.
+Aviat es va saber per tot l'hospital que el doctor Andrei Efímitx s'havia aficionat a visitar la sala núm. 6. Ningú, ni Serguei Serguéievitx, ni Nikita, ni les infermeres, no podia entendre per què hi anava, per què s'hi estava hores i hores, de què hi parlava ni per què no receptava res. El seu comportament semblava estrany. Sovint Mikhaïl Averiànitx no el trobava a casa, cosa que mai no havia passat abans, i Dariuixka estava molt neguitosa, perquè el doctor ara es prenia la cervesa a qualsevol hora, i de vegades fins i tot arribava tard a dinar.
 
 Un dia, a finals de juny, el doctor Khobotov va anar a veure Andrei Efímitx per no sé quin assumpte. Com que no el va trobar a casa, el va anar a buscar pel pati, on li van dir que el vell doctor havia anat a veure els bojos. Va entrar al pavelló i es va aturar al vestíbul, i va sentir aquesta conversa:
 
@@ -418,18 +418,18 @@ Un dia, a finals de juny, el doctor Khobotov va anar a veure Andrei Efímitx per
 
 —No tinc cap ambició de convertir-lo a la meva fe —va dir Andrei Efímitx amablement, i amb recança que l'altre es negués a comprendre'l—. I tampoc no es tracta d'això, amic meu. El que importa no és que vostè hagi patit i jo no. L'alegria i el sofriment passen; deixem-los estar, no hi fem cas. El que importa és que vostè i jo pensem; que ens veiem l'un a l'altre com a persones capaces de pensar i raonar, i això ens uneix, per diferents que siguin les nostres opinions. Si sabés, amic meu, com n'estic de fart de tanta insensatesa, de tanta ineptitud, de tanta estupidesa, i amb quin gust parlo sempre amb vostè! És un home intel·ligent, i gaudeixo de la seva companyia.
 
-Khobótov va entreobrir la porta i va fer una ullada a la sala. Ivan Dmítritx, amb el gorro de dormir, i el doctor Andrei Efímitx seien un al costat de l'altre al llit. El boig feia ganyotes, s'estremia i s'embolcallava amb la bata a batzegades. El doctor, en canvi, seia immòbil, amb el cap cot, i tenia la cara vermella, desvalguda i trista. Khobótov va arronsar les espatlles, va somriure amb sorna i va mirar Nikita. Nikita també va arronsar les espatlles.
+Khobotov va entreobrir la porta i va fer una ullada a la sala. Ivan Dmítritx, amb el gorro de dormir, i el doctor Andrei Efímitx seien un al costat de l'altre al llit. El boig feia ganyotes, s'estremia i s'embolcallava amb la bata a batzegades. El doctor, en canvi, seia immòbil, amb el cap cot, i tenia la cara vermella, desvalguda i trista. Khobotov va arronsar les espatlles, va somriure amb sorna i va mirar Nikita. Nikita també va arronsar les espatlles.
 
-L'endemà Khobótov va anar al pavelló, acompanyat de l'ajudant. Tots dos es van quedar al rebedor, escoltant.
+L'endemà Khobotov va anar al pavelló, acompanyat de l'ajudant. Tots dos es van quedar al rebedor, escoltant.
 
-—Em sembla que el nostre vell ha perdut el nord! —va dir Khobótov en sortir del pavelló.
+—Em sembla que el nostre vell ha perdut el cap del tot! —va dir Khobotov en sortir del pavelló.
 
-—Senyor, ten pietat de nosaltres, pecadors! —va sospirar el formal Serguei Serguéitx, que evitava amb escrúpol els bassals perquè no s'enfanguessin les botes enllustrades—. Li he de confessar, estimat Evgueni Fiódorovitx, que ja fa molt temps que m'ho esperava.
+—Senyor, tingues pietat de nosaltres, pecadors! —va sospirar el formal Serguei Serguéitx, que evitava amb escrúpol els bassals perquè no s'enfanguessin les botes enllustrades—. Li he de confessar, estimat Evgueni Fiódorovitx, que ja fa molt temps que m'ho esperava.
 
 ## XII
-Després d'això, Andrei Efímitx va començar a notar un aire de misteri al seu voltant. Els vigilants, les infermeres i els malalts el miraven amb curiositat quan se'l trobaven, i després xiuxiuejaven entre ells. La filleta de l'administrador, la Màixa, que solia trobar-se al jardí de l'hospital, ara fugia, no se sap per què, quan ell s'hi acostava somrient per acaronar-li el cap. El cap de correus ja no deia «Ben cert» quan l'escoltava. Ara, amb una torbació inexplicable, mussitava «Sí, sí, sí...» i el mirava amb una expressió afligida i pensarosa. No se sap per què, també va començar a aconsellar-li que deixés el vodka i la cervesa. Però, home de tacte, no li ho deia directament, sinó que ho insinuava. Primer li parlava del comandant del seu batalló, una persona excel·lent, i després del capellà del regiment, un home de primera. Tots dos bevien i van emmalaltir, però en deixar-ho de debò van recuperar la salut. Dues o tres vegades el va visitar el seu col·lega Khobótov, que també li va aconsellar que deixés els licors i, sense cap motiu aparent, li va recomanar que prengués bromur.
+Després d'això, Andrei Efímitx va començar a notar un aire de misteri al seu voltant. Els vigilants, les infermeres i els malalts el miraven amb curiositat quan se'l trobaven, i després xiuxiuejaven entre ells. La filleta de l'intendent, la Màixa, a qui li agradava trobar-se al jardí de l'hospital, ara fugia, no se sap per què, quan ell s'hi acostava somrient per acaronar-li el cap. El cap de correus ja no deia «Ben cert» quan l'escoltava. Ara, amb una torbació inexplicable, mussitava «Sí, sí, sí...» i el mirava amb una expressió afligida i pensarosa. No se sap per què, també va començar a aconsellar-li que deixés el vodka i la cervesa. Però, home de tacte, no li ho deia directament, sinó que ho insinuava. Primer li parlava del comandant del seu batalló, una persona excel·lent, i després del capellà del regiment, un home de primera. Tots dos bevien i van emmalaltir, però en deixar-ho de debò van recuperar la salut. Dues o tres vegades el va visitar el seu col·lega Khobotov, que també li va aconsellar que deixés els licors i, sense cap motiu aparent, li va recomanar que prengués bromur.
 
-L'agost, Andrei Efímitx va rebre una carta de l'alcalde de la ciutat, que el convidava a venir per un afer molt important. A l'ajuntament, a l'hora fixada, Andrei Efímitx hi va trobar el comandant militar, l'inspector de l'escola del districte, un membre del consell municipal, Khobótov i un senyor rodanxó i ros, que li van presentar com a doctor. Aquest doctor, amb un cognom polonès difícil de pronunciar, vivia en una cria de cavalls de raça a vint verstes d'allà i ara era a la ciutat de pas.
+L'agost, Andrei Efímitx va rebre una carta de l'alcalde de la ciutat, que el convidava a venir per un afer molt important. A l'ajuntament, a l'hora fixada, Andrei Efímitx hi va trobar el comandant militar, l'inspector de l'escola del districte, un membre del consell municipal, Khobotov i un senyor rodanxó i ros, que li van presentar com a doctor. Aquest doctor, amb un cognom polonès difícil de pronunciar, vivia en una cria de cavalls de raça a vint milles d'allà i ara era a la ciutat de pas.
 
 —Hi ha una qüestió que l'afecta —va dir el membre del consell municipal, adreçant-se a Andrei Efímitx, quan tots es van haver saludat i es van haver assegut a taula—. Evgueni Fiódorovitx diu que a l'edifici principal no hi ha lloc per al dispensari i que s'hauria de traslladar a un dels pavellons. Això no té importància: és clar que es pot traslladar, però el cas és que el pavelló necessita reformes.
 
@@ -461,7 +461,7 @@ Sense mirar ningú i parlant a poc a poc, en veu baixa, Andrei Efímitx va comen
 
 —Andrei Efímitx, a quant som avui?
 
-Rebuda la resposta, ell i el metge ros, amb el to d'uns examinadors conscients de la seva poca traça, van començar a preguntar a Andrei Efímitx quin dia de la setmana era, quants dies tenia l'any, i si era cert que a la sala núm. 6 vivia un profeta extraordinari.
+Quan va haver respost, ell i el metge ros, amb el to d'uns examinadors conscients de la seva poca traça, van començar a preguntar a Andrei Efímitx quin dia de la setmana era, quants dies tenia l'any, i si era cert que a la sala núm. 6 vivia un profeta extraordinari.
 
 A l'última pregunta, Andrei Efímitx es va posar força vermell i va dir:
 
@@ -473,13 +473,13 @@ Quan es posava l'abric al rebedor, el comandant militar li va posar una mà a l'
 
 —Ja és hora que els vells descansem!
 
-Al sortir de la sala, Andrei Efímitx va comprendre que aquella havia estat una comissió designada per examinar el seu estat mental. Va recordar les preguntes que li havien fet, va enrogir fins a les orelles i, per algun motiu, per primera vegada en la seva vida, va sentir una amarga llàstima per la ciència mèdica.
+En sortir de la sala, Andrei Efímitx va comprendre que aquella havia estat una comissió designada per examinar el seu estat mental. Va recordar les preguntes que li havien fet, va enrogir fins a les orelles i, per algun motiu, per primera vegada en la seva vida, va sentir una amarga llàstima per la ciència mèdica.
 
 «Déu meu...», va pensar, recordant com aquells metges l'acabaven d'examinar. «Si fa ben poc que han seguit les lliçons de patologia mental; han passat l'examen. Com s'explica, aquesta ignorància grollera? No tenen ni la més remota idea de patologia mental!»
 
 I per primera vegada en la seva vida es va sentir ofès, i la ira li va pujar.
 
-Aquell mateix vespre va venir a veure'l Mikhaïl Averianitx. El director de correus s'hi va acostar sense esperar a saludar, el va agafar per les dues mans i li va dir amb veu alterada:
+Aquell mateix vespre va venir a veure'l Mikhaïl Averiànitx. El director de correus s'hi va acostar sense esperar a saludar, el va agafar per les dues mans i li va dir amb veu alterada:
 
 —Company, amic meu, demostra'm que creus en el meu afecte sincer i que em consideres amic teu! —I, sense deixar parlar Andrei Efímitx, va continuar, cada cop més exaltat—: T'estimo per la teva cultura i la noblesa del teu esperit. Escolta'm, company. Les regles de la seva professió obliguen els metges a amagar-te la veritat, però jo te la dic ben crua, com un soldat. No estàs bé! Perdona'm, company, però és la veritat; tothom al teu voltant fa temps que ho nota. El doctor Ievgueni Fiodorovitx m'acaba de dir que, per la teva salut, necessites descansar i distreure't. Té tota la raó! Magnífic! D'aquí a un parell de dies prenc unes vacances i me'n vaig a respirar altres aires. Demostra'm que ets amic meu i vine amb mi! Anem-nos-en de gira, com en els bons temps.
 
@@ -493,33 +493,33 @@ Marxar sense cap objectiu, sense els seus llibres, sense la Dariuixka, sense la 
 
 ## XIII
 
-Una setmana després van suggerir a Andrei Efímitx que descansés —és a dir, que presentés la dimissió—, suggeriment que va acollir amb indiferència; i una setmana més tard, Mikhaïl Averianitx i ell ja seien en una diligència de posta, camí de l'estació de tren més propera. Els dies eren frescos i clars, amb un cel blau i un horitzó transparent. Van tardar dos dies a cobrir els cent cinquanta uersts que els separaven de l'estació, i van fer nit dues vegades pel camí. Quan a la casa de postes els vasos del te no estaven ben rentats, o els cotxers trigaven a enganxar els cavalls, Mikhaïl Averianitx es posava vermell com un tomàquet i, tremolant de cap a peus, cridava:
+Una setmana després van suggerir a Andrei Efímitx que descansés —és a dir, que presentés la dimissió—, suggeriment que va acollir amb indiferència; i una setmana més tard, Mikhaïl Averiànitx i ell ja seien en una diligència de posta, camí de l'estació de tren més propera. Els dies eren frescos i clars, amb un cel blau i un horitzó transparent. Van tardar dos dies a cobrir els cent cinquanta milles que els separaven de l'estació, i van fer nit dues vegades pel camí. Quan a la casa de postes els vasos del te no estaven ben rentats, o els cotxers trigaven a enganxar els cavalls, Mikhaïl Averiànitx es posava vermell com un tomàquet i, tremolant de cap a peus, cridava:
 
 —Calla! No discuteixis!
 
 I dins la diligència parlava sense parar ni un moment, explicant les seves campanyes al Caucas i a Polònia. Quines aventures havia viscut, quins encontres! Parlava fort i obria tant els ulls, astorat, que bé podia semblar que mentia. A més, mentre parlava, bufava a la cara d'Andrei Efímitx i li reia a cau d'orella. Allò neguitejava el doctor i no el deixava pensar ni concentrar-se.
 
-Viatjaven en tren, per estalviar, en tercera classe, en un compartiment de no fumadors. La meitat dels passatgers eren gent decent. Mihaïl Averianitx va fer amistat de seguida amb tothom i, passant d'un seient a un altre, repetia en veu alta que no s'hauria de viatjar per aquestes línies tan abominables. Una estafa en tota regla! Anar a cavall era tota una altra cosa: en feies més de setanta milles al dia i després et trobaves en plena forma. I les males collites eren culpa de la dessecació dels pantans de Pinsk; en fi, tot es feia de mala manera. S'exaltava, parlava fort i no deixava parlar els altres. Aquella xerrameca sense fi, acompanyada de grans rialles i de gestos expressius, cansava Andrei Efímitx.
+Viatjaven en tren, per estalviar, en tercera classe, en un compartiment de no fumadors. La meitat dels passatgers eren gent decent. Mikhaïl Averiànitx va fer amistat de seguida amb tothom i, passant d'un seient a un altre, repetia en veu alta que no s'hauria de viatjar per aquestes línies tan abominables. Una estafa en tota regla! Anar a cavall era tota una altra cosa: en feies més de setanta milles al dia i després et trobaves en plena forma. I les males collites eren culpa de la dessecació dels pantans de Pinsk; en fi, tot es feia de mala manera. S'exaltava, parlava fort i no deixava parlar els altres. Aquella xerrameca sense fi, acompanyada de grans rialles i de gestos expressius, cansava Andrei Efímitx.
 
 — Qui de nosaltres dos és el boig? —pensava, empipat—. Jo, que m'esforço a no molestar de cap manera els companys de viatge, o aquest egoista que es creu més llest i més interessant que ningú d'aquí i que per això no deixa en pau ningú?
 
-A Moscou, Mihaïl Averianitx es va posar una jaqueta militar sense xarreteres i uns pantalons amb galó vermell. Pel carrer duia gorra i abric militars, i els soldats el saludaven. A Andrei Efímitx ara li semblava que el seu company havia llençat tot el que tenia de bo i només havia conservat el pitjor del que abans tenia de terratinent. Li agradava que el servissin, fins i tot quan no calia gens. Tenia els llumins davant, damunt la taula, els veia, i tot i així cridava el cambrer perquè li portés els llumins. No dubtava a presentar-se davant d'una criada en roba interior. Tutejava tots els lacais sense distinció, fins i tot els vells, i quan s'enutjava els deia ximples i beneits. Això, pensava Andrei Efímitx, era propi d'un senyor, però repugnant.
+A Moscou, Mikhaïl Averiànitx es va posar una jaqueta militar sense xarreteres i uns pantalons amb galó vermell. Pel carrer duia gorra i abric militars, i els soldats el saludaven. A Andrei Efímitx ara li semblava que el seu company havia llençat tot el que tenia de bo i només havia conservat el pitjor del que abans tenia de terratinent. Li agradava que el servissin, fins i tot quan no calia gens. Tenia els llumins davant, damunt la taula, els veia, i tot i així cridava el cambrer perquè li portés els llumins. No dubtava a presentar-se davant d'una criada en roba interior. Tutejava tots els lacais sense distinció, fins i tot els vells, i quan s'enutjava els deia ximples i beneits. Això, pensava Andrei Efímitx, era propi d'un senyor, però repugnant.
 
-Per començar, Mihaïl Averianitx va portar el seu amic a la Mare de Déu d'Iviron. Va resar amb fervor, vessant llàgrimes i prosternant-se fins a terra, i quan va acabar, va fer un sospir profund i va dir:
+Per començar, Mikhaïl Averiànitx va portar el seu amic a la Mare de Déu d'Iviron. Va resar amb fervor, vessant llàgrimes i prosternant-se fins a terra, i quan va acabar, va fer un sospir profund i va dir:
 
 — Encara que un no hi cregui, resar una mica sempre alleuja, d'una manera o altra. Besa la icona, home.
 
-Andrei Efímitx, avergonyit, va besar la imatge, mentre Mihaïl Averianitx arronsava els llavis i resava en un murmuri, i altre cop li van venir les llàgrimes als ulls. Després van anar al Kremlin, hi van veure el Canó del Tsar i la Campana del Tsar, fins i tot els van tocar amb els dits, van admirar la vista del riu i van visitar la catedral del Salvador i el museu Rumiàntsev.
+Andrei Efímitx, avergonyit, va besar la imatge, mentre Mikhaïl Averiànitx arronsava els llavis i resava en un murmuri, i altre cop li van venir les llàgrimes als ulls. Després van anar al Kremlin, hi van veure el Canó del Tsar i la Campana del Tsar, fins i tot els van tocar amb els dits, van admirar la vista del riu i van visitar la catedral del Salvador i el museu Rumiàntsev.
 
-Van dinar a Testov. Mihaïl Averianitx va mirar molta estona la carta, tot acaronant-se les patilles, i va dir amb el to d'un gormand acostumat a dinar en restaurants:
+Van dinar a Testov. Mikhaïl Averiànitx va mirar molta estona la carta, tot acaronant-se les patilles, i va dir amb el to d'un gastrònom acostumat a dinar en restaurants:
 
 — A veure què ens dones avui per menjar, angelet!
 
 ## XIV
 
-El doctor anava d'un lloc a l'altre, mirava, menjava i bevia, però tot el temps tenia un sol sentiment: la irritació envers Mikhaïl Averianitx. Es moria de ganes de descansar de l'amic, d'allunyar-se'n, d'amagar-se. L'amic, en canvi, considerava que era el seu deure no deixar que el doctor es mogués ni un pas del seu costat i procurar-li tantes distraccions com fos possible. Quan no hi havia res per veure, l'entretenia amb la conversa. Durant dos dies Andrei Efímitx ho va aguantar, però el tercer va anunciar a l'amic que estava malalt i que volia quedar-se a casa tot el dia. L'amic va respondre que, en aquest cas, també es quedaria: que de fet ell mateix necessitava descansar, perquè ja no sentia les cames. Andrei Efímitx es va estirar al sofà, de cara al respatller, i estrenyent les dents va escoltar l'amic, que li assegurava amb ardor que tard o d'hora França donaria sens dubte una bona pallissa a Alemanya, que a Moscou hi havia un fotimer de canalles i que un cavall no es pot jutjar per l'aparença. Al doctor van començar a xiular-li les orelles i a bategar-li el cor amb força, però per delicadesa no s'atrevia a demanar a l'amic que se n'anés o que callés. Per sort, Mikhaïl Averianitx es va cansar d'estar-se a l'habitació de l'hotel i, després de dinar, va sortir a passejar.
+El doctor anava d'un lloc a l'altre, mirava, menjava i bevia, però tot el temps tenia un sol sentiment: la irritació envers Mikhaïl Averiànitx. Es moria de ganes de descansar de l'amic, d'allunyar-se'n, d'amagar-se. L'amic, en canvi, considerava que era el seu deure no deixar que el doctor es mogués ni un pas del seu costat i procurar-li tantes distraccions com fos possible. Quan no hi havia res per veure, l'entretenia amb la conversa. Durant dos dies Andrei Efímitx ho va aguantar, però el tercer va anunciar a l'amic que estava malalt i que volia quedar-se a casa tot el dia. L'amic va respondre que, en aquest cas, també es quedaria: que de fet ell mateix necessitava descansar, perquè ja no sentia les cames. Andrei Efímitx es va estirar al sofà, de cara al respatller, i estrenyent les dents va escoltar l'amic, que li assegurava amb ardor que tard o d'hora França donaria sens dubte una bona pallissa a Alemanya, que a Moscou hi havia un fotimer de canalles i que un cavall no es pot jutjar per l'aparença. Al doctor van començar a xiular-li les orelles i a bategar-li el cor amb força, però per delicadesa no s'atrevia a demanar a l'amic que se n'anés o que callés. Per sort, Mikhaïl Averiànitx es va cansar d'estar-se a l'habitació de l'hotel i, després de dinar, va sortir a passejar.
 
-Tan bon punt es va quedar sol, Andrei Efímitx es va abandonar a una sensació d'alleujament. Que agradable que és estar-se quiet al sofà i saber que ets sol a l'habitació! Sense soledat no hi ha felicitat de debò. L'àngel caigut va trair Déu, probablement, perquè anhelava la soledat, que els àngels no coneixen. Andrei Efímitx volia pensar en el que havia vist i sentit els darrers dies, però no es podia treure Mikhaïl Averianitx del cap.
+Tan bon punt es va quedar sol, Andrei Efímitx es va abandonar a una sensació d'alleujament. Que agradable que és estar-se quiet al sofà i saber que ets sol a l'habitació! Sense soledat no hi ha felicitat de debò. L'àngel caigut va trair Déu, probablement, perquè anhelava la soledat, que els àngels no coneixen. Andrei Efímitx volia pensar en el que havia vist i sentit els darrers dies, però no es podia treure Mikhaïl Averiànitx del cap.
 
 «Si ha agafat vacances i ha vingut amb mi, ha estat per amistat, per generositat», pensava el doctor, contrariat. «No hi ha res pitjor que aquesta vigilància amistosa. És bonàs, suposo, i generós, i alegre, però és un pesat. Un pesat insuportable. Igual que hi ha persones que només diuen coses intel·ligents i assenyades, i, tanmateix, hom nota que són gent curta d'enteniment.»
 
@@ -529,11 +529,11 @@ Els dies següents Andrei Efímitx es va declarar malalt i no va voler sortir de
 
 A Sant Petersburg va passar el mateix: dies sencers sense sortir de l'habitació de l'hotel, estirat al sofà, i només s'aixecava per beure cervesa.
 
-Mikhaïl Averianitx tenia pressa per arribar a Varsòvia.
+Mikhaïl Averiànitx tenia pressa per arribar a Varsòvia.
 
 —Amic meu, què hi he d'anar a fer, jo, allà? —va dir Andrei Efímitx amb veu suplicant—. Vés-hi tu sol i deixa'm tornar a casa! T'ho prego!
 
-—De cap manera —va protestar Mikhaïl Averianitx—. És una ciutat meravellosa.
+—De cap manera —va protestar Mikhaïl Averiànitx—. És una ciutat meravellosa.
 
 Andrei Efímitx no tenia prou voluntat per imposar el seu parer i, ben contra el seu gust, se'n va anar a Varsòvia. Allà no sortia de l'habitació de l'hotel. Es passava el dia estirat al sofà, furiós amb ell mateix, amb l'amic i amb els cambrers, que s'obstinaven a no entendre el rus. Mikhaïl Averiànitx, mentrestant, sa, rialler i ple d'energia com sempre, voltava per la ciutat del matí a la nit a la recerca dels seus antics coneguts. Més d'una nit no va tornar a l'hotel a dormir. Una matinada va entrar a l'habitació de pressa, després d'una nit passada en algun cau desconegut, molt excitat, amb la cara vermella i els cabells despentinats. Va caminar una bona estona d'un cantó a l'altre, remugant entre dents. Després es va aturar i va dir:
 
@@ -547,7 +547,7 @@ Andrei Efímitx va comptar cinc-cents rubles i els va donar a l'amic sense dir n
 
 —He salvat l'honor. Marxem, amic meu. No vull quedar-me ni una hora més en aquesta ciutat maleïda. Canalles! Espies austríacs!
 
-Quan els dos amics van tornar a la seva ciutat, ja era novembre i els carrers estaven coberts d'una neu espessa. El doctor Khobótov ocupava el càrrec d'Andrei Efímitx. Encara vivia a l'antic allotjament i esperava que Andrei Efímitx arribés i deixés lliure l'habitatge de l'hospital. La dona poc agraciada a qui ell anomenava la seva cuinera ja s'havia instal·lat en un dels pavellons.
+Quan els dos amics van tornar a la seva ciutat, ja era novembre i els carrers estaven coberts d'una neu espessa. El doctor Khobotov ocupava el càrrec d'Andrei Efímitx. Encara vivia a l'antic allotjament i esperava que Andrei Efímitx arribés i deixés lliure l'habitatge de l'hospital. La dona poc agraciada a qui ell anomenava la seva cuinera ja s'havia instal·lat en un dels pavellons.
 
 Per la ciutat corrien nous escàndols sobre l'hospital. Es deia que la dona poc agraciada s'havia barallat amb l'intendent, i que aquest s'havia arrossegat de genolls davant d'ella demanant-li perdó. Andrei Efímitx, el mateix dia que va arribar, va haver de buscar-se un lloc on viure.
 
@@ -566,9 +566,9 @@ Mikhaïl Averiànitx considerava el doctor un home honrat, però sospitava que h
 ## XV
 
 Andrei Efímitx s'havia instal·lat ara en una caseta de tres finestres.
-A part de la cuina, la casa només tenia tres estances. El doctor ocupava les dues que donaven al carrer, i a la tercera i a la cuina hi vivien la Daruixka i la mestressa amb els seus tres fills. De tant en tant venia a passar la nit l'amant de la mestressa, un pagès begut i escandalós que feia por als nens i a la Daruixka. Quan arribava, s'instal·lava a la cuina i demanava vodka, tothom se sentia molt incòmode. Llavors el doctor, mogut per la llàstima, s'enduia els nens plorosos a la seva habitació i els deixava dormir a terra, i d'això en gaudia molt.
+A part de la cuina, la casa només tenia tres estances. El doctor ocupava les dues que donaven al carrer, i a la tercera i a la cuina hi vivien la Dariuixka i la mestressa amb els seus tres fills. De tant en tant venia a passar la nit l'amant de la mestressa, un pagès begut i escandalós que feia por als nens i a la Dariuixka. Quan arribava, s'instal·lava a la cuina i demanava vodka, tothom se sentia molt incòmode. Llavors el doctor, mogut per la llàstima, s'enduia els nens plorosos a la seva habitació i els deixava dormir a terra, i d'això en gaudia molt.
 
-S'aixecava, com abans, a les vuit, i després del te del matí es posava a llegir els seus llibres i revistes vells: diners per als nous, no en tenia. Fos perquè els llibres eren vells, o potser pel canvi d'ambient, la lectura el cansava i ja no captivava la seva atenció com abans. Per no passar el temps de bades, va fer un catàleg detallat dels llibres i va enganxar-hi etiquetes al llom, i aquesta feina mecànica i feixuga li semblava més interessant que no pas llegir. D'una manera inexplicable, la feina monòtona i feixuga li adormia els pensaments, i el temps passava de pressa mentre no pensava en res. Fins i tot seure a la cuina, pelant patates amb la Daruixka o triant el gra de blat sarraí, li semblava interessant. Els dissabtes i els diumenges anava a l'església. Dret vora la paret, amb els ulls mig tancats, escoltava el cant i pensava en el pare, en la mare, en la universitat, en les religions del món; se sentia assossegat i malenconiós, i en sortir de l'església lamentava que l'ofici hagués acabat tan aviat. Va anar dues vegades a l'hospital a parlar amb Ivan Dmítritx. Però en totes dues ocasions Ivan Dmítritx estava estranyament excitat i de mal humor; li va demanar que el deixés en pau, perquè feia temps que n'estava fart, de converses buides, i va dir que, en compensació de tot el que havia sofert, només demanava una cosa a aquells canalles maleïts: la reclusió solitària. Ni això no li negarien, oi? En totes dues ocasions, quan Andrei Efímitx es acomiadava i li desitjava bona nit, ell va respondre amb grolleria:
+S'aixecava, com abans, a les vuit, i després del te del matí es posava a llegir els seus llibres i revistes vells: diners per als nous, no en tenia. Fos perquè els llibres eren vells, o potser pel canvi d'ambient, la lectura el cansava i ja no captivava la seva atenció com abans. Per no passar el temps de bades, va fer un catàleg detallat dels llibres i va enganxar-hi etiquetes al llom, i aquesta feina mecànica i feixuga li semblava més interessant que no pas llegir. D'una manera inexplicable, la feina monòtona i feixuga li adormia els pensaments, i el temps passava de pressa mentre no pensava en res. Fins i tot seure a la cuina, pelant patates amb la Dariuixka o triant el gra de blat sarraí, li semblava interessant. Els dissabtes i els diumenges anava a l'església. Dret vora la paret, amb els ulls mig tancats, escoltava el cant i pensava en el pare, en la mare, en la universitat, en les religions del món; se sentia assossegat i malenconiós, i en sortir de l'església lamentava que l'ofici hagués acabat tan aviat. Va anar dues vegades a l'hospital a parlar amb Ivan Dmítritx. Però en totes dues ocasions Ivan Dmítritx estava estranyament excitat i de mal humor; li va demanar que el deixés en pau, perquè feia temps que n'estava fart, de converses buides, i va dir que, en compensació de tot el que havia sofert, només demanava una cosa a aquells canalles maleïts: la reclusió solitària. Ni això no li negarien, oi? En totes dues ocasions, quan Andrei Efímitx s'acomiadava i li desitjava bona nit, ell va respondre amb grolleria:
 
 — Vés-te'n al dimoni!
 
@@ -584,19 +584,19 @@ En presència seva, Andrei Efímitx solia estar-se al sofà de cara a la paret i
 
 Per ofegar els pensaments mesquins, s'afanyava a considerar que ell mateix, Khobotov i Mikhaïl Averiànitx moririen tard o d'hora sense deixar cap rastre al món. Si d'aquí a un milió d'anys algun esperit passés volant pel globus terrestre, no hi veuria res més que argila i roques nues. Tot —la cultura i la llei moral— s'esvairia, i d'ells no en creixeria ni una bardana. Què hi feia, la vergonya davant d'una botiguera? Què hi feia l'insignificant Khobotov, o l'amistat feixuga de Mikhaïl Averiànitx? Tot plegat era fútil i absurd.
 
-Però aquestes reflexions ara no l'ajudaven. Tot just s'havia imaginat el globus terraqüi d'aquí a un milió d'anys, quan de darrere d'una roca nua apareixia Khobótov amb les seves botes altes, o Mikhaïl Averiànitx amb el seu riure forçat, i fins i tot sentia el xiuxiueig avergonyit: «El deute de Varsòvia... Us el tornaré d'aquí a un parell de dies, amic meu, sense falta...»
+Però aquestes reflexions ara no l'ajudaven. Tot just s'havia imaginat el globus terraqüi d'aquí a un milió d'anys, quan de darrere d'una roca nua apareixia Khobotov amb les seves botes altes, o Mikhaïl Averiànitx amb el seu riure forçat, i fins i tot sentia el xiuxiueig avergonyit: «El deute de Varsòvia... Us el tornaré d'aquí a un parell de dies, amic meu, sense falta...»
 
 ## XVI
 
-Un dia Mikhaïl Averiànitx va venir després de dinar, quan Andreï Efímitx era estirat al sofà. Va coincidir que Khobótov arribava alhora amb el seu bromur. Andreï Efímitx es va incorporar feixugament i es va asseure, amb els dos braços recolzats al sofà.
+Un dia Mikhaïl Averiànitx va venir després de dinar, quan Andrei Efímitx era estirat al sofà. Va coincidir que Khobotov arribava alhora amb el seu bromur. Andrei Efímitx es va incorporar feixugament i es va asseure, amb els dos braços recolzats al sofà.
 
 —Avui teniu molt més bon color que ahir, amic meu —va començar Mikhaïl Averiànitx—. Sí, teniu molt bona cara. Us ho juro!
 
-—Ja era hora que us poséssiu bo, estimat col·lega —va dir Khobótov, badallant—. Estic segur que n'esteu fins al capdamunt, d'aquest enrenou.
+—Ja era hora que us poséssiu bo, estimat col·lega —va dir Khobotov, badallant—. Estic segur que n'esteu fins al capdamunt, d'aquest enrenou.
 
 —I ens posarem bons —va dir Mikhaïl Averiànitx, tot content—. Viurem cent anys més! I tant!
 
-—Cent anys no, però vint més sí —va dir Khobótov, per tranquil·litzar-lo—. No és res, no és res, col·lega; no us desanimeu... No carregueu les tintes!
+—Cent anys no, però vint més sí —va dir Khobotov, per tranquil·litzar-lo—. No és res, no és res, col·lega; no us desanimeu... No carregueu les tintes!
 
 —Ja els ensenyarem de què som capaços —va riure Mikhaïl Averiànitx, i va clavar una palmada al genoll de l'amic—. Encara els ho farem veure! L'estiu que ve, si Déu vol, marxarem al Caucas i el recorrerem tot a cavall: trot, trot, trot! I quan tornem del Caucas, no m'estranyaria gens que tots plegats ballem en una boda.
 
@@ -604,7 +604,7 @@ Mikhaïl Averiànitx va fer un ullet murri.
 
 —Us casarem, amic meu, us casarem...
 
-Andreï Efímitx va sentir de cop que la fàstic, que anava pujant, li arribava a la gola, i el cor se li va posar a bategar amb força.
+Andrei Efímitx va sentir de cop que el fàstic, que anava pujant, li arribava a la gola, i el cor se li va posar a bategar amb força.
 
 —Això és vulgar —va dir, aixecant-se de pressa i anant cap a la finestra—. No enteneu que esteu dient bestieses vulgars?
 
@@ -612,15 +612,15 @@ Volia continuar amb suavitat i cortesia, però, contra la seva voluntat, va clou
 
 —Deixeu-me en pau! —va cridar amb una veu que no era la seva, vermell com la grana i tremolant de cap a peus—. Aneu-vos-en, tots dos!
 
-Mikhaïl Averiànitx i Khobótov es van aixecar i el van mirar primer amb sorpresa i després amb alarma.
+Mikhaïl Averiànitx i Khobotov es van aixecar i el van mirar primer amb sorpresa i després amb alarma.
 
-—Fora, tots dos! —continuava cridant Andreï Efímitx—. Gent estúpida! Gent ximple! No vull ni la vostra amistat ni les vostres medicines, estúpid! Vulgar! Fastigós!
+—Fora, tots dos! —continuava cridant Andrei Efímitx—. Gent estúpida! Gent ximple! No vull ni la vostra amistat ni les vostres medicines, estúpid! Vulgar! Fastigós!
 
-Khobótov i Mikhaïl Averiànitx, mirant-se desconcertats, van recular fins a la porta com van poder i van sortir. Andreï Efímitx va agafar el flascó de bromur i els el va llançar al darrere; el flascó es va trencar amb un gran espetec contra el marc de la porta.
+Khobotov i Mikhaïl Averiànitx, mirant-se desconcertats, van recular fins a la porta com van poder i van sortir. Andrei Efímitx va agafar el flascó de bromur i els el va llançar al darrere; el flascó es va trencar amb un gran espetec contra el marc de la porta.
 
 —Al dimoni! —va cridar amb la veu plorosa, sortint corrents al passadís—. Al dimoni!
 
-Quan els seus hostes ja eren fora, Andreï Efímitx es va estirar al sofà, tremolant com amb febre, i va continuar força estona repetint:
+Quan els seus hostes ja eren fora, Andrei Efímitx es va estirar al sofà, tremolant com amb febre, i va continuar força estona repetint:
 
 —Gent estúpida! Gent ximple!
 
@@ -628,11 +628,11 @@ Quan es va calmar, el primer que se li va acudir és que el pobre Mikhaïl Averi
 
 El metge no va poder dormir en tota la nit, de vergonya i de disgust amb si mateix, i l'endemà, a les deu del matí, se'n va anar a l'oficina de correus i va demanar disculpes al director.
 
-—No tornarem a pensar en el que ha passat —va dir Mikhaïl Averianitx, molt commogut, amb un sospir, mentre li estrenyia la mà amb escalf—. El que ha passat, passat. Liubavkin —va cridar de sobte tan fort que tots els carters i la resta de gent present van fer un salt—, porti una cadira. I vostè esperi —va cridar a una pagesa que li allargava una carta certificada per la reixeta—. No veu que estic ocupat? No recordarem el passat —va continuar, adreçant-se afectuosament a Andrei Efímitx—. Segui, si us plau, estimat amic.
+—No tornarem a pensar en el que ha passat —va dir Mikhaïl Averiànitx, molt commogut, amb un sospir, mentre li estrenyia la mà amb escalf—. El que ha passat, passat. Liubavkin —va cridar de sobte tan fort que tots els carters i la resta de gent present van fer un salt—, porti una cadira. I vostè esperi —va cridar a una pagesa que li allargava una carta certificada per la reixeta—. No veu que estic ocupat? No recordarem el passat —va continuar, adreçant-se afectuosament a Andrei Efímitx—. Segui, si us plau, estimat amic.
 
 Va estar un minut fregant-se els genolls en silenci, i després va dir:
 
-—Mai no he pensat a ofendre'm. La malaltia no és cap broma, ho entenc. Ahir l'atac que va tenir ens va fer por al metge i a mi, i després vam parlar llargament de vostè. Amic meu, per què no es pren seriosament la malaltia? Així no pot continuar... Perdoni que li parli amb franquesa, com un amic —va xiuxiuejar Mikhaïl Averianitx—. Viu en les condicions més desfavorables: enmig de la gentada, entre la brutícia, sense ningú que el cuidi, sense diners per a un tractament com cal... Benvolgut, el metge i jo li ho demanem de tot cor, escolti el nostre consell: ingressi a l'hospital! Allà tindrà menjar sa, atenció i tractament. Entre nosaltres, Ievgueni Fiódoritx és _mauvais ton_, però entén la feina i s'hi pot confiar del tot. M'ha promès que tindrà cura de vostè.
+—Mai no he pensat a ofendre'm. La malaltia no és cap broma, ho entenc. Ahir l'atac que va tenir ens va fer por al metge i a mi, i després vam parlar llargament de vostè. Amic meu, per què no es pren seriosament la malaltia? Així no pot continuar... Perdoni que li parli amb franquesa, com un amic —va xiuxiuejar Mikhaïl Averiànitx—. Viu en les condicions més desfavorables: enmig de la gentada, entre la brutícia, sense ningú que el cuidi, sense diners per a un tractament com cal... Benvolgut, el metge i jo li ho demanem de tot cor, escolti el nostre consell: ingressi a l'hospital! Allà tindrà menjar sa, atenció i tractament. Entre nosaltres, Ievgueni Fiódoritx és _mauvais ton_, però entén la feina i s'hi pot confiar del tot. M'ha promès que tindrà cura de vostè.
 
 Andrei Efímitx es va commoure davant la compassió sincera del director de correus i les llàgrimes que li van brillar de sobte a les galtes.
 
@@ -650,9 +650,9 @@ Andrei Efímitx es va commoure davant la compassió sincera del director de corr
 
 —Per què ho diu, això? —va dir Andrei Efímitx, irritat—. Pocs homes arriben al final de la vida sense viure el que visc jo ara. Quan et diuen que tens, posem per cas, els ronyons malalts o el cor engrandit, i comences a tractar-te; o quan et diuen que ets boig o criminal —és a dir, quan la gent, de cop, es fixa en tu—, pots estar segur que has caigut en un cercle embruixat del qual no sortiràs. Intentaràs escapar-te i empitjoraràs les coses. Val més rendir-se, perquè cap esforç humà no et pot salvar. Almenys, així ho veig jo.
 
-Mentrestant, la gent s'apinyava davant la reixeta. Perquè no els destorbés, Andrei Efímitx es va aixecar i va començar a acomiadar-se. Mikhaïl Averianitx li va fer prometre una vegada més, sota paraula d'honor, i el va acompanyar fins a la porta de sortida.
+Mentrestant, la gent s'apinyava davant la reixeta. Perquè no els destorbés, Andrei Efímitx es va aixecar i va començar a acomiadar-se. Mikhaïl Averiànitx li va fer prometre una vegada més, sota paraula d'honor, i el va acompanyar fins a la porta de sortida.
 
-A la tarda del mateix dia es va presentar de sobte Khobotov, amb la pellissa i les botes altes, i va dir a Andrei Efímitx amb un to com si el dia abans no hagués passat res:
+A la tarda del mateix dia es va presentar de sobte Khobotov, amb la pellissa i les botes altes, i va dir a Andrei Efímitx, com si el dia abans no hagués passat res:
 
 —He vingut per un assumpte, col·lega. Voldria preguntar-li si no s'avindria a venir amb mi a una consulta. Què me'n diu?
 
@@ -686,15 +686,15 @@ Però i el rellotge? I el quadern que duia a la butxaca del costat? I els cigarr
 
 Feia ja mitja hora, una hora, que era allà assegut, i n'estava fins al capdamunt. Era possible de debò viure aquí un dia, una setmana, fins i tot anys, com aquesta gent? Vaja, ja s'havia assegut, havia caminat una estona i s'havia tornat a asseure. Podia aixecar-se, mirar per la finestra i tornar a caminar d'un racó a l'altre, i després què? Quedar-se assegut tota l'estona, com un pal, i pensar? No, allò era gairebé impossible.
 
-Andrei Iefímitx es va ajeure, però de seguida es va tornar a aixecar, es va eixugar amb la màniga la suor freda del front i va notar que tota la cara li feia olor de peix fumat. Va tornar a caminar.
+Andrei Efímitx es va ajeure, però de seguida es va tornar a aixecar, es va eixugar amb la màniga la suor freda del front i va notar que tota la cara li feia olor de peix fumat. Va tornar a caminar.
 
 —Això és un malentès... —va dir, girant els palmells de les mans amb desconcert—. S'ha d'aclarir. Hi ha un malentès.
 
 Mentrestant Ivan Dmítritx es va despertar. Es va incorporar i es va repenjar les galtes als punys. Va escopir. Després va mirar el metge amb mandra i, pel que semblava, al primer moment no va entendre res, però aviat la seva cara endormiscada es va fer malèvola i burleta.
 
-—Ah! Així que també t'han tancat aquí, company? —va dir, amb la veu ronca de son, arrufant un ull—. Molt content de veure't. Tu xuclaves la sang dels altres, i ara et xuclaran la teva. Collonut!
+—Ah! Així que també t'han tancat aquí, company? —va dir, amb la veu ronca de son, arrufant un ull—. Molt content de veure't. Tu xuclaves la sang dels altres, i ara et xuclaran la teva. Excel·lent!
 
-—És un malentès... —va balbucejar Andrei Iefímitx, espantat per les paraules d'Ivan Dmítritx. Va arronsar les espatlles i va repetir—: És algun malentès.
+—És un malentès... —va balbucejar Andrei Efímitx, espantat per les paraules d'Ivan Dmítritx. Va arronsar les espatlles i va repetir—: És algun malentès.
 
 Ivan Dmítritx va tornar a escopir i es va ajeure.
 
@@ -706,13 +706,13 @@ Moiseika va tornar i, en veure el metge, va allargar la mà.
 
 ## XVIII
 
-Andrei Iefímitx se'n va anar cap a la finestra i va mirar cap al camp. Es feia fosc, i a l'horitzó, a la dreta, pujava una lluna freda i vermella. No gaire lluny de la tanca de l'hospital, a poc més de dos-cents metres, s'alçava una casa alta i blanca, closa per un mur de pedra. Era la presó.
+Andrei Efímitx se'n va anar cap a la finestra i va mirar cap al camp. Es feia fosc, i a l'horitzó, a la dreta, pujava una lluna freda i vermella. No gaire lluny de la tanca de l'hospital, a poc més de dos-cents metres, s'alçava una casa alta i blanca, closa per un mur de pedra. Era la presó.
 
-—Així doncs, això és la vida de debò —va pensar Andrei Iefímitx, i es va espantar.
+—Així doncs, això és la vida de debò —va pensar Andrei Efímitx, i es va espantar.
 
-La lluna, la presó, els claus de la tanca i les flames llunyanes de la fàbrica de carbó d'ossos, tot era terrible. Al seu darrere va sonar un sospir. Andrei Iefímitx es va girar i va veure un home amb estrelles i condecoracions brillants al pit, que somreia i clucava l'ull amb malícia. I això també li va semblar terrible.
+La lluna, la presó, els claus de la tanca i les flames llunyanes de la fàbrica de carbó d'ossos, tot era terrible. Al seu darrere va sonar un sospir. Andrei Efímitx es va girar i va veure un home amb estrelles i condecoracions brillants al pit, que somreia i clucava l'ull amb malícia. I això també li va semblar terrible.
 
-Andrei Iefímitx es va repetir que no hi havia res d'especial ni en la lluna ni en la presó, que fins i tot la gent sana duu condecoracions i que, amb el temps, tot es descompon i torna a ser terra. Però de cop el va envair una angoixa. Es va agafar a la reixa amb les dues mans i la va sacsejar amb totes les forces. La reixa, sòlida, no va cedir.
+Andrei Efímitx es va repetir que no hi havia res d'especial ni en la lluna ni en la presó, que fins i tot la gent sana duu condecoracions i que, amb el temps, tot es descompon i torna a ser terra. Però de cop el va envair un desig. Es va agafar a la reixa amb les dues mans i la va sacsejar amb totes les forces. La reixa, sòlida, no va cedir.
 
 Aleshores, per no sentir tanta basarda, va anar al llit d'Ivan Dmítritx i es va asseure.
 
@@ -720,7 +720,7 @@ Aleshores, per no sentir tanta basarda, va anar al llit d'Ivan Dmítritx i es va
 
 —Hauries de prendre-t'ho amb filosofia —va dir Ivan Dmítritx, irònic.
 
-—Déu meu, Déu meu... Sí, sí... Una vegada em vas dir que a Rússia no hi ha filosofia, però que tothom, fins i tot el més insignificant, filosofa. Però ja saps que la filosofia dels insignificants no fa mal a ningú —va dir Andrei Efímitx amb un to com si volgués plorar i queixar-se—. Per què, doncs, aquest riure malèvol, amic meu? I com no han de filosofar aquestes pobres criatures, si no estan satisfetes? Que un home intel·ligent i instruït, fet a imatge de Déu, orgullós i amant de la llibertat, no tingui cap altra sortida que fer de metge en una ciutat bruta, ximple i desgraciada, i passar-se la vida entre flascons, sangoneres i cataplasmes de mostassa! Xarlatanisme, estretor de mires, vulgaritat! Ai, Déu meu!
+—Déu meu, Déu meu... Sí, sí... Una vegada em vas dir que a Rússia no hi ha filosofia, però que tothom, fins i tot el més insignificant, filosofa. Però ja saps que la filosofia dels insignificants no fa mal a ningú —va dir Andrei Efímitx, com si volgués plorar i queixar-se—. Per què, doncs, aquest riure malèvol, amic meu? I com no han de filosofar aquestes pobres criatures, si no estan satisfetes? Que un home intel·ligent i instruït, fet a imatge de Déu, orgullós i amant de la llibertat, no tingui cap altra sortida que fer de metge en una ciutat bruta, ximple i desgraciada, i passar-se la vida entre flascons, sangoneres i cataplasmes de mostassa! Xarlatanisme, estretor de mires, vulgaritat! Ai, Déu meu!
 
 —Dius bestieses. Si no t'agrada ser metge, t'hauries d'haver dedicat a la política.
 
@@ -774,13 +774,13 @@ No va menjar res ni va beure res. Es va quedar immòbil i callat.
 
 Després de dinar, Mikhaïl Averiànitx li va portar un quart de lliura de te i una lliura de pastilles de fruita. També va venir Dariuixka, que es va estar una hora sencera al costat del llit, amb una expressió de dolor apagat a la cara. El doctor Khobotov el va visitar. Li va deixar un flascó de bromur i va manar a Nikita que fumigués la sala amb alguna cosa.
 
-Cap al tard, Andrei Efímitx va morir d'un atac d'apoplexia. Primer va sentir un calfred violent i unes nàusees; alguna cosa repugnant, o això li va semblar, que li travessava tot el cos fins a la punta dels dits, pujava de l'estómac al cap i li inundava els ulls i les orelles. Tot es va tornar verd davant seu. Andrei Efímitx va comprendre que li havia arribat l'hora i va recordar que Ivan Dmítritx, Mikhaïl Averianitx i milions de persones creien en la immortalitat. I si existia de debò? Però ell no la volia, la immortalitat, i només hi va pensar un instant. Un ramat de cérvols, d'una bellesa i una gràcia extraordinàries, dels quals havia llegit el dia abans, va passar corrent al seu costat; després una pagesa va allargar-li la mà amb una carta certificada... Mikhaïl Averianitx va dir alguna cosa, i aleshores tot va desaparèixer i Andrei Efímitx es va enfonsar per sempre en l'oblit.
+Cap al tard, Andrei Efímitx va morir d'un atac d'apoplexia. Primer va sentir un calfred violent i unes nàusees; alguna cosa repugnant, o això li va semblar, que li travessava tot el cos fins a la punta dels dits, pujava de l'estómac al cap i li inundava els ulls i les orelles. Tot es va tornar verd davant seu. Andrei Efímitx va comprendre que li havia arribat l'hora i va recordar que Ivan Dmítritx, Mikhaïl Averiànitx i milions de persones creien en la immortalitat. I si existia de debò? Però ell no la volia, la immortalitat, i només hi va pensar un instant. Un ramat de cérvols, d'una bellesa i una gràcia extraordinàries, dels quals havia llegit el dia abans, va passar corrent al seu costat; després una pagesa va allargar-li la mà amb una carta certificada... Mikhaïl Averiànitx va dir alguna cosa, i aleshores tot va desaparèixer i Andrei Efímitx es va enfonsar per sempre en l'oblit.
 
 Van venir els porters de l'hospital, el van agafar pels braços i per les cames i se'l van endur a la capella.
 
-Va quedar allà, damunt la taula, amb els ulls oberts, i a la nit la lluna l'il·luminava. Al matí va arribar Serguei Serguèitx, va resar amb devoció davant el crucifix i va tancar els ulls al seu antic cap.
+Va quedar allà, damunt la taula, amb els ulls oberts, i a la nit la lluna l'il·luminava. Al matí va arribar Serguei Serguéitx, va resar amb devoció davant el crucifix i va tancar els ulls al seu antic cap.
 
-L'endemà van enterrar Andrei Efímitx. A l'enterrament només hi havia Mikhaïl Averianitx i Dariuixka.
+L'endemà van enterrar Andrei Efímitx. A l'enterrament només hi havia Mikhaïl Averiànitx i Dariuixka.
 
 ---
 

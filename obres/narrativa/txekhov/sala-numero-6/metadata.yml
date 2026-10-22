@@ -20,23 +20,24 @@ obra:
     capitols_original: 19
     capitols_traduccio: 19
 revisio:
-  estat: "complet"
+  estat: "pendent_validacio"
   data_revisio: "2026-10-22"
-  qualitat: 8.2
+  qualitat: 6.2
   notes: "Retraducció completa del 2026-10-22 (Pipeline V2, subscripció Claude, cost €0):
     40/40 chunks, 19/19 capítols. Qualitat dimensional per chunk: mitjana 8,20 (32 chunks
     a 8,0 i 8 a 9,0). Completitud verificada amb check_completesa.py (sense omissions;
-    ràtios per capítol 0,90-1,03). Ràtio global 0,966. Pendent: avaluació dimensional de
-    l'obra sencera (la fase d'anotació va expirar per timeout del CLI amb el text complet)."
+    ràtios per capítol 0,90-1,03). Ràtio global 0,966. Avaluació de l'OBRA SENCERA
+    (2026-10-22, sistema/scripts/avalua_obra_sencera.py, opus, €0): 6,42/10 —
+    fidelitat 9,0 · veu 7,0 · fluïdesa 3,9. La fluïdesa està bloquejada pel mesurador
+    (LanguageTool puntua 0,0 per un recompte absolut de marques, 20 de les quals són la
+    regla d'identitat «cada»→«cada»): vegeu .needs_fix. No es valida fins que es corregeixi."
 avaluacio_final:
-  data: "2026-10-22T06:30:00Z"
-  abast: "per chunk (40/40)"
+  data: "2026-10-22T10:15:00Z"
+  abast: "obra sencera (original no retallat)"
   puntuacions:
-    global: 8.2
-  chunks:
-    total: 40
-    aprovats: 40
-    minim: 8.0
-    maxim: 9.0
-  aprovat: true
-  requereix_revisio_humana: false
+    global: 6.42
+    fidelitat: 9.0
+    veu_autor: 7.0
+    fluidesa: 3.9
+  aprovat: false
+  requereix_revisio_humana: true
