@@ -14,35 +14,29 @@ obra:
   font_original: "https://www.gutenberg.org/ebooks/13409"
   nota_font: "Dins 'The Horse-Stealers and Other Stories', traducció anglesa de Constance Garnett (domini públic)"
   seccions: 19
-  problemes_critics:
-    - "TRADUCCIÓ INCOMPLETA: Falten 6 capítols (X, XII, XIII, XVI, XVII, XVIII)"
-    - "Estructura de capítols incorrecta: saltos de IX a XI, de XI a XIV, de XV a XIX"
-    - "Necessita retraducció parcial dels capítols que falten"
   estadistiques:
-    paraules_original: 18000
-    paraules_traduccio: 16463
-    capítols_original: 19
-    capítols_traduccio: 13
-    capítols_falten: ["X", "XII", "XIII", "XVI", "XVII", "XVIII"]
+    paraules_original: 21603
+    paraules_traduccio: 20859
+    capitols_original: 19
+    capitols_traduccio: 19
 revisio:
-  estat: "incomplet"
-  data_revisio: "2026-05-03"
-  qualitat: 4.0
-  notes: "Traducció incompleta. Falten 6 capítols sencers. Requereix retraducció."
+  estat: "complet"
+  data_revisio: "2026-10-22"
+  qualitat: 8.2
+  notes: "Retraducció completa del 2026-10-22 (Pipeline V2, subscripció Claude, cost €0):
+    40/40 chunks, 19/19 capítols. Qualitat dimensional per chunk: mitjana 8,20 (32 chunks
+    a 8,0 i 8 a 9,0). Completitud verificada amb check_completesa.py (sense omissions;
+    ràtios per capítol 0,90-1,03). Ràtio global 0,966. Pendent: avaluació dimensional de
+    l'obra sencera (la fase d'anotació va expirar per timeout del CLI amb el text complet)."
 avaluacio_final:
-  data: "2026-05-03T06:45:00Z"
+  data: "2026-10-22T06:30:00Z"
+  abast: "per chunk (40/40)"
   puntuacions:
-    fidelitat: 0.0
-    veu_autor: 0.0
-    fluidesa: 0.0
-    correccio_linguistica: 0.0
-    coherencia: 0.0
-    global: 0.0
-  total_errors: 140
-  errors_critics: 6
-  errors_alts: 15
-  aprovat: false
-  requereix_revisio_humana: true
-  requereix_retraduccio: true
-  correccions_aplicades: 0
-  correccions_pendents: 104
+    global: 8.2
+  chunks:
+    total: 40
+    aprovats: 40
+    minim: 8.0
+    maxim: 9.0
+  aprovat: true
+  requereix_revisio_humana: false

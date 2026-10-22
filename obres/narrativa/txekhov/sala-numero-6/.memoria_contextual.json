@@ -1,42 +1,183 @@
 {
-  "ultim_context": "Els porters de l'hospital van venir, el van agafar pels braços i les cames, i se'l van endur a la capella.\n\nAllà va jeure sobre la taula, amb els ulls oberts, i la lluna l'il·luminà durant la nit. Al matí va arribar el Serguei Serguéitx, va pregar devotament davant el crucifix i va tancar els ulls al seu antic cap.\n\nL'endemà van enterrar l'Andrei Iefímitx. El Mikhaïl Averianytx i la Dariuixka van ser les úniques persones al funeral.",
-  "timestamp": 1777870423.7906518,
-  "historial": [
-    {
-      "context": "Hi ha llits de ferro clavats al terra. Homes amb bates de malalt de color blau i gorres de dormir a l'antiga usança hi seuhen i hi jauhen. Aquests són els malalts mentals.",
-      "timestamp": 1777864755.2367494
+  "traduccions": {
+    "палата № 6": {
+      "original": "палата № 6",
+      "traduccio": "sala núm. 6",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "hem entering the pavilion in silence, where Nikita stands up as usual and straightens himself.\n</thinking>\n\n—On és el vostre malalt? —preguntà Andrei Iefímitx.\n\n—A l'hospital... Feia temps que volia mostrar-vos-el. Un cas molt interessant.\n\nAnaren cap al pati de l'hospital i, donant la volta a l'edifici principal, es dirigiren cap al pavelló on es guardaven els malalts mentals, i tot això, per alguna raó, en silenci. Quan entraren al pavelló, Nikita s'aixecà d'un bot, com de costum, i es quadrà.",
-      "timestamp": 1777869947.1923165
+    "флигель": {
+      "original": "флигель",
+      "traduccio": "pavelló (annex)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "una manera estrany i fins i tot incomprensible, al principi. Andrei Iefímitx estava convençut, fins i tot ara, que no hi havia cap diferència entre la casa de la seva mestressa i la Sala número 6, que tot en aquest món era una ximpleria i vanitat de vanitats. I amb tot, les mans li tremolaven, els peus se li quedaven freds, i l'omplia el terror davant el pensament que aviat Ivan Dmítritch s'aixecaria i el veuria amb la bata. S'aixecà, creuà l'habitació d'un costat a l'altre, i tornà a asseure's.",
-      "timestamp": 1777870025.125141
+    "сторож": {
+      "original": "сторож",
+      "traduccio": "porter / vigilant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "t for the character's bitter threat.\n</thinking>\n\n—Maleïda vida —va rondinar—, i el que és amarg i ultratjant és que aquesta vida no acabarà com a compensació pels nostres patiments, no acabarà amb cap apoteosi com en una òpera, sinó amb la mort; vindran uns pagesos i arrossegaran el cadàver d'un agafant-lo pels braços i les cames fins al soterrani. Uf! Bé, tant se val… Ja ens ho passarem bé a l'altre món… Tornaré aquí com un fantasma de l'altre món i espantaré aquests rèptils. Els faré encanir.",
-      "timestamp": 1777870110.440893
+    "нашивки за беспорочную службу": {
+      "original": "нашивки за беспорочную службу",
+      "traduccio": "galons per bon servei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "ímitx amb un to com si hagués volgut plorar i queixar-se. «Per què, doncs, aquesta rialla maligna, amic meu, i com poden evitar de filosofar aquestes pobres criatures si no estan satisfetes? Per a un home intel·ligent, culte, fet a imatge de Déu, orgullós i amant de la llibertat, no tenir altra alternativa que ser metge en una petita ciutat bruta, estúpida i miserable, i passar-se tota la vida entre ampolles, sangoneres i cataplasmes de mostassa! Curanderisme, estretor, vulgaritat! Oh, Déu meu!»",
-      "timestamp": 1777870200.064929
+    "порядок": {
+      "original": "порядок",
+      "traduccio": "ordre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "a urgència i la frustració del moment.\n</thinking>\n\n—Això ja passa de tot! —va cridar de sobte Ivan Dmítritch, i es va posar dret d'un bot—. Quin dret té de no deixar-te sortir? Com s'atreveixen a retenir-nos aquí? Crec que la llei estableix clarament que ningú pot ser privat de llibertat sense judici previ! És un atropell! És una tirania!\n\n—És clar que és una tirania —va dir Andrei Iefímitx, encoratjat per l'esclat d'Ivan Dmítritch—. He de sortir, vull sortir. No té cap dret! Obre, ja t'ho dic.",
-      "timestamp": 1777870246.1132753
+    "сумасшедшие": {
+      "original": "сумасшедшие",
+      "traduccio": "bojos / malalts mentals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "oncepció, de manera que no era culpa seva; però la seva consciència, tan inexorable i tan aspra com el Nikita, el va fer glaçar des del cap fins als talons. Es va alçar d'un bot, va intentar cridar amb totes les seves forces i córrer a matar el Nikita, i després el Hobotov, el superintendent i l'ajudant, i finalment ell mateix; però cap so no li va sortir del pit, i les cames no li obeïen. Panteixant, es va estripar la bata i la camisa del pit, les va esquinçar, i va caure sense sentits al llit.",
-      "timestamp": 1777870356.6293404
+    "благородного звания": {
+      "original": "благородного звания",
+      "traduccio": "d'estament noble (de condició noble)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "Els porters de l'hospital van venir, el van agafar pels braços i les cames, i se'l van endur a la capella.\n\nAllà va jeure sobre la taula, amb els ulls oberts, i la lluna l'il·luminà durant la nit. Al matí va arribar el Serguei Serguéitx, va pregar devotament davant el crucifix i va tancar els ulls al seu antic cap.\n\nL'endemà van enterrar l'Andrei Iefímitx. El Mikhaïl Averianytx i la Dariuixka van ser les úniques persones al funeral.",
-      "timestamp": 1777870423.7471833
+    "мещане": {
+      "original": "мещане",
+      "traduccio": "menestrals / petita burgesia urbana (meshchane)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     },
-    {
-      "context": "Els porters de l'hospital van venir, el van agafar pels braços i les cames, i se'l van endur a la capella.\n\nAllà va jeure sobre la taula, amb els ulls oberts, i la lluna l'il·luminà durant la nit. Al matí va arribar el Serguei Serguéitx, va pregar devotament davant el crucifix i va tancar els ulls al seu antic cap.\n\nL'endemà van enterrar l'Andrei Iefímitx. El Mikhaïl Averianytx i la Dariuixka van ser les úniques persones al funeral.",
-      "timestamp": 1777870423.79086
+    "окаянныи (вид)": {
+      "original": "окаянный (вид)",
+      "traduccio": "(aspecte) maleït, abandonat de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "молитва": {
+      "original": "молитва",
+      "traduccio": "oració",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "жид": {
+      "original": "жид",
+      "traduccio": "jueu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чахотка": {
+      "original": "чахотка",
+      "traduccio": "tuberculosi (consumpció)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "халат (больничныи)": {
+      "original": "халат (больничный)",
+      "traduccio": "bata d'hospital",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "колпак": {
+      "original": "колпак",
+      "traduccio": "gorro de dormir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "репеиник, крапива, дикая конопля": {
+      "original": "репейник, крапива, дикая конопля",
+      "traduccio": "bardana, ortigues, cànem bord",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "кислая капуста": {
+      "original": "кислая капуста",
+      "traduccio": "col agra (xucrut)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "решетки (на окнах)": {
+      "original": "решётки (на окнах)",
+      "traduccio": "reixes (a les finestres)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "шапочное заведение": {
+      "original": "шапочное заведение",
+      "traduccio": "taller de barrets",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anton Pàvlovitx Txèkhov (rus: Антон Павлович Чехов) (29 de gener de 1860 (17 de gener segons el calendari julià) - 15 de juliol de 1904 (2 de juliol segons el calendari julià)), Taganrog, a la vora de la mar d'Azov (Imperi Rus); va morir a Badenweiler (Gran Ducat de Baden, Alemanya). Fill d'un botiguer de Taganrog, va estudiar medicina a la Universitat de Moscou (graduat el 1884) i va exercir de metge alhora que escrivia relats humorístics per a revistes sota pseudònims com Antosha Txekhonté. Va esdevenir un dels grans mestres del conte modern i de la dramatúrgia russa (La gavina, Oncle Vània, Les tres germanes, El jardí dels cirerers). Va viatjar a l'illa de Sakhalín el 1890 per estudiar la colònia penal, experiència que va influir en la seva obra posterior; va morir de tuberculosi als 44 anys.",
+    "context_historic": "Rússia durant els regnes d'Alexandre II, Alexandre III i Nicolau II: reformes posteriors a l'abolició de la servitud (1861), reacció conservadora després de l'assassinat d'Alexandre II (1881), censura, estancament social i intel·lectual dels anys 1880-1890, creixent tensió social prèvia a la revolució de 1905. L'època es caracteritza pel debat entre intel·lectuals sobre el sentit de l'acció social, el tolstoisme, el populisme i la desil·lusió de la intelligentsia. Els zemstvos (administracions locals) gestionaven l'assistència sanitària de províncies, sovint amb recursos molt precaris.",
+    "context_obra": "Палата № 6 (Palata № 6) (1892 (escrita principalment a Melíkhovo i Moscou; publicada a la revista «Rússkaia Mysl», núm. 11, novembre de 1892)) - Novel·la curta (povest) / relat llarg, realisme psicològic i filosòfic. Escrita després del viatge de Txèkhov a Sakhalín (1890) i en plena crisi personal i intel·lectual respecte al tolstoisme. Reflecteix la seva experiència com a metge de província (a Melíkhovo atenia pacients rurals durant l'epidèmia de còlera de 1892). Txèkhov va comentar que el relat és una reacció davant la filosofia tolstoiana de no-resistència i d'indiferència davant el sofriment. Ambientada en un hospital psiquiàtric d'una ciutat de província anònima. Incert: detalls sobre una dedicatòria específica (no consta que n'hi hagi).",
+    "influencies": [
+      "Lev Tolstoi (el tolstoisme i la no-resistència al mal, que Txèkhov va admirar i després va qüestionar)",
+      "Nikolai Gógol (l'humor i l'absurd de la vida quotidiana provinciana)",
+      "Ivan Turguénev",
+      "Guy de Maupassant (concisió i objectivitat narrativa)",
+      "Formació científica i mèdica (positivisme, observació clínica)",
+      "Filosofia estoica (Marc Aureli i Epictet, citats al relat)"
+    ],
+    "temes_principals": [
+      "La frontera difusa entre bogeria i normalitat",
+      "La passivitat i la indiferència moral davant el sofriment i la injustícia",
+      "La crítica a la filosofia estoica i a la no-resistència (debat entre el doctor Ragin i Gromov)",
+      "L'opressió institucional, l'estancament de la Rússia provinciana i l'arbitrarietat del poder",
+      "La responsabilitat individual i el sentit de la vida davant el patiment i la mort"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Andrei Efímitx Ragin (metge director de l'hospital)",
+    "[H] Personatge històric: Ivan Dmítritx Gromov (pacient amb mania persecutòria)",
+    "[H] Personatge històric: Mikhaïl Averiànitx (carter, amic de Ragin)",
+    "[H] Personatge històric: Nikita (guardià de la sala)",
+    "[H] Personatge històric: Ievgueni Fiódorovitx Khobotov (jove metge, ajudant de Ragin)",
+    "[H] Personatge històric: Dària (cuinera/mestressa de Ragin)",
+    "[H] Personatge històric: Moisseika (jueu boig, pacient de la sala)",
+    "[H] Personatge històric: Marc Aureli i Epictet (esmentats en el debat filosòfic)",
+    "[H] Personatge històric: Diògenes (esmentat com a model de l'autosuficiència estoica)",
+    "[C] Referència cultural: L'estoïcisme i la seva divulgació en la Rússia del segle XIX",
+    "[C] Referència cultural: El tolstoisme i la doctrina de la no-resistència al mal amb violència",
+    "[C] Referència cultural: El sistema hospitalari provincial rus (zemstvo, hospitals de districte)",
+    "[C] Referència cultural: Les institucions psiquiàtriques i el tracte als malalts mentals a la Rússia de finals del segle XIX",
+    "[C] Referència cultural: La censura i la repressió política (arrest arbitrari, internament forçós)",
+    "[C] Referència cultural: El sistema de rangs i càrrecs (tchin) de l'administració russa",
+    "[C] Referència cultural: El calendari julià i les festivitats ortodoxes",
+    "[C] Referència cultural: La vida de la ciutat de província russa (postes, clubs, gimnàs)",
+    "[C] Referència cultural: La idea de «la ment com a refugi» enfront de la realitat externa",
+    "[C] Referència cultural: Estil de vida de la intelligentsia i els seus conflictes morals",
+    "[T] Terme tècnic: палата (palata): sala d'hospital, aquí també amb connotació carcerària",
+    "[T] Terme tècnic: флигель (fliguel): pavelló o edifici annex",
+    "[T] Terme tècnic: земство (zemstvo): administració local de províncies",
+    "[T] Terme tècnic: чин (tchin): rang administratiu o jeràrquic",
+    "[T] Terme tècnic: mania persecutòria (terme psiquiàtric de l'època)",
+    "[T] Terme tècnic: estoïcisme (apatheia, indiferència davant el dolor)",
+    "[T] Terme tècnic: no-resistència al mal (tolstoisme)",
+    "[T] Terme tècnic: бурьян (burian): male herba, vegetació salvatge (a la mostra: bardanes, ortigues i cànem silvestre)",
+    "[T] Terme tècnic: Terminologia mèdica del segle XIX (tractaments, diagnòstics com «paranoia» o «mania»)",
+    "[T] Terme tècnic: Tractament i noms de persones russes: patronímics (Efímitx, Dmítritx)"
   ]
 }
