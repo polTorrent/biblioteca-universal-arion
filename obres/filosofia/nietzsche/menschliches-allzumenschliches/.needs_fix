@@ -63,3 +63,18 @@ publicar una traducció amb marques d'error
 - Cost per sessió: la fase d'investigació i glossari es repeteix a cada represa i se'n
   menja uns 10 min. Si es vol accelerar, val la pena fer que la represa salti aquestes
   fases quan `fases_completades` ja les té.
+
+## Represa 2026-10-22 (15:01-15:24) — quota esgotada i estat sanejat
+- La sonda de quota deia `FREE` (haiku), però les crides `opus` van tornar
+  `429 usage_limit_reached` a partir del chunk 31 («resets 7pm Europe/Madrid»).
+- Abans del tall s'havien desat **18 chunks** nous a la caché: 32 → **50** de 420.
+- Bug confirmat al codi: en fallar la crida, el bloc `except Exception` cridava
+  `completar_chunk(qualitat=0.0)` sense haver desat res; l'estat va arribar a 126
+  «completats» amb només 50 textos a la caché. S'ha filtrat `completats` a les claus
+  existents (50) i `pendents` a les 370 restants; còpia de l'estat antic a
+  `/tmp/nietzsche-state.*.json`.
+- Arreglat al codi (`pipeline_v2.py`, bloc `except Exception`): ja no marca el chunk
+  com a completat si la crida ha fallat, així que una represa el torna a intentar.
+- `traduccio.md` NO s'ha tocat (290.007 B, 17/03/2026); còpia a `/tmp/traduccio.nietzsche.*.bak`.
+- Proper pas: reprendre a partir de les 19:00 (reset de la subscripció) amb
+  `python3 sistema/traduccio/traduir_pipeline.py <ABS_OBRA>`. Falten 370 chunks.
