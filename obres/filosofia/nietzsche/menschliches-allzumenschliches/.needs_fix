@@ -49,3 +49,17 @@ publicar una traducció amb marques d'error
 
 ## Data de supervisió: 2026-10-22
 ## Model: deepseek-v4-1-flash
+
+## Represa 2026-10-22 (14:00-15:30) — progrés real, sense límit de quota
+- Quota `FREE` a les 14:00 i cap `429`/`usage_limit` en tota la sessió.
+- **Fragmentació estable verificada**: les 420 empremtes sha1 de `.pipeline_state.json`
+  coincideixen posició a posició amb les de l'estat anterior (12:16), així que la caché
+  es reaprofita entre sessions: el progrés acumula. (Contrasta amb el cas Lucreci.)
+- Traducció en curs: 18 chunks desats a `.chunks_traduïts.json` (qualitat 8.0 la majoria;
+  chunk_10 i chunk_13 han sortit 5.0 i el pipeline els ha de refinar). 402 pendents.
+- Ritme mesurat: ~2,2 min/chunk → falten unes 14 h de còmput, és a dir unes 10-14
+  execucions del cron horari. No és un blocatge: només paciència (cost €0).
+- `traduccio.md` NO s'ha tocat (es reescriu només en acabar); còpia a `/tmp/traduccio.*.bak`.
+- Cost per sessió: la fase d'investigació i glossari es repeteix a cada represa i se'n
+  menja uns 10 min. Si es vol accelerar, val la pena fer que la represa salti aquestes
+  fases quan `fases_completades` ja les té.

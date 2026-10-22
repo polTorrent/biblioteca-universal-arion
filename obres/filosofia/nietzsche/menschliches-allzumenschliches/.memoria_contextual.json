@@ -1,15 +1,15 @@
 {
   "traduccions": {
-    "menschliches, allzumenschliches": {
-      "original": "Menschliches, Allzumenschliches",
-      "traduccio": "Humà, massa humà",
+    "menschlich-allzumenschlich (menschliches, allzumenschliches)": {
+      "original": "menschlich-allzumenschlich (Menschliches, Allzumenschliches)",
+      "traduccio": "humà, massa humà",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "freier geist (pl. freie geister)": {
-      "original": "freier Geist (pl. freie Geister)",
-      "traduccio": "esperit lliure",
+    "freier geist (freie geister)": {
+      "original": "freier Geist (freie Geister)",
+      "traduccio": "esperit lliure (esperits lliures)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -35,23 +35,16 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
+    "werthschatzung (ortografia moderna: wertschatzung)": {
+      "original": "Werthschätzung (ortografia moderna: Wertschätzung)",
+      "traduccio": "valoració",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
     "moral": {
       "original": "Moral",
-      "traduccio": "la moral",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "werthschatzung (umkehrung gewohnter werthschatzungen)": {
-      "original": "Werthschätzung (Umkehrung gewohnter Werthschätzungen)",
-      "traduccio": "valoració (inversió de les valoracions habituals)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "verdacht (schule des verdachts)": {
-      "original": "Verdacht (Schule des Verdachts)",
-      "traduccio": "sospita (escola de la sospita)",
+      "traduccio": "moral",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -63,44 +56,30 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "die ersten und letzten dinge": {
-      "original": "die ersten und letzten Dinge",
-      "traduccio": "les coses primeres i darreres",
+    "verdacht": {
+      "original": "Verdacht",
+      "traduccio": "sospita",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verachtung": {
+      "original": "Verachtung",
+      "traduccio": "menyspreu",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
     "wissenschaftlichkeit": {
       "original": "Wissenschaftlichkeit",
-      "traduccio": "cientificitat / esperit científic",
+      "traduccio": "esperit científic / cientificitat",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "vereinsamung": {
-      "original": "Vereinsamung",
-      "traduccio": "aïllament / soledat",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "kur / selbst-wiederherstellung": {
-      "original": "Kur / Selbst-Wiederherstellung",
-      "traduccio": "cura / autorestabliment",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "vorforderer gottes": {
-      "original": "Vorforderer Gottes",
-      "traduccio": "qui cita Déu a judici / emplaçador de Déu",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "vordergrunde, oberflachen": {
-      "original": "Vordergründe, Oberflächen",
-      "traduccio": "primers plans, superfícies",
+    "selbstvergessen": {
+      "original": "Selbstvergessen",
+      "traduccio": "oblit de si",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -114,21 +93,14 @@
     },
     "glaube": {
       "original": "Glaube",
-      "traduccio": "creença / fe",
+      "traduccio": "creença (fe, en context religiós)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "staat": {
-      "original": "Staat",
-      "traduccio": "Estat",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "cultur (hohere und niedere cultur)": {
-      "original": "Cultur (höhere und niedere Cultur)",
-      "traduccio": "cultura (cultura superior i inferior)",
+    "vordergrunde, oberflachen": {
+      "original": "Vordergründe, Oberflächen",
+      "traduccio": "primers plans, superfícies",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -140,16 +112,37 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "verkehr (der mensch im verkehr)": {
-      "original": "Verkehr (Der Mensch im Verkehr)",
-      "traduccio": "tracte (L'home en el tracte social)",
+    "cultur (ortografia moderna: kultur), hohere / niedere": {
+      "original": "Cultur (ortografia moderna: Kultur), höhere / niedere",
+      "traduccio": "cultura superior / inferior",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "weib (weib und kind)": {
-      "original": "Weib (Weib und Kind)",
-      "traduccio": "dona (Dona i infant)",
+    "die ersten und letzten dinge": {
+      "original": "die ersten und letzten Dinge",
+      "traduccio": "les coses primeres i últimes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "staat": {
+      "original": "Staat",
+      "traduccio": "Estat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vorforderer": {
+      "original": "Vorforderer",
+      "traduccio": "qui cita a judici / requeridor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verkehr": {
+      "original": "Verkehr",
+      "traduccio": "tracte (social)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -161,9 +154,51 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
+    "feindschaft": {
+      "original": "Feindschaft",
+      "traduccio": "enemistat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "weib und kind": {
+      "original": "Weib und Kind",
+      "traduccio": "dona i infant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "beschaftigungen": {
+      "original": "Beschäftigungen",
+      "traduccio": "ocupacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vereinsamung": {
+      "original": "Vereinsamung",
+      "traduccio": "aïllament / solitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kur, erholung, selbst-wiederherstellung": {
+      "original": "Kur, Erholung, Selbst-Wiederherstellung",
+      "traduccio": "cura, repòs, autorestabliment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
     "leichtfertigkeit": {
       "original": "Leichtfertigkeit",
       "traduccio": "frivolitat / lleugeresa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vorrede / nachspiel": {
+      "original": "Vorrede / Nachspiel",
+      "traduccio": "pròleg / epíleg",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -172,97 +207,75 @@
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": {
-    "autor_bio": "Friedrich Wilhelm Nietzsche (15 d'octubre de 1844 - 25 d'agost de 1900), Röcken, prop de Lützen (Saxònia prussiana, actual Saxònia-Anhalt, Alemanya); va morir a Weimar. Filòleg clàssic i filòsof alemany, fill d'un pastor luterà. Va estudiar a Bonn i a Leipzig i el 1869, amb només 24 anys, va ser nomenat catedràtic de filologia clàssica a la Universitat de Basilea, càrrec que va deixar el 1879 per motius de salut. Després va viure com a pensador errant entre Suïssa, Itàlia i el sud de França fins al col·lapse mental de Torí (gener de 1889), i va passar la darrera dècada sota la cura de la mare i de la germana, Elisabeth Förster-Nietzsche.",
-    "context_historic": "Període de la unificació alemanya i de la fundació del Segon Reich (1871) després de la guerra francoprussiana, en la qual Nietzsche va servir breument com a infermer. És l'època del positivisme i del cientificisme, del darwinisme i de la crisi de la religió cristiana tradicional, de l'auge del nacionalisme i de l'antisemitisme. En l'àmbit cultural predominava el wagnerisme (inauguració de Bayreuth el 1876) i el pessimisme de Schopenhauer. Humà, massa humà marca el seu distanciament d'aquests dos referents.",
-    "context_obra": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (vol. I, 1878); vol. II: Vermischte Meinungen und Sprüche (1879) i Der Wanderer und sein Schatten (1880), reunits com a segon volum a l'edició de 1886 (Vol. I: redactat principalment entre 1876 i 1878 (bona part durant l'estada a Sorrento, tardor-hivern de 1876-1877) i publicat el 1878 (dedicatòria datada el 30 de maig de 1878). Vermischte Meinungen und Sprüche: 1879. Der Wanderer und sein Schatten: 1879, publicat el desembre de 1879 amb data de 1880. Segona edició en dos volums amb nous prefacis: 1886.) - Assaig filosòfic aforístic (prosa filosòfica; recull d'aforismes, amb un poema final i un diàleg marc al vol. II). Es va escriure després de la decepció de Nietzsche amb el primer Festival de Bayreuth (1876) i durant una baixa per malaltia a la Universitat de Basilea. La part essencial es va gestar a Sorrento, a la Villa Rubinacci, convidat per Malwida von Meysenbug i en companyia de Paul Rée i Albert Brenner. Els textos es van dictar en part al seu amic Heinrich Köselitz (Peter Gast). La primera edició, publicada per Ernst Schmeitzner a Chemnitz, va aparèixer dedicada 'a la memòria de Voltaire' en el centenari de la seva mort (30 de maig de 1778), i incloïa com a 'substitut de pròleg' una cita llatina del Discurs del mètode de Descartes. L'obra va significar la ruptura intel·lectual amb Wagner i amb la metafísica de l'artista schopenhaueriana, i va ser rebuda com un 'llibre d'esperits lliures'. El 1886 Nietzsche va eliminar la dedicatòria a Voltaire i la cita de Descartes i va afegir nous prefacis retrospectius.",
+    "autor_bio": "Friedrich Wilhelm Nietzsche (15 d'octubre de 1844 - 25 d'agost de 1900), Röcken, prop de Lützen (província de Saxònia, Regne de Prússia). Va morir a Weimar.. Filòleg clàssic de formació (deixeble de Friedrich Ritschl a Bonn i Leipzig), va ser nomenat catedràtic de filologia grega a la Universitat de Basilea el 1869, amb només 24 anys. Per motius de salut, va deixar la càtedra el 1879 i va viure com a pensador errant entre Suïssa, Itàlia i el sud de França, on va escriure la major part de la seva obra filosòfica. El gener de 1889 va patir un col·lapse mental a Torí i va passar els seus darrers onze anys incapacitat, sota la cura de la mare i de la germana Elisabeth Förster-Nietzsche.",
+    "context_historic": "Alemanya de la segona meitat del segle XIX: unificació de l'Imperi alemany sota Bismarck (1871) després de la guerra francoprussiana, en la qual Nietzsche va servir breument com a infermer voluntari. Època del Kulturkampf, de l'auge del nacionalisme, del positivisme i del materialisme científic, i de la recepció del darwinisme. En l'àmbit cultural, és el moment del wagnerisme (inauguració del Festival de Bayreuth el 1876) i de la influència del pessimisme de Schopenhauer. Humà, massa humà marca la ruptura de Nietzsche amb Wagner i amb la metafísica romàntica, i obre el seu anomenat 'període intermedi' o 'il·lustrat'.",
+    "context_obra": "Menschliches, Allzumenschliches. Ein Buch für freie Geister (Vol. I compost entre 1876 i 1878 i publicat el 1878 per Ernst Schmeitzner, a Chemnitz. El vol. II té dues parts: 'Vermischte Meinungen und Sprüche' (1879) i 'Der Wanderer und sein Schatten' (1880). L'edició de 1886 (E. W. Fritzsch, Leipzig) va reunir els dos volums i hi va afegir pròlegs nous.) - Filosofia; col·lecció d'aforismes i assaigs breus. Nietzsche la va començar després de la decepció del primer Festival de Bayreuth (1876). La va desenvolupar sobretot durant l'hivern de 1876-77 a Sorrent, on residia amb Malwida von Meysenbug, Paul Rée i Albert Brenner; una part del text la va dictar a Heinrich Köselitz (Peter Gast). La primera edició està dedicada a la memòria de Voltaire, en el centenari de la seva mort (30 de maig de 1778). En lloc de pròleg, s'hi va posar un passatge del Discurs del mètode de Descartes ('An Stelle einer Vorrede'), que l'edició de 1886 va substituir per un pròleg nou. L'obra suposa la ruptura intel·lectual amb Wagner i amb Schopenhauer i l'adopció d'un mètode 'científic' i històric.",
     "influencies": [
-      "Arthur Schopenhauer (Die Welt als Wille und Vorstellung)",
-      "Richard Wagner (amistat i ruptura posterior)",
-      "Moralistes francesos: La Rochefoucauld, Montaigne, La Bruyère, Vauvenargues, Chamfort, Pascal",
-      "Voltaire (dedicatari de la primera edició)",
+      "Arthur Schopenhauer",
+      "Richard Wagner (com a figura de qui es distancia)",
       "Paul Rée (Psychologische Beobachtungen, 1875; Der Ursprung der moralischen Empfindungen, 1877)",
-      "Georg Christoph Lichtenberg (aforismes)",
-      "Filosofia grega: presocràtics (Heràclit, Demòcrit), Plató, Epicur",
+      "Moralistes francesos: La Rochefoucauld, Montaigne, La Bruyère, Vauvenargues, Chamfort",
+      "Voltaire i la Il·lustració",
+      "Georg Christoph Lichtenberg",
       "Friedrich Albert Lange (Geschichte des Materialismus)",
-      "Ralph Waldo Emerson",
-      "Ciència natural i positivisme del segle XIX (Darwin, evolucionisme)",
-      "Jacob Burckhardt (col·lega a Basilea)",
-      "Goethe"
+      "Jacob Burckhardt",
+      "Filosofia grega: presocràtics, Epicur, escèptics",
+      "Ralph Waldo Emerson"
     ],
     "temes_principals": [
-      "Crítica de la metafísica i proposta d'una 'filosofia històrica' i d'una 'química' de les idees i dels sentiments",
-      "Origen natural i psicològic dels sentiments morals (egoisme, vanitat, crítica del lliure albir i de la responsabilitat)",
-      "Psicologia i genealogia de la religió, de l'ascetisme i de la santedat",
-      "Crítica del geni, de la inspiració i de la metafísica de l'art (ruptura amb el romanticisme i Wagner)",
-      "L'esperit lliure (freier Geist) com a ideal de coneixement desvinculat de tradicions i conviccions",
-      "Cultura, educació, estat, democràcia i socialisme; relacions socials, dona, matrimoni i amistat"
+      "Crítica de la metafísica i dels 'primers i darrers' assumptes; filosofia històrica enfront de filosofia metafísica",
+      "Origen i història dels sentiments morals: l'egoisme, la vanitat, la irresponsabilitat i la innocència del devenir",
+      "Psicologia de la religió i de l'ascetisme",
+      "Crítica de l'art, del geni i de l'artista (amb Wagner com a rerefons)",
+      "L'esperit lliure (freier Geist) i la cultura superior"
     ]
   },
   "notes_pendents": [
-    "[H] Personatge històric: Voltaire (dedicatari de l'edició de 1878)",
-    "[H] Personatge històric: René Descartes (cita del Discours de la méthode a 'An Stelle einer Vorrede')",
-    "[H] Personatge històric: Richard Wagner (al·lusions implícites, sobretot al cap. IV i al vol. II)",
+    "[H] Personatge històric: Voltaire",
+    "[H] Personatge històric: René Descartes",
+    "[H] Personatge històric: Richard Wagner (al·ludit sovint sense ser anomenat)",
     "[H] Personatge històric: Arthur Schopenhauer",
-    "[H] Personatge històric: Paul Rée (citat explícitament, aforismes 36-37)",
-    "[H] Personatge històric: La Rochefoucauld",
+    "[H] Personatge històric: Paul Rée",
+    "[H] Personatge històric: François de La Rochefoucauld",
     "[H] Personatge històric: Michel de Montaigne",
     "[H] Personatge històric: Blaise Pascal",
-    "[H] Personatge històric: Jean-Jacques Rousseau",
-    "[H] Personatge històric: Johann Wolfgang von Goethe",
-    "[H] Personatge històric: Friedrich Schiller",
-    "[H] Personatge històric: Ludwig van Beethoven",
-    "[H] Personatge històric: Mozart",
+    "[H] Personatge històric: Jesús i Pau de Tars",
+    "[H] Personatge històric: Sòcrates, Plató i Epicur",
+    "[H] Personatge històric: Homer, Sòfocles i Eurípides",
+    "[H] Personatge històric: Goethe i Schiller",
+    "[H] Personatge històric: Beethoven i Mozart",
     "[H] Personatge històric: Lord Byron",
-    "[H] Personatge històric: Shakespeare",
-    "[H] Personatge històric: Sòcrates",
-    "[H] Personatge històric: Plató",
-    "[H] Personatge històric: Epicur",
-    "[H] Personatge històric: Heràclit",
-    "[H] Personatge històric: Homer",
-    "[H] Personatge històric: Èsquil, Sòfocles i Eurípides",
-    "[H] Personatge històric: Jesús de Natzaret i sant Pau",
-    "[H] Personatge històric: Martí Luter",
+    "[H] Personatge històric: Rafael",
+    "[H] Personatge històric: Luter",
     "[H] Personatge històric: Napoleó",
     "[H] Personatge històric: Prometeu",
-    "[H] Personatge històric: Dante",
-    "[H] Personatge històric: Petrarca",
+    "[H] Personatge històric: Plutarc",
     "[H] Personatge històric: Laurence Sterne",
-    "[H] Personatge històric: Lichtenberg",
-    "[H] Personatge històric: Diògenes / els cínics",
+    "[H] Personatge històric: Herder i Kant",
     "[C] Referència cultural: Festival de Bayreuth (1876) i el wagnerisme",
     "[C] Referència cultural: Centenari de la mort de Voltaire (1778-1878)",
-    "[C] Referència cultural: Renaixement italià i Reforma protestant (lectura crítica de Luter)",
-    "[C] Referència cultural: Il·lustració francesa i moralistes francesos del segle XVII-XVIII",
-    "[C] Referència cultural: Revolució francesa i Rousseau",
-    "[C] Referència cultural: Tragèdia grega i cultura de la polis",
-    "[C] Referència cultural: Cristianisme: ascetisme, santedat, pecat, redempció",
-    "[C] Referència cultural: Socialisme, democràcia i nacionalisme del segle XIX",
+    "[C] Referència cultural: Moralistes francesos dels segles XVII-XVIII",
+    "[C] Referència cultural: Reforma protestant i Renaixement italià",
+    "[C] Referència cultural: Ascetisme cristià i figures dels sants",
+    "[C] Referència cultural: Socialisme, democràcia i Estat modern a l'Alemanya bismarckiana",
+    "[C] Referència cultural: Teatre i tragèdia gregues",
+    "[C] Referència cultural: Romanticisme alemany",
     "[C] Referència cultural: Darwinisme i ciència natural del segle XIX",
-    "[C] Referència cultural: Kulturkampf i Segon Reich alemany",
-    "[C] Referència cultural: Qüestió jueva i antisemitisme de l'època (aforisme 475)",
-    "[C] Referència cultural: Sistema educatiu alemany (Gymnasium, filologia clàssica)",
-    "[C] Referència cultural: Cultura musical alemanya (Beethoven, Mozart, Wagner)",
-    "[C] Referència cultural: Concepte de 'geni' romàntic",
-    "[C] Referència cultural: Mitologia grega (Prometeu, Dionís)",
-    "[T] Terme tècnic: freier Geist / Freigeist (esperit lliure)",
-    "[T] Terme tècnic: Mensch / menschlich / allzumenschlich (humà, massa humà)",
+    "[C] Referència cultural: Revolució Francesa i Rousseau",
+    "[T] Terme tècnic: freier Geist (esperit lliure)",
+    "[T] Terme tècnic: Menschliches, Allzumenschliches (humà, massa humà)",
     "[T] Terme tècnic: historisches Philosophieren (filosofar històric)",
     "[T] Terme tècnic: Chemie der Begriffe und Empfindungen (química dels conceptes i dels sentiments)",
-    "[T] Terme tècnic: Metaphysik / metaphysisches Bedürfnis (necessitat metafísica)",
-    "[T] Terme tècnic: Ding an sich (cosa en si)",
     "[T] Terme tècnic: moralische Empfindungen (sentiments morals)",
-    "[T] Terme tècnic: Willensfreiheit / Unverantwortlichkeit (lliure albir / irresponsabilitat)",
-    "[T] Terme tècnic: Egoismus / Eitelkeit (egoisme / vanitat)",
-    "[T] Terme tècnic: Cultur / Bildung (cultura / formació)",
+    "[T] Terme tècnic: Unverantwortlichkeit (irresponsabilitat)",
+    "[T] Terme tècnic: Unschuld des Werdens (innocència del devenir)",
+    "[T] Terme tècnic: Ding an sich (cosa en si)",
+    "[T] Terme tècnic: Metaphysik (metafísica)",
+    "[T] Terme tècnic: Cultur, höhere und niedere (cultura superior i inferior)",
     "[T] Terme tècnic: Genie (geni)",
-    "[T] Terme tècnic: Heilige / Askese (sant / ascetisme)",
-    "[T] Terme tècnic: Gerechtigkeit (justícia)",
-    "[T] Terme tècnic: Wahrheit / Irrthum (veritat / error)",
-    "[T] Terme tècnic: Erkenntniss (coneixement)",
-    "[T] Terme tècnic: Sitte / Sittlichkeit (costum / moralitat dels costums)",
-    "[T] Terme tècnic: Vorurtheil (prejudici)",
-    "[T] Terme tècnic: Wanderer und Schatten (el caminant i la seva ombra)",
-    "[T] Terme tècnic: Aphorismus (aforisme)",
-    "[T] Terme tècnic: Vorrede (prefaci)"
+    "[T] Terme tècnic: Eitelkeit (vanitat)",
+    "[T] Terme tècnic: Selbstsucht / Egoismus (egoisme)",
+    "[T] Terme tècnic: Hauptstück (capítol)",
+    "[T] Terme tècnic: Aphorismus / Sentenz (aforisme / sentència)"
   ]
 }
