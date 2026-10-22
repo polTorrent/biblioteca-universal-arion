@@ -1176,10 +1176,14 @@ class PipelineV2:
                         aprovat=False,
                     ))
 
-                    # Registrar error a l'estat
+                    # Registrar error a l'estat, però NO donar el chunk per
+                    # completat: si la crida ha fallat (429 de la subscripció,
+                    # timeout…) no s'ha desat cap traducció i el chunk s'ha de
+                    # reprendre. Marcar-lo com a completat feia que una represa
+                    # el saltés i publicava l'obra amb forats silenciosos
+                    # (cas de «Humà, massa humà», 2026-10-22).
                     if self.estat:
                         self.estat.registrar_error(f"Error chunk {i+1}: {e}")
-                        self.estat.completar_chunk(chunk_id, qualitat=0.0)
                         self._guardar_estat_amb_memoria()
 
             # Marcar fase traducció completada
