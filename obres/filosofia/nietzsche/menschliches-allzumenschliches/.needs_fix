@@ -1,27 +1,32 @@
-ALT — Traducció incompleta (276/420 chunks): aturada per límit de subscripció
+ALT — Traducció incompleta (330/420 chunks): aturada per límit de subscripció
 
-## Estat (2026-10-23 18:15)
-- `traduccio.md` = fusió dels chunks **1-276 de 420** (65.882 paraules de 85.836, ~77 %).
+## Estat (2026-10-23 21:30)
+- `traduccio.md` = fusió dels chunks **1-330 de 420** (76.595 paraules de 85.836, ~89 %).
   És un prefix continu i coherent del llibre.
-- Verificació de la fusió: els **276 chunks** de la caché són sencers dins `traduccio.md`
-  (0 absents; ràtio de paraules trad/caché = 1,000), cap `[ERROR:]`, sense blocs de
-  metadades del refinador.
-- `check_completesa.py`: ràtio 0,767, «Sense omissions confirmades».
-- Caché `.chunks_traduïts.json`: 276 chunks continus. `.pipeline_state.json`:
-  `fase_actual` = traduccio, 276 completats de 420, `empremtes` 420 (fragmentació estable).
+- Caché `.chunks_traduïts.json`: 330 chunks (76.577 paraules ≈ fusió, diferència de 18
+  paraules = espais de fusió). `check_completesa.py`: ràtio 0,892, «Sense omissions
+  confirmades», cap `[ERROR:]`.
+- `.pipeline_state.json`: `fase_actual` = traduccio, 330 completats de 420,
+  `empremtes` 420 (fragmentació estable → la represa reaprofita la caché).
 - L'obra **no** té `.validated` i no s'ha de validar fins que estigui sencera.
-- Nota: el pipeline va esborrar aquest fitxer en acabar la fase tot i bloquejar la
-  publicació («Publicació bloquejada», 0,0 %); l'hem restaurat a mà.
 
 ## Causa de l'aturada
 Límit de subscripció del CLI de Claude: `429 usage_limit_reached`
-(«You've hit your session limit · resets 8pm (Europe/Madrid)») a partir de les 18:09,
-després de ~8 min i +36 chunks (241-276) amb `claude-opus-4-7`. Els chunks 277-420
-**no s'han desat** (correcte) i es retraduiran sols a la propera represa. No és cap
-defecte del text.
+(«You've hit your session limit · resets 1am (Europe/Madrid)») a les 21:22,
+després de ~80 min i +54 chunks (277-330) amb `claude-opus-4-7`. Els chunks 331-420
+**no s'han desat** (correcte) i es retraduiran sols a la propera represa.
+
+## Defecte del pipeline detectat (2026-10-23 21:22)
+Amb 330/420 chunks i la validació final NO superada, el pipeline ha:
+1. escrit `traduccio.md` amb la fusió parcial,
+2. imprès «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA»,
+3. **esborrat aquest `.needs_fix`**.
+Cal que `validar_resultat_pipeline` bloquegi també l'escriptura de `traduccio.md` i
+l'esborrada de les marques quan `chunks completats < total`. Mentrestant, si aquest
+fitxer desapareix, restaurar-lo.
 
 ## Properes accions
-1. Reprendre després del reset de les 20:00 (el job horari ho fa sol):
+1. Reprendre després del reset de la 01:00 (el job horari ho fa sol):
    `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"` i
    `/usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`
 2. Amb els 420 chunks: comprovar `[ERROR:` = 0, `check_completesa.py` net, i que el
@@ -33,5 +38,5 @@ defecte del text.
    traducció sigui completa i aprovada.
 
 ## Historial
-- 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 chunks, totes aturades per 429.
-- 2026-10-23 18:15: represa 240 → **276 chunks** (+36), aturada per 429 (reset 20:00).
+- 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 → 276 chunks, aturades per 429.
+- 2026-10-23 20:02-21:22: represa 276 → **330 chunks** (+54), aturada per 429 (reset 01:00).
