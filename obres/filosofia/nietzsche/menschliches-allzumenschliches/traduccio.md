@@ -1147,6 +1147,308 @@ Els oligarques es necessiten els uns als altres, el tracte recíproc és el seu 
 
 Homer. — El fet capital de la cultura grega continua sent, malgrat tot, que Homer esdevingués panhel·lènic tan aviat. Tota la llibertat espiritual i humana que van assolir els grecs es remunta a aquest fet. Però alhora aquesta va ser la veritable fatalitat de la cultura grega, perquè Homer, a mesura que centralitzava, ho anivellava tot i dissolia els instints d'independència més seriosos. De tant en tant, des del fons més pregon de l'ànima grega, s'alçava l'oposició contra ell; però Homer sempre en sortia vencedor. Tots els grans poders espirituals, a més d'alliberar, també oprimeixen; però, és clar, no és el mateix que siguin Homer, la Bíblia o la ciència els qui tiranitzen els homes.
 
+263.
+
+Dots. — En una humanitat tan desenvolupada com l'actual, cadascú rep per naturalesa l'accés a molts talents. Tothom té algun talent innat, però només uns pocs tenen, per naixement i per educació, prou tenacitat, constància i energia per esdevenir realment un talent, és a dir, per esdevenir el que són: per desplegar-lo en obres i en actes.
+
+264.
+
+L'home d'enginy, o sobreestimat o subestimat. — Les persones sense esperit científic, però ben dotades, aprecien qualsevol indici d'enginy, tant si va per bon camí com per mal camí. Volen, sobretot, que qui tracta amb elles les distregui amb el seu enginy, que les esperoni, les inflami, les arrossegui tant a la serietat com a la broma i que, en tot cas, les protegeixi de l'avorriment com el més poderós dels amulets. Els temperaments científics, en canvi, saben que el do de tenir tota mena d'ocurrències s'ha de refrenar amb el màxim rigor per mitjà de l'esperit de la ciència. El fruit que l'home de ciència vol fer caure de l'arbre del coneixement no és allò que brilla, que enlluerna, que excita, sinó la veritat, sovint d'aparença humil. Com Aristòtil, no ha de fer cap distinció entre «avorrits» i «enginyosos». El seu dimoni el mena tant pel desert com per la vegetació tropical, perquè enlloc no gaudeixi de res sinó d'allò real, durador i autèntic. — D'aquí resulta, en els erudits insignificants, un menysteniment i una desconfiança envers l'enginy en general; i, al seu torn, la gent d'enginy sovint sent aversió per la ciència, com ara gairebé tots els artistes.
+
+265.
+
+La raó a l'escola. — L'escola no té cap tasca més important que ensenyar a pensar amb rigor, a jutjar amb prudència i a raonar amb coherència. Per això ha de prescindir de tot allò que no serveix per a aquestes operacions; per exemple, de la religió. Al capdavall, ja pot comptar que la confusió humana, l'hàbit i la necessitat acabaran destensant, més endavant, l'arc d'un pensament massa tibat. Però mentre duri la seva influència, ha d'imposar per força allò que és essencial i distintiu en l'home: «la raó i la ciència, la força més alta de l'home», si més no segons el judici de Goethe. — El gran naturalista von Baer situa la superioritat de tots els europeus sobre els asiàtics en la capacitat, apresa a l'escola, de donar raons d'allò que creuen, cosa de la qual aquests són del tot incapaços. Europa ha anat a l'escola del pensament coherent i crític. Àsia encara no sap distingir entre veritat i poesia, i no és conscient de si les seves conviccions provenen de l'observació pròpia i d'un pensament metòdic o bé de fantasies. — La raó a l'escola ha fet Europa Europa: a l'edat mitjana anava camí de tornar a ser un tros i un apèndix d'Àsia, és a dir, de perdre el sentit científic que devia als grecs.
+
+266.
+
+Efecte subestimat de l'ensenyament al gimnàs. — Rarament, se cerca el valor del gimnàs en allò que s'hi aprèn de debò i que l'alumne se n'endú a casa per no perdre-ho mai més. Se cerca, en canvi, en allò que s'hi ensenya, però que l'alumne només fa seu a contracor, per treure-s'ho de sobre tan aviat com li és permès. La lectura dels clàssics, tal com es practica arreu, és un procediment monstruós, i això ho reconeix tota persona cultivada: es fa davant de joves que no hi estan madurs en cap sentit, a mans de mestres que, amb cada paraula i sovint amb la sola presència, escampen el mildiu sobre un bon autor. Però aquí rau el valor que sol passar desapercebut: aquests mestres parlen la llengua abstracta de la cultura superior, feixuga i difícil d'entendre, sí, però una alta gimnàstica de l'enteniment. En la seva llengua apareixen contínuament conceptes, termes tècnics, mètodes i al·lusions que els joves gairebé mai no senten en la conversa dels seus familiars ni al carrer. Només que els alumnes escoltin, el seu intel·lecte queda preformat, sense que ho vulguin, per a una manera científica de considerar les coses. No és possible sortir d'aquesta disciplina del tot intacte de l'abstracció, com un pur fill de la natura.
+
+267.
+
+Aprendre moltes llengües. — Aprendre moltes llengües omple la memòria de paraules en lloc de fets i de pensaments, i la memòria és un recipient que, en cada home, només pot contenir una quantitat de contingut ben delimitada. A més, aprendre moltes llengües fa mal perquè desperta la creença que es tenen habilitats i, de fet, també dona un cert prestigi seductor en el tracte social. I encara fa mal indirectament, perquè s'oposa a l'adquisició de coneixements sòlids i al propòsit de merèixer honradament l'estima dels altres. Finalment, és la destral posada a l'arrel del sentit més fi de la llengua materna: aquest sentit en queda malmès sense remei i arruïnat del tot. Els dos pobles que han engendrat els estilistes més grans, els grecs i els francesos, no aprenien llengües estrangeres. — Però com que el tracte entre els homes ha de ser cada vegada més cosmopolita, i un bon comerciant de Londres, per exemple, ja ha de saber fer-se entendre per escrit i de paraula en vuit llengües, aprendre moltes llengües és, certament, un mal necessari. Ara bé, aquest mal, quan arribi a l'extrem, obligarà la humanitat a trobar-hi un remei. I en algun futur llunyà hi haurà una llengua nova per a tothom, primer com a llengua del comerç i després com a llengua de l'intercanvi intel·lectual en general, tan segur com que algun dia hi haurà navegació aèria. Per a què, si no, la lingüística hauria estudiat durant un segle les lleis del llenguatge i hauria sospesat allò que cada llengua té de necessari, de valuós i de reeixit!
+
+268.
+
+Sobre la història bèl·lica de l'individu. — En una sola vida humana que travessa diverses cultures hi trobem concentrada la lluita que, altrament, es lliura entre dues generacions, entre pare i fill: la proximitat del parentiu aguditza aquesta lluita, perquè cada part hi arrossega sense miraments l'interior de l'altra, que coneix tan bé; i així, és dins l'individu sol on aquesta lluita serà més acarnissada; aquí cada nova fase passa per sobre de les anteriors amb una injustícia cruel i amb un desconeixement dels seus mitjans i dels seus fins.
+
+269.
+
+Un quart d'hora abans. — De tant en tant es troba algú que, per les seves opinions, s'alça per damunt del seu temps, però només el just per anticipar les opinions vulgars de la dècada següent. Té l'opinió pública abans que sigui pública; és a dir: ha caigut als braços d'una opinió que mereix tornar-se trivial un quart d'hora abans que els altres. Però la seva fama sol ser molt més sorollosa que la fama dels qui són grans i superiors de debò.
+
+270.
+
+L'art de llegir. — Tota direcció forta és unilateral; s'acosta a la direcció de la línia recta i, com aquesta, és excloent, és a dir, no es creua amb gaires altres direccions, com fan els partits i les naturaleses febles en el seu vaivé oscil·lant. Per tant, també als filòlegs cal perdonar-los que siguin unilaterals. Durant segles, un gremi s'ha dedicat a establir i depurar els textos, i a explicar-los, i gràcies a aquesta feina avui s'han trobat per fi els mètodes correctes. Tota l'edat mitjana era profundament incapaç de fer una explicació estrictament filològica, és a dir, de voler entendre, senzillament, el que diu l'autor. Trobar aquests mètodes no va ser poca cosa, que ningú no ho subestimi! La ciència en conjunt només ha guanyat continuïtat i estabilitat d'ençà que l'art de llegir correctament, és a dir, la filologia, ha arribat al seu punt més alt.
+
+271. L'art d'inferir. — El progrés més gran que han fet els homes consisteix a aprendre a inferir correctament. Això no és pas una cosa tan natural com suposa Schopenhauer quan diu: «Tots són capaços d'inferir; pocs, de jutjar», sinó que s'ha après tard i encara ara no ha arribat a imposar-se. La inferència falsa és la regla en temps més antics: i les mitologies de tots els pobles, la seva màgia i les seves supersticions, el seu culte religiós, el seu dret, són els jaciments inesgotables de proves d'aquesta tesi.
+
+272. Anells anuals de la cultura individual. — La força i la feblesa de la productivitat espiritual no depenen ni de bon tros tant del talent heretat com de la mesura de força elàstica que hom ha rebut en dot. La majoria dels joves cultivats de trenta anys, cap a aquest solstici primerenc de la seva vida, comencen a recular i, des d'aleshores, ja no tenen ganes de nous girs espirituals. Per això, en bé d'una cultura que creix sense parar, cal tot seguit una nova generació, que, tanmateix, tampoc no arriba gaire lluny: perquè, per recuperar la cultura del pare, el fill ha d'esgotar gairebé del tot l'energia heretada que el pare mateix posseïa en aquell estadi de la vida en què el va engendrar; amb el petit excedent avança una mica més (ja que, com que aquí el camí es fa per segona vegada, s'avança una mica més de pressa; per aprendre el mateix que sabia el pare, el fill no gasta ben bé tanta força). Els homes de gran força elàstica, com per exemple Goethe, recorren tant de camí com amb prou feines podrien recórrer quatre generacions l'una darrere l'altra; però per això mateix avancen massa de pressa, de manera que els altres homes no els atrapen fins al segle següent, i potser ni tan sols del tot, perquè les freqüents interrupcions han afeblit la cohesió de la cultura, la conseqüència del desenvolupament. — Les fases habituals de la cultura espiritual conquerida al llarg de la història, els homes les recuperen cada vegada més de pressa. Actualment, comencen a entrar en la cultura com a infants commoguts per la religió i potser cap als deu anys arriben a la màxima vivacitat d'aquests sentiments; després passen a formes més esmorteïdes (panteisme), mentre s'acosten a la ciència; deixen del tot enrere Déu, la immortalitat i coses semblants, però cauen sota l'encís d'una filosofia metafísica. També aquesta acaba per fer-se'ls increïble;
+
+l'art, en canvi, sembla concedir cada cop més, de manera que durant un temps la metafísica ja gairebé només sobreviu transformada en art o com a estat d'ànim que transfigura artísticament les coses. Però el sentit científic es fa cada cop més imperiós i porta l'home cap a les ciències naturals i la història, i sobretot cap als mètodes de coneixement més rigorosos, mentre que a l'art li toca un paper cada cop més moderat i més modest. Avui dia, tot això sol passar durant els primers trenta anys de la vida d'un home. És la recapitulació d'una tasca en què la humanitat potser s'ha escarrassat durant trenta mil anys.
+
+273.
+
+Tornat enrere, no quedat enrere. — Qui avui dia encara inicia el seu desenvolupament a partir de sentiments religiosos, i potser després continua vivint força temps en la metafísica i l'art, sens dubte ha fet un bon tros enrere. Comença la cursa contra els altres homes moderns en condicions desfavorables: en aparença, perd espai i temps. Però ha viscut en aquells àmbits on s'alliberen l'ardor i l'energia i on el poder corre sense parar, com un corrent volcànic, d'una font inestroncable. Per això, tan bon punt se n'aparta en el moment just, avança encara més de pressa: té el peu alat, i el seu pit ha après a respirar amb més calma, més llargament, amb més resistència. — Només s'ha retirat per tenir prou espai per al salt: de manera que fins i tot hi pot haver alguna cosa de terrible, d'amenaçador, en aquest recul.
+
+274.
+
+Un retall del nostre jo com a objecte artístic. — És senyal d'una cultura superior retenir conscientment certes fases del desenvolupament que els homes inferiors travessen gairebé sense pensar-hi i després esborren de la pissarra de la seva ànima, i fer-ne un retrat fidel. Aquest és, en efecte, el gènere més elevat de l'art de la pintura, i només uns pocs l'entenen. Per fer-ho, cal aïllar artificialment aquelles fases. Els estudis històrics formen la capacitat per a aquest ofici de pintor. Ens conviden contínuament, a propòsit d'un fragment d'història o de la vida d'un poble o d'un home, a representar-nos un horitzó de pensaments ben determinat, una intensitat determinada de sentiments, el predomini d'aquests i el retrocés d'aquells. Poder reconstruir ràpidament, a partir d'uns motius donats, aquests sistemes de pensaments i de sentiments, com qui reconstrueix la impressió d'un temple a partir d'unes quantes columnes i restes de mur que l'atzar ha deixat dempeus: en això consisteix el sentit històric. La seva conseqüència més immediata és que entenem els nostres semblants com a sistemes d'aquesta mena, ben determinats, i com a representants de cultures diverses; és a dir, com a necessaris, però com a canviants. I, alhora, que podem separar fragments del nostre propi desenvolupament i presentar-los com a peces independents.
+
+275.
+
+El cínic i l'epicuri. — El cínic reconeix el lligam que hi ha entre els dolors, més nombrosos i intensos, de l'home de cultura més refinada i l'abundància de necessitats. Comprèn, doncs, que la multitud d'opinions sobre allò que és bell, convenient, escaient i plaent havia de fer brollar fonts igualment abundants de gaudi, però també de desplaer. Conseqüent amb aquesta constatació, retrocedeix en la seva formació: abandona moltes d'aquestes opinions i se sostreu a certes exigències de la cultura. Així guanya un sentiment de llibertat i de vigor. I a poc a poc, quan l'hàbit li fa suportable la seva manera de viure, té de fet sensacions de desplaer menys freqüents i més febles que els homes cultivats, i s'acosta a l'animal domèstic. A més, ho sent tot amb l'estímul del contrast i —renegar, també pot fer-ho a cor què vols; de manera que així torna a elevar-se molt per damunt del món sensible de l'animal. — L'epicuri té el mateix punt de vista que el cínic; entre l'un i l'altre no sol haver-hi més que una diferència de temperament. D'altra banda, l'epicuri es val de la seva cultura superior per fer-se independent de les opinions dominants; s'eleva per damunt d'elles, mentre que el cínic no surt de la negació. Va, per dir-ho així, per camins arrecerats del vent, ben protegits i en penombra, mentre que per damunt seu, al vent, les capçades dels arbres bramen i li revelen com n'és, d'agitat, el món d'allà fora. El cínic, en canvi, es passeja talment nu allà fora, enmig del vent, i s'endureix fins a la insensibilitat.
+
+276.
+
+Microcosmos i macrocosmos de la cultura. — Les millors descobertes sobre la cultura, l'home les fa en si mateix, quan s'adona que hi actuen dues potències heterogènies. Suposem que algú visqui l'amor a les arts plàstiques o a la música amb la mateixa intensitat amb què l'arrossega l'esperit de la ciència. Suposem també que consideri impossible resoldre aquesta contradicció anihilant una de les dues potències i deslligant del tot l'altra. Aleshores només li queda bastir, a partir de si mateix, un edifici de la cultura tan gran que aquelles dues potències hi puguin habitar, ni que sigui en extrems oposats, mentre que entre totes dues s'allotgen unes potències mediadores i conciliadores. Aquestes potències tenen una força preponderant, per apaivagar, si cal, la lluita que esclati. Ara bé, un edifici de la cultura com aquest, bastit en un sol individu, s'assemblarà moltíssim a la construcció cultural d'èpoques senceres i en serà, per analogia, una lliçó constant. Perquè arreu on s'ha desplegat la gran arquitectura de la cultura, la seva tasca ha estat obligar les potències enfrontades a conviure en concòrdia, gràcies a una acumulació aclaparadora de les altres potències, menys incompatibles, però sense reprimir-les ni encadenar-les per això.
+
+277.
+
+Felicitat i cultura. — Tornar a veure els indrets de la nostra infantesa ens commou: la caseta del jardí, l'església amb les tombes, l'estany i el bosc. Tot això ho tornem a veure sempre amb ulls de qui ha sofert. Ens envaeix la compassió per nosaltres mateixos: quantes coses no hem hagut de patir des d'aleshores! I aquí tot roman encara tan quiet, tan etern; només nosaltres som tan diferents, tan agitats. Fins i tot retrobem algunes persones en qui les dents del temps no han deixat més marca que en un roure: pagesos, pescadors, habitants del bosc. Són els mateixos. — La commoció i l'autocompassió davant la cultura inferior són el senyal de la cultura superior; d'on es desprèn que aquesta, en tot cas, no ha augmentat la felicitat. Qui, en definitiva, vulgui collir felicitat i benestar de la vida, que defugi sempre la cultura superior.
+
+278.
+
+Símil de la dansa. — Avui, el senyal decisiu d'una gran cultura és que algú posseeixi aquella força i aquella flexibilitat que li permeten ser pur i rigorós en el coneixement i, en altres moments, igualment capaç de donar a la poesia, a la religió i a la metafísica, per dir-ho així, cent passes d'avantatge. Ha de poder, també, reviure'n el poder i la bellesa. Una posició com aquesta, entre dues exigències tan diferents, és molt difícil. La ciència tendeix al domini absolut del seu mètode. Si no es cedeix a aquesta pressió, sorgeix l'altre perill: una oscil·lació feble, amunt i avall, entre impulsos diversos. Tanmateix, per entreveure, si més no amb un símil, la solució d'aquesta dificultat, recordem que la dansa no és el mateix que un tentineig esllanguit d'una banda a l'altra entre impulsos diversos. La cultura elevada s'assemblarà a una dansa agosarada. Per això, com dèiem, cal molta força i molta agilitat.
+
+279.
+
+De com alleugerir-se la vida. — Un dels mitjans principals per alleugerir-se la vida és idealitzar-ne tots els esdeveniments; però cal que la pintura ens faci veure ben clar què vol dir idealitzar. El pintor exigeix que l'espectador no miri amb massa exactitud ni amb massa agudesa; el força a recular fins a una certa llunyania perquè contempli des d'allà; es veu obligat a pressuposar una distància ben determinada entre l'observador i el quadre; més encara, fins i tot ha de suposar en el seu observador una mesura igualment determinada d'agudesa visual. En aquestes coses no pot vacil·lar de cap manera. Així doncs, qui vulgui idealitzar la seva vida no l'ha de voler veure amb massa exactitud, i ha de fer recular sempre la mirada fins a una certa distància. Aquesta destresa la dominava, per exemple, Goethe.
+
+280.
+
+La dificultat com a alleujament, i a l'inrevés. — Moltes coses que, en certs graons de la humanitat, fan la vida més feixuga són un alleujament per als qui es troben en un graó superior, perquè aquests homes han conegut dificultats més feixugues. També passa a l'inrevés. La religió, per exemple, té una doble cara, segons que un home alci la mirada cap a ella perquè el deslliuri de la seva càrrega i de la seva angoixa, o bé la miri des de dalt, com si fos la cadena que li han posat perquè no s'enlairi massa.
+
+281.
+
+La cultura superior és necessàriament mal entesa. — Qui només ha tibat dues cordes al seu instrument, com els erudits, que a banda de l'impuls de saber només en tenen un altre, el religiós, inculcat per l'educació, no entén els homes capaços de tocar amb més cordes. És propi de la cultura superior, més rica en cordes, que la inferior la interpreti sempre malament. Això passa, per exemple, quan l'art es considera una forma disfressada de religiositat. Més encara: la gent que només és religiosa entén fins i tot la ciència com una recerca del sentiment religiós, de la mateixa manera que els sordmuts no saben què és la música si no és com a moviment visible.
+
+282.
+
+Plany. — Potser són els avantatges dels nostres temps els que comporten un retrocés i, de tant en tant, un menysteniment de la *vita contemplativa*. Però cal admetre que la nostra època és pobra en grans moralistes, que Pascal, Epictet, Sèneca i Plutarc ja es llegeixen poc, que el treball i la diligència, abans al seguici de la gran deessa Salut, de vegades semblen fer estralls com una malaltia. Com que falta temps per pensar i calma en el pensar, ja no se sospesen les opinions divergents: hom es conforma a odiar-les. Amb l'enorme acceleració de la vida, l'esperit i l'ull s'acostumen a veure i a jutjar a mitges o en fals, i tothom s'assembla als viatgers que coneixen països i pobles des del tren. Una actitud independent i cautelosa en el coneixement es considera gairebé una mena de bogeria. L'esperit lliure ha caigut en descrèdit, sobretot per culpa dels erudits: troben a faltar en el seu art de considerar les coses la minuciositat i la diligència de formiga que els són pròpies, i el voldrien confinar en un sol racó de la ciència. Però ell té una tasca ben diferent i més alta: comandar, des d'una posició solitària i apartada, tota l'host dels homes de ciència i d'erudició, i mostrar-los els camins i les fites de la cultura. — Un plany com el que acabem de cantar probablement tindrà el seu temps i, un dia, quan el geni de la meditació torni amb força, emmudirà tot sol.
+
+283.
+
+Defecte principal dels homes actius. — Als actius sol mancar-los l'activitat superior: vull dir la individual. Són actius com a funcionaris, comerciants o erudits, és a dir, com a éssers genèrics, però no com a homes ben determinats, singulars i únics; en aquest sentit, són mandrosos. — La desgràcia dels actius és que la seva activitat gairebé sempre és una mica irracional. Al banquer que acumula diners, per exemple, no se li ha de preguntar quina finalitat té la seva activitat incansable: és irracional. Els actius roden com roda la pedra, segons l'estupidesa de la mecànica. — Tots els homes es divideixen, avui com en totes les èpoques, en esclaus i lliures; perquè qui no té per a si mateix dos terços del seu dia és un esclau, sigui qui sigui, per altra banda: estadista, comerciant, funcionari, erudit.
+
+284.
+
+A favor dels ociosos. — En senyal que la valoració de la vida contemplativa ha minvat, els erudits competeixen ara amb els homes actius en una mena de gaudi precipitat. Semblen, doncs, tenir en més estima aquesta manera de gaudir que no pas la que de debò els escau, i que, de fet, és molt més gaudi. Els erudits s'avergonyeixen de l''*otium*. I, tanmateix, el lleure i l'ociositat són cosa noble. — Si l'ociositat és realment la mare de tots els vicis, almenys es troba, doncs, a tocar de totes les virtuts. L'home ociós continua essent un home millor que l'home actiu. — No us pensareu pas que, quan parlo de lleure i d'ociositat, us apunto a vosaltres, peresosos? —.
+
+285.
+
+La inquietud moderna. — Com més cap a l'oest, més creix l'agitació moderna. Als americans, els habitants d'Europa, tots plegats, els semblen éssers amants del repòs i del gaudi, quan en realitat volen amunt i avall com abelles i vespes. Aquesta agitació esdevé tan gran que la cultura superior ja no pot fer madurar els seus fruits: és com si les estacions se succeïssin massa de pressa. Per manca de repòs, la nostra civilització desemboca en una nova barbàrie. Mai els actius, és a dir, els qui no tenen repòs, no havien estat tan valorats. Per això, entre les correccions necessàries que cal fer al caràcter de la humanitat, hi ha la de reforçar en gran mesura l'element contemplatiu. Però ja ara tot individu que tingui el cor i el cap tranquils i constants té dret a creure que no solament posseeix un bon temperament, sinó una virtut d'utilitat general. I té dret a creure que, preservant aquesta virtut, fins i tot compleix una tasca superior.
+
+286.
+
+En quin sentit l'home actiu és mandrós. — Crec que cadascú ha de tenir una opinió pròpia sobre tot allò que admet opinions, perquè ell mateix és quelcom únic i irrepetible, que ocupa davant de totes les altres coses una posició nova, mai vista abans. Però la mandra que jeu al fons de l'ànima de qui és actiu li impedeix de treure l'aigua del seu propi pou. — Amb la llibertat d'opinions passa com amb la salut: totes dues són individuals, i de cap de les dues no se'n pot establir un concepte vàlid per a tothom. Allò que un individu necessita per a la seva salut ja és, per a un altre, motiu per emmalaltir. I hi ha mitjans i camins cap a la llibertat de l'esperit que les naturaleses més elevades poden tenir per camins i mitjans cap a la servitud.
+
+287.
+
+Censor vitae. L'alternança d'amor i odi defineix durant molt de temps l'estat interior d'algú que vol arribar a jutjar lliurement la vida: no oblida res i ho retreu tot a les coses, el bo i el dolent. Al final, quan l'experiència li hagi omplert tota la taula de l'ànima, no menysprearà ni odiarà l'existència, però tampoc no l'estimarà. S'hi situarà per damunt i la contemplarà ara amb l'ull de l'alegria, ara amb el de la tristesa, i, com la natura, tindrà l'ànim ara estiuenc, ara tardorenc.
+
+288.
+
+Benefici afegit. — Qui vol de debò arribar a ser lliure perdrà de passada, sense cap coacció, la inclinació a les faltes i als vicis. També la irritació i el despit l'assaltaran cada vegada menys. Car la seva voluntat no aspira a res amb tant d'afany com a conèixer i al mitjà per conèixer, és a dir, a l'estat permanent en què està més ben disposat per al coneixement.
+
+289. Valor de la malaltia. — L'home que jau malalt al llit s'adona de vegades que, de costum, està malalt del seu càrrec, dels seus negocis o de les seves companyies, i que per culpa d'ells ha perdut tot assenyament sobre si mateix. Aquesta saviesa la treu del lleure a què el força la malaltia.
+
+290. Sentiment al camp. — Si a l'horitzó de la nostra vida no tenim línies fermes i serenes, com qui diu línies de muntanyes i de boscos, la voluntat més íntima de l'home es torna ella mateixa inquieta, dispersa i cobejosa, com el tarannà de l'home de ciutat: ni té felicitat ni en dona.
+
+291. Prudència dels esperits lliures. — Els homes de mentalitat lliure, que viuen només per al coneixement, trobaran aviat assolit el seu objectiu extern de vida, la seva posició definitiva davant la societat i l'Estat. Es conformaran de bon grat, per exemple, amb un càrrec modest o amb un patrimoni que doni just per viure. Perquè s'organitzaran la vida de manera que un gran canvi en els béns exteriors, i fins i tot un capgirament dels ordres polítics, no els capgiri també la vida. En totes aquestes coses hi esmercen tan poca energia com poden, per submergir-se en l'element del conèixer amb tota la força acumulada i, per dir-ho així, amb un alè llarg. Així poden esperar d'endinsar-se molt avall i potser fins i tot de veure el fons. — D'un esdeveniment, un esperit així només n'agafarà de bon grat una punta; no estima les coses en tota l'amplitud i la prolixitat dels seus plecs, perquè no s'hi vol embolicar. — També ell coneix els dies feiners de la manca de llibertat, de la dependència, de la servitud. Però de tant en tant li ha d'arribar un diumenge de llibertat; si no, no suportarà la vida. — És probable que fins i tot el seu amor als homes sigui prudent i una mica curt d'alè. Només vol tenir tractes amb el món de les inclinacions i de la ceguesa en la mesura que ho exigeix la finalitat del coneixement. Ha de confiar que el geni de la justícia dirà alguna cosa en favor del seu deixeble i protegit, si mai unes veus acusadores el titllessin de pobre d'amor. — En la seva manera de viure i de pensar hi ha un heroisme refinat, que desdenya oferir-se a la gran veneració de les masses, com fa el seu germà més groller, i que sol passar en silenci pel món i fora del món.
+
+Siguin quins siguin els laberints que travessi, siguin quines siguin les roques sota les quals el seu corrent s'ha obert pas a dures penes durant un temps, quan surt a la llum avança clar, lleuger i gairebé sense soroll, i deixa que el sol hi jugui fins al fons.
+
+292. Endavant. — I així, endavant pel camí de la saviesa, amb pas ferm i plena confiança! Siguis com siguis, serveix-te tu mateix de font d'experiència! Treu-te de sobre el descontentament amb la teva manera de ser, perdona't el teu propi jo, perquè en qualsevol cas tens en tu mateix una escala de cent graons per on pots pujar fins al coneixement. L'època en què, amb recança, et sents llançat et proclama benaurat per aquesta sort. Et crida que encara et toca viure experiències de les quals potser hauran de prescindir els homes de temps posteriors. No menystinguis que encara hagis estat religiós; examina a fons de quina manera vas tenir encara un accés autèntic a l'art. No és justament amb l'ajuda d'aquestes experiències que pots resseguir amb més comprensió trams immensos del camí de la humanitat d'abans? No és precisament en el sòl que de vegades tant et desplau, el sòl del pensament impur, que han crescut molts dels fruits més esplèndids de la cultura antiga? Cal haver estimat la religió i l'art com una mare i una dida; altrament, no es pot arribar a ser savi. Però cal saber mirar més enllà d'elles i deixar-les enrere en créixer: qui en resta captiu, no les comprèn. Igualment t'ha de ser familiar la història, i el joc prudent amb els plats de la balança: «d'una banda… de l'altra». Desfés el camí, posant els peus a les petjades de la gran i dolorosa travessia que la humanitat va fer pel desert del passat: així sabràs amb la màxima certesa per on tota la humanitat futura no pot o no ha de tornar a passar. I mentre mires amb totes les forces d'albirar com s'està fent encara el nus del futur, la teva pròpia vida adquireix el valor d'una eina i d'un mitjà per al coneixement. Està a les teves mans aconseguir que tot el que has viscut —els assaigs, els camins errats, les faltes, els desenganys, les passions, el teu amor i la teva esperança— es fongui del tot en la teva meta. Aquesta meta és esdevenir tu mateix una cadena necessària d'anelles de cultura, i a partir d'aquesta necessitat inferir la necessitat en la marxa de la cultura universal. Quan la teva mirada s'hagi fet prou forta per veure el fons del pou fosc de la teva manera de ser i dels teus coneixements, potser també se't faran visibles, en el seu mirall, les constel·lacions llunyanes de cultures futures. Creus que una vida així, amb una meta així, és massa feixuga, massa desproveïda de tot plaer?
+
+Aleshores encara no has après que cap mel no és més dolça que la del coneixement, ni que els núvols feixucs de l'aflicció t'han de servir de braguer, d'on munyiràs la llet que et refarà. Quan arribi la vellesa, t'adonaràs millor que mai de fins a quin punt has fet cas de la veu de la natura, aquella natura que governa el món sencer per mitjà del plaer: la mateixa vida que té el cim en la vellesa també el té en la saviesa, en aquella claror suau de sol que és una joia constant de l'esperit; totes dues, la vellesa i la saviesa, les trobes en una sola carena de la vida: així ho ha volgut la natura. Llavors ja és hora que s'acosti la boira de la mort, i no hi ha motiu per indignar-se'n. Cap a la llum — el teu darrer moviment; un crit de joia del coneixement — el teu darrer so.
+
+Capítol sisè
+
+L'home en el tracte amb els altres
+
+293.
+
+Dissimulació benèvola. — En el tracte amb els altres sovint cal una dissimulació benèvola, com si no caléssim els motius dels seus actes.
+
+294.
+
+Còpies. — No és rar topar amb còpies d'homes eminents; i aquí, com amb els quadres, a la majoria li agraden més les còpies que els originals.
+
+295.
+
+L'orador. — Es pot parlar de la manera més escaient i fer, tanmateix, que tothom cridi el contrari: concretament, quan no es parla per a tothom.
+
+296.
+
+Manca de confiança. — La manca de confiança entre amics és una falta que no es pot retreure sense fer-la incurable.
+
+297.
+
+Sobre l'art de fer regals. — Haver de rebutjar un regal només perquè no s'ha ofert de la manera adequada ens omple de rancúnia contra qui l'ha fet.
+
+298.
+
+El partidari més perillós. — A cada partit n'hi ha un que proclama els principis del partit amb una fe tan excessiva que empeny els altres a l'apostasia.
+
+299.
+
+El conseller del malalt. — Qui dona consells a un malalt s'atribueix un sentiment de superioritat sobre ell, tant si el malalt els accepta com si els rebutja. Per això els malalts susceptibles i orgullosos odien els consellers encara més que la seva malaltia.
+
+300.
+
+Doble mena d'igualtat. — L'afany d'igualtat es pot manifestar de dues maneres: o bé volem rebaixar tots els altres fins a nosaltres (empetitint-los, arraconant-los, posant-los la traveta), o bé volem elevar-nos amb tots (reconeixent-los, ajudant-los, alegrant-nos de l'èxit aliè).
+
+301.
+
+Contra la cohibició. — El millor remei per socórrer la gent molt cohibida i assossegar-la és lloar-la sense embuts.
+
+302.
+
+Predilecció per virtuts concretes. — No donem un valor especial a la possessió d'una virtut fins que no n'observem la total absència en el nostre adversari.
+
+303.
+
+Per què contradiem. — Sovint contradiem una opinió quan, en el fons, només ens desagrada el to amb què ens l'han exposada.
+
+304.
+
+Confiança i familiaritat. — Qui s'escarrassa a forçar la familiaritat amb una altra persona no acostuma a estar segur de tenir-ne la confiança. Qui està segur de la confiança dona poc valor a la familiaritat.
+
+305.
+
+Equilibri de l'amistat. — De vegades, en la nostra relació amb una altra persona, l'amistat recupera el just equilibri quan posem al nostre plat de la balança uns quants grans d'injustícia.
+
+306.
+
+Els metges més perillosos. — Els metges més perillosos són els que, comediants nats, imiten el metge nat amb un art consumat de l'engany.
+
+307.
+
+Quan són oportunes les paradoxes. — De vegades, per convèncer les persones enginyoses d'una idea, n'hi ha prou de presentar-los-la en forma de paradoxa escandalosa.
+
+308.
+
+Com es guanya la gent valenta. — A la gent valenta, se la convenç de fer una cosa presentant-la com més perillosa del que és.
+
+309.
+
+Gentileses. — Les gentileses que ens fan les persones que no ens agraden, les hi retraiem com si fossin un greuge.
+
+310.
+
+Fer esperar. — Un mitjà infal·lible per exasperar la gent i ficar-li mals pensaments al cap és fer-la esperar molt. Això torna la gent immoral.
+
+311.
+
+Contra els confiats. — Les persones que ens regalen tota la seva confiança creuen que això els dona dret a la nostra. És un raonament fals: amb regals no s'adquireixen drets.
+
+312.
+
+Mitjà de compensació. — Sovint, a algú a qui hem perjudicat, n'hi ha prou de donar-li ocasió de fer un acudit a costa nostra. Això ja li dona una satisfacció personal, i fins i tot el predisposa a favor nostre.
+
+313.
+
+Vanitat de la llengua. — Tant si l'home amaga les seves males qualitats i els seus vicis com si els confessa obertament, en tots dos casos la seva vanitat en vol treure profit. N'hi ha prou d'observar amb quina finor distingeix davant de qui amaga aquelles qualitats i davant de qui es torna sincer i franc.
+
+314.
+
+Considerat. — No voler ofendre ningú, no voler perjudicar ningú, tant pot ser senyal d'un tarannà just com d'un de poruc.
+
+315.
+
+Requisit per a la disputa. — Qui no sap mantenir freds els seus pensaments, que no es llanci a l'ardor de la disputa.
+
+316.
+
+Tracte i presumpció. — Hom desaprèn la presumpció quan es troba sempre entre persones de mèrit; la solitud sembra la supèrbia. Els joves són presumptuosos perquè tracten amb els seus iguals, que tots plegats no són res, però voldrien ser molt.
+
+317.
+
+Motiu de l'atac. — No s'ataca només per fer mal a algú, per vèncer-lo, sinó potser simplement per prendre consciència de la pròpia força.
+
+318.
+
+Afalac. — Els qui volen endormiscar amb afalacs la nostra cautela quan tractem amb ells fan servir un mitjà perillós: una mena de narcòtic que, si no fa dormir, encara ens desvetlla més.
+
+319.
+
+Bon escriptor de cartes. — Qui no escriu llibres, pensa molt i viu en una companyia que no l'omple sol ser un bon escriptor de cartes.
+
+320.
+
+Allò més lleig. — És dubtós que algú que ha viatjat molt hagi trobat enlloc del món paratges més lletjos que els del rostre humà.
+
+321.
+
+Els compassius. — Les naturaleses compassives, sempre disposades a ajudar en la desgràcia, poques vegades són també les que s'alegren amb els altres. Davant la felicitat aliena no hi tenen res a fer, sobren, no poden fer valer la seva superioritat, i per això es mostren contrariades amb facilitat.
+
+322.
+
+Parents d'un suïcida. — Els parents d'un suïcida li retreuen que no continués vivint per consideració al bon nom de la família.
+
+323.
+
+Ingratitud previsible. — Qui fa un gran regal no troba gratitud, perquè qui el rep, només pel fet d'acceptar-lo, ja carrega amb massa pes.
+
+324.
+
+En companyia sense enginy. — Ningú no agraeix a l'home d'enginy la cortesia de posar-se a l'altura d'una companyia on no és cortès lluir l'enginy.
+
+325.
+
+Presència de testimonis. — Hom es llança a l'aigua amb el doble de ganes darrere d'algú que hi ha caigut quan hi ha gent al voltant que no s'hi atreveix.
+
+326.
+
+Silenci. — La manera de replicar a un atac polèmic que resulta més desagradable per a totes dues parts és enfadar-se i callar, perquè l'agressor sol interpretar el silenci com un senyal de menyspreu.
+
+327.
+
+El secret de l'amic. — Pocs hi haurà que, quan no saben de què parlar, no divulguin els afers més íntims dels seus amics.
+
+328.
+
+Humanitat. — La humanitat de les eminències de l'esperit consisteix a consentir amablement a no tenir raó quan tracten amb gent sense renom.
+
+329.
+
+L'encongit. — Els qui no se senten segurs en societat aprofiten qualsevol ocasió per fer valer, públicament i davant de tothom, la seva superioritat sobre algú proper a qui superen; per exemple, amb petites burles.
+
+330.
+
+Gratitud. — A una ànima delicada li pesa saber que algú li deu gratitud; a una de grollera, deure-la a algú.
+
+331.
+
+Senyal de distanciament. — L'indici més clar que les opinions de dues persones s'han distanciat és que totes dues es diuen coses un punt iròniques, però cap de les dues no en sent la ironia.
+
+332.
+
+L'arrogància dels qui tenen mèrits. — L'arrogància dels qui tenen mèrits ofèn encara més que la dels qui no en tenen, perquè el mèrit, ja per si sol, ofèn.
+
+333.
+
+Perill en la veu. — De vegades, enmig d'una conversa, el so de la nostra pròpia veu ens torba i ens empeny a fer afirmacions que no es corresponen gens amb el que pensem.
+
+334.
+
+En la conversa. — Que en una conversa hom doni la raó a l'altre o li porti la contrària és purament qüestió d'hàbit: tant una cosa com l'altra tenen sentit.
+
+335.
+
+Por del proïsme. — Temem l'hostilitat del proïsme perquè tenim por que, gràcies a aquesta animadversió, arribi a descobrir els nostres secrets.
+
+336.
+
+Distingir amb el retret. — Les persones de molt prestigi, fins i tot quan ens fan un retret, ho fan com si volguessin distingir-nos. Amb el retret volen que ens adonem de l'interès que es prenen per nosaltres. Les entenem ben malament si ens prenem el retret al peu de la lletra i ens en defensem: així les irritem i ens n'allunyem.
+
+337.
+
+Enuig per la benvolença dels altres. — Ens equivoquem sobre el grau en què ens creiem odiats, temuts. Nosaltres mateixos coneixem prou bé el grau de la nostra divergència respecte d'una persona, d'una tendència, d'un partit, però els altres ens coneixen molt superficialment i, per tant, també ens odien només superficialment. Sovint topem amb una benvolença que ens resulta inexplicable; però, si l'arribem a entendre, ens ofèn, perquè mostra que no se'ns pren seriosament, que no se'ns dona prou importància.
+
+338.
+
+Vanitats encreuades. — Quan es troben dues persones d'una vanitat igual de gran, després es queden l'una de l'altra amb una mala impressió. Cadascuna estava tan ocupada amb la impressió que volia causar a l'altra que l'altra no li va fer cap impressió. Finalment, totes dues s'adonen que el seu esforç ha fracassat, i cadascuna en carrega la culpa a l'altra.
+
 ---
 
 *Traducció de domini públic.*
