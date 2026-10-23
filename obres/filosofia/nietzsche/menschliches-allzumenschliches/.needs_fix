@@ -1,95 +1,32 @@
-ALT — Marques d'error del CLI filtrades dins la traducció publicada (Humà, massa humà)
+ALT — Traducció incompleta (189/420 chunks): aturada per límit de subscripció
 
-## Estat
-- `traduccio.md` (288,666 caràcters) conté **389** marques
-  `[ERROR: El CLI ha retornat una resposta buida (sense contingut)]` en lloc dels
-  passatges traduïts. La web les mostra tal qual.
-- L'obra no té `.validated` ni cap altra marca.
+## Estat (2026-10-23 06:35)
+- `traduccio.md` = fusió dels chunks **1-189 de 420** (45.966 paraules de 85.836,
+  ~54 %). És un prefix continu i coherent del llibre: s'atura a mitjan obra.
+- Caché `.chunks_traduïts.json`: 189 chunks, continus, cap marca `[ERROR:` ni bloc
+  de metadades.
+- `.pipeline_state.json` sanejat: `completats` = 189 (tots amb text a la caché),
+  `empremtes` = 420 (fragmentació estable), `pendents` = 0, `en_curs` = chunk_420.
+  Els chunks 190-420 es retraduiran sols a la propera represa (el pipeline detecta
+  «marcat com completat però sense traducció guardada» i retradueix).
+- L'obra **no** té `.validated` i no s'ha de validar fins que estigui sencera.
 
-## Evidència (primera marca)
- ningú no coneixia. Llavors la meva ànima es va omplir finalment de tanta joia ⏎  ⏎ [ERROR: El CLI ha retornat una resposta buida (sense contingut)] ⏎  ⏎ Potser em podríeu retreure, en aquest sentit, tota men
+## Causa de l'aturada
+Límit de subscripció del CLI de Claude: 706 respostes `429 usage_limit_reached`
+(«You've hit your session limit · resets 10am (Europe/Madrid)»). No és cap defecte
+del text ni del pipeline: les 236 entrades `Error chunk` de l'estat són totes 429.
 
-## Causa
-Execucions antigues: quan el CLI de Claude retornava una resposta buida, el
-pipeline desava `[ERROR: …]` com a traducció del chunk i el fusionava. Ara no pot
-tornar a passar: `_fusionar_chunks` descarta els chunks no utilitzables,
-`_guardar_traduccio_chunk` no els desa i `validar_resultat_pipeline` impedeix
-publicar una traducció amb marques d'error
-(vegeu `references/bug-blocs-metadades-2026-10-14.md`).
+## Validació final (bloquejada, correctament)
+`ValidadorFinal` atura la publicació: `recompte_unitats` marca unitats omeses
+(`104`, `137`-`145`). Les 137-145 són conseqüència del tall (falten els chunks
+190-420). La **104** cal verificar-la expressament quan l'obra estigui completa.
 
-## Accions
-1. Retraduir l'obra (o els fragments afectats) amb
-   `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches` i còpia prèvia de
-   `traduccio.md`.
-2. Comprovar que no queda cap `[ERROR:` ni cap bloc de metadades.
-3. `python3 sistema/web/build.py --clean` i validar amb `.validated`.
-
-## Represa 2026-10-22 (12:02) — aturada per límit de subscripció
-- Còpia de `traduccio.md` (290.007 B, intacte): `/tmp/traduccio.nietzsche.1792663327.bak`.
-- Diagnòstic de la corrupció: la traducció cobreix només el **14 %** de l'original
-  (12.285 paraules de 85.836). El log de l'execució que la va produir diu literalment
-  `"You're out of extra usage · resets 10am"`: totes les crides van retornar buit i les
-  marques `[ERROR:]` es van desar. No és un defecte del text traduït, és text que falta.
-- Represa amb el pipeline (`opus`, subscripció): **420 chunks** detectats; se n'han
-  traduït i desat **32** (caché `.chunks_traduïts.json`, cap marca d'error) abans que el
-  CLI tornés `429 usage_limit_reached` («resets 2pm»). Queden **388 chunks pendents**.
-- ⚠️ **Perill detectat i corregit**: en fallar una crida, `EstatPipeline` marcava el chunk
-  com a `completat` igualment. L'estat havia arribat a 153 «completats» amb només 32
-  textos a la caché; una represa hauria saltat 121 chunks i hauria publicat l'obra amb
-  forats silenciosos. S'ha filtrat `chunks.completats` a les claus que existeixen a la
-  caché (32) i `chunks.pendents` a les 388 restants. Còpia de l'estat antic:
-  `/tmp/nietzsche-state.*.json`. **Convé arreglar-ho al codi** (no marcar com a
-  completat un chunk que no s'ha pogut desar).
-- `sistema/desenvolupament/quota-probe.py` va retornar `FREE` a les 12:00 amb una crida
-  `haiku`; les crides `opus` ja estaven esgotades. La sonda no és fiable per decidir si
-  es pot encetar una traducció gran: caldria provar amb el model de traducció.
-- Proper pas: reprendre amb `python3 sistema/traduccio/traduir_pipeline.py <ABS_OBRA>`
-  quan la quota s'hagi refet (~14:00). Cada sessió sosté ~150 chunks; falten unes 3.
-  En acabar: comprovar 0 `[ERROR:]`, ràtio de paraules ≈ 1,2-1,4, avaluació ≥ 7 i `.validated`.
-
-## Data de supervisió: 2026-10-22
-## Model: deepseek-v4-1-flash
-
-## Represa 2026-10-22 (14:00-15:30) — progrés real, sense límit de quota
-- Quota `FREE` a les 14:00 i cap `429`/`usage_limit` en tota la sessió.
-- **Fragmentació estable verificada**: les 420 empremtes sha1 de `.pipeline_state.json`
-  coincideixen posició a posició amb les de l'estat anterior (12:16), així que la caché
-  es reaprofita entre sessions: el progrés acumula. (Contrasta amb el cas Lucreci.)
-- Traducció en curs: 18 chunks desats a `.chunks_traduïts.json` (qualitat 8.0 la majoria;
-  chunk_10 i chunk_13 han sortit 5.0 i el pipeline els ha de refinar). 402 pendents.
-- Ritme mesurat: ~2,2 min/chunk → falten unes 14 h de còmput, és a dir unes 10-14
-  execucions del cron horari. No és un blocatge: només paciència (cost €0).
-- `traduccio.md` NO s'ha tocat (es reescriu només en acabar); còpia a `/tmp/traduccio.*.bak`.
-- Cost per sessió: la fase d'investigació i glossari es repeteix a cada represa i se'n
-  menja uns 10 min. Si es vol accelerar, val la pena fer que la represa salti aquestes
-  fases quan `fases_completades` ja les té.
-
-## Represa 2026-10-22 (15:01-15:24) — quota esgotada i estat sanejat
-- La sonda de quota deia `FREE` (haiku), però les crides `opus` van tornar
-  `429 usage_limit_reached` a partir del chunk 31 («resets 7pm Europe/Madrid»).
-- Abans del tall s'havien desat **18 chunks** nous a la caché: 32 → **50** de 420.
-- Bug confirmat al codi: en fallar la crida, el bloc `except Exception` cridava
-  `completar_chunk(qualitat=0.0)` sense haver desat res; l'estat va arribar a 126
-  «completats» amb només 50 textos a la caché. S'ha filtrat `completats` a les claus
-  existents (50) i `pendents` a les 370 restants; còpia de l'estat antic a
-  `/tmp/nietzsche-state.*.json`.
-- Arreglat al codi (`pipeline_v2.py`, bloc `except Exception`): ja no marca el chunk
-  com a completat si la crida ha fallat, així que una represa el torna a intentar.
-- `traduccio.md` NO s'ha tocat (290.007 B, 17/03/2026); còpia a `/tmp/traduccio.nietzsche.*.bak`.
-- Proper pas: reprendre a partir de les 19:00 (reset de la subscripció) amb
-  `python3 sistema/traduccio/traduir_pipeline.py <ABS_OBRA>`. Falten 370 chunks.
-
-## Represa 2026-10-22 (19:01-19:59) — 35 chunks nous, aturada per 429 (reset 00:00)
-- Quota `FREE` a les 19:00 i `opus` verificat amb una crida real; el `429 usage_limit_reached`
-  («resets 12am») ha arribat al chunk 83.
-- Caché: **50 → 85** de 420 chunks, cap marca d'error; `traduccio.md` NO s'ha tocat
-  (290.007 B, 17/03/2026). Còpia: `/tmp/traduccio.nietzsche.1792688448.bak`.
-- Empremtes de fragmentació (420) intactes → la caché es reaprofita entre sessions.
-- ⚠️ `EstatPipeline.iniciar_chunk` treu el chunk de `pendents` i, si la crida falla, no l'hi
-  torna: després del 429 la llista havia quedat en 145 (chunks 276-420) i els 83-275 havien
-  desaparegut de la cua. No es perd res (el pipeline retradueix els que no tenen text desat,
-  vegeu `pipeline_v2.py:1034`), però l'estat s'ha reparat a mà: `completats` = 85 claus de la
-  caché, `pendents` = `chunk_83`…`chunk_420` no desats (335), `en_curs` = None.
-  Còpia de l'estat antic: `/tmp/nietzsche-state-repair-1792692000.json`.
-- Falten **335 chunks** (≈12 h de còmput, cost €0). Propera represa quan la quota es refaci
-  (00:00 Europe/Madrid): `python3 sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`.
+## Properes accions
+1. Reprendre quan la quota es reiniciï (10:00 Europe/Madrid):
+   `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"`,
+   `/usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`
+2. Amb els 420 chunks, comprovar `[ERROR:` = 0 i que el validador no marqui
+   omissions; després `pre_supervisio.py --json --no-llm` (llindar 7/10).
+3. Actualitzar `metadata.yml` (ara diu «selecció de 50 aforismes» però `original.md`
+   és l'obra completa, 85.836 paraules) i esborrar aquest `.needs_fix` només quan
+   la traducció sigui completa i aprovada.
