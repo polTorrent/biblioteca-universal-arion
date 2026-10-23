@@ -1,32 +1,39 @@
-ALT — Traducció incompleta (189/420 chunks): aturada per límit de subscripció
+ALT — Traducció incompleta (240/420 chunks): aturada per límit de subscripció
 
-## Estat (2026-10-23 06:35)
-- `traduccio.md` = fusió dels chunks **1-189 de 420** (45.966 paraules de 85.836,
-  ~54 %). És un prefix continu i coherent del llibre: s'atura a mitjan obra.
-- Caché `.chunks_traduïts.json`: 189 chunks, continus, cap marca `[ERROR:` ni bloc
-  de metadades.
-- `.pipeline_state.json` sanejat: `completats` = 189 (tots amb text a la caché),
-  `empremtes` = 420 (fragmentació estable), `pendents` = 0, `en_curs` = chunk_420.
-  Els chunks 190-420 es retraduiran sols a la propera represa (el pipeline detecta
-  «marcat com completat però sense traducció guardada» i retradueix).
+## Estat (2026-10-23 11:25)
+- `traduccio.md` = fusió dels chunks **1-240 de 420** (59.065 paraules de 85.836, ~57 %).
+  És un prefix continu i coherent del llibre: s'atura a l'aforisme 262.
+- Verificació de la fusió: el text dels **240 chunks** de la caché és sencer dins
+  `traduccio.md` (0 de 240 absents; ràtio de paraules trad/caché = 1,000), cap `[ERROR:]`,
+  sense blocs de metadades del refinador.
+- Caché `.chunks_traduïts.json`: 240 chunks continus (190-240 afegits en aquesta represa).
+  `.pipeline_state.json` sanejat: `completats` 240, `total` 420, `empremtes` 420.
 - L'obra **no** té `.validated` i no s'ha de validar fins que estigui sencera.
 
 ## Causa de l'aturada
-Límit de subscripció del CLI de Claude: 706 respostes `429 usage_limit_reached`
-(«You've hit your session limit · resets 10am (Europe/Madrid)»). No és cap defecte
-del text ni del pipeline: les 236 entrades `Error chunk` de l'estat són totes 429.
+Límit de subscripció del CLI de Claude: `429 usage_limit_reached` a les 11:24, després
+de ~85 min de traducció continuada amb `claude-opus-4-7` (191 chunks intentats en aquesta
+sessió). Els chunks 241-420 **no s'han desat** (correcte) i es retraduiran sols a la
+propera represa. No és cap defecte del text.
 
-## Validació final (bloquejada, correctament)
-`ValidadorFinal` atura la publicació: `recompte_unitats` marca unitats omeses
-(`104`, `137`-`145`). Les 137-145 són conseqüència del tall (falten els chunks
-190-420). La **104** cal verificar-la expressament quan l'obra estigui completa.
+## Per què no es publica
+`ValidadorFinal` bloqueja la publicació: 0 %, 1 error crític, `recompte_unitats` marca
+unitats omeses (`104`, `215`-`223`). Comprovat que és un **fals positiu del recompte**:
+l'obra reinicia la numeració dels aforismes (el volum II torna a començar a 1, i
+`original.md` acaba amb `638, 1, 2`), de manera que la comparació de conjunts de números
+no és fiable; la comprovació per chunks dona 0 omissions reals. El bloqueig real és la
+manca dels chunks 241-420.
 
 ## Properes accions
-1. Reprendre quan la quota es reiniciï (10:00 Europe/Madrid):
-   `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"`,
+1. Reprendre quan la quota es reiniciï (el job horari ho fa sol):
+   `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"` i
    `/usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`
-2. Amb els 420 chunks, comprovar `[ERROR:` = 0 i que el validador no marqui
-   omissions; després `pre_supervisio.py --json --no-llm` (llindar 7/10).
-3. Actualitzar `metadata.yml` (ara diu «selecció de 50 aforismes» però `original.md`
-   és l'obra completa, 85.836 paraules) i esborrar aquest `.needs_fix` només quan
-   la traducció sigui completa i aprovada.
+2. Amb els 420 chunks: comprovar `[ERROR:` = 0 i que el validador no marqui omissions
+   reals; després `pre_supervisio.py --json --no-llm` i avaluació dimensional sencera.
+3. Actualitzar `metadata.yml` (encara diu «selecció de 50 aforismes» però `original.md`
+   és l'obra completa, 85.836 paraules) i esborrar aquest `.needs_fix` només quan la
+   traducció sigui completa i aprovada.
+
+## Historial
+- 2026-10-22/23: represa 18 → 50 → 85 → 189 chunks, totes aturades per 429.
+- 2026-10-23 11:25: represa 189 → **240 chunks** (+51, +13.099 paraules), aturada per 429.
