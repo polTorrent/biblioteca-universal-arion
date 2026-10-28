@@ -1,5 +1,24 @@
 REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks), però qualitat mitjana 6,84/10 (<7): NO es valida
 
+## Avaluació per trams — EN CURS (2026-10-28, 18:00-18:20)
+- Eina nova: `sistema/scripts/avalua_obra_trams_nietzsche.py`. Divideix `original.md` i
+  `traduccio.md` per les 11 fites de secció i avalua cada parell amb opus via subscripció
+  (€0), amb `max_chars` que no retalla cap dels dos textos. Desa el resultat incremental a
+  `/tmp/nietzsche-trams-resultat.json` i reprèn sol els trams que falten.
+- **Fet: 4 d'11 trams** (I-IV) abans que la subscripció toqués el límit de sessió
+  (`429 usage_limit_reached`, «resets 10pm»):
+  · I (56k car) global **6,04** — fidelitat 6,0 · veu 6,0 · fluïdesa 6,1
+  · II (80k) **6,33** — 6,0 · 7,0 · 5,8
+  · III (58k) **6,94** — 8,0 · 7,0 · 6,1
+  · IV (75k) **7,48** — 9,0 · 8,0 · 5,8
+- El pròleg es va avaluar amb una divisió defectuosa (deixava fora «En lloc d'un pròleg» i
+  la cita de Descartes) i la seva nota (5,60, fidelitat 0,0) queda **invalidada**: cal repetir-lo.
+- **Pendent:** trams pròleg, V-IX i Nachspiel; després, correcció dirigida als trams < 7
+  (I, II, III; i la fluïdesa de IV, que és el que baixa la mitjana).
+- **Numeració auditada:** comparats els 648 numerals de l'original amb la traducció secció
+  per secció. Faltaven el **2** de la secció I, i el **6** i el **8** del pròleg —
+  restaurats en aquesta execució. Ara les 11 seccions quadren exactament (8/34/73/37/79/69/84/61/45/156/2).
+
 ## Estat (2026-10-28, 12:35)
 - `traduccio.md`: **94.586 paraules** (original: 85.841; ràtio **1,102x**), 638 aforismes
   numerats + «Nachspiel» final. Arriba al darrer vers («Amén! I fins aviat!»), que
