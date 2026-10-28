@@ -11,42 +11,37 @@ obra:
   llengua_original: alemany
   categoria: filosofia
   genere: filosofia
-  font_original: https://www.gutenberg.org/ebooks/7205
-  descripcio: 'Primera obra del període il·lustrat de Nietzsche, publicada el 1878
+  font_original: https://www.gutenberg.org/ebooks/7207
+  descripcio: "Primera obra del període il·lustrat de Nietzsche, publicada el 1878
     i dedicada a Voltaire. Trencament radical amb Wagner i la metafísica romàntica.
-    Nietzsche hi adopta un mètode d''anàlisi psicològica i històrica dels valors morals,
+    Nietzsche hi adopta un mètode d'anàlisi psicològica i històrica dels valors morals,
     religiosos i estètics, dissolent-los en els seus orígens «humans, massa humans».
-    L''obra consta de 638 aforismes distribuïts en nou seccions. Selecció de 50 aforismes
-    representatius de les nou seccions del primer volum.
-
-    '
-  notes: 'Selecció de 50 aforismes clau del primer volum. Edició de referència: Chemnitz,
-    Ernst Schmeitzner, 1878.'
+    Traducció completa del primer volum: pròleg en vers, nou seccions i 638 aforismes,
+    amb el «Nachspiel» final («Entre amics»)."
+  notes: "Text complet del primer volum (Menschliches, Allzumenschliches I), amb la
+    citació inicial de Descartes i el poema final. Edició de referència: Chemnitz,
+    Ernst Schmeitzner, 1878. Font digital: Project Gutenberg 7207."
   estadistiques:
-    paraules_traduccio: 12267
+    paraules_traduccio: 94586
 seccions: 9
 estadistiques:
-  paraules_original: 5800
-  paraules_traduccio: 6100
-  notes: 18
+  paraules_original: 85841
+  paraules_traduccio: 94586
+  aforismes: 638
   termes_glossari: 20
 revisio:
   estat: revisat
-  qualitat: 5.9
-  data_revisio: '2026-03-17'
+  qualitat: 6.84
+  data_revisio: '2026-10-28'
+  metode: "Mitjana dimensional per chunk del Pipeline V2 (420/420 chunks; avaluació
+    dimensional de l'obra sencera encara pendent)"
 avaluacio_final:
-  data: '2026-03-17T08:41:08.423353'
+  data: '2026-10-28T12:29:42'
+  metode: mitjana_dimensional_per_chunk
+  chunks: 420
   puntuacions:
-    fidelitat: 0.0
-    veu_autor: 0.0
-    fluidesa: 0.0
-    correccio_linguistica: 0.0
-    coherencia: 0.0
-    global: 0.0
-  total_errors: 21
-  errors_critics: 0
-  errors_alts: 0
+    global: 6.84
   aprovat: false
-  requereix_revisio_humana: true
-  correccions_aplicades: 0
-  correccions_pendents: 13
+  requereix_revisio_humana: false
+  nota: "Text complet. Per validar cal una avaluació dimensional de l'obra sencera
+    (vegeu .needs_fix)."

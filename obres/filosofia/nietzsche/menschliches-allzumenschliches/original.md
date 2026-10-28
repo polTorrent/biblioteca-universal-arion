@@ -1,6 +1,6 @@
 **Friedrich Nietzsche** (1878)
 
-*Text complet del primer i segon volum.*
+*Text complet del primer volum (638 aforismes, nou seccions) i del «Nachspiel».*
 *Font: Project Gutenberg (ID 7207), domini públic.*
 
 ---

@@ -1,49 +1,81 @@
-ALT — Traducció incompleta (410/420 chunks): aturada per LÍMIT DE SESSIÓ de subscripció
+REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks), però qualitat mitjana 6,84/10 (<7): NO es valida
 
-## Estat (2026-10-28 08:35)
-- `traduccio.md` = fusió dels chunks **1-411 de 420** (~92.520 paraules; l'original en té
-  85.836; ràtio 1.078, dins rang normal). És un prefix continu i coherent del llibre.
-- `.pipeline_state.json`: `fase_actual` = traduccio, **410 completats de 420**
-  (10 chunks pendents: **363** i **412-420**). `empremtes` 420 → represa estable.
-- Caché `.chunks_traduïts.json`: 410 entrades; falten exactament els 10 pendents.
-- Puntuació mitjana de la represa: **7.9/10**, refinats 20. `check_completesa.py` net.
-- L'obra **no** té `.validated` i no s'ha de validar fins que estigui sencera.
+## Estat (2026-10-28, 12:35)
+- `traduccio.md`: **94.586 paraules** (original: 85.841; ràtio **1,102x**), 638 aforismes
+  numerats + «Nachspiel» final. Arriba al darrer vers («Amén! I fins aviat!»), que
+  correspon a «Amen! Und auf Wiedersehn!».
+- `.pipeline_state.json`: **420/420 chunks completats**, fase `traduccio` tancada,
+  `pendents: []`, `en_curs: null`. Ja no queda cap represa per fer.
+- Caché `.chunks_traduïts.json`: 420 entrades.
+- 0 marques `[ERROR:]`; cap bloc de metadades del refinador; cap text en alemany pendent.
+- `check_completesa.py`: «Sense omissions confirmades», cap desviació (1 capítol, r=1,102).
+- `pre_supervisio.py --json --no-llm`: cap error real; «Traducció 96,4% completada».
+  (Els avisos `metadata.yml falta camp: title/author…` són el fals positiu d'esquema
+  conegut: el fitxer fa servir `obra.titol`/`obra.autor`.)
 
-## Causa de l'aturada (2026-10-28 08:28)
-`429 session limit` — «You've hit your session limit · resets 12pm (Europe/Madrid)».
-Els chunks 412-420 han fallat seguits per aquest motiu en esgotar-se la sessió; el 363
-va caure abans per un error de xarxa (`EAI_AGAIN`) i tampoc s'ha pogut reprendre.
-Aquesta represa ha passat de 352 → 410 chunks (+58) en 87 min d'opus.
+## Fet en aquesta execució (2026-10-28, 12:05-12:35)
+1. **Represa dels 10 chunks pendents** (363 i 412-420) que van quedar aturats a les 08:28
+   pel límit de sessió de la subscripció (`429 usage_limit_reached`, reset 12:00):
+   363 i 412-419 a **8,0/10**; 420 (el «Nachspiel» en vers) a **5,0/10**. Mitjana dels
+   10 chunks nous: **7,7**. Temps: 25,4 min, cost €0.
+2. **Numeració de 8 aforismes restaurada**: 47, 51, 55, 57, 104, 376, 407 i 609 havien
+   perdut el número (els veïns el conservaven). Amb això el validador deixa de marcar
+   «unitats omeses»: `recompte_unitats` passa a **ok**. El que quedava marcat (47, 51,
+   104, 376, 407, 494-498) era un **fals positiu de format**, verificat unitat per unitat:
+   totes eren al text («Hipocondria», «Com l'aparença esdevé ésser», «Legítima defensa»,
+   «Dels amics», «Somnis de noies», 494-498 numerades).
+3. **`metadata.yml` corregit** (estava molt desfasat): deia «selecció de 50 aforismes» i
+   5.800/6.100 paraules, i `font_original` apuntava a Gutenberg **7205** (errònia) en lloc
+   de **7207** (verificat: és l'edició alemanya de l'obra). Ara: obra completa del primer
+   volum, 85.841/94.586 paraules, 638 aforismes, `revisio.qualitat: 6.84`.
+4. **Procedència falsa corregida** a `original.md` i `traduccio.md`: deien «Text complet
+   del primer i segon volum», però el fitxer només conté el **primer volum** (una sola
+   capçalera «Erster Band», numeració 1-638, sense «Vermischte Meinungen und Sprüche»
+   ni «Der Wanderer und sein Schatten»).
 
-## Defecte del pipeline (encara obert)
-Amb `chunks completats < total` i la validació final NO superada, el pipeline:
-1. escriu `traduccio.md` amb la fusió parcial (aquí 407/420 «aprovats»),
-2. imprimeix «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA»,
-3. **esborra aquest `.needs_fix`** (ha tornat a passar el 2026-10-28; restaurat amb
-   `git checkout`).
-Cal que `validar_resultat_pipeline` bloquegi l'escriptura i l'esborrada de marques quan
-`chunks completats < total`, i un tall després de N errors seguits de quota.
+## Per què no es valida
+1. **Qualitat 6,84/10** (`metriques.qualitat_mitjana` del pipeline, mitjana de les
+   avaluacions dimensionals per chunk de totes les sessions). Llindar del projecte: 7,0.
+   El validador ho marca com a únic error crític (`quality_score: qualitat (6.84) és
+   inferior a 7.0`), i per això `pot_publicar=False`.
+2. **Manca l'avaluació dimensional de l'obra sencera.** No s'ha fet mai en aquesta obra.
+   Eina: `sistema/scripts/avalua_obra_sencera.py <ABS_OBRA> [model]`. Atenció: el text fa
+   549k caràcters, així que caldrà avaluar-lo **per trams** (p. ex. els nou capítols) i
+   agregar, no d'una tacada (`max_chars = len(text)+1000` no hi cap al context).
+3. Els 6,84 provenen sobretot dels chunks traduïts el 22-23/10; els 10 d'avui fan 7,7.
+   Abans de retraduir res, convé identificar els chunks pitjor puntuats (no es desen per
+   chunk a l'estat: només la mitjana) i fer-hi correcció dirigida.
 
-## Fals positiu conegut del validador
-`recompte_unitats` marca com a omeses les unitats `47, 104, 376, 407, 476-481` perquè
-l'obra **reinicia la numeració dels aforismes** al volum II. No és cap omissió real
-(ho confirmen el ràtio de longitud i `check_completesa.py`), però convé revisar-ho a mà
-abans de donar-ho per bo.
+## Properes accions (en ordre)
+1. Avaluació dimensional per trams (9 capítols) i agregar; comparar amb 6,84.
+2. Correcció dirigida als trams que quedin per sota de 7 (no cal pipeline sencer: la caché
+   és completa i una represa tornaria a fusionar el mateix text).
+3. Revisar el chunk 420 («Nachspiel», 5,0): el vers és fidel i complet, però l'avaluador el
+   penalitza; si es refí, fer-ho a mà sobre el text, no amb el refinador.
+4. `glossari.yml` (20 termes): el validador diu que no troba `Menschliches,
+   Allzumenschliches`, `freier Geist`, `Freigeisterei`, `Metaphysik`, `moralische
+   Empfindung` — són termes en alemany; comprovar que les formes catalanes hi són.
+5. No hi ha `introduccio.md` (avís, no crític).
+6. Quan la qualitat arribi a ≥7: `revisio.qualitat` a `metadata.yml` + fitxer `.validated`
+   (format dels existents) i esborrar aquest `.needs_fix`.
 
-## Properes accions
-1. **Esperar el reset de les 12:00 (Europe/Madrid)** i reprendre (els 10 chunks
-   pendents es fan sols):
-   `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"` i
-   `/usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`
-2. Amb els 420 chunks: comprovar `[ERROR:` = 0 i `check_completesa.py` net.
-3. Avaluació dimensional sencera + `pre_supervisio.py --json --no-llm`.
-4. Actualitzar `metadata.yml` (encara diu «selecció de 50 aforismes» i
-   `paraules_traduccio: 12267`, però `original.md` és l'obra completa) i esborrar
-   aquest `.needs_fix` només quan la traducció sigui completa i aprovada.
+## Defecte del pipeline (encara obert, documentat el 2026-10-28)
+Amb `chunks completats < total` i la validació final NO superada, el pipeline escriu
+`traduccio.md` amb la fusió parcial, imprimeix «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA» i
+**esborra `.needs_fix`**. Ha tornat a passar avui. Cal que `validar_resultat_pipeline`
+bloquegi l'escriptura i l'esborrada de marques quan `chunks completats < total`, i que
+talli després de N errors seguits de quota.
 
 ## Historial
-- 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 → 276 chunks, aturades per 429.
-- 2026-10-23 20:02-21:22: represa 276 → **330 chunks** (+54), aturada per 429.
-- 2026-10-24 01:01-01:35: represa 330 → **352 chunks** (+22), límit **setmanal**.
-- 2026-10-28 07:01-08:28: represa 352 → **410 chunks** (+58), límit **de sessió**
-  (reset 12:00). Queden 363 i 412-420.
+- 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 → 276 → 330 chunks (aturades per 429).
+- 2026-10-24 01:01-01:35: 330 → 352, límit **setmanal**.
+- 2026-10-28 07:01-08:28: 352 → 410, límit **de sessió** (reset 12:00).
+- 2026-10-28 12:05-12:35: **410 → 420/420** (obra completa), numeració restaurada,
+  metadata i procedència corregides. Qualitat mitjana 6,84 → no es valida.
+
+## Referències
+- Còpia prèvia a la represa: `/tmp/traduccio.nietzsche.1793185445.bak` (410/420).
+- Log de la represa: `/tmp/nietzsche-represa-2812.log`.
+- Data de supervisió: 2026-10-28
+- Models: claude-opus-4-7 (traducció i avaluació, subscripció, cost €0);
+  orquestració deepseek-v4-1-flash-1017.
