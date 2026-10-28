@@ -118,13 +118,11 @@ class CorrectorLinguistic:
         "poco": "poc",
         "otro": "altre",
         "mismo": "mateix",
-        "cada": "cada",
         "todo": "tot",
         "ambos": "ambdós",
         "varios": "diversos",
         "propio": "propi",
         "siguiente": "següent",
-        "anterior": "anterior",
         "primero": "primer",
         "último": "últim, darrer",
         # Anglicismes
@@ -264,6 +262,11 @@ class CorrectorLinguistic:
         errors = []
 
         for barbarisme, alternatiu in self.BARBARISMES_EXTRA.items():
+            # Guarda: una entrada on el "barbarisme" i la seva alternativa són la mateixa
+            # paraula no és cap error (havia passat amb «cada» i «anterior», que en català
+            # són correctes i sumaven una marca de severitat 6,0 per cada ocurrència).
+            if barbarisme.strip().lower() == alternatiu.strip().lower():
+                continue
             pattern = rf'\b{re.escape(barbarisme)}\b'
             for match in re.finditer(pattern, text, re.IGNORECASE):
                 errors.append(ErrorLinguistic(
@@ -323,15 +326,28 @@ class CorrectorLinguistic:
 
     @staticmethod
     def _calcular_puntuacio(text: str, errors: list[ErrorLinguistic]) -> float:
-        """Calcula puntuació normativa (10 = perfecte)."""
+        """Calcula puntuació normativa (10 = perfecte).
+
+        CALIBRACIÓ (2026-10-28): la penalització és per DENSITAT, no per nombre absolut
+        d'errors. Abans la fórmula era `10 - sum(severitat*0.1) * factor` amb
+        `factor = min(1.0, paraules/200)`: per a qualsevol text de més de 200 paraules el
+        factor quedava clavat a 1.0, de manera que el càstig creixia amb el nombre absolut
+        d'errors. Amb ~50 marques (normals en una obra de 9.000 paraules) la nota era 0,0,
+        i com que LanguageTool pesa un 20% en la fluïdesa, totes les obres llargues
+        quedaven enfonsades per sota de 4/10 (vegeu `.needs_fix` de Teofrast, Lucreci,
+        Horaci…). Ara el càstig s'escala per longitud amb referència a 200 paraules,
+        que és l'escala amb què es va pensar la fórmula (nivell de chunk): per a textos
+        de 200 paraules o menys el resultat és exactament l'antic, i per als llargs la
+        penalització equival a "1 error per cada 100 paraules ≈ 9/10".
+        """
         if not errors:
             return 10.0
 
-        penalitzacio = sum(e.severitat * 0.1 for e in errors)
-        paraules = len(text.split())
-        factor = max(0.5, min(1.0, paraules / 200))
+        paraules = max(len(text.split()), 1)
+        escala = min(1.0, 200.0 / paraules)
+        penalitzacio = sum(e.severitat * 0.1 for e in errors) * escala
 
-        puntuacio = 10.0 - (penalitzacio * factor)
+        puntuacio = 10.0 - penalitzacio
         return max(0.0, min(10.0, round(puntuacio, 1)))
 
     def generar_informe(self, resultat: ResultatCorreccio) -> str:
