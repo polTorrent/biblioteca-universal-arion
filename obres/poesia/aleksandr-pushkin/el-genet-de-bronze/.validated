@@ -1,0 +1,34 @@
+data: 2026-10-28
+puntuacio: 7.48/10
+supervisor: Claude Code (avaluació dimensional de l'obra sencera, subscripció, cost €0)
+
+dimensions:
+  fidelitat: 9.0/10
+  veu_autor: 8.0/10
+  fluidesa: 5.8/10
+
+avaluacio:
+  eina: sistema/scripts/avalua_obra_sencera.py
+  model: claude-opus-4-7
+  log: /tmp/pushkin-avaluacio.log
+  original_sencer: true        # max_chars = max(len(original), len(traduccio)) + 1000
+  llengua_origen: rus
+
+verificacions:
+  - traduccio.md: 544 línies / 2.834 paraules; original: 540 línies / 2.140 paraules
+  - Estructura coincident amb l'original: Prefaci, Introducció, Part primera, Part segona
+  - Arriba al darrer vers de l'original («Похоронили ради Бога» → «van enterrar, per l'amor de Déu»)
+  - Cap `[ERROR:]`, cap bloc de metadades del refinador, cap text rus pendent
+  - pre_supervisio.py --json --no-llm: real_errors 0, payment_errors 0
+
+falsos_positius_coneguts:
+  - «Placeholder trobat: '...'» — són 20 elisions de vers legítimes (l'original rus també en fa servir)
+  - «completion_pct 69,1 %» — el càlcul és bytes traducció / bytes original i el rus ocupa 2 bytes
+    per caràcter a UTF-8; per línies i estructura la traducció és completa
+  - «metadata.yml falta camp: title/author/...» — l'esquema real és obra.titol/obra.autor
+
+observacions:
+  - Vers blanc regular, to narratiu de Puixkin sostingut; fidelitat 9,0 sobre el text complet
+  - La fluïdesa (5,8) queda frenada pel detector de calcs: 15 marques, la majoria falsos
+    positius coneguts (connector «certament», concordança «no… ni», diminutius per regex)
+  - Glossari de 20 termes coherent; 0 notes erudites (poema narratiu breu)
