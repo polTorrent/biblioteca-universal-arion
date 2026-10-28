@@ -32,38 +32,19 @@ class DetectorRus(DetectorPlugin):
                 llengua_origen=self.llengua,
             ))
 
-        # Doble negació
-        doble_neg = re.finditer(
-            r'\b(ningú|res|mai|cap|enlloc)\s+no\b', text, re.IGNORECASE,
-        )
-        for match in doble_neg:
-            calcs.append(CalcDetectat(
-                tipus="negacio_doble",
-                text_original=match.group(),
-                posicio=(match.start(), match.end()),
-                explicacio="Doble negació",
-                suggeriment="Verificar si la doble negació és natural aquí",
-                severitat=3.0,
-                llengua_origen=self.llengua,
-            ))
-
-        # Diminutius excessius (sufixos catalans, span limitat a 80 chars)
-        diminutius = re.finditer(
-            r'\b\w+(et|eta|ó|ona|í|ina|ell|ella)\b'
-            r'.{1,80}'
-            r'\b\w+(et|eta|ó|ona|í|ina|ell|ella)\b',
-            text,
-            re.IGNORECASE,
-        )
-        for match in diminutius:
-            calcs.append(CalcDetectat(
-                tipus="calc_sintactic",
-                text_original=match.group(),
-                posicio=(match.start(), match.end()),
-                explicacio="Possible excés de diminutius (calc del rus)",
-                suggeriment="Reduir l'ús de diminutius",
-                severitat=3.0,
-                llengua_origen=self.llengua,
-            ))
+        # Nota (2026-10-28): s'han retirat dos detectors d'aquest plugin.
+        #
+        # 1) «Doble negació» (`(ningú|res|mai|cap|enlloc) no`): la concordança negativa
+        #    és obligatòria en català («Ningú no ha vingut», «Res no és veritat»). Marcava
+        #    com a calc del rus la norma catalana.
+        #
+        # 2) «Diminutius excessius»: el patró `\w+(et|eta|ó|ona|í|ina|ell|ella)` seguit
+        #    d'una altra paraula amb el mateix final en un marge de 80 caràcters no
+        #    detectava diminutius, detectava qualsevol parella de paraules catalanes
+        #    acabades en aquestes lletres («pavelló … hospital»). A «Sala núm. 6» hi
+        #    produïa 131 marques sobre prosa perfectament normal, que amb els caps de
+        #    puntuació deixaven la fluïdesa clavada a 4,5. Un detector de diminutius per
+        #    sufix no es pot fer fiable sense lèxic; val més no tenir-ne que tenir-ne un
+        #    que assenyala text legítim.
 
         return calcs

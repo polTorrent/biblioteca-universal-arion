@@ -102,10 +102,13 @@ class DetectorCalcs:
         ],
 
         # CONNECTORS LLATINITZANTS
+        # Nota (2026-10-28): s'ha retirat la llista de connectors «Certament», «En veritat»,
+        # «Per consegüent», «No obstant això» i «Així doncs». Tots són català normatiu i
+        # corrent (el propi `ALTERNATIVES_NATURALS` d'aquesta classe proposa «així doncs»
+        # com a alternativa natural de «per consegüent»): marcar-los com a calc era una
+        # contradicció interna que omplia de falsos positius la prosa formal i filosòfica.
+        # Es conserva només el relatiu «el qual cosa», que sí que és un calc real.
         TipusCalc.CONNECTOR_LLATI: [
-            (r'\b(Certament|En veritat|Per consegüent|No obstant això|Així doncs)\b',
-             "Connector massa formal/llatinitzant",
-             "Usar connectors més naturals: 'És clar que', 'De fet', 'Per tant'"),
             (r'\b(el qual cosa|la qual cosa)\b',
              "Relatiu llatinitzant",
              "Usar 'cosa que', 'fet que', o reformular"),
@@ -120,11 +123,12 @@ class DetectorCalcs:
         ],
 
         # GENERAL
-        TipusCalc.NEGACIO_DOBLE: [
-            (r'\bno\s+(?:\w+\s+){1,4}ni\b|\bni\s+(?:\w+\s+){1,4}no\b',
-             "Negació doble (del llatí/grec)",
-             "Revisar si la doble negació és necessària en català"),
-        ],
+        # Nota (2026-10-28): s'ha retirat el patró de «negació doble» (`no … ni`, i al
+        # plugin de rus `ningú/res/mai/cap/enlloc … no`). En català la concordança
+        # negativa és OBLIGATÒRIA: «no vull ni aigua», «ningú no ha vingut», «res no és
+        # veritat». El detector marcava com a calc del llatí/grec el que és la norma, i
+        # amb 8 marques n'hi havia prou perquè la fluïdesa quedés clavada a 4,5
+        # (Sala núm. 6: 52 marques, totes normatives).
         TipusCalc.PRONOM_REDUNDANT: [
             (r'\b(ell\s+mateix\s+ell|ella\s+mateixa\s+ella)\b',
              "Pronom redundant",
@@ -372,16 +376,25 @@ class DetectorCalcs:
         # Calcular puntuació base
         puntuacio = 10.0 - penalitzacio_total
 
-        # Caps durs per NOMBRE ABSOLUT de calcs (independent de densitat)
-        # Perquè fins i tot en textos llargs, massa calcs és problemàtic
+        # Caps durs per NOMBRE de calcs, ESCALATS PER LONGITUD.
+        # Nota (2026-10-28): abans eren absoluts («≥10 calcs → 4,5») i, com que qualsevol
+        # obra sencera en té desenes, totes quedaven clavades a 4,5 fos quina fos la seva
+        # densitat — 0,18 calcs per 100 paraules a «Sala núm. 6» i 0,11 a «Humà, massa
+        # humà» rebien la mateixa nota que un text farcit de calcs. Mateix defecte que
+        # tenia la puntuació de LanguageTool, corregit el 2026-10-28 amb la mateixa
+        # solució: l'escala de referència és el chunk de ~200 paraules amb què es va
+        # calibrar la fórmula. Per a textos de 200 paraules o menys el resultat és
+        # exactament l'antic; per als llargs, els llindars creixen amb la longitud i qui
+        # mana és la densitat.
+        escala = max(1.0, paraules / 200.0)
         num_calcs = len(calcs)
-        if num_calcs >= 10:
+        if num_calcs >= 10 * escala:
             puntuacio = min(puntuacio, 4.5)  # Massa calcs
-        elif num_calcs >= 8:
+        elif num_calcs >= 8 * escala:
             puntuacio = min(puntuacio, 5.5)
-        elif num_calcs >= 5:
+        elif num_calcs >= 5 * escala:
             puntuacio = min(puntuacio, 6.5)
-        elif num_calcs >= 3:
+        elif num_calcs >= 3 * escala:
             puntuacio = min(puntuacio, 7.5)
 
         return max(0.0, min(10.0, round(puntuacio, 1)))
