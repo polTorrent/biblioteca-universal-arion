@@ -199,6 +199,15 @@ class DetectorCalcs:
         """
         self.llengua_origen = llengua_origen.lower()
 
+    @staticmethod
+    def _normalitzar_llengua(nom: str) -> str:
+        """Normalitza el nom d'una llengua per comparar-lo (sense accents ni sufixos)."""
+        import unicodedata
+
+        base = unicodedata.normalize("NFKD", (nom or "").strip().lower())
+        base = "".join(c for c in base if not unicodedata.combining(c))
+        return base.replace("-", " ").strip()
+
     def detectar(self, text: str) -> ResultatDeteccio:
         """Detecta calcs en un text traduït.
 
@@ -245,23 +254,41 @@ class DetectorCalcs:
         )
 
     def _detectar_falsos_amics(self, text: str) -> list[CalcDetectat]:
-        """Detecta falsos amics segons la llengua d'origen."""
+        """Detecta falsos amics segons la llengua d'origen.
+
+        Només s'aplica el diccionari de la llengua de la qual s'ha traduït: un
+        fals amic del francès no té cap sentit en una obra traduïda del grec.
+        Abans es recorrien totes les llengües («per si de cas») i això marcava
+        paraules catalanes perfectament correctes («demanar» en obres gregues,
+        «conductor» en obres russes...) com a calcs.
+        """
         calcs = []
 
-        # Buscar en totes les llengües per si de cas
-        for llengua, amics in self.FALSOS_AMICS.items():
-            for paraula_cat, (paraula_orig, significat_real) in amics.items():
-                # Buscar la paraula en el text
-                for match in re.finditer(rf'\b{re.escape(paraula_cat)}\b', text, re.IGNORECASE):
-                    calcs.append(CalcDetectat(
-                        tipus=TipusCalc.FALS_AMIC,
-                        text_original=match.group(),
-                        posicio=(match.start(), match.end()),
-                        explicacio=f"Possible fals amic de '{paraula_orig}' ({llengua})",
-                        suggeriment=f"Verificar si el significat és '{significat_real}'",
-                        severitat=5.0,
-                        llengua_origen=llengua,
-                    ))
+        llengua = self._normalitzar_llengua(self.llengua_origen)
+        amics = None
+        if llengua in {self._normalitzar_llengua(k) for k in self.FALSOS_AMICS}:
+            # Recuperem la clau original per conservar-ne el nom a l'explicació
+            clau = next(
+                k for k in self.FALSOS_AMICS
+                if self._normalitzar_llengua(k) == llengua
+            )
+            amics = self.FALSOS_AMICS[clau]
+
+        if not amics:
+            return calcs
+
+        for paraula_cat, (paraula_orig, significat_real) in amics.items():
+            # Buscar la paraula en el text
+            for match in re.finditer(rf'\b{re.escape(paraula_cat)}\b', text, re.IGNORECASE):
+                calcs.append(CalcDetectat(
+                    tipus=TipusCalc.FALS_AMIC,
+                    text_original=match.group(),
+                    posicio=(match.start(), match.end()),
+                    explicacio=f"Possible fals amic de '{paraula_orig}' ({self.llengua_origen})",
+                    suggeriment=f"Verificar si el significat és '{significat_real}'",
+                    severitat=5.0,
+                    llengua_origen=self.llengua_origen,
+                ))
 
         return calcs
 
