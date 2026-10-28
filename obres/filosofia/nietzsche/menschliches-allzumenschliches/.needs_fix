@@ -1,26 +1,51 @@
-REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks), però qualitat mitjana 6,84/10 (<7): NO es valida
+REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks); tram I ja corregit i re-avaluat (6,04 → **7,75**), però la mitjana de l'obra encara és <7: NO es valida
 
-## Avaluació per trams — EN CURS (2026-10-28, 18:00-18:20)
-- Eina nova: `sistema/scripts/avalua_obra_trams_nietzsche.py`. Divideix `original.md` i
-  `traduccio.md` per les 11 fites de secció i avalua cada parell amb opus via subscripció
-  (€0), amb `max_chars` que no retalla cap dels dos textos. Desa el resultat incremental a
-  `/tmp/nietzsche-trams-resultat.json` i reprèn sol els trams que falten.
-- **Fet: 4 d'11 trams** (I-IV) abans que la subscripció toqués el límit de sessió
-  (`429 usage_limit_reached`, «resets 10pm»):
-  · I (56k car) global **6,04** — fidelitat 6,0 · veu 6,0 · fluïdesa 6,1
-  · II (80k) **6,33** — 6,0 · 7,0 · 5,8
-  · III (58k) **6,94** — 8,0 · 7,0 · 6,1
-  · IV (75k) **7,48** — 9,0 · 8,0 · 5,8
-- El pròleg es va avaluar amb una divisió defectuosa (deixava fora «En lloc d'un pròleg» i
-  la cita de Descartes) i la seva nota (5,60, fidelitat 0,0) queda **invalidada**: cal repetir-lo.
-- **Pendent:** trams pròleg, V-IX i Nachspiel; després, correcció dirigida als trams < 7
-  (I, II, III; i la fluïdesa de IV, que és el que baixa la mitjana).
+## Avaluació per trams (2026-10-28 18:00 → 2026-10-29 00:25; opus, subscripció, €0)
+- Eina: `sistema/scripts/avalua_obra_trams_nietzsche.py` (11 fites de secció, `max_chars`
+  sense retall, represa automàtica des de `/tmp/nietzsche-trams-resultat.json`).
+- **7 d'11 trams avaluats:**
+  · pròleg (19k car) global **7,78** — fid 8,0 · veu 7,0 · flu 8,5
+    (la nota anterior de 5,60 queda **invalidada**: venia d'una divisió defectuosa)
+  · I (59k) **7,75** — 9,0 · 7,0 · 7,7 — **era 6,04** abans de la correcció d'aquesta execució
+  · II (85k) **6,33** — 6,0 · 7,0 · 5,8 — pendent de correcció dirigida
+  · III (58k) **6,94** — 8,0 · 7,0 · 6,1 — pendent de correcció dirigida
+  · IV (75k) **7,48** — 9,0 · 8,0 · 5,8 — només la fluïdesa queda justa
+  · V **7,97** — 9,0 · 8,0 · 7,2
+- **Pendent d'avaluar: VI, VII, VIII, IX i Nachspiel.** L'execució es va aturar en començar
+  VI perquè la subscripció va tocar el límit de sessió (`session limit · resets 3am`), no
+  per cap defecte del text. El resultat parcial és desat i es reprèn sol.
 - **Numeració auditada:** comparats els 648 numerals de l'original amb la traducció secció
   per secció. Faltaven el **2** de la secció I, i el **6** i el **8** del pròleg —
-  restaurats en aquesta execució. Ara les 11 seccions quadren exactament (8/34/73/37/79/69/84/61/45/156/2).
+  restaurats el 2026-10-28. Ara les 11 seccions quadren exactament (8/34/73/37/79/69/84/61/45/156/2).
 
-## Estat (2026-10-28, 12:35)
-- `traduccio.md`: **94.586 paraules** (original: 85.841; ràtio **1,102x**), 638 aforismes
+## Fet en aquesta execució (2026-10-29, 00:00-00:25)
+1. **§34: restituït el bloc central que faltava.** Després de «igual de bé que aquella
+   conseqüència descrita» la traducció saltava directament a «Certament, calia per a això…»:
+   hi mancava tota la resposta positiva de Nietzsche (`eine andere denken, vermöge deren ein
+   viel einfacheres, von Affecten reineres Leben entstünde…`, fins a `Die Emphasis los`),
+   és a dir la idea principal de l'aforisme (omissió de gravetat 3 segons l'avaluador).
+   A més, el final (§34 *in fine*) era una paràfrasi tallada en frases soltes («Gairebé a tot
+   allò que té valor…», «Cosa que comporta, certament…»); ara és un sol paràgraf fidel al
+   text alemany, amb `schweben` ben resolt («aquell planar lliure i sense por per damunt
+   dels homes, dels costums, de les lleis…»), «caldria» en lloc de «calia», «benèvol moviment
+   de cap» (wohlwollendes Kopfschütteln) i «una mica de burla» (ein Wenig Spott).
+2. **13 correccions de fidelitat i llengua al tram I**: §3 «hom tendeix a burlar-se'n» (era
+   «té la burla als llavis»), §6 «en conjunt» (era «com a tot»), §9 «rebatre» (era
+   «combatre»), §11 ordre de «prou ferm per capgirar des d'allà», §13 «Vull dir» (era «Penso
+   això»), «perquè hi cregui immediatament», «d'on venen» (era «vénen»), §18 el paràgraf que
+   començava en minúscula units a l'oració que continua, §29 refet com un sol període amb
+   «es creu»/«hom creu» (eren «Creiem»/«Pensem», que feien dir a Nietzsche el que atribueix
+   a l'opinió corrent) i «ple de sentit» (era «ric de sentit»), §30 «Mals costums» (era
+   «Males costums»), §27 guió llarg en lloc de guionet, «naïva» per «naiva».
+   S'ha deixat «Capítol segon.» perquè l'original alemany porta «Zweites Hauptstück.» i el
+   capítol primer també el porta («Capítol primer.»).
+3. **Re-avaluació del tram I** amb el mateix avaluador i el mateix `max_chars`: **6,04 →
+   7,75** (fidelitat 6,0 → 9,0 · veu 6,0 → 7,0 · fluïdesa 6,1 → 7,7). Cost €0.
+4. Ràtio de longitud: **94.726 / 85.841 paraules = 1,103x** (abans 1,102x; el bloc restituït
+   n'aporta 140).
+
+## Estat (2026-10-28, 12:35; xifres de text actualitzades el 2026-10-29)
+- `traduccio.md`: **94.726 paraules** (original: 85.841; ràtio **1,103x**), 638 aforismes
   numerats + «Nachspiel» final. Arriba al darrer vers («Amén! I fins aviat!»), que
   correspon a «Amen! Und auf Wiedersehn!».
 - `.pipeline_state.json`: **420/420 chunks completats**, fase `traduccio` tancada,
@@ -32,7 +57,7 @@ REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks), però qualitat mitjan
   (Els avisos `metadata.yml falta camp: title/author…` són el fals positiu d'esquema
   conegut: el fitxer fa servir `obra.titol`/`obra.autor`.)
 
-## Fet en aquesta execució (2026-10-28, 12:05-12:35)
+## Fet el 2026-10-28 (12:05-12:35)
 1. **Represa dels 10 chunks pendents** (363 i 412-420) que van quedar aturats a les 08:28
    pel límit de sessió de la subscripció (`429 usage_limit_reached`, reset 12:00):
    363 i 412-419 a **8,0/10**; 420 (el «Nachspiel» en vers) a **5,0/10**. Mitjana dels
@@ -53,37 +78,38 @@ REVISIÓ PENDENT — traducció COMPLETA (420/420 chunks), però qualitat mitjan
    ni «Der Wanderer und sein Schatten»).
 
 ## Per què no es valida
-1. **Qualitat 6,84/10** (`metriques.qualitat_mitjana` del pipeline, mitjana de les
-   avaluacions dimensionals per chunk de totes les sessions). Llindar del projecte: 7,0.
-   El validador ho marca com a únic error crític (`quality_score: qualitat (6.84) és
-   inferior a 7.0`), i per això `pot_publicar=False`.
-2. **Manca l'avaluació dimensional de l'obra sencera.** No s'ha fet mai en aquesta obra.
-   Eina: `sistema/scripts/avalua_obra_sencera.py <ABS_OBRA> [model]`. Atenció: el text fa
-   549k caràcters, així que caldrà avaluar-lo **per trams** (p. ex. els nou capítols) i
-   agregar, no d'una tacada (`max_chars = len(text)+1000` no hi cap al context).
-3. Els 6,84 provenen sobretot dels chunks traduïts el 22-23/10; els 10 d'avui fan 7,7.
-   Abans de retraduir res, convé identificar els chunks pitjor puntuats (no es desen per
-   chunk a l'estat: només la mitjana) i fer-hi correcció dirigida.
+1. La mitjana dimensional de l'obra continua per sota de 7: els trams **II (6,33)** i
+   **III (6,94)** no arriben al llindar i la resta (VI-IX, Nachspiel) encara no s'han
+   avaluat. El tram I sí que hi arriba des del 2026-10-29 (7,75).
+2. `metriques.qualitat_mitjana` del pipeline segueix dient **6,84** (mitjana de les
+   avaluacions per chunk de totes les sessions); el validador la marca com a error crític
+   (`quality_score`). No reflecteix la correcció del tram I perquè no s'ha retraduït cap
+   chunk: s'ha corregit a mà sobre el text.
+3. Els 6,84 provenen sobretot dels chunks traduïts el 22-23/10; els 10 del 28/10 fan 7,7.
+   Per això el camí és la **correcció dirigida tram a tram**, no tornar a passar el pipeline
+   (la caché és completa i una represa tornaria a fusionar el mateix text).
 
 ## Properes accions (en ordre)
-1. Avaluació dimensional per trams (9 capítols) i agregar; comparar amb 6,84.
-2. Correcció dirigida als trams que quedin per sota de 7 (no cal pipeline sencer: la caché
-   és completa i una represa tornaria a fusionar el mateix text).
+1. Acabar l'avaluació per trams: **VI, VII, VIII, IX, Nachspiel** (l'eina reprèn sola).
+2. Correcció dirigida de **II** (fidelitat 6,0 — hi ha §38 truncat a mitja frase i la cita de
+   Mérimée no és literal) i **III** (fluïdesa 6,1), amb el mateix mètode que el tram I:
+   llegir el detall que desa `/tmp/nietzsche-trams-resultat.json`, corregir a mà i
+   re-avaluar amb `OUT` propi.
 3. Revisar el chunk 420 («Nachspiel», 5,0): el vers és fidel i complet, però l'avaluador el
    penalitza; si es refí, fer-ho a mà sobre el text, no amb el refinador.
 4. `glossari.yml` (20 termes): el validador diu que no troba `Menschliches,
    Allzumenschliches`, `freier Geist`, `Freigeisterei`, `Metaphysik`, `moralische
    Empfindung` — són termes en alemany; comprovar que les formes catalanes hi són.
 5. No hi ha `introduccio.md` (avís, no crític).
-6. Quan la qualitat arribi a ≥7: `revisio.qualitat` a `metadata.yml` + fitxer `.validated`
+6. Quan la mitjana arribi a ≥7: `revisio.qualitat` a `metadata.yml` + fitxer `.validated`
    (format dels existents) i esborrar aquest `.needs_fix`.
 
 ## Defecte del pipeline (encara obert, documentat el 2026-10-28)
 Amb `chunks completats < total` i la validació final NO superada, el pipeline escriu
 `traduccio.md` amb la fusió parcial, imprimeix «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA» i
-**esborra `.needs_fix`**. Ha tornat a passar avui. Cal que `validar_resultat_pipeline`
-bloquegi l'escriptura i l'esborrada de marques quan `chunks completats < total`, i que
-talli després de N errors seguits de quota.
+**esborra `.needs_fix`**. Ha tornat a passar el 2026-10-28. Cal que
+`validar_resultat_pipeline` bloquegi l'escriptura i l'esborrada de marques quan
+`chunks completats < total`, i que talli després de N errors seguits de quota.
 
 ## Historial
 - 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 → 276 → 330 chunks (aturades per 429).
@@ -91,10 +117,14 @@ talli després de N errors seguits de quota.
 - 2026-10-28 07:01-08:28: 352 → 410, límit **de sessió** (reset 12:00).
 - 2026-10-28 12:05-12:35: **410 → 420/420** (obra completa), numeració restaurada,
   metadata i procedència corregides. Qualitat mitjana 6,84 → no es valida.
+- 2026-10-29 00:00-00:25: tram I corregit (§34 complet) i re-avaluat **6,04 → 7,75**;
+  avaluats també pròleg (7,78) i V (7,97). Aturada per límit de sessió a VI.
 
 ## Referències
 - Còpia prèvia a la represa: `/tmp/traduccio.nietzsche.1793185445.bak` (410/420).
-- Log de la represa: `/tmp/nietzsche-represa-2812.log`.
-- Data de supervisió: 2026-10-28
+- Còpia prèvia a la correcció del tram I: `/tmp/traduccio.nietzsche.1793228519.bak`.
+- Resultats per tram: `/tmp/nietzsche-trams-resultat.json` (i `.abans.json`, previ al tram I).
+- Log de la represa: `/tmp/nietzsche-represa-2812.log`. Log d'avui: `/tmp/nietzsche-trams-run.log`.
+- Data de supervisió: 2026-10-29
 - Models: claude-opus-4-7 (traducció i avaluació, subscripció, cost €0);
   orquestració deepseek-v4-1-flash-1017.
