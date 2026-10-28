@@ -1,0 +1,63 @@
+Validador: Hermes — consolidació (millora contínua, quota Claude)
+Data: 2026-10-28
+Puntuació: 7.23/10
+Supervisor: avalua_obra_sencera.py (AvaluadorDimensional, claude-opus, subscripció, cost €0)
+Log: /tmp/germania-avaluacio-7.log
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 8.0/10
+  fluidesa: 5.8/10
+  global: 7.23/10
+
+Notes: |
+  Consolidació de «Germania» de Tàcit (llatí → català). Obra completa i verificada.
+
+  - Estructura: 36 seccions (## ) a traduccio.md = 36 a original.md, amb la mateixa
+    numeració que la font (I, III, VII-XIV, XVI-XIX, XXI-XXXIX, XLI-XLVI).
+  - Integritat: 0 marques [ERROR:], cap bloc de metadades del refinador, cap text en
+    llatí pendent, cap placeholder. 9.143 paraules / 50.222 caràcters.
+  - pre_supervisio.py --no-llm: decisió SUPERVISAR, 0 errors reals, 0 errors de
+    pagament. (Els avisos «metadata.yml falta camp: title/author» són el fals positiu
+    d'esquema conegut: el fitxer fa servir obra.titol/obra.autor.)
+  - Glossari: 20 termes. Notes crítiques: 17 (notes.md del març, revisades llavors).
+
+  Passada de veu i fidelitat d'aquesta sessió (77 esmenes dirigides, sense retraduir;
+  la caché de chunks era completa 26/26 i la fidelitat ja era alta):
+    1. Veu de l'autor 6,0 → 8,0. Tret l'italianisme «esguard fiero» (truces oculi);
+       anàfora de XI restituïda («segons l'edat de cadascú, segons la noblesa, segons
+       la glòria de les armes, segons l'eloqüència»); to lapidari recuperat a
+       XXX («Rars els atacs i la batalla a l'atzar»); registre elevat a XL
+       («sadollada» per «tipa»), XIV i XXII.
+    2. Terminologia: civitas (comunitat/poble) separada d'urbs (ciutat) en 9 llocs;
+       «ajuntament fortuït» per «conglobatio» → «agrupació fortuïta»; cuneus unificat
+       en «falca»; «cantons» → «districtes» (pagi); «l'estat» → «la comunitat»
+       (publice); «camps delmats» → «camps del delme» (agri decumates); Lygii
+       unificat en «lígis»; Suiones en «suions» (era «sions»); «frisons» → «frisis».
+    3. Fidelitat: contrasentit de gravetat 3 a XXXVII corregit («nec impune ...
+       perculerunt» no vol dir que Roma castigués els germans, sinó que les victòries
+       romanes també van costar); «nationis nomen, non gentis» (natio = la tribu,
+       gens = el poble) desinvertit; «Corpora suorum ... referunt» amb el subjecte
+       restituït; «barditus» com a recitació (no com a cant); «invento nomine» i a qui
+       s'infonia la por (I); «més lleugeres» suprimida a VI (no és al llatí);
+       «pedra tosca» → «maçoneria» (caementa); «gloria frontis» restituïda a V.
+    4. Normativa: «encobejar» → «cobejar», «llevat que no sorgeixi» → «llevat que
+       sorgeixi», «arravatar» → «arrabassar», «fereses» → «feresa», díptics
+       «vénen/dóna» → «venen/dona», «a partir d'ara» → «a partir d'aleshores».
+
+  S'han DESESTIMAT, amb l'original al davant, diverses propostes de l'avaluador que
+  haurien empobrit la fidelitat, perquè són al llatí: «cosa que sorprèn» (quod mirere,
+  XXIV), «us ho demano» (quaeso, XXXIII), «si ho vols creure» (si credere velis, XL),
+  «Tant se val» (nec interest, XXI) i l'el·lipsi «i les infàmies, amagar» (XXVII).
+
+  Caveat de mesura (no del text): la fluïdesa (5,8) està topada pel detector de calcs,
+  que penalitza construccions normatives — la concordança «no... ni», els gerundis i
+  «certament» — i aplica topalls per nombre absolut de marques. El mateix avaluador ho
+  reconeix («NO tocar les dobles negacions: són normatives»). És el mateix bloqueig que
+  té documentat Teofrast (els-caracters/.needs_fix) i que demana una decisió de
+  calibració d'en Pol; el llindar global de publicació (≥7) sí que se supera.
+
+  Futures millores (cap de crítica): la ironia de «tam diu Germania vincitur» (XXXVII)
+  i l'epigrama dels sitons (XLIV) es podrien tensar més; «adductius» («una mica més de
+  mà dura») i «licentia ioci» («abandó de la gresca») són les dues caigudes de registre
+  que queden.
