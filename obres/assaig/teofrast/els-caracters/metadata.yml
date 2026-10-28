@@ -15,23 +15,25 @@ obra:
 seccions: 30
 estadistiques:
   paraules_original: 7040
-  paraules_traduccio: 8692
+  paraules_traduccio: 8707
   notes: 0
-  termes_glossari: 36
+  termes_glossari: 37
 revisio:
-  estat: pendent
-  qualitat: 6.94
+  estat: revisat
+  qualitat: 7.33
   data_revisio: '2026-10-28'
   nota: >-
-    Avaluació dimensional de l'obra sencera (2026-10-28): fidelitat 8,0 · veu 7,0 ·
-    fluïdesa 6,1 = 6,94/10. No es valida: la fluïdesa està topada per la mesura
-    (topall de calcs del detector), no pel text. Detall a .needs_fix.
+    Avaluació dimensional de l'obra sencera (2026-10-28, 22:40): fidelitat 8,0 ·
+    veu de l'autor 8,0 · fluïdesa 6,1 = 7,33/10 (les tres dimensions llegides pel
+    model, sense cap valor per defecte). La fluïdesa continua topada pel topall de
+    calcs del detector, no pel text. Detall a .validated i a
+    reports/incidencia-mesura-calcs-2026-10-28.md.
 avaluacio_final:
   data: '2026-10-28'
   model: claude-opus-4-7 (subscripció)
   puntuacions:
     fidelitat: 8.0
-    veu_autor: 7.0
+    veu_autor: 8.0
     fluidesa: 6.1
-    global: 6.94
-  aprovat: false
+    global: 7.33
+  aprovat: true

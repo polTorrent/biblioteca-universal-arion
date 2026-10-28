@@ -1,0 +1,60 @@
+data: 2026-10-28
+puntuacio: 7.33/10
+supervisor: Hermes (millora contínua) — AvaluadorDimensional claude-opus-4-7 (subscripció, cost 0)
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 8.0/10
+  fluidesa: 6.1/10
+
+verificacions:
+  - Avaluació de l'OBRA SENCERA amb sistema/scripts/avalua_obra_sencera.py (max_chars =
+    max(original, traducció) + 1000, cap text retallat). Log: /tmp/teofrast-avaluacio-6.log
+  - Les TRES dimensions llegides pel model en aquesta execució: cap valor per defecte
+    (a /tmp/teofrast-avaluacio-4.log i -5.log, en canvi, la fidelitat i la veu van caure
+    al valor neutre 7,0 per JSON no parsejable — vegeu reports/incidencia-mesura-calcs-2026-10-28.md)
+  - 8.707 paraules / 30 capítols (I-XXX) + proemi; ràtio 1,236 sobre el grec (7.044 paraules)
+  - check_completesa.py: «Sense omissions confirmades», cap capítol amb desviació
+  - pre_supervisio.py --json --no-llm: cap error real (només falsos positius d'esquema
+    de metadata.yml i del còmput de completion_pct, que compara caràcters amb el grec)
+  - validador_final: pot_publicar true després d'actualitzar metadata i crear aquest fitxer
+  - Cometes « » balancejades (97/97), cap [ERROR:], cap bloc de metadades del refinador,
+    cap guió baix espuri, cap text pendent en anglès, francès o castellà
+
+correccions_aplicades:
+  - 30 esmenes dirigides (2026-10-28, 22:10-22:35), totes verificades contra el grec
+    d'original.md; cap retraducció (la caché i el text eren bons)
+  - Fidelitat (15): 1.6 «M'esgarrifo» → «Em deixes parat» (Ἐκπλήττομαι); 4.2 «una barreja
+    de farina» → «havent begut ciceó» (κυκεῶνα); 4.13 restituït λεπρόν («massa rònecs,
+    que tenen lepra»); 5.5 restituït el proverbi «una figa a una altra figa» (σύκῳ) i
+    «mentre l'aixafen» (ἅμα θλιβόμενος); 6.9 «tres òbols» → «tres mig òbols» (τρία
+    ἡμιωβόλια — l'esmena del 22/10 ho havia perdut); 13.2 «s'aixeca a prometre»
+    (ἐπαγγέλλεσθαι ἀναστάς); 15.9 restituït «gaire estona» (πολὺν χρόνον); 18.7 «gairebé
+    les passa pel foc i les pesa» (πυρώσας καὶ στήσας); 20.5 «moixaines i petarrells amb
+    els llavis» (ποππύζων); 22.2 «només el seu nom» (μόνον); 24.3 «diu que se'n recorda»
+    (μεμνῆσθαι φάσκειν, no pas que els altres se'n recordin); 26.5 «els qui es deixen
+    subornar» (δεκαζομένων); 28.2 «la bona ànima es diu Crinocòrax, és a dir, Lliri-Corb»
+    (ἡ ψυχὴ Κρινοκόρακα, amb el joc de paraules restituït)
+  - Normativa i fluïdesa (15): «a la Stoa»/«Quina stoa» → «a l'estoa» (στοά, 3 llocs);
+    «el cabell negre» → «els cabells negres»; «acabaren a parar» → «anaren a parar»;
+    «és detingut per robatori» → «el detenen per robatori»; «sota Aristofont» → «en temps
+    d'Aristofont»; «Quan pararem de ser arruïnats» → «Quan deixarem d'arruïnar-nos»;
+    «coseixi» → «cusi»; «caça-homes» → «caçahomes»; «els propis esclaus» → «els seus
+    esclaus»; «traient el cap cap al pilot» → «abocant-se cap al pilot»; «discutir que» →
+    «sostenir que»; «si l'hi tornessin» → «si les hi tornessin»; «uns que s'hi adrecen»
+    amb guions baixos espuris eliminats i «conta» → «explica»
+  - glossari.yml: entrada nova κυκεών / ciceó (37 termes)
+
+millores_recomanades:
+  - La fluïdesa (6,1) està topada pel mesurador, no pel text: amb 47 calcs detectats
+    s'aplica el topall ≥8 calcs → base ≤5,0 (avaluador_dimensional.py:599-602). La majoria
+    són falsos positius de utils/detector_calcs.py i de utils/calcs_plugins/plugin_rus.py.
+    Diagnòstic complet a reports/incidencia-mesura-calcs-2026-10-28.md
+  - No hi ha introduccio.md (estudi introductori). És opcional al validador
+  - notes.md és buit: l'obra no té notes crítiques numerades; els passatges dubtosos del
+    grec (14.12, llacuna de 9.2) es podrien anotar
+
+observacions:
+  - Trenta retrats breus; to irònic i didàctic ben sostingut, sintaxi curta i rítmica
+  - El registre col·loquial dels retrats (insults, proverbis, gestos) és el punt fort
+  - Fidelitat alta fins i tot en els passatges corruptes del text grec
