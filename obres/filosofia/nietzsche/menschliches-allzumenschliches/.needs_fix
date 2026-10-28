@@ -1,47 +1,49 @@
-ALT — Traducció incompleta (352/420 chunks): aturada per LÍMIT SETMANAL de subscripció
+ALT — Traducció incompleta (410/420 chunks): aturada per LÍMIT DE SESSIÓ de subscripció
 
-## Estat (2026-10-24 01:40)
-- `traduccio.md` = fusió dels chunks **1-352 de 420** (81.946 paraules de 85.836, ~95 %).
-  És un prefix continu i coherent del llibre.
-- `.pipeline_state.json`: `fase_actual` = traduccio, **352 completats de 420**,
-  `empremtes` 420 (fragmentació estable → la represa reaprofita la caché).
-  Els chunks 353-420 no s'han desat (correcte) i es retraduiran sols a la propera represa.
+## Estat (2026-10-28 08:35)
+- `traduccio.md` = fusió dels chunks **1-411 de 420** (~92.520 paraules; l'original en té
+  85.836; ràtio 1.078, dins rang normal). És un prefix continu i coherent del llibre.
+- `.pipeline_state.json`: `fase_actual` = traduccio, **410 completats de 420**
+  (10 chunks pendents: **363** i **412-420**). `empremtes` 420 → represa estable.
+- Caché `.chunks_traduïts.json`: 410 entrades; falten exactament els 10 pendents.
+- Puntuació mitjana de la represa: **7.9/10**, refinats 20. `check_completesa.py` net.
 - L'obra **no** té `.validated` i no s'ha de validar fins que estigui sencera.
 
-## Causa de l'aturada (2026-10-24 01:35)
-`429 usage_limit_reached` — **«You've hit your weekly limit · resets Oct 28, 7am
-(Europe/Madrid)»**. És el límit **setmanal**, no el de sessió: no hi haurà quota
-d'interacció fins al **28/10 a les 07:00**. Entre 01:01 i 01:35 només s'han pogut fer
-+22 chunks (331-352) amb `claude-opus-4-7` abans d'esgotar-lo.
-Conseqüència: el job horari de millora contínua no podrà traduir res fins dijous.
+## Causa de l'aturada (2026-10-28 08:28)
+`429 session limit` — «You've hit your session limit · resets 12pm (Europe/Madrid)».
+Els chunks 412-420 han fallat seguits per aquest motiu en esgotar-se la sessió; el 363
+va caure abans per un error de xarxa (`EAI_AGAIN`) i tampoc s'ha pogut reprendre.
+Aquesta represa ha passat de 352 → 410 chunks (+58) en 87 min d'opus.
 
-## Defecte del pipeline (encara obert, confirmat 2 cops)
+## Defecte del pipeline (encara obert)
 Amb `chunks completats < total` i la validació final NO superada, el pipeline:
-1. escriu `traduccio.md` amb la fusió parcial,
+1. escriu `traduccio.md` amb la fusió parcial (aquí 407/420 «aprovats»),
 2. imprimeix «✅ TRADUCCIÓ PIPELINE V2 COMPLETADA»,
-3. **esborra aquest `.needs_fix`**.
-Cal que `validar_resultat_pipeline` bloquegi l'escriptura de `traduccio.md` i
-l'esborrada de les marques quan `chunks completats < total`. Mentrestant, si aquest
-fitxer desapareix, restaurar-lo (`git checkout -- <obra>/.needs_fix`).
-El 2026-10-24 el pipeline també ha acumulat 1.285 entrades a `errors` (una per reintent
-de 429) sense aturar-se: convé un tall després de N errors seguits de quota.
+3. **esborra aquest `.needs_fix`** (ha tornat a passar el 2026-10-28; restaurat amb
+   `git checkout`).
+Cal que `validar_resultat_pipeline` bloquegi l'escriptura i l'esborrada de marques quan
+`chunks completats < total`, i un tall després de N errors seguits de quota.
+
+## Fals positiu conegut del validador
+`recompte_unitats` marca com a omeses les unitats `47, 104, 376, 407, 476-481` perquè
+l'obra **reinicia la numeració dels aforismes** al volum II. No és cap omissió real
+(ho confirmen el ràtio de longitud i `check_completesa.py`), però convé revisar-ho a mà
+abans de donar-ho per bo.
 
 ## Properes accions
-1. **Esperar el reset del 28/10 a les 07:00**: abans, qualsevol crida al CLI retorna
-   el 429 setmanal i no es pot avançar res.
-2. Aleshores reprendre:
+1. **Esperar el reset de les 12:00 (Europe/Madrid)** i reprendre (els 10 chunks
+   pendents es fan sols):
    `export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"` i
    `/usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/filosofia/nietzsche/menschliches-allzumenschliches`
-3. Amb els 420 chunks: comprovar `[ERROR:` = 0, `check_completesa.py` net, i que el
-   validador no marqui omissions (el recompte d'unitats dona fals positiu perquè
-   l'obra reinicia la numeració dels aforismes al volum II).
-4. Avaluació dimensional sencera + `pre_supervisio.py --json --no-llm`.
-5. Actualitzar `metadata.yml` (encara diu «selecció de 50 aforismes» però `original.md`
-   és l'obra completa, 85.836 paraules) i esborrar aquest `.needs_fix` només quan la
-   traducció sigui completa i aprovada.
+2. Amb els 420 chunks: comprovar `[ERROR:` = 0 i `check_completesa.py` net.
+3. Avaluació dimensional sencera + `pre_supervisio.py --json --no-llm`.
+4. Actualitzar `metadata.yml` (encara diu «selecció de 50 aforismes» i
+   `paraules_traduccio: 12267`, però `original.md` és l'obra completa) i esborrar
+   aquest `.needs_fix` només quan la traducció sigui completa i aprovada.
 
 ## Historial
 - 2026-10-22/23: represa 18 → 50 → 85 → 189 → 240 → 276 chunks, aturades per 429.
-- 2026-10-23 20:02-21:22: represa 276 → **330 chunks** (+54), aturada per 429 (reset 01:00).
-- 2026-10-24 01:01-01:35: represa 330 → **352 chunks** (+22), aturada pel **límit setmanal**
-  (reset 28/10 07:00). La quota setmanal s'ha esgotat en ~35 min d'opus.
+- 2026-10-23 20:02-21:22: represa 276 → **330 chunks** (+54), aturada per 429.
+- 2026-10-24 01:01-01:35: represa 330 → **352 chunks** (+22), límit **setmanal**.
+- 2026-10-28 07:01-08:28: represa 352 → **410 chunks** (+58), límit **de sessió**
+  (reset 12:00). Queden 363 i 412-420.

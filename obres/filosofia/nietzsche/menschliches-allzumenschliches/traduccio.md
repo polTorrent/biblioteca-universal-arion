@@ -2004,6 +2004,612 @@ El desenvolupament de l'esperit, temut per l'Estat. — La polis grega era, com 
 
 475. L'home europeu i l'anihilació de les nacions. — El comerç i la indústria, la circulació de llibres i de cartes, el caràcter comú de tota cultura superior, el canvi ràpid de lloc i de paisatge, la vida nòmada actual de tots els qui no posseeixen terres: aquestes circumstàncies comporten necessàriament un afebliment i, al capdavall, una anihilació de les nacions, si més no de les europees. De totes elles, a conseqüència d'encreuaments continus, n'ha de sorgir una raça mixta, la de l'home europeu. A aquest objectiu s'hi oposa ara, conscientment o inconscientment, l'aïllament de les nacions per mitjà de la creació d'hostilitats nacionals. Però, tot i aquests corrents contraris passatgers, el procés de barreja avança lentament. Aquest nacionalisme artificial és, d'altra banda, tan perillós com ho va ser el catolicisme artificial, perquè és, en essència, un estat d'excepció i de setge que uns pocs imposen per la força a molts, i necessita l'astúcia, la mentida i la violència per mantenir el seu prestigi. No és l'interès de la majoria (dels pobles), com se sol dir, sinó sobretot el de determinades dinasties principesques, i després el de determinades classes del comerç i de la societat, el que empeny cap a aquest nacionalisme. Un cop s'ha reconegut això, només cal presentar-se obertament com a bon europeu i treballar activament per la fusió de les nacions. En aquesta tasca, els alemanys poden ajudar gràcies a la seva antiga i acreditada qualitat d'intèrprets i mediadors entre els pobles. — Dit sigui de passada: tot el problema dels jueus només existeix dins dels Estats nacionals. Això és així en la mesura que, pertot arreu, la seva energia i la seva intel·ligència superior, el seu capital d'esperit i de voluntat acumulat de generació en generació en una llarga escola de sofriment, hi han d'acabar predominant fins a un grau que desperta enveja i odi. Per això en gairebé totes les nacions d'avui —i tant més com més es tornen a mostrar nacionalistes— s'estén el mal costum literari de portar els jueus a l'escorxador com a bocs expiatoris de tots els mals públics i interns imaginables. Tan bon punt ja no es tracti de conservar nacions, sinó de produir una raça mixta europea tan vigorosa com sigui possible, el jueu és un ingredient tan útil i desitjable com qualsevol altre residu nacional. Qualitats desagradables, i fins i tot perilloses, en té tota nació, tot home;
 
+és cruel exigir que el jueu hagi de ser una excepció. Aquestes qualitats fins i tot poden ser en ell especialment perilloses i repulsives; i potser el jove jueu de borsa és la invenció més repugnant de tot el gènere humà. Així i tot, voldria saber quanta indulgència cal tenir, a l'hora de fer el balanç final, amb un poble que, no sense culpa de tots nosaltres, ha tingut la història més dolorosa de tots els pobles, i a qui devem l'home més noble (Crist), el savi més pur (Spinoza), el llibre més poderós i la llei moral més eficaç del món. I encara més: en els temps més foscos de l'edat mitjana, quan la capa de núvols asiàtica s'havia ajagut feixuga damunt d'Europa, foren lliurepensadors, savis i metges jueus els qui, sota la coacció personal més dura, van mantenir ben alta la bandera de la il·lustració i de la independència de l'esperit, i van defensar Europa contra l'Àsia. Es deu en bona part als seus esforços que una explicació del món més natural, més conforme a la raó i, en tot cas, no mítica pogués finalment tornar a triomfar, i que l'anella de la cultura que avui ens uneix amb la il·lustració de l'antiguitat grecoromana restés sense trencar. Si el cristianisme ho ha fet tot per orientalitzar l'Occident, el judaisme ha ajudat de manera essencial a occidentalitzar-lo una vegada i una altra:, cosa que, en cert sentit, vol dir tant com fer de la tasca i de la història d'Europa una continuació de la grega.
+
+476.
+
+Superioritat aparent de l'edat mitjana. — L'edat mitjana ens mostra en l'Església una institució amb una finalitat del tot universal, que abraçava la humanitat sencera, i a més una finalitat que tenia per objecte els interessos —suposadament— més alts d'aquesta humanitat. Al seu costat, les finalitats dels Estats i de les nacions que ens mostra la història moderna fan una impressió opressiva: semblen mesquines, baixes, materials, limitades en l'espai. Però aquesta impressió tan diferent sobre la fantasia no ha pas de determinar el nostre judici. Aquella institució universal responia a necessitats artificioses, fundades en ficcions, que allà on encara no existien primer havia de crear (la necessitat de redempció); les noves institucions posen remei a situacions reals de penúria. I arribarà el temps en què naixeran institucions per servir les necessitats veritables comunes a tots els homes, i per relegar a l'ombra i a l'oblit aquell arquetip fantàstic: l'Església catòlica.
+
+477.
+
+La guerra, indispensable. — És pura exaltació i sentimentalisme d'ànima bella esperar encara molt de la humanitat (i fins i tot molt més que ara) quan hagi desaprès a fer la guerra. De moment no coneixem cap altre mitjà capaç de transmetre a pobles que s'esllangueixen, amb la mateixa força i seguretat amb què ho fa qualsevol gran guerra, aquella energia aspra del campament, aquell odi profund i impersonal, aquella sang freda d'assassí amb bona consciència, aquell ardor comú i organitzador en l'aniquilació de l'enemic, aquella orgullosa indiferència davant les grans pèrdues, davant la pròpia existència i la dels amics, aquella commoció sorda de l'ànima, com un terratrèmol. Els rierols i els torrents que brollen de la guerra arrosseguen, és cert, pedres i brossa de tota mena i arrasen els prats de les cultures delicades. Però després, en circumstàncies favorables, fan girar amb una força nova els engranatges dels tallers de l'esperit. La cultura no pot prescindir de cap manera de les passions, els vicis i les maldats. — Quan els romans de l'època imperial es van cansar una mica de les guerres, van intentar treure una força nova de les caceres de feres, dels combats de gladiadors i de les persecucions de cristians. Els anglesos d'avui, que en conjunt també semblen haver renunciat a la guerra, recorren a un altre mitjà per regenerar aquelles forces que s'esvaeixen. Són aquells viatges perillosos d'exploració, aquelles travessies i aquelles escalades empresos, segons diuen, amb finalitats científiques. En realitat, però, serveixen per tornar a casa amb un excedent de força guanyat en aventures i perills de tota mena. Encara es trobaran molts altres substituts de la guerra com aquests. Però potser gràcies a ells es veurà cada cop més clar que una humanitat tan altament cultivada, i per tant necessàriament tan esllanguida com la dels europeus d'avui, necessita no només guerres, sinó les guerres més grans i més terribles, és a dir, recaigudes temporals en la barbàrie. Les necessita per no perdre la seva cultura, i fins i tot la seva existència, a mans dels mateixos mitjans de la cultura.
+
+478.
+
+Laboriositat al Sud i al Nord. — La laboriositat neix de dues maneres ben diferents. Els artesans del Sud es tornen laboriosos no per instint de guany, sinó per la necessitat constant dels altres. Com que sempre arriba algú que vol fer ferrar un cavall o adobar un carro, el ferrer és laboriós. Si no vingués ningú, vagarejaria pel mercat. En una terra fèrtil, alimentar-se costa ben poc: n'hi hauria prou amb una mica de feina, i de cap manera caldria laboriositat. Al capdavall, captaria i estaria content. — La laboriositat dels obrers anglesos, en canvi, té al darrere el sentit del guany: és conscient de si mateixa i dels seus fins, i vol, amb la possessió, el poder; amb el poder, la màxima llibertat possible i la noblesa individual.
+
+479.
+
+La riquesa com a origen d'una noblesa de sang. — La riquesa engendra necessàriament una aristocràcia de raça, perquè permet escollir les dones més belles i pagar els millors mestres, i concedeix a l'home netedat, temps per als exercicis corporals i, sobretot, l'allunyament del treball físic que embruteix. Fins aquí, crea totes les condicions perquè, en poques generacions, els homes es moguin, i fins i tot actuïn, amb noblesa i bellesa: més llibertat d'ànim, l'absència d'allò miserablement mesquí, de la humiliació davant qui dona el pa, de la gasiveria del cèntim. — Precisament aquestes qualitats negatives són el regal més ric que la fortuna pot fer a un jove. Un home del tot pobre sol arruïnar-se per la noblesa dels seus sentiments: no avança ni guanya res, la seva raça no és viable. — Però cal tenir en compte que la riquesa produeix gairebé els mateixos efectes tant si algú pot gastar tres-cents tàlers l'any com si en pot gastar trenta mil. A partir d'aquí, les circumstàncies favorables ja no augmenten de manera essencial. Ara, tenir-ne menys, haver de mendicar i humiliar-se de petit, és terrible; encara que, per a aquells que busquen la fortuna en la lluentor de les corts i en la submissió als poderosos i influents, o que volen arribar a caps de l'Església, potser és el punt de partida adequat. (— Ensenya a esmunyir-se ajupit per les galeries subterrànies del favor.)
+
+480.
+
+Enveja i peresa en direccions diferents. — Els dos partits adversaris, el socialista i el nacional (o com sigui que es diguin als diversos països d'Europa), són dignes l'un de l'altre: l'enveja i la mandra són les forces que mouen tots dos. En aquell campament es vol treballar tan poc com es pugui amb les mans; en aquest, tan poc com es pugui amb el cap. En aquest darrer s'odien i s'envegen els individus eminents, que creixen per si mateixos i no es deixen arrenglerar de bon grat per produir un efecte de masses. En el primer, s'odia i s'enveja la casta millor de la societat, la més ben situada exteriorment, que té com a tasca pròpia produir els béns més alts de la cultura: una tasca que li fa la vida, interiorment, molt més feixuga i dolorosa. Ara bé, si s'aconsegueix que aquell esperit de l'efecte de masses esdevingui l'esperit de les classes superiors de la societat, les hosts socialistes tenen tota la raó de mirar d'anivellar-se també exteriorment amb aquestes classes, perquè interiorment, de cap i de cor, ja ho estan. — Viviu com a homes superiors i feu sense parar les obres de la cultura superior: llavors tot allò que viu us reconeix el dret, i l'ordre de la societat, del qual sou el cim, queda protegit contra qualsevol mal d'ull i qualsevol mà malintencionada!
+
+481.
+
+Gran política i les seves pèrdues. — Un poble no pateix les pèrdues més grans que comporten la guerra i la preparació per a la guerra per les despeses bèl·liques ni per l'estancament del comerç i dels negocis. Tampoc no les pateix pel manteniment dels exèrcits permanents, per grans que siguin aquestes pèrdues avui dia, quan vuit Estats d'Europa hi destinen cada any entre dos i tres mil milions. Les pateix perquè, any rere any, un nombre extraordinari dels homes més capaços, més vigorosos i més treballadors són apartats de les seves ocupacions i oficis propis per fer de soldats. Doncs bé, de la mateixa manera, un poble que es disposa a fer gran política i a assegurar-se una veu decisiva entre els Estats més poderosos no pateix les seves pèrdues més grans allà on se solen buscar. És cert que, a partir d'aquest moment, sacrifica contínuament una munió dels talents més eminents a l'«altar de la pàtria» o a l'ambició nacional, mentre que abans aquests talents, que ara la política devora, tenien oberts altres camps d'acció. Però, al marge d'aquestes hecatombes públiques, i en el fons molt més esgarrifós que elles, té lloc un espectacle que es representa sense parar en cent mil actes alhora. Tot home capaç, treballador, enginyós i ambiciós d'un poble així, delerós de corones de glòria política, queda dominat per aquest deler. Ja no pertany del tot, com abans, a la seva pròpia causa. Les qüestions i les preocupacions del bé públic, noves cada dia, devoren un tribut diari del capital de cap i de cor de cada ciutadà. La suma de tots aquests sacrificis i pèrdues d'energia i de treball individuals és tan enorme que el floriment polític d'un poble comporta, gairebé per força, un empobriment i un esgotament de l'esperit. Comporta també una capacitat menor per a les obres que exigeixen una gran concentració i una dedicació exclusiva. Al capdavall, és lícit preguntar-se: val realment la pena tota aquesta florida, tota aquesta esplendor del conjunt? Una esplendor que, de fet, només es manifesta com a temor dels altres Estats davant el nou colós i com a avantatges per a la prosperitat del comerç i dels intercanvis nacionals, arrencats a l'estranger. Val la pena, si a aquesta flor grollera i tornassolada de la nació cal sacrificar totes les plantes i els conreus més nobles, més delicats, més espirituals, que fins ara feien tan ric el seu sòl?
+
+482.
+
+I ho torno a dir. — Opinions públiques, mandres privades.
+
+Capítol novè.
+
+L'home a soles amb si mateix.
+
+483.
+
+Enemics de la veritat. — Les conviccions són enemigues de la veritat més perilloses que les mentides.
+
+484.
+
+El món al revés. — Critiquem un pensador amb més duresa quan formula una tesi que ens desagrada; i, tanmateix, seria més raonable fer-ho quan la tesi ens és agradable.
+
+485.
+
+Ple de caràcter. — Un home sembla ple de caràcter molt més sovint perquè segueix sempre el seu temperament que no pas perquè segueixi sempre els seus principis.
+
+486.
+
+L'única cosa necessària. — Cal tenir una cosa: o bé un ànim lleuger per naturalesa, o bé un ànim alleugerit per l'art i el saber.
+
+487.
+
+La passió per les coses. — Qui adreça la seva passió a les coses (les ciències, el bé de l'Estat, els interessos de la cultura, les arts) treu molt de foc a la seva passió per les persones, fins i tot quan aquestes són representants d'aquelles coses (com els estadistes, els filòsofs i els artistes ho són de les seves creacions).
+
+488.
+
+La calma en l'acció. — Així com una cascada, en caure, s'alenteix i sembla quedar suspesa en l'aire, el gran home d'acció sol obrar amb més calma que no feia preveure, abans dels fets, el seu desig tempestuós.
+
+489.
+
+No massa a fons. — Les persones que penetren una qüestió fins al fons rarament li són fidels per sempre. Al capdavall, n'han tret el fons a la llum, i allà sempre s'hi veuen moltes coses lletges.
+
+490.
+
+Il·lusió dels idealistes. — Tots els idealistes s'imaginen que les causes que serveixen són essencialment millors que les altres causes del món. I no volen creure que, si mai ha de prosperar la seva causa, li cal exactament el mateix fem pudent que necessiten totes les altres empreses humanes.
+
+491.
+
+Autoobservació. — L'home està molt ben defensat contra si mateix, contra l'espionatge i el setge que ell mateix pugui emprendre. Normalment, no arriba a percebre de si mateix res més que els baluards exteriors. La fortalesa pròpiament dita li és inaccessible, fins i tot invisible, tret que amics i enemics facin de traïdors i l'hi condueixin a ell mateix per un camí secret.
+
+492.
+
+L'ofici adequat. — Rarament, els homes aguanten un ofici si no creuen, o no es convencen, que en el fons és més important que tots els altres. El mateix els passa a les dones amb els seus amants.
+
+493.
+
+Noblesa de sentiments. — La noblesa de sentiments consisteix en bona part en bonhomia i en manca de desconfiança. Conté, doncs, precisament allò de què els homes cobdiciosos i triomfadors es burlen tan de gust, amb aire de superioritat.
+
+499.
+
+Amic. — És l'alegria compartida, i no la compassió, el que fa l'amic.
+
+500.
+
+Aprofitar el flux i el reflux. — Per arribar a conèixer, cal saber aprofitar aquell corrent interior que ens atreu cap a una cosa i, al seu torn, aquell altre que, al cap d'un temps, ens n'allunya.
+
+501.
+
+Alegria per un mateix. — «Alegria per la cosa», diem; però, en realitat, és alegria per un mateix a través d'una cosa.
+
+502.
+
+El modest. — Qui és modest amb les persones mostra tant més la seva arrogància envers les coses (la ciutat, l'Estat, la societat, l'època, la humanitat). Aquesta és la seva venjança.
+
+503.
+
+Enveja i gelosia. — L'enveja i la gelosia són les vergonyes de l'ànima humana. Potser la comparació es podria dur encara més lluny.
+
+504.
+
+L'hipòcrita més distingit. — No parlar mai de si mateix és una hipocresia molt distingida.
+
+505.
+
+Enuig. — L'enuig és una malaltia corporal, i no es cura pas pel sol fet que després se n'elimini el motiu.
+
+506.
+
+Defensors de la veritat. — No és quan dir la veritat és perillós que menys defensors troba, sinó quan és avorrit.
+
+507.
+
+Més molestos encara que els enemics. — Hi ha persones de l'afecte de les quals no sempre estem segurs, però alhora algun motiu (la gratitud, per exemple) ens obliga a mantenir davant seu l'aparença d'un afecte incondicional. Aquestes persones ens turmenten la imaginació molt més que els nostres enemics.
+
+508.
+
+En plena natura. — Ens agrada tant estar en plena natura perquè la natura no té cap opinió sobre nosaltres.
+
+509.
+
+Cadascú, superior en una cosa. — En condicions civilitzades, tothom se sent superior a qualsevol altre almenys en una cosa: en això es fonamenta la benvolença general, ja que cadascú és algú que, arribat el cas, pot ajudar, i que per això pot deixar-se ajudar sense vergonya.
+
+510.
+
+Raons de consol. — Davant d'una mort, sovint necessitem raons de consol, no tant per mitigar la violència del dolor com per excusar-nos de sentir-nos consolats tan de pressa.
+
+511.
+
+Els fidels a les seves conviccions. — Qui té molta feina conserva gairebé inalterats els seus punts de vista i les seves opinions generals. I el mateix passa amb tothom qui treballa al servei d'una idea: ja no examinarà mai més la idea mateixa, perquè no en té temps; més encara, va contra el seu interès considerar-la mínimament discutible.
+
+512.
+
+Moralitat i quantitat. — La moralitat superior d'un home, comparada amb la d'un altre, sovint no consisteix en res més que a tenir fins quantitativament més grans. A l'altre, ocupar-se de coses petites, dins un cercle estret, el rebaixa.
+
+513.
+
+La vida com a fruit de la vida. — Per molt que l'home estengui el seu coneixement, per molt objectiu que es cregui, al capdavall, no se n'endú res més que la seva pròpia biografia.
+
+514.
+
+La necessitat fèrria. — La necessitat fèrria és una cosa que els homes, al llarg de la història, acaben veient que no és ni fèrria ni necessària.
+
+515.
+
+Per experiència. — La desraó d'una cosa no és cap argument contra la seva existència. És, més aviat, una condició perquè existeixi.
+
+516.
+
+Veritat. — Avui ningú no mor de veritats mortals: hi ha massa antídots.
+
+517.
+
+Intuïció fonamental. — No hi ha cap harmonia preestablerta entre el foment de la veritat i el bé de la humanitat.
+
+518.
+
+Destí humà. — Qui pensa més a fons sap que mai no té raó, actuï i jutgi com vulgui.
+
+519.
+
+La veritat com a Circe. — L'error ha fet homes dels animals; seria capaç la veritat de tornar a fer de l'home un animal?
+
+520.
+
+Perill de la nostra cultura. — Pertanyem a una època la cultura de la qual corre el perill d'enfonsar-se per culpa dels mitjans de la cultura.
+
+521.
+
+Grandesa vol dir: donar direcció. — Cap riu no és gran i ric per si mateix. El que el fa gran i ric és que acull i arrossega tants afluents. Així passa també amb totes les grandeses de l'esperit. L'únic que compta és que algú marqui la direcció que després hauran de seguir tants corrents; no pas si d'entrada té pocs dots o molts.
+
+522.
+
+Consciència feble. — Els homes que parlen de la seva importància per a la humanitat tenen una consciència feble pel que fa a la rectitud civil corrent: complir contractes i promeses.
+
+523.
+
+Voler ser estimat. — Exigir ser estimat és la més gran de les pretensions.
+
+524.
+
+Menyspreu dels homes. — El senyal més inequívoc de poca estima pels homes és aquest: no reconèixer ningú sinó com a mitjà per als propis fins, o no reconèixer-lo gens.
+
+525.
+
+Partidaris per contradicció. — Qui ha enfurismat els homes contra ell sempre s'ha guanyat també un partit a favor seu.
+
+526.
+
+Oblidar vivències. — Qui pensa molt, i pensa amb objectivitat, oblida fàcilment les pròpies vivències, però no pas els pensaments que aquestes li han suscitat.
+
+527.
+
+Aferrar-se a una opinió. — L'un s'aferra a una opinió perquè presumeix d'haver-hi arribat tot sol; l'altre, perquè l'ha apresa amb esforç i està orgullós d'haver-la entesa: tots dos, doncs, per vanitat.
+
+528.
+
+Defugir la llum. — La bona acció defuig la llum amb tanta por com la dolenta: aquesta tem que, si se sap, en vingui el dolor (com a càstig); aquella tem que, si se sap, se n'esvaeixi el plaer (és a dir, aquell plaer pur que un troba en si mateix, que s'acaba tan bon punt s'hi afegeix una satisfacció de la vanitat).
+
+529.
+
+La llargada del dia. — Quan s'hi ha de ficar molt, un dia té cent butxaques.
+
+530.
+
+Geni de tirà. — Quan a l'ànima hi bull un desig indomable d'imposar-se tirànicament, i n'atia el foc sense parar, fins i tot un talent modest (en polítics, en artistes) es converteix a poc a poc en una força de la natura gairebé irresistible.
+
+531.
+
+La vida de l'enemic. — Qui viu de combatre un enemic té interès que continuï viu.
+
+532.
+
+Més important. — Hom dona més importància a la cosa fosca i inexplicada que a la clara i explicada.
+
+533.
+
+Valoració dels serveis rebuts. — Els serveis que algú ens fa, els valorem segons el valor que ell els atribueix, no segons el que tenen per a nosaltres.
+
+534.
+
+Infelicitat. — La distinció que comporta la infelicitat (com si sentir-se feliç fos senyal de superficialitat, de manca d'aspiracions, de vulgaritat) és tan gran que, quan algú ens diu: «Però que feliç que és vostè!», solem protestar.
+
+535.
+
+Fantasia de la por. — La fantasia de la por és aquell follet maligne i simiesc que salta a l'esquena de l'home just quan ja porta la càrrega més feixuga.
+
+536.
+
+Valor dels adversaris insulsos. — De vegades hom es manté fidel a una causa només perquè els seus adversaris no deixen de ser insulsos.
+
+537.
+
+Valor d'un ofici. — Un ofici ens torna irreflexius; aquesta és la seva benedicció més gran. Perquè és un baluard rere el qual hom pot retirar-se lícitament quan l'assalten dubtes i preocupacions d'ordre general.
+
+538.
+
+Talent. — El talent de més d'un sembla menor del que és perquè sempre s'ha proposat tasques massa grans.
+
+539.
+
+Joventut. — La joventut és desagradable, perquè en ella no és possible, o no és raonable, ser productiu en cap sentit.
+
+540.
+
+Objectius massa grans. — Qui es proposa públicament grans objectius i després, en secret, s'adona que és massa feble per assolir-los, sol no tenir prou força per desdir-se'n en públic, i aleshores es torna inevitablement un hipòcrita.
+
+541.
+
+Dins el corrent. — Els corrents forts arrosseguen moltes pedres i bardisses; els esperits forts, molts caps ximples i embolicats.
+
+542.
+
+Perills de l'alliberament de l'esperit. — Quan un home s'allibera de debò en l'esperit, també les seves passions i els seus desigs esperen en silenci treure'n profit.
+
+543.
+
+Encarnació de l'esperit. — Quan algú pensa molt i amb intel·ligència, no només el rostre, sinó també el cos, li pren un aire intel·ligent.
+
+544.
+
+Veure-hi malament i sentir-hi malament. — Qui hi veu poc, cada cop hi veu menys; qui hi sent malament, sempre hi sent alguna cosa de més.
+
+545.
+
+Autocomplaença en la vanitat. — El vanitós no vol tant destacar com sentir-se destacat; per això no menysprea cap recurs per enganyar-se i ensarronar-se a si mateix. El que li importa no és l'opinió dels altres, sinó la seva opinió sobre l'opinió dels altres.
+
+546.
+
+Excepcionalment vanitós. — Qui sol bastar-se a si mateix es torna, per excepció, vanitós i sensible a la glòria i als elogis quan té el cos malalt. En la mesura que es perd a si mateix, ha de mirar de recuperar-se des de fora, a través de l'opinió aliena.
+
+547.
+
+Els «homes d'esperit». — Qui busca l'esperit no en té.
+
+548.
+
+Consell per als caps de partit. — Si aconsegueixes que la gent es declari públicament a favor d'alguna cosa, gairebé sempre hauràs aconseguit també que s'hi declari en el seu fur intern: d'ara endavant voldran que se'ls tingui per conseqüents.
+
+549.
+
+Menyspreu. — L'home és més sensible al menyspreu dels altres que al seu propi.
+
+550.
+
+La corda de la gratitud. — Hi ha ànimes servils que porten tan lluny l'agraïment pels favors rebuts que acaben escanyant-se elles mateixes amb la corda de la gratitud.
+
+551.
+
+Artifici del profeta. — Per endevinar per endavant com actuarà la gent corrent, cal suposar que sempre esmercen el mínim d'enginy per sortir d'una situació desagradable.
+
+552.
+
+L'únic dret humà. — Qui s'aparta d'allò convencional és víctima d'allò excepcional; qui es queda en allò convencional n'és l'esclau. Sigui com sigui, hom acaba arruïnat.
+
+553.
+
+Per sota de la bèstia. — Quan l'home renilla de riure, supera tots els animals en vulgaritat.
+
+554.
+
+Mig saber. — Qui parla poc una llengua estrangera hi troba més gust que qui la parla bé. El plaer és per als qui en saben a mitges.
+
+555.
+
+Afany perillós d'ajudar. — Hi ha gent que vol fer més feixuga la vida als altres per cap altre motiu que oferir-los, després, les seves receptes per alleugerir-la: per exemple, el seu cristianisme.
+
+556.
+
+Diligència i escrupolositat. — La diligència i l'escrupolositat sovint són antagonistes: la diligència vol collir els fruits de l'arbre encara verds, i l'escrupolositat, en canvi, els deixa penjats massa temps, fins que cauen i s'esclafen.
+
+557.
+
+Fer sospitós. — Les persones que no podem patir, mirem de fer-nos-les sospitoses.
+
+558.
+
+Falten les circumstàncies. — Molta gent espera tota la vida l'ocasió de ser bona a la seva manera.
+
+559.
+
+Manca d'amics. — La manca d'amics fa pensar en enveja o en presumpció. Més d'un deu els seus amics només a la feliç circumstància de no tenir cap motiu d'enveja.
+
+560.
+
+Perill en la multiplicitat. — Amb un talent de més, sovint s'està menys ferm que amb un de menys: com la taula, que s'aguanta millor sobre tres potes que sobre quatre.
+
+561.
+
+Exemple per als altres. — Qui vulgui donar bon exemple ha d'afegir a la seva virtut un gra de bogeria: llavors l'imiten i alhora s'enlairen per damunt de l'imitat, cosa que als homes els encanta.
+
+562.
+
+Ser el blanc. — Les maldats que els altres diuen de nosaltres sovint no van adreçades pròpiament a nosaltres: són l'esclat d'un enuig, d'un mal humor que ve de causes ben diferents.
+
+563.
+
+Resignat fàcilment. — Hom pateix poc pels desigs negats quan ha exercitat la fantasia a enlletgir el passat.
+
+564.
+
+En perill. — Quan hom corre més perill de ser atropellat és just després d'haver esquivat un carruatge.
+
+565.
+
+Segons la veu, el paper. — Qui es veu obligat a parlar més fort del que acostuma (per exemple, davant d'un mig sord o d'un gran auditori) sol exagerar les coses que ha de comunicar. — Més d'un es torna conspirador, maldient o intrigant només perquè la seva veu s'adiu millor amb el xiuxiueig.
+
+566.
+
+Amor i odi. — L'amor i l'odi no són cecs, però sí enlluernats pel foc que porten a dins.
+
+567.
+
+Hostilitat profitosa. — Els homes que no aconsegueixen fer del tot evidents al món els seus mèrits miren de despertar una enemistat forta. Així tenen el consol de pensar que és aquesta enemistat la que s'interposa entre els seus mèrits i el seu reconeixement, i que més d'un altre sospita el mateix: cosa molt avantatjosa per al seu prestigi.
+
+568.
+
+Confessió. — Oblidem la nostra culpa quan l'hem confessada a un altre; però l'altre, de costum, no l'oblida.
+
+569.
+
+Autosuficiència. — El velló d'or de l'autosuficiència protegeix de les bastonades, però no de les punxades d'agulla.
+
+570.
+
+Ombra en la flama. — La flama no és tan lluminosa per a si mateixa com per als altres, a qui il·lumina: així també el savi.
+
+571.
+
+Opinions pròpies. — La primera opinió que ens ve al cap quan de sobte ens pregunten sobre alguna cosa no és, normalment, la nostra, sinó només la corrent, la que pertany a la nostra casta, a la nostra posició, al nostre origen. Les opinions pròpies rarament suren a la superfície.
+
+572.
+
+Origen del coratge. — L'home corrent és valent i invulnerable com un heroi quan no veu el perill, quan no té ulls per a ell. I a la inversa: l'heroi té l'únic punt vulnerable a l'esquena, és a dir, allà on no té ulls.
+
+573.
+
+Perill en el metge. — Cal haver nascut per al propi metge; si no, hom sucumbeix al propi metge.
+
+574.
+
+Vanitat estranya. — Qui ha predit tres vegades el temps amb gosadia i l'ha encertat, al fons de l'ànima creu una mica en el seu do de profeta. Donem per bo allò estrany, allò irracional, quan afalaga l'estima que tenim de nosaltres mateixos.
+
+575.
+
+Ofici. — Un ofici és l'espinada de la vida.
+
+576.
+
+Perill de la influència personal. — Qui sent que exerceix sobre un altre una gran influència interior ha de deixar-li les regnes ben lliures, i fins i tot veure amb bons ulls alguna resistència ocasional, i àdhuc provocar-la: altrament, es farà inevitablement un enemic.
+
+577.
+
+Reconèixer l'hereu. — Qui ha fundat alguna cosa gran amb un esperit desinteressat procura educar-se hereus. És senyal d'una naturalesa tirànica i innoble veure en tots els possibles hereus de la pròpia obra uns adversaris, i viure contra ells en estat de legítima defensa.
+
+578.
+
+El mig saber. — El mig saber triomfa més que el saber sencer: coneix les coses més simples del que són, i per això fa la seva opinió més entenedora i més convincent.
+
+579.
+
+No apte per a home de partit. — Qui pensa molt no serveix per a home de partit: el seu pensament travessa massa aviat el partit de part a part.
+
+580.
+
+Mala memòria. — L'avantatge de tenir mala memòria és que es poden gaudir per primer cop, més d'una vegada, les mateixes coses bones.
+
+581.
+
+Fer-se mal. — Pensar sense miraments és sovint senyal d'una disposició interior inquieta, que anhela l'atordiment.
+
+582.
+
+Màrtirs. — El deixeble d'un màrtir pateix més que el mateix màrtir.
+
+583.
+
+Vanitat residual. — La vanitat de certes persones que no tindrien cap necessitat de ser vanitoses és el costum romanent, i engrandit, que els ve de l'època en què encara no tenien dret a creure en si mateixes. Aquesta fe, aleshores, l'havien d'anar mendicant als altres en moneda menuda.
+
+584.
+
+*Punctum saliens* de la passió. — Qui és a punt de deixar-se endur per la ira o per un violent arravatament amorós arriba a un punt en què l'ànima és plena com un vas; però encara hi ha d'afegir-se una gota d'aigua: la bona voluntat de passió (que de costum també en diem la mala). Només cal aquest puntet, i el vas vessa.
+
+585.
+
+Pensament de malhumor. — Amb els homes passa com amb les carboneres del bosc. Només quan els joves s'han acabat de cremar i s'han carbonitzat, com elles, esdevenen útils. Mentre fumegen i treuen vapor, potser són més interessants, però inútils i massa sovint molestos. — La humanitat fa servir sense miraments cada individu com a material per escalfar les seves grans màquines: però aleshores, per a què les màquines, si tots els individus (és a dir, la humanitat) només serveixen per mantenir-les en marxa? Màquines que són fi de si mateixes: és això la *umana commedia*?
+
+586.
+
+De l'agulla de les hores de la vida. — La vida consisteix en rars moments aïllats de significació suprema i en innombrables intervals en què, en el millor dels casos, ens ronden les ombres d'aquells moments. L'amor, la primavera, cada bella melodia, la muntanya, la lluna, el mar: tot parla plenament al cor una sola vegada, si és que mai arriba a tenir del tot la paraula. Perquè molts homes no coneixen gens aquells moments i són ells mateixos intervals i pauses en la simfonia de la vida veritable.
+
+587.
+
+Atacar o intervenir. — Sovint cometem l'error d'enemistar-nos aferrissadament amb una tendència, un partit o una època perquè, per atzar, només n'arribem a veure el vessant exterioritzat, l'atròfia o els «defectes de les seves virtuts» que necessàriament hi van lligats. Potser és perquè nosaltres mateixos hem participat sobretot en aquests defectes. Aleshores els girem l'esquena i busquem una tendència oposada; però el millor seria cercar-ne els costats forts i bons, o conrear-los en nosaltres mateixos. És clar que cal una mirada més vigorosa i una voluntat millor per afavorir allò que esdevé i encara és imperfecte que no pas per calar-ne la imperfecció i renegar-ne.
+
+588.
+
+Modèstia. — Hi ha una modèstia veritable (és a dir, el coneixement que no som obra nostra), i escau molt bé al gran esperit, perquè precisament ell és capaç de concebre la idea de la irresponsabilitat total (també pel bé que crea). La immodèstia del gran home no s'odia perquè senti la seva força. S'odia perquè només vol experimentar aquesta força ferint els altres, tractant-los amb altivesa i observant fins on ho poden suportar. Normalment, això demostra fins i tot que li manca un sentiment segur de la seva força, i per tant fa que la gent dubti de la seva grandesa. En aquest sentit, la immodèstia és molt desaconsellable des del punt de vista de la prudència.
+
+589.
+
+El primer pensament del dia. — La millor manera de començar bé cada dia és pensar, en despertar-se, si aquell dia no es podria donar una alegria almenys a una persona. Si això pogués valer com a substitut de l'hàbit religiós de la pregària, els nostres semblants hi sortirien guanyant amb el canvi.
+
+590.
+
+Presumpció com a darrer consol. — Quan hom s'explica una desgràcia, una mancança intel·lectual o una malaltia de manera que hi veu el seu destí traçat d'antuvi, la prova que li ha tocat o el misteriós càstig de culpes passades, fa interessant el seu propi ésser i, en la imaginació, s'eleva per damunt dels seus semblants. El pecador orgullós és una figura ben coneguda en totes les sectes eclesiàstiques.
+
+591.
+
+Vegetació de la felicitat. — Ben a prop del dolor del món, i sovint sobre el seu sòl volcànic, l'home ha plantat els seus petits jardins de felicitat. Tant se val amb quins ulls hom miri la vida: amb els d'aquell que de l'existència només vol el coneixement, amb els d'aquell que es rendeix i es resigna o amb els d'aquell que s'alegra de la dificultat vençuda. Pertot trobarà una mica de felicitat brotant al costat de la desgràcia; i, de fet, com més volcànic era el sòl, més n'hi trobarà. Ara bé, seria ridícul dir que aquesta felicitat justifica el patiment mateix.
+
+592.
+
+El camí dels avantpassats. — És raonable que algú continuï desenvolupant en si mateix el talent a què el seu pare o el seu avi van dedicar esforços, i que no es giri cap a una cosa del tot nova; altrament es priva de la possibilitat d'arribar a la perfecció en cap ofici. Per això diu el proverbi: «Quin camí has de cavalcar? — El dels teus avantpassats.»
+
+593.
+
+La vanitat i l'ambició com a educadores. — Mentre algú encara no s'ha convertit en instrument de la utilitat humana general, que l'ambició el turmenti; però un cop assolit aquest objectiu, quan ja treballa per necessitat, com una màquina, per al bé de tots, que vingui aleshores la vanitat: l'humanitzarà en les coses petites, el farà més sociable, més suportable, més indulgent, un cop l'ambició hagi enllestit en ell la feina grossa (fer-lo útil).
+
+594.
+
+Neòfits filosòfics. — Quan algú s'acaba d'empassar la saviesa d'un filòsof, va pels carrers amb la sensació d'haver estat refet de dalt a baix i d'haver esdevingut un gran home. No troba sinó gent que desconeix aquesta saviesa, i per tant té sobre cada cosa un veredicte nou i inaudit per exposar: com que reconeix un codi, ara creu que també s'ha de comportar com un jutge.
+
+595.
+
+Plaure desplaent. — Els qui prefereixen fer-se notar, encara que sigui desplaent, desitgen el mateix que els qui volen passar desapercebuts i plaure. Només que ho desitgen en un grau molt més alt i de manera indirecta, a través d'un graó que en aparença els allunya del seu objectiu. Volen influència i poder, i per això exhibeixen la seva superioritat, fins i tot de manera que resulti desagradable. Saben, en efecte, que qui finalment ha arribat al poder plau gairebé en tot el que fa i diu, i que fins i tot quan desplau sembla que encara plagui. — També l'esperit lliure, igual que el creient, vol el poder per arribar a plaure algun dia gràcies a ell. Quan la seva doctrina l'exposa a un destí funest (persecució, presó, execució), s'alegra de pensar que així la doctrina queda gravada i marcada a foc en la humanitat. Ho accepta com un mitjà dolorós però eficaç, encara que d'efecte tardà, per arribar malgrat tot al poder.
+
+596.
+
+*Casus belli* i coses semblants. — El príncep que, un cop presa la decisió de fer la guerra al veí, s'empesca un *casus belli*, s'assembla al pare que imposa al seu fill una mare postissa, la qual d'ara endavant haurà de passar per mare. I no són gairebé tots els motius de les nostres accions que proclamem en públic mares postisses d'aquesta mena?
+
+597.
+
+Passió i dret. — Ningú no parla del seu dret amb més passió que aquell que, en el fons de l'ànima, dubta del seu dret. Posant la passió de la seva banda, vol atordir l'enteniment i els seus dubtes: així guanya la bona consciència i, amb ella, l'èxit entre els seus semblants.
+
+598.
+
+Artifici de qui renuncia. — Qui protesta contra el matrimoni a la manera dels sacerdots catòlics mirarà d'entendre'l segons la seva concepció més baixa i vulgar. De la mateixa manera, qui refusa l'honor que li podrien retre els contemporanis se'n farà un concepte mesquí. Així s'alleuja la privació i la lluita contra el desig. D'altra banda, aquell que en el conjunt es nega moltes coses es concedeix fàcilment indulgència en les petites. Podria ser que aquell que està per sobre de l'aplaudiment dels contemporanis no vulgui, tanmateix, negar-se la satisfacció de petites vanitats.
+
+599.
+
+L'edat de la presumpció. — Entre els vint-i-sis i els trenta anys, les persones dotades viuen el veritable període de la presumpció; és el temps de la primera maduresa, amb un fort regust d'acidesa. Basant-se en el que sent dins seu, un exigeix honors i deferència a gent que no en veu res, o en veu ben poc. I com que de moment no els obté, es venja amb aquella mirada, aquell gest de presumpció, aquell to de veu que una oïda i un ull fins reconeixen en totes les obres d'aquesta edat, siguin poemes, filosofies, o bé quadres i música. Els homes més grans i experimentats en somriuen, i recorden amb tendresa aquella bella edat en què hom s'enutja amb el destí perquè és tant i sembla tan poc. Més endavant, sí que s'aparenta més; però s'ha perdut la fe ingènua de valer molt. Llevat que un continuï sent tota la vida un foll incorregible, esclau de la vanitat.
+
+600.
+
+Enganyós i, tanmateix, sòlid. — Així com, per passar vora un abisme o per travessar un rierol profund damunt d'una biga, cal una barana, no per agafar-s'hi —perquè s'esfondraria de seguida amb nosaltres—, sinó per despertar en l'ull la representació de la seguretat, així també, de joves, necessitem persones que, sense saber-ho, ens fan el servei d'aquella barana; és cert que no ens ajudarien si de debò, en un gran perill, ens hi volguéssim recolzar, però ens donen la sensació tranquil·litzadora de tenir protecció a la vora (per exemple, els pares, els mestres, els amics, tal com solen ser tots tres).
+
+601.
+
+Aprendre a estimar. — Cal aprendre a estimar, aprendre a ser bo, i això des de la joventut; si l'educació i l'atzar no ens donen ocasió d'exercitar aquests sentiments, la nostra ànima s'asseca i es torna incapaç fins i tot de comprendre aquelles delicades invencions de les persones amoroses. De la mateixa manera, cal aprendre l'odi i nodrir-lo, si un vol arribar a ser un bon odiador: altrament, també el germen de l'odi s'anirà morint a poc a poc.
+
+602.
+
+La ruïna com a ornament. — Els qui passen per moltes transformacions de l'esperit conserven algunes opinions i costums d'estats anteriors, que després s'alcen dins el seu nou pensar i obrar com un tros d'antiguitat inexplicable i de mur gris: sovint per ornament de tota la contrada.
+
+603.
+
+Amor i honor. — L'amor desitja, la por defuig. Per això no es pot ser amat i honrat alhora per la mateixa persona, almenys en un mateix període. Perquè qui honra reconeix el poder, és a dir, el tem: el seu estat és temor reverent. L'amor, en canvi, no reconeix cap poder, res que separi, que distingeixi, que posi per sobre o per sota. Com que no honra, els homes àvids d'honor són refractaris, en secret o en públic, a ser amats.
+
+604.
+
+Prejudici a favor de les persones fredes. — Les persones que s'encenen de pressa es refreden aviat i, per tant, en conjunt no són de fiar. Per això, tots aquells que són sempre freds, o ho aparenten, gaudeixen del prejudici favorable de passar per persones especialment dignes de confiança i fiables: hom els confon amb aquells que s'encenen lentament i mantenen el foc molt de temps.
+
+605.
+
+El perill de les opinions lliures. — Ocupar-se lleugerament d'opinions lliures produeix una excitació, com una mena de pruïja; si hom s'hi abandona més, comença a gratar-se aquells punts, fins que al final s'obre una ferida dolorosa, és a dir: fins que l'opinió lliure comença a pertorbar-nos i a turmentar-nos en la nostra posició a la vida, en les nostres relacions humanes.
+
+606.
+
+Desig de dolor profund. — La passió, quan ha passat, deixa darrere seu una obscura enyorança d'ella mateixa i, mentre s'esvaeix, encara ens llança una mirada seductora. Alguna mena de plaer devia procurar, doncs, haver estat assotat pel seu flagell. Al seu costat, les sensacions més moderades semblen insípides; pel que sembla, hom encara prefereix el desplaer més violent al plaer esmorteït.
+
+607.
+
+Malhumor contra els altres i contra el món. — Quan, com passa tan sovint, descarreguem en els altres el malhumor que en realitat sentim envers nosaltres mateixos, el que busquem en el fons és enterbolir i enganyar el nostre judici: volem justificar a posteriori aquest malhumor amb les errades i els defectes dels altres, i així perdre'ns de vista a nosaltres mateixos. — Els homes de religiositat severa, que són jutges implacables de si mateixos, són també els qui més mal han dit de la humanitat en general: un sant que es reservés els pecats per a ell i deixés les virtuts als altres no ha existit mai, com tampoc no ha existit aquell que, seguint el precepte de Buda, amaga a la gent el que té de bo i només li deixa veure el que té de dolent.
+
+608.
+
+Confondre la causa amb l'efecte. — Busquem inconscientment els principis i les doctrines que s'adiuen amb el nostre temperament, de manera que al final sembla que siguin els principis i les doctrines els que han creat el nostre caràcter i li han donat suport i seguretat, quan en realitat ha passat just al revés. Sembla que, a posteriori, es vulgui fer del nostre pensar i jutjar la causa de la nostra naturalesa; però de fet és la nostra naturalesa el que fa que pensem i jutgem d'una manera o d'una altra. — I què ens porta a representar aquesta comèdia gairebé inconscient? La mandra i la comoditat, i no pas, en darrer lloc, el desig vanitós que ens tinguin per coherents de cap a peus, d'una sola peça tant en el ser com en el pensar: perquè això ens val respecte, inspira confiança i dona poder.
+
+Edat i veritat. — Als joves els agrada el que és interessant i estrany, tant se val si és vertader o fals. Els esperits més madurs estimen el que la veritat té d'interessant i d'estrany. Finalment, les ments plenament madures estimen la veritat fins i tot quan sembla simple i senzilla i avorreix l'home corrent. S'han adonat que la veritat acostuma a dir amb aire senzill el més elevat del seu esperit.
+
+610.
+
+Els homes com a mals poetes. — Els mals poetes, a la segona part del vers, busquen el pensament per a la rima. De la mateixa manera, en la segona meitat de la vida, ja més poruecs, els homes solen buscar accions, posicions i relacions que s'avinguin amb les de la seva vida anterior, de manera que, de portes enfora, tot lligui i harmonitzi. Però la seva vida ja no la domina ni la torna a determinar una vegada i una altra un pensament fort: el seu lloc l'ocupa el propòsit de trobar una rima.
+
+611.
+
+Avorriment i joc. — La necessitat ens força al treball, i amb el seu fruit la necessitat queda satisfeta; el despertar sempre renovat de les necessitats ens habitua al treball. Però en les pauses, quan les necessitats estan satisfetes i com adormides, ens assalta l'avorriment. Què és? És l'hàbit del treball en general, que ara es fa valer com una necessitat nova, afegida. Serà tant més fort com més habituat estigui algú a treballar, i potser fins i tot com més hagi patit de necessitats. Per escapar de l'avorriment, l'home o bé treballa més enllà de la mesura de les seves altres necessitats, o bé inventa el joc: és a dir, el treball que no ha de satisfer cap altra necessitat que la del treball en general. A qui s'ha cansat del joc i no té, per noves necessitats, cap motiu per treballar, de vegades l'assalta l'anhel d'un tercer estat. Aquest estat és al joc el que el planar és al dansar, i el dansar al caminar: un moviment benaurat i assossegat. És la visió que els artistes i els filòsofs tenen de la felicitat.
+
+612.
+
+El que ensenyen els retrats. — Quan contemplem una sèrie de retrats de nosaltres mateixos, des dels darrers anys de la infància fins a la maduresa, descobrim amb una grata sorpresa que l'home madur s'assembla més a l'infant que no pas al jove. Això vol dir, probablement, que entremig s'ha produït, d'acord amb aquest procés, un allunyament temporal del caràcter fonamental, que la força aplegada i concentrada de l'home madur ha tornat a dominar. A aquesta observació en correspon una altra: totes les fortes influències de les passions, dels mestres i dels esdeveniments polítics que de joves ens estiren cap aquí i cap allà semblen, més tard, reconduïdes a una mesura fixa. Sens dubte, continuen vivint i actuant en nosaltres, però la nostra manera fonamental de sentir i de pensar hi preval. Se'n serveix, certament, com a fonts d'energia, però ja no com a reguladors, tal com sol passar quan tenim vint-i-tants anys. Així, també el pensar i el sentir de l'home madur tornen a semblar més afins als de la seva infantesa — i aquest fet interior s'expressa en el fet exterior que hem esmentat.
+
+613.
+
+El so de la veu segons les edats. — El to amb què els joves parlen, lloen, censuren o fan versos desplau a qui ja s'ha fet gran, perquè és massa fort i alhora sord i confús, com el to dins una volta, que el buit fa tan ressonant; i és que la major part del que pensen els joves no ha brollat de la plenitud de la seva pròpia natura, sinó que és eco, ressò del que s'ha pensat, dit, lloat i censurat al seu voltant. Però com que els sentiments (d'inclinació i d'aversió) ressonen en ells molt més fort que no pas les raons que els sostenen, quan tornen a donar veu a aquests sentiments en neix aquell to sord i retronant que delata l'absència o l'escassetat de raons. El to de l'edat madura és sever, tallat en sec, de volum moderat, però, com tot allò que s'articula amb claredat, arriba molt lluny. La vellesa, finalment, sovint posa en el so una certa dolçor i indulgència, i per dir-ho així l'ensucra: en alguns casos, és clar, també l'agreja.
+
+614.
+
+Homes endarrerits i homes que s'anticipen. — El caràcter desagradable, ple de desconfiança, que sent amb enveja qualsevol èxit feliç dels rivals i dels pròxims, que es torna violent i irascible davant les opinions divergents, mostra que pertany a un estadi anterior de la cultura i que, per tant, és un vestigi: la manera com tracta els homes era la justa i adequada per a les condicions d'una època regida pel dret del més fort; és un home endarrerit. Un altre caràcter, ric en alegria compartida, que es guanya amics pertot arreu, que acull amb amor tot allò que creix i esdevé, que gaudeix amb els altres de tots els seus honors i èxits i que no reclama el privilegi de conèixer ell sol la veritat, sinó que és ple d'una modesta desconfiança — aquest és un home que s'anticipa, que tendeix cap a una cultura superior de la humanitat. El caràcter desagradable prové dels temps en què encara calia construir els fonaments bruts del tracte humà; l'altre viu als pisos més alts, tan lluny com pot de la bèstia salvatge que, tancada als soterranis, sota els fonaments de la cultura, s'enfureix i udola.
+
+615.
+
+Consol per als hipocondríacs. — Quan un gran pensador es veu sotmès de tant en tant a turments hipocondríacs que s'infligeix ell mateix, pot dir-se per consolar-se: «Aquest paràsit s'alimenta de la teva pròpia gran força, i en creix; si fos més petita, hauries de patir menys.» El mateix pot dir-se l'home d'Estat quan la gelosia i el desig de venjança —en general, l'estat d'ànim del *bellum omnium contra omnes*, per al qual, com a representant d'una nació, ha de tenir per força un gran talent— s'esmunyen de vegades fins i tot en les seves relacions personals i li fan la vida difícil.
+
+616.
+
+Distanciat del present. — Té grans avantatges distanciar-se alguna vegada del propi temps en una mesura més gran i ser arrossegat, per dir-ho així, des de la seva riba mar endins, cap a l'oceà de les maneres passades de considerar el món. Si des d'allà es mira cap a la costa, potser se'n contempla per primer cop tota la configuració. I quan s'hi torna a acostar, es té l'avantatge d'entendre-la millor en el seu conjunt que no pas els qui no l'han abandonada mai.
+
+617.
+
+Sembrar i collir en els propis defectes. — Homes com Rousseau saben servir-se de les seves febleses, llacunes i vicis com si fossin adob per al seu talent. Quan Rousseau deplora la corrupció i la degeneració de la societat com una trista conseqüència de la cultura, al fons hi ha una experiència personal. L'amargor d'aquesta experiència dona tota l'agudesa a la condemna general que formula i enverina les fletxes que dispara. Primer de tot, es descarrega com a individu i es proposa cercar un remei que sigui profitós directament per a la societat, però indirectament, i per mitjà d'ella, també per a ell.
+
+618.
+
+Tenir un tarannà filosòfic. — Hom sol aspirar a adquirir una sola disposició d'ànim, una sola mena d'opinions, per a totes les circumstàncies i esdeveniments de la vida: és això, sobretot, el que s'anomena tenir un tarannà filosòfic. Però, per a l'enriquiment del coneixement, potser té més valor no uniformitzar-se d'aquesta manera i escoltar, en canvi, la veu queda de les diverses circumstàncies de la vida, que porten amb si les seves pròpies opinions. Així hom participa, com a coneixedor, en la vida i la manera de ser de molts, sempre que no es tracti a si mateix com un individu rígid, constant, *únic*.
+
+619.
+
+Al foc del menyspreu. — És un nou pas cap a la independència gosar expressar, per primer cop, opinions que es tenen per vergonyoses per a qui les sosté. Aleshores fins i tot els amics i els coneguts solen inquietar-se. També per aquest foc ha de passar la naturalesa ben dotada; després és encara molt més seva.
+
+620.
+
+Sacrifici. — Si cal triar, preferim un gran sacrifici a un de petit, perquè del gran ens rescabalem admirant-nos a nosaltres mateixos, cosa que el petit no ens permet.
+
+621.
+
+L'amor com a artifici. — Qui vulgui conèixer de debò alguna cosa nova (sigui una persona, un esdeveniment, un llibre) fa bé d'acollir-la amb tot l'amor possible. També fa bé d'apartar de seguida la mirada de tot allò que hi troba hostil, ofensiu o fals, i fins i tot d'oblidar-ho. Així, per exemple, hom concedeix a l'autor d'un llibre el màxim avantatge i, com en una cursa, desitja amb el cor bategant que arribi a la meta. Amb aquest procediment, en efecte, hom penetra la cosa nova fins al cor, fins al seu punt motor: i això és precisament conèixer-la. Arribats aquí, ja vindrà l'enteniment a posar-hi les seves restriccions. Aquella sobrevaloració, aquella suspensió temporal del pèndol crític, no era sinó l'artifici per fer sortir l'ànima d'una cosa.
+
+622.
+
+Pensar massa bé i massa malament del món. — Tant si pensem massa bé com massa malament de les coses, sempre hi sortim guanyant, perquè en collim un plaer més gran. I és que, amb una opinió preconcebuda massa favorable, solem posar en les coses (en les vivències) més dolçor que no en tenen realment. Una opinió preconcebuda massa desfavorable provoca un desengany agradable: el plaer que ja contenien les coses s'acreix amb el plaer de la sorpresa. — Un temperament ombrívol, de tota manera, viurà en tots dos casos l'experiència contrària.
+
+623.
+
+Homes profunds. — Els qui tenen la força en l'aprofundiment de les impressions —se'ls sol dir homes profunds— es mostren relativament serens i decidits davant de qualsevol imprevist, perquè en el primer instant la impressió encara és superficial i només després es fa profunda. Les coses o les persones llargament previstes i esperades, en canvi, són les que més trasbalsen aquestes naturaleses, fins al punt que gairebé no poden conservar la presència d'esperit quan finalment arriben.
+
+624.
+
+Tracte amb el jo superior. — Tothom té el seu bon dia, aquell en què troba el seu jo superior; i la veritable humanitat exigeix que hom valori cadascú només per aquest estat, i no pels dies feiners de la manca de llibertat i de la servitud. Un pintor, per exemple, s'ha de valorar i venerar per la visió més alta que va ser capaç de veure i de representar. Però els homes mateixos tracten de maneres molt diverses amb aquest jo superior seu, i sovint són els seus propis actors, en la mesura que, més endavant, imiten una vegada i una altra allò que són en aquells moments. Alguns viuen amb temor i humilitat davant el seu ideal i voldrien renegar-ne: temen el seu jo superior perquè, quan parla, parla amb exigència. A més, té una llibertat fantasmal de venir i d'absentar-se com li plau; per això sovint se l'anomena un do dels déus, quan en realitat tota la resta és do dels déus (de l'atzar): aquell, en canvi, és l'home mateix.
+
+625.
+
+Homes solitaris. — Alguns homes estan tan acostumats a estar sols amb si mateixos que ni tan sols es comparen amb els altres, sinó que continuen filant la seva vida monològica en un estat d'ànim tranquil i joiós, entre bones converses amb si mateixos, i fins i tot rient. Però si se'ls porta a comparar-se amb els altres, tendeixen a subestimar-se amb cavil·lacions: de manera que cal obligar-los a aprendre de nou dels altres una opinió bona i justa sobre si mateixos; i fins i tot d'aquesta opinió apresa en voldran sempre rebaixar i regatejar alguna cosa. — Cal, doncs, concedir a certs homes la seva solitud i no ser tan ximple, com passa sovint, de compadir-los per això.
+
+626.
+
+Sense melodia. — Hi ha homes a qui un constant reposar en si mateixos i un harmoniós ordenar-se de totes les seves facultats són tan propis que tota activitat que es fixa una fita els contraria. S'assemblen a una música feta només d'acords harmònics llargament sostinguts, sense que mai s'hi mostri ni tan sols l'esbós d'una melodia articulada i en moviment. Tot moviment que ve de fora només serveix per tornar a donar de seguida a la barca el seu nou equilibri sobre el llac d'una sonoritat harmoniosa. Els homes moderns s'impacienten generalment fins a l'extrem quan topen amb naturaleses així, de les quals no surt res, sense que se'ls pugui dir que no són res. Però en certs estats d'ànim, veure-les desperta aquella pregunta insòlita: per a què, al capdavall, la melodia? Per què no ens n'hi ha prou que la vida es reflecteixi plàcidament en un llac profund? — L'edat mitjana era més rica en naturaleses així que no pas el nostre temps. Que rar és ja trobar-ne un que pugui continuar vivint en pau i content amb si mateix fins i tot enmig de la gentada, dient-se com Goethe: «El millor és la quietud profunda en què visc i creixo enfront del món, i guanyo allò que no em poden prendre a foc i espasa.»
+
+627.
+
+Vida i vivència. — Quan hom observa com alguns saben tractar les seves vivències —les seves vivències insignificants i quotidianes— fins a convertir-les en un camp de conreu que dona fruit tres vegades l'any, mentre que d'altres —i quants!— són arrossegats per l'embat de les onades dels destins més trasbalsadors, dels corrents més diversos de l'època i dels pobles, i, tanmateix, es mantenen sempre lleugers, sempre surant, com el suro: hom acaba temptat de dividir la humanitat en una minoria (una minimitat) dels qui saben fer de poc, molt, i una majoria dels qui saben fer de molt, poc; i fins i tot es topa amb aquells bruixots a l'inrevés que, en lloc de crear el món del no-res, fan del món un no res.
+
+628. Serietat en el joc. — A Gènova, a l'hora del crepuscle, vaig sentir des d'una torre un llarg repicar de campanes: no volia acabar mai i ressonava, com insaciable de si mateix, per damunt del brogit dels carrerons, enllà cap al cel del vespre i l'aire del mar, tan esgarrifós, tan infantil alhora, tan melangiós. Aleshores vaig recordar les paraules de Plató i, de sobte, les vaig sentir al cor: res del que és humà, tot plegat, no és digne de gran serietat; malgrat tot—.
+
+629. De la convicció i de la justícia. — Allò que l'home diu, promet, decideix en la passió, haver-ho de sostenir després amb fredor i serenor: aquesta exigència és una de les càrregues més feixugues que oprimeixen la humanitat. Haver de reconèixer per sempre més les conseqüències de la ira, de la venjança que s'inflama, del lliurament entusiasta: això pot provocar una exasperació contra aquests sentiments tant més gran com més idolatria se'n fa pertot arreu, i sobretot entre els artistes. Són ells qui fan créixer l'estima de les passions, i sempre ho han fet. És cert que també glorifiquen les terribles satisfaccions de la passió que hom es dona a costa de si mateix, aquells esclats de venjança seguits de mort, de mutilació, d'exili voluntari, i aquella resignació del cor trencat. En tot cas, mantenen desperta la curiositat per les passions; és com si volguessin dir: sense passions no heu viscut absolutament res. — Hom ha jurat fidelitat, potser fins i tot a un ésser purament fictici, com un déu; hom ha lliurat el cor a un príncep, a un partit, a una dona, a un orde sacerdotal, a un artista, a un pensador, en un estat de deliri encegat que ens embolcallava d'encantament i feia que aquells éssers semblessin dignes de tota veneració, de tot sacrifici. I per això queda hom lligat ara, fermament i sense escapatòria? Doncs què, no ens vam enganyar nosaltres mateixos, aleshores? No era una promesa hipotètica, sota el supòsit, mai expressat en veu alta, això sí, que aquells éssers a qui ens consagràvem eren realment tal com apareixien en la nostra representació? Estem obligats a ser fidels als nostres errors, fins i tot sabent que aquesta fidelitat fa mal al nostre jo superior? — No, no hi ha cap llei, cap obligació d'aquesta mena: hem de fer-nos traïdors, practicar la infidelitat, abandonar una vegada i una altra els nostres ideals.
+
+No passem d'un període de la vida a un altre sense causar aquests dolors de la traïció, ni sense que, al seu torn, ens facin patir a nosaltres. Caldria que ens guardéssim dels arravataments dels nostres sentiments per escapar d'aquests dolors? No esdevindria aleshores el món massa erm, massa espectral per a nosaltres? Més aviat, preguntem-nos si aquests dolors són necessaris quan canviem de convicció, o si no depenen d'una opinió i d'una valoració errònies. Per què admirem qui roman fidel a la seva convicció i menyspreem aquell qui la canvia? Em temo que la resposta ha de ser aquesta: perquè tothom pressuposa que només l'interès mesquí o la por personal poden provocar un canvi així. És a dir, en el fons es creu que ningú no canvia d'opinió mentre li és profitosa, o almenys mentre no li causa cap perjudici. Però, si és així, és un mal senyal pel que fa al valor intel·lectual de totes les conviccions. Examinem, doncs, com neixen les conviccions, i mirem si no estan sobrevalorades amb escreix. En resultarà que també el canvi de conviccions es jutja sempre amb un criteri fals, i que fins ara hem patit massa per aquests canvis.
+
+630. La convicció és la creença d'estar en possessió de la veritat absoluta en algun punt del coneixement. Aquesta creença pressuposa, doncs, que hi ha veritats absolutes. Pressuposa també que s'han trobat els mètodes perfectes per arribar-hi. I pressuposa, finalment, que tothom qui té conviccions se serveix d'aquests mètodes perfectes. Aquests tres postulats demostren de seguida que l'home de conviccions no és l'home del pensament científic. Se'ns presenta en l'edat de la innocència teòrica, i és un infant, per adult que sigui en tota la resta. Ara bé, mil·lennis sencers han viscut instal·lats en aquests pressupòsits infantils, i d'ells han brollat les fonts de força més poderoses de la humanitat. Aquells homes innombrables que es van sacrificar per les seves conviccions creien fer-ho per la veritat absoluta. Tots s'hi equivocaven: probablement cap home no s'ha sacrificat mai per la veritat; si més no, l'expressió dogmàtica de la seva creença devia ser no científica o semicientífica. En el fons, però, el que es volia era tenir raó, perquè es pensava que calia tenir raó. Deixar-se arrencar la creença potser volia dir posar en dubte la pròpia salvació eterna. En un afer d'una importància tan extrema, la «voluntat» feia d'apuntador de l'intel·lecte d'una manera massa audible. El pressupòsit de tot creient, de qualsevol tendència, era que no el poguessin refutar. Si els arguments contraris resultaven molt forts, sempre li quedava el recurs de denigrar la raó en general, i fins i tot, potser, d'enarborar el «credo quia absurdum est» com a bandera del fanatisme extrem. No és la lluita de les opinions el que ha fet tan violenta la història, sinó la lluita de la creença en les opinions, és a dir, de les conviccions. Tots aquells que tenien un concepte tan alt de la seva convicció, que li oferien sacrificis de tota mena i que al seu servei no n'estalviaven ni l'honor, ni el cos, ni la vida! Si n'haguessin dedicat només la meitat de les forces a examinar amb quin dret s'aferraven a aquesta o aquella convicció, i per quin camí hi havien arribat, que pacífica que seria la història de la humanitat! Quant més coneixement hi hauria!
+
+Ens hauríem estalviat totes les escenes cruels de la persecució d'heretges de tota mena, i per dues raons. D'una banda, els inquisidors haurien inquirit abans que res en si mateixos i haurien superat la pretensió de defensar la veritat absoluta. De l'altra, els mateixos heretges, després d'examinar unes tesis tan mal fonamentades com les de tots els sectaris religiosos i «ortodoxos», no hi haurien parat més atenció.
+
+631.
+
+Un profund malestar davant de tota posició escèptica o relativista sobre qualsevol qüestió de coneixement ens ve dels temps en què els homes estaven avesats a creure que posseïen la veritat absoluta. Sovint preferim lliurar-nos incondicionalment a la convicció de persones amb autoritat (pares, amics, mestres, prínceps), i si no ho fem, sentim una mena de remordiment. Aquesta inclinació és ben comprensible, i les seves conseqüències no justifiquen cap retret sever al desenvolupament de la raó humana. Però a poc a poc l'esperit científic ha de fer madurar en l'home aquella virtut de l'abstenció prudent, aquella sàvia moderació que és més coneguda en l'àmbit de la vida pràctica que en el de la vida teòrica. Goethe, per exemple, l'ha representada en la figura d'Antonio com un motiu d'exasperació per a tots els Tassos[^1], és a dir, per als esperits alhora acientífics i incapaços d'acció. L'home de conviccions té, per la seva mateixa naturalesa, dret a no comprendre aquell home de pensament prudent, aquell Antonio teòric. L'home científic, en canvi, no té cap dret a censurar-lo per això: el passa per alt i sap, a més, que, arribat el cas, l'altre acabarà aferrant-se a ell, tal com fa finalment Taxo amb Antonio.
+
 ---
 
 *Traducció de domini públic.*
