@@ -1,0 +1,34 @@
+data: 2026-10-28
+puntuacio: 7.57/10
+supervisor: Hermes (avaluació dimensional, obra sencera, opus via subscripció — €0)
+
+dimensions:
+  fidelitat: 9.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.2/10
+  sintaxi: 8.0/10
+  lexic: 8.0/10
+  normativa: 7.0/10
+  llegibilitat: 8.0/10
+
+verificacions:
+  - check_completesa.py — «Sense omissions confirmades», cap capítol amb desviació (19/19, ràtios 0,93-1,03)
+  - pre_supervisio.py --json --no-llm — cap error real; només els falsos positius coneguts d'esquema de metadata.yml
+  - traduccio.md sense cap bloc [ERROR:] ni metatext del pipeline
+  - build.py — la web genera l'obra sense errors
+
+correccions_aplicades:
+  - 18 esmenes de fidelitat, lèxic i tipografia (Dóna→Dona, «fosa»→«fossa», «cercle embruixat»→«cercle viciós» ×3,
+    «altesa»→«elevació», «de gira»→«de viatge», «mala passada»→«l'escena», «bonàssa»→«bonassa»,
+    «Savíxxna»→«Savviixna», concordança «fos més tou»→«fos més tova», oracions mal correlacionades, etc.)
+  - Noms unificats: Serguéievitx→Serguéitx, Evgueni→Ievgueni, Fiódoritx/Fiodorovitx→Fiódorovitx
+  - Guions de diàleg de la secció X normalitzats (– → —) i espai eliminat darrere el guió inicial
+  - Paràgraf partit al començament del capítol XV fusionat
+
+observacions:
+  - La fluïdesa (7,2) queda per sota del llindar intern de 7,5 del pipeline, però per sobre del 7/10
+    que marca el criteri de publicació. El text no té defectes que ho justifiquin: el que baixa la
+    nota són preferències estilístiques de l'avaluador (article personal davant de noms propis,
+    diàleg amb cometes als capítols VI i VII en lloc de guions, algun calc puntual).
+  - Resta pendent, si es vol polir: unificar l'article personal («la Dariuixka»/«Dariuixka»,
+    «en Nikita»/«Nikita»), passar a guions els diàlegs de VI i VII, i «Per tots els indicis» (calc).

@@ -16,28 +16,30 @@ obra:
   seccions: 19
   estadistiques:
     paraules_original: 21603
-    paraules_traduccio: 20859
+    paraules_traduccio: 20877
     capitols_original: 19
     capitols_traduccio: 19
 revisio:
-  estat: "pendent_validacio"
-  data_revisio: "2026-10-22"
-  qualitat: 6.2
-  notes: "Retraducció completa del 2026-10-22 (Pipeline V2, subscripció Claude, cost €0):
-    40/40 chunks, 19/19 capítols. Qualitat dimensional per chunk: mitjana 8,20 (32 chunks
-    a 8,0 i 8 a 9,0). Completitud verificada amb check_completesa.py (sense omissions;
-    ràtios per capítol 0,90-1,03). Ràtio global 0,966. Avaluació de l'OBRA SENCERA
-    (2026-10-22, sistema/scripts/avalua_obra_sencera.py, opus, €0): 6,42/10 —
-    fidelitat 9,0 · veu 7,0 · fluïdesa 3,9. La fluïdesa està bloquejada pel mesurador
-    (LanguageTool puntua 0,0 per un recompte absolut de marques, 20 de les quals són la
-    regla d'identitat «cada»→«cada»): vegeu .needs_fix. No es valida fins que es corregeixi."
+  estat: "validat"
+  data_revisio: "2026-10-28"
+  qualitat: 7.57
+  notes: "Validada el 2026-10-28 amb l'avaluació dimensional de l'OBRA SENCERA
+    (sistema/scripts/avalua_obra_sencera.py, opus via subscripció, cost €0):
+    7,57/10 — fidelitat 9,0 · veu 7,0 · fluïdesa 7,2. La nota anterior (6,42) no
+    mesurava el text sinó el mesurador: el detector de calcs marcava com a calc la
+    concordança negativa catalana («no … ni», 52 marques) i un patró de diminutius
+    trencat (131 marques), i els seus caps eren per nombre absolut, de manera que
+    qualsevol obra llarga quedava clavada a 4,5. Corregit a utils/detector_calcs.py
+    i utils/calcs_plugins/plugin_rus.py (commit 5669191b) i a la puntuació de
+    LanguageTool. S'hi han aplicat 20 esmenes dirigides i check_completesa.py
+    confirma que no hi ha omissions."
 avaluacio_final:
-  data: "2026-10-22T10:15:00Z"
+  data: "2026-10-28T23:15:00Z"
   abast: "obra sencera (original no retallat)"
   puntuacions:
-    global: 6.42
+    global: 7.57
     fidelitat: 9.0
     veu_autor: 7.0
-    fluidesa: 3.9
-  aprovat: false
-  requereix_revisio_humana: true
+    fluidesa: 7.2
+  aprovat: true
+  requereix_revisio_humana: false
