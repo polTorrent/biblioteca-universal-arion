@@ -1,0 +1,30 @@
+data: 2026-10-29
+puntuacio: 8.5/10
+supervisor: Hermes (millora contínua) + pre_supervisio LLM (llama-3.3-70b)
+
+dimensions:
+  catala: 8.5/10
+  fidelitat: 9/10
+  glossari: 8.5/10
+  format: 8/10
+  metadata: 9/10
+
+correccions_aplicades:
+  - Eliminat un header «### Cor» duplicat i buit al cor d'Atsumori (secció 地謡)
+  - Enllaçades les 13 notes al text amb referències [^N] (abans eren òrfenes)
+  - Nota [1]: glossari erroni «corrents» corregit a «xebel·lins» (千鳥, chidori) al títol i al cos
+  - Actualitzades estadístiques (2285 paraules de traducció, 18 termes de glossari)
+
+verificacions:
+  - Estructura 1:1 amb l'original: 11 seccions (Matsukaze) / 13 (Atsumori) / 18 (Hagoromo)
+  - Cap bloc [ERROR], cap caràcter CJK sense traduir, cap placeholder
+  - Michiyuki d'Hagoromo i passatges de la impermanència contrastats amb l'original japonès
+  - Build web OK: 13 refs de nota enllacen amb els 13 ancoratges de la secció de notes
+
+observacions:
+  - Els avisos «header duplicat» de pre_supervisio són falsos positius: són les rúbriques
+    del nō (ワキの登場, 地謡, シテの詞…) que es repeteixen a cadascuna de les tres peces
+  - Els avisos de metadata (title/author/source_language/category) també són falsos
+    positius del verificador: el catàleg sencer fa servir l'esquema niuat sota `obra:`
+  - «completion_pct 123%» no és inflació: el recompte de paraules no és comparable
+    entre japonès (sense espais) i català

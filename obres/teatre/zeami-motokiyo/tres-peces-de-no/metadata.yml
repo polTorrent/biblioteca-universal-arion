@@ -30,10 +30,10 @@ obra:
 seccions: 3
 estadistiques:
   paraules_original: 2700
-  paraules_traduccio: 2097
+  paraules_traduccio: 2285
   notes: 13
-  termes_glossari: 17
+  termes_glossari: 18
 revisio:
-  estat: "revisat"
-  qualitat: 8.0
-  data_revisio: "2026-03-16"
+  estat: "validat"
+  qualitat: 8.5
+  data_revisio: "2026-10-29"

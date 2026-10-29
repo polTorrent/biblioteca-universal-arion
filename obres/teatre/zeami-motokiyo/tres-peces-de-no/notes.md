@@ -1,8 +1,8 @@
 # Notes del traductor
 
-## [1] Corrents (千鳥, chidori)
+## [1] Xebel·lins (千鳥, chidori)
 
-El terme *chidori* designa els corrents (literalment «mil ocells»), però en el context poètic de Suma evoca també els cridaires que corren per la platja. La imatge auditiva —el silenci dels corrents contraposat al so de les ones i el vent— estableix el to solitari i melancòlic de la peça.
+El terme *chidori* (千鳥) designa els xebel·lins, ocells limícoles de la costa (literalment «mil ocells»). En el context poètic de Suma, el xiscle dels ocells s'afegeix al so de les ones i del vent i estableix el to solitari i melancòlic de la peça.
 
 ## [2] Poema d'Yukihira
 

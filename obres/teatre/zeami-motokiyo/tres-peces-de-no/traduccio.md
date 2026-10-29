@@ -13,11 +13,11 @@ Sóc un monjo errant. Recorro les diverses províncies del país. Com que encara
 
 ### Camí del waki
 
-La cala de Suma sota la lluna sense ombres, la cala de Suma sota la lluna sense ombres. Pel pas, els xebel·lins refilen, el so de les ones, el vent entre els pins; sol vaig fent camí, viatger solitari. Heus aquí que arribo a la cala de Suma.
+La cala de Suma sota la lluna sense ombres, la cala de Suma sota la lluna sense ombres. Pel pas, els xebel·lins refilen[^1], el so de les ones, el vent entre els pins; sol vaig fent camí, viatger solitari. Heus aquí que arribo a la cala de Suma.
 
 ### Paraules del waki
 
-He caminat amb pressa, i ja sóc a la cala de Suma. Quina cosa més estranya: a la riba hi ha un vell pi, i hi veig penjada una tira de paper acolorida. M'hi acosto i llegeixo: «Si me n'he d'anar, com el pi que creix al cim del mont Inaba, en saber que m'esperes, tornaré de seguida.» Quina llàstima! He sentit a dir que aquest pi és el vestigi d'aquelles dues bussejadores que el conseller mitjà Yukihira va estimar, anomenades Matsukaze i Murasame. Sens dubte deu ser aquest mateix. Provaré de preguntar-ho a algú del lloc.
+He caminat amb pressa, i ja sóc a la cala de Suma. Quina cosa més estranya: a la riba hi ha un vell pi, i hi veig penjada una tira de paper acolorida. M'hi acosto i llegeixo: «Si me n'he d'anar, com el pi que creix al cim del mont Inaba, en saber que m'esperes, tornaré de seguida.»[^2] Quina llàstima! He sentit a dir que aquest pi és el vestigi d'aquelles dues bussejadores que el conseller mitjà Yukihira va estimar, anomenades Matsukaze i Murasame.[^3] Sens dubte deu ser aquest mateix. Provaré de preguntar-ho a algú del lloc.
 
 ### Entrada del shite (protagonista) i la tsure (acompanyant)
 
@@ -41,7 +41,7 @@ Per gran vergonya que em sigui, aquella bussejadora Matsukaze que es va prometre
 
 ### Cor (kuse, clímax narratiu)
 
-Suma fou per al conseller mitjà Ariwara no Yukihira el lloc del seu desterrament, lluny de la capital de la lluna; allà, només les ones que s'alcen a la cala de Suma i la cabana de canyes on jeia i es llevava, i com a única companyia el so del vent entre els pins, que li feia saber el pas de la nit.
+Suma fou per al conseller mitjà Ariwara no Yukihira el lloc del seu desterrament, lluny de la capital de la lluna;[^4] allà, només les ones que s'alcen a la cala de Suma i la cabana de canyes on jeia i es llevava, i com a única companyia el so del vent entre els pins, que li feia saber el pas de la nit.
 
 Així, mentre Yukihira celebrava en aquesta cala una festa sota la lluna, per atzar nosaltres hi vam arribar; i ell ens va posar els noms de Matsukaze i Murasame, i la nostra unió esdevingué profunda. La nostra unió esdevingué profunda.
 
@@ -57,7 +57,7 @@ Vestida amb el barret i el vestit de caça que ell deixà com a recordança, en 
 
 ### Cor (final)
 
-El vent que bufa entre els pins, si el sento com a vent dels pins, m'és tan dolç; i si penso que és el meu propi nom, m'és encara més dolç. Si penso que és el meu nom, m'és tan dolç.
+El vent que bufa entre els pins,[^5] si el sento com a vent dels pins, m'és tan dolç; i si penso que és el meu propi nom, m'és encara més dolç. Si penso que és el meu nom, m'és tan dolç.
 
 Tota la nit jugant amb el vent dels pins, fins que el dia es féu clar, i de Matsukaze i Murasame ja no en restà cap rastre, de Matsukaze i Murasame ja no en restà cap rastre, només el vent que bufa entre els pins, només el vent que bufa entre els pins.
 
@@ -67,11 +67,11 @@ Tota la nit jugant amb el vent dels pins, fins que el dia es féu clar, i de Mat
 
 ### Entrada del waki
 
-Sóc Kumagai no Jirō Naozane, habitant de la província de Musashi. Després d'haver donat mort, a la batalla d'Ichi-no-tani, al jove noble dels Heike Atsumori, vaig sentir tan profundament la impermanència de les coses que em vaig fer monjo i he canviat el meu nom pel de Renshō; i ara baixo cap a Ichi-no-tani per pregar pel repòs de l'ànima d'Atsumori.
+Sóc Kumagai no Jirō Naozane, habitant de la província de Musashi. Després d'haver donat mort, a la batalla d'Ichi-no-tani, al jove noble dels Heike Atsumori, vaig sentir tan profundament la impermanència de les coses que em vaig fer monjo i he canviat el meu nom pel de Renshō;[^6] i ara baixo cap a Ichi-no-tani per pregar pel repòs de l'ànima d'Atsumori.
 
 ### El viatge del waki
 
-Saber que aquest món de somni és un somni és el que ens desperta del somni. Saber que aquest món de somni és un somni és el que ens desperta del somni. Pels camins fugissers de la nostra ruta, pel rastre dels homes pel camp de batalla, per la prada d'herbes que no en guarda cap petjada, hem arribat a Ichi-no-tani, hem arribat a Ichi-no-tani.
+Saber que aquest món de somni és un somni és el que ens desperta del somni.[^7] Saber que aquest món de somni és un somni és el que ens desperta del somni. Pels camins fugissers de la nostra ruta, pel rastre dels homes pel camp de batalla, per la prada d'herbes que no en guarda cap petjada, hem arribat a Ichi-no-tani, hem arribat a Ichi-no-tani.
 
 ### Paraules del waki
 
@@ -79,7 +79,7 @@ He caminat de pressa, i ja sóc a Ichi-no-tani. Hola, hi ha algú? Voldria pregu
 
 ### Entrada del shite primer i la flauta del segador
 
-De la feina dels pescadors de Suma, entre les pauses del fum de la sal que cremen, s'alça un so: és la flauta de les Fulles Verdes. Aquella flauta que fou recordança d'Atsumori, el so de la flauta de les Fulles Verdes que ha deixat el seu nom per a la posteritat.
+De la feina dels pescadors de Suma, entre les pauses del fum de la sal que cremen, s'alça un so: és la flauta de les Fulles Verdes.[^8] Aquella flauta que fou recordança d'Atsumori, el so de la flauta de les Fulles Verdes que ha deixat el seu nom per a la posteritat.
 
 ### Paraules del shite
 
@@ -87,9 +87,7 @@ Així és. Aquell Atsumori era un mestre de la flauta. A la batalla d'Ichi-no-ta
 
 ### Cor
 
-### Cor
-
-Pensant-hi bé, aquest món no és estatge perdurable. Més fugaç encara que la rosada blanca damunt les fulles d'herba, més incert que la lluna que s'allotja a l'aigua. A Jinkoku es cantaven les flors, però l'esplendor s'avançà i fou arrossegada pel vent de la impermanència. Els qui jugaven amb la lluna de la Torre del Sud, també abans que la lluna s'amagaren rere els núvols del món efímer. Cinquanta anys de vida humana, comparats amb els cels inferiors, són com un somni, una il·lusió. Un cop rebuda la vida, ¿hi ha res que no s'extingeixi?
+Pensant-hi bé, aquest món no és estatge perdurable.[^9] Més fugaç encara que la rosada blanca damunt les fulles d'herba, més incert que la lluna que s'allotja a l'aigua. A Jinkoku es cantaven les flors, però l'esplendor s'avançà i fou arrossegada pel vent de la impermanència. Els qui jugaven amb la lluna de la Torre del Sud, també abans que la lluna s'amagaren rere els núvols del món efímer. Cinquanta anys de vida humana, comparats amb els cels inferiors, són com un somni, una il·lusió. Un cop rebuda la vida, ¿hi ha res que no s'extingeixi?
 
 ### Interludi (nakairi)
 
@@ -121,7 +119,7 @@ Aquell enemic a les mans del qual, les de Kumagai, vaig caure i em vaig esvair, 
 
 ### Cor (kiri)
 
-I tanmateix, essent enemic, tenir-lo per enemic és també retribució del karma. No, no era pas enemic. Quan se sent la veu de la pregària, ni el Buda ni els éssers vius no tenen separació. Esdevindrem un mateix cos sobre el mateix lotus. Ja que ens uneix el lligam d'un sol lotus, pregueu per mi, monjo Renshō, pregueu per mi, monjo Renshō.
+I tanmateix, essent enemic, tenir-lo per enemic és també retribució del karma. No, no era pas enemic.[^10] Quan se sent la veu de la pregària, ni el Buda ni els éssers vius no tenen separació. Esdevindrem un mateix cos sobre el mateix lotus. Ja que ens uneix el lligam d'un sol lotus, pregueu per mi, monjo Renshō, pregueu per mi, monjo Renshō.
 
 ---
 
@@ -177,7 +175,7 @@ I si us lliuro el vestit, no fugireu cap al cel sense ballar?
 
 ### Paraules del shite
 
-No: la sospita és cosa dels humans. Al cel no hi ha falsedat.
+No: la sospita és cosa dels humans. Al cel no hi ha falsedat.[^11]
 
 ### Paraules del waki
 
@@ -191,13 +189,13 @@ Tornat el vestit, les mànigues dansen de joia; tornat el vestit, les mànigues 
 
 A la primavera, l'alba s'estén entre boirines; sortint del Pinar de Miho, contemplo a la llunyania la plana d'Ukishima: sobre el cim altíssim del Fuji, hi cau la neu.
 
-El sol és plàcid pels camins de l'est; remor d'ones del pas de Kiyomi, vorera del Pinar de Miho seguint la costa, el verd dels pins encara realça el color.
+El sol és plàcid pels camins de l'est;[^12] remor d'ones del pas de Kiyomi, vorera del Pinar de Miho seguint la costa, el verd dels pins encara realça el color.
 
 Joc primaveral de la doncella celestial: flors com a ornament al cabell, mànigues que dansen, fins l'arbre del llorer de la lluna sembla retornar.
 
 ### Cor (després de la dansa introductòria)
 
-El mantell de plomes amb la flaire de les flors, el mantell de plomes amb la flaire de les flors, mànigues de dansa que es confonen amb la calitja. Dansa de l'est, dansa de Suruga: ¿fins quan, així, a la cala de Kiyomi, sobre el Pinar de Miho on la lluna brilla nítida, romandrà la figura dansant de la doncella celestial? El vent dels pins que ella hi deixa, i les fulles de l'herba d'ogi, també han ressonat fins arribar a fer-se famosos.
+El mantell de plomes amb la flaire de les flors, el mantell de plomes amb la flaire de les flors, mànigues de dansa que es confonen amb la calitja. Dansa de l'est, dansa de Suruga:[^13] ¿fins quan, així, a la cala de Kiyomi, sobre el Pinar de Miho on la lluna brilla nítida, romandrà la figura dansant de la doncella celestial? El vent dels pins que ella hi deixa, i les fulles de l'herba d'ogi, també han ressonat fins arribar a fer-se famosos.
 
 ### Cor (final)
 
