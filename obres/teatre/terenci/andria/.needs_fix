@@ -43,6 +43,34 @@ ALT — Passada de veu i format feta (2026-10-22); avaluació global 5,02/10 (<7
 8. **Números de vers de la Latin Library** (43 línies soltes + 6 enganxats al text, del tipus
    `525, però`) eliminats: eren irregulars i no aportaven cap referència usable.
 
+## Fet en aquesta execució (2026-10-29, passada de fidelitat i artefactes)
+Tot verificat amb l'original llatí davant (`original.md`, Latin Library). 20 esmenes:
+1. **Rèplica de Sosia restituïda** (la que faltava del tot). El text saltava de «no n'esbrinava
+   res que fes referència a Pàmfil.» a un fragment orfe («… que res pogués fer-lo recular.»)
+   que no corresponia a res. Ara: paràgraf de Simó amb `sic vita erat: facile omnis perferre
+   ac pati; … numquam praeponens se illis` («Així era la seva vida: tot ho suportava amb
+   facilitat; … no s'oposava a ningú i mai no es posava per sobre d'ells…») + **`SOSIA.
+   Ha ordenat la seva vida amb seny; perquè avui dia la complaença fa amics, i la veritat,
+   odis.`** (`SO. sapienter vitam instituit; namque hoc tempore obsequium amicos, veritas
+   odium parit`). El paràgraf següent («Jo ho trobava prou provat…») es manté: és
+   `spectatum satis putabam et magnum exemplum continentiae`.
+2. **`Il·lús:` eliminat** (v. 442). El llatí només diu `etenim ipsu' secum eam rem reputavit
+   via` → «Ell mateix s'ho ha rumiat com cal.»
+3. **Artefactes de paràgraf eliminats (8).** Vuit paràgrafs començaven amb `...`/`…` (una
+   frase partida en dos paràgrafs): 68 («aquest recordatori…»), 116 (`officia… humani ingeni
+   mansuetique animi`), 437 (`eho dum dic mihi`), 481, 670 (`unum esse verbum`), 775, 1599,
+   1835. Tots units al paràgraf que els pertoca; el text ja no en té cap (`grep '^\.\.\.'` = 0).
+4. **Residu del pipeline** `sola.~ Des d'aleshores` → `sola. Des d'aleshores`.
+5. **Lèxic i morfologia**: `m'en`→`me'n`, `suplicaris`→`supliquessis`, `d'greuges`→`de
+   greuges`, `revetlles`→`verbenes` (`ex ara hinc sume verbenas`, v. 755), `Es discuteix`→
+   `Discuteix` (`cum illa litigat`, 3a persona).
+6. **Acotacions**: les tres `(apart)` restants → `(a part)` (ara totes 21 són homogènies).
+7. Comprovat: 0 `[ERROR:]`, 27 « = 27 », ràtio 1,37x, `check_completesa.py` «Sense omissions
+   confirmades».
+- **No s'ha pogut reavaluar**: el CLI de Claude ha tornat 429 `usage_limit_reached` («resets
+  6am») a les 03:27, així que la puntuació dimensional vigent continua essent la del 22/10
+  (5,02). La passada és de forma i fidelitat, no de retraducció.
+
 ## Pendent (per què no arriba a 7)
 1. **Fidelitat 6,0 (era 7,0).** El mesurador és inestable: el mateix text dona 7,0 o 6,0
    segons l'execució (passa igual a `pseudo-longi/del-sublim`). L'avaluador d'aquesta
@@ -52,12 +80,11 @@ ALT — Passada de veu i format feta (2026-10-22); avaluació global 5,02/10 (<7
    forma verbal correcta («que es casi»), i el detector de calcs capa la base a 5,0 amb ≥8
    marques. Mateix problema que `horaci/odes` i `del-sublim`: `max_tokens` de l'avaluador a
    4096 + regles massa agressives.
-3. **Resta per polir**: `Il·lús:` (v. 442, cal decidir amb el llatí); `CARÍ. m o` (fragment
-   `CH. m o` de la font, és legítim); el `~` del text; els «...» que tallen tirades d'un
-   mateix personatge (vv. 43-44, 113-114, 324-325, 411, 813, 919); `d'greuges`→`de greuges`,
-   `m'en`→`me'n`, `suplicaris`→`supliquessis`, `apart`→`a part`, `revetlles`→`rams de
-   verbena`, `Es discuteix`→`Discuteix`; accents (`sóc`→`soc`, `vénen`→`venen`,
-   `dóna`→`dona`); la cantica de Carí (vv. 625-638) en versos curts.
+3. **Resta per polir** (2026-10-29: ja fets `Il·lús`, el `~`, els `...` de tirada partida,
+   `d'greuges`, `m'en`, `suplicaris`, `apart`, `revetlles`, `Es discuteix`): queda `CARÍ. m o`
+   (fragment `CH. m o` de la font, és legítim) i la cantica de Carí (vv. 625-638) en versos
+   curts. Els accents `sóc`/`vénen`/`dóna` **no** s'han tocat: són formes normatives admeses
+   (soc/sóc, venen/vénen, dona/dóna) — fals positiu de l'avaluador.
 4. **Atribucions restants.** La font (Latin Library) fa servir `CH.` tant per a Carí com per
    a Cremes, i no hi ha alineació fiable amb la traducció (la transferència seqüencial dona
    230/344 desacords, perquè el traductor va fragmentar les rèpliques). Cal resoldre-les una
@@ -75,6 +102,9 @@ ALT — Passada de veu i format feta (2026-10-22); avaluació global 5,02/10 (<7
   fitxer i no es valida.
 - 2026-10-22 03:50-04:20: passada de veu i format (etiquetes, rèpliques, noms, registre,
   afegits, tipografia, números de vers) → **5,02/10** (6,0 · 6,0 · 3,2). `.needs_fix` es manté.
+- 2026-10-29 03:10: passada de fidelitat i artefactes (20 esmenes verificades amb el llatí;
+  **rèplica de Sosia restituïda**, que faltava). Sense reavaluació: el CLI de Claude ha donat
+  429 `usage_limit_reached` a les 03:27. Puntuació vigent: 5,02. `.needs_fix` es manté.
 
 - Data de supervisió: 2026-10-22
 - Models: claude-opus-4-7 (avaluació, subscripció, cost €0); esmenes aplicades pel supervisor

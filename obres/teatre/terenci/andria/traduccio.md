@@ -63,9 +63,7 @@ SOSIA. Ho tinc present.
 SIMÓ. No me'n desdic.
 SOSIA. M'alegro, Simó, si t'he fet o et faig res que t'agradi,
 i t'estic agraït que ho valoris així.
-Però una cosa em sap greu: aquest recordatori…
-
-... gairebé com un retret a qui oblida els favors rebuts.
+Però una cosa em sap greu: aquest recordatori, gairebé com un retret a qui oblida els favors rebuts.
 
 Au, digues-m'ho en una paraula: què vols de mi?
 
@@ -99,7 +97,11 @@ SOSIA. Ho entenc.
 
 SIMÓ. Em deien Fedre, o Clínia, o Nicerat, perquè els tres la festejaven alhora. «I Pàmfil, què?» «Què havia de fer? Va pagar la seva part i va sopar.» Jo m'alegrava. L'endemà, la mateixa història: ho tornava a preguntar, i no n'esbrinava res que fes referència a Pàmfil.
 
-... que res pogués fer-lo recular. Jo ho trobava prou provat, i un gran exemple de seny: perquè qui es troba amb caràcters d'aquesta mena i, tot i així, no se'n deixa remoure l'ànim, ja pot dir-se que sap posar mesura a la seva pròpia vida.
+Així era la seva vida: tot ho suportava amb facilitat; amb qui es trobava, s'hi lliurava i seguia les aficions d'aquella gent, no s'oposava a ningú i mai no es posava per sobre d'ells; i així es guanya ben fàcilment la lloança sense enveja i amics iguals.
+
+SOSIA. Ha ordenat la seva vida amb seny; perquè avui dia la complaença fa amics, i la veritat, odis.
+
+Jo ho trobava prou provat, i un gran exemple de seny: perquè qui es troba amb caràcters d'aquesta mena i, tot i així, no se'n deixa remoure l'ànim, ja pot dir-se que sap posar mesura a la seva pròpia vida.
 
 Quan jo estava content amb tot això, tothom, a una sola veu, deia meravelles del meu fill i lloava la meva sort, de tenir un fill amb un tarannà així. Per què allargar-ho? Empès per aquesta anomenada, Cremes va venir ell mateix a trobar-me per oferir-me la seva filla única, amb un dot esplèndid, perquè es casés amb el meu fill. Em va semblar bé: vaig donar la paraula, i aquell mateix dia es va fixar la data de les noces.
 
@@ -111,9 +113,9 @@ Pocs dies després d'aquests tractes, es mor la veïna, la Crisis.
 
 SOSIA. Oh, quina sort! M'has tret un pes de sobre: tenia por d'aquesta Crisis.
 
-SIMÓ. Llavors el meu fill va ser-hi sovint, amb els qui havien festejat la Crisis; s'ocupava del funeral amb ells, trist, i de vegades fins i tot ploriquejava. Allò em va agradar. Pensava: «Aquest, per un tracte de no res, se'n dol com si fos de la família. I si ell mateix l'hagués estimat? Què no em farà a mi, que sóc el seu pare?» Tot això ho donava per propi d'un caràcter humà...
+SIMÓ. Llavors el meu fill va ser-hi sovint, amb els qui havien festejat la Crisis; s'ocupava del funeral amb ells, trist, i de vegades fins i tot ploriquejava. Allò em va agradar. Pensava: «Aquest, per un tracte de no res, se'n dol com si fos de la família. I si ell mateix l'hagués estimat? Què no em farà a mi, que sóc el seu pare?» Tot això ho donava per propi d'un caràcter humà i d'unes atencions d'un esperit bo i amable.
 
-… I atencions d'un esperit bo i amable. Per què m'hi entretinc?
+Per què m'hi entretinc?
 
 Jo mateix, per ella, també vaig a l'enterrament, sense sospitar encara res de dolent.
 SOSIA. Què vol dir això?
@@ -203,7 +205,7 @@ SIMÓ. Encara ho preguntes? Mal cap, mal cor. I si algun dia l'enxampo...
 Però, per què gastar paraules? Si surt com jo vull, i en Pàmfil no m'hi posa cap pega, em queda en Cremes, que he de convèncer. I espero que ho aconseguiré.
 
 Ara et toca a tu: fes veure com cal que aquest casament va de debò. Espanta en Davos. Vigila el meu fill: què fa, quins plans munta amb ell.
-SOSIA. Entesos. Ja m'en cuidaré.
+SOSIA. Entesos. Ja me'n cuidaré.
 SIMÓ. Entrem ja, va: passa, que et segueixo.
 
 Simó, Davos
@@ -432,11 +434,7 @@ CARÍ. Ai, pobre de mi! No m'atreveixo a dir-ho. Digues-ho tu, Birrias, et prego
 BÍRRIA. Ho diré jo.
 PÀMFIL. Què hi ha?
 BÍRRIA. Aquest està enamorat de la teva promesa.
-PÀMFIL. Doncs aquest no pensa pas com jo. Vinga, digues-m'ho, tu...
-
-… A mi:
-
-Que hi va haver res més entre tu i ella, Carí?
+PÀMFIL. Doncs aquest no pensa pas com jo. Vinga, digues-m'ho tu: que hi va haver res més entre tu i ella, Carí?
 
 CARÍ. Ai, Pàmfil, res de res.
 
@@ -450,7 +448,7 @@ CARÍ. Però si no pot ser, o si aquestes noces et fan il·lusió...
 
 PÀMFIL. Il·lusió!
 
-CARÍ. ... ajorna-les almenys uns quants dies, que me n'aniré a qualsevol lloc per no veure-ho.
+CARÍ. Ajorna-les almenys uns quants dies, que me n'aniré a qualsevol lloc per no veure-ho.
 
 PÀMFIL. Escolta'm ara: Carí, no crec pas que sigui propi d'un home lliure, quan no ha fet cap mèrit, exigir que se li agraeixi com un favor. Jo vull escapar d'aquestes noces molt més del que tu vols aconseguir-les.
 
@@ -478,7 +476,7 @@ DAVOS. Qui em penso ara que, si ja s'ha assabentat que li tenen les noces a punt
 
 CARÍ. L'has sentit, tu?
 
-DAVOS. ... que, mig mort, em va buscant per tot el poble.
+DAVOS. Que, mig mort, em va buscant per tot el poble.
 
 Però on el buscaré? Per on començo?
 
@@ -665,9 +663,7 @@ DAVOS. Ara aquest no dubta que et negaràs a casar-te. Ve amb la lliçó apresa,
 
 PÀMFIL. Tant de bo que pugui, Davos!
 
-DAVOS. Fes-me cas, Pàmfil, t'ho dic de debò: avui el teu pare no et dirà ni una paraula més sobre això.
-
-… Que només cal una paraula: si dius que et cases.
+DAVOS. Fes-me cas, Pàmfil, t'ho dic de debò: avui el teu pare no et dirà ni una paraula més sobre això. Que només cal una paraula: si dius que et cases.
 
 Bírria, Simó, Davos, Pàmfil
 
@@ -718,7 +714,7 @@ per culpa del tracte amb aquella forastera?
 
 DAVOS. Res, per Hèrcules! O, si de cas, serà un neguit
 de dos dies o tres: m'entens? I després, passat.
-Il·lús: ell mateix ho ha rumiat com cal.
+Ell mateix s'ho ha rumiat com cal.
 
 SIMÓ. Fa bé.
 
@@ -772,7 +768,7 @@ MÍSIS. Però aquest Pàmfil...
 
 SIMÓ. Què diu?
 
-MÍSIS. ... li va donar la seva paraula.
+MÍSIS. Li va donar la seva paraula.
 
 SIMÓ. Ah!
 
@@ -912,7 +908,7 @@ SIMÓ. Et prego pels déus, Cremes, i per la nostra amistat, que va néixer quan
 
 CREMES. Ai, no m'ho preguis així!
 
-Com si per això calgués que em suplicaris! Et penses que ara sóc un altre del que era quan te la vaig prometre?
+Com si per això calgués que em supliquessis! Et penses que ara sóc un altre del que era quan te la vaig prometre?
 
 Si els convé a tots dos que es casin, fes que la vinguin a buscar.
 
@@ -1385,7 +1381,7 @@ DAVOS. Agafa'm el nen, de pressa, i deixa'l davant de la nostra porta.
 
 MÍSIS. Per favor, a terra?
 
-DAVOS. Agafa unes revetlles d'aquest altar i posa-les a sota.
+DAVOS. Agafa unes verbenes d'aquest altar i posa-les-hi a sota.
 
 MÍSIS. I per què no ho fas tu mateix?
 
@@ -1522,7 +1518,7 @@ DAVOS. Ella no sap per qui es fa tot això!
 
 no li donarà la filla.» Doncs encara la hi donarà amb més motiu!
 
-CREMES. (apart) Això sí que no ho farà!
+CREMES. (a part) Això sí que no ho farà!
 
 DAVOS. I ara, perquè ho sàpigues:
 
@@ -1536,13 +1532,13 @@ DAVOS. Un engany n'empeny un altre. Ja sento xiuxiuejar
 
 que aquesta és ciutadana d'Atenes.
 
-CREMES. (apart) Ei!
+CREMES. (a part) Ei!
 
 DAVOS. «Obligat per les lleis, se la casarà.»
 
 MÍSIS. Ai, per favor! Que no és ciutadana?
 
-CREMES. (apart) Sense adonar-me'n, per poc no faig un ridícul espantós!
+CREMES. (a part) Sense adonar-me'n, per poc no faig un ridícul espantós!
 
 DAVOS. (fent-se el sorprès) Qui parla aquí? Ah, Cremes! Arribes just a temps. Escolta.
 
@@ -1596,9 +1592,7 @@ CRITÓ. I la Glícera? Ja ha trobat els seus pares?
 
 MÍSIS. Tant de bo!
 
-CRITÓ. Què, encara no? No hi he vingut amb bon averany. Mira, si ho hagués sabut, mai no hi hauria posat els peus. Sempre es va dir que era germana seva, i com a tal ha viscut aquí. Ara ella s'ha quedat amb tot el que era de la Crisis. Jo sóc un foraster, i veient com els ha anat als altres, ja sé que anar a plets no em sortiria ni fàcil ni a compte. A més, penso
-
-... que ja té algú, un amic i un defensor. Perquè va marxar d'allà quan ja era força grandeta. I em titllarien de calumniador, de pelacanyes a l'aguait d'una herència. A més, a ella no li vull prendre res.
+CRITÓ. Què, encara no? No hi he vingut amb bon averany. Mira, si ho hagués sabut, mai no hi hauria posat els peus. Sempre es va dir que era germana seva, i com a tal ha viscut aquí. Ara ella s'ha quedat amb tot el que era de la Crisis. Jo sóc un foraster, i veient com els ha anat als altres, ja sé que anar a plets no em sortiria ni fàcil ni a compte. A més, penso que ja té algú, un amic i un defensor. Perquè va marxar d'allà quan ja era força grandeta. I em titllarien de calumniador, de pelacanyes a l'aguait d'una herència. A més, a ella no li vull prendre res.
 
 MÍSIS. Oh, quin hoste excel·lent! Per Pòl·lux, Crit, ets dels d'abans!
 
@@ -1618,7 +1612,7 @@ Per complaure't, per poc no he fet malbé la vida de la meva filla.
 
 SIMÓ. Doncs ara, Cremes, és quan més et demano i et prego una cosa: que ara confirmis amb fets el favor que fa temps vas començar amb paraules.
 
-CREMES. Mira si ets injust, de tan encegat com vas! Mentre te'n surtis amb el que vols, no mires fins on arriba la meva bondat ni què és el que em demanes. Perquè si hi pensessis, ja deixaries de carregar-me d'greuges.
+CREMES. Mira si ets injust, de tan encegat com vas! Mentre te'n surtis amb el que vols, no mires fins on arriba la meva bondat ni què és el que em demanes. Perquè si hi pensessis, ja deixaries de carregar-me de greuges.
 
 SIMÓ. Quins greuges?
 
@@ -1681,7 +1675,7 @@ Escolta, bandarra: no havies dit tu que entre ells hi havia enemistat?
 
 DAVOS. I n'hi ha.
 SIMÓ. Doncs, què hi fa, aquí?
-CREMES. I què vols que hi faci? Es discuteix amb ella.
+CREMES. I què vols que hi faci? Discuteix amb ella.
 
 DAVOS. Au, Cremes, que ara sentiràs una cosa que és una indignitat, i de la meva boca!
 
@@ -1832,9 +1826,7 @@ CRITÓ. Com?
 
 CREMES. Critó, ell és així. Deixa-ho córrer.
 
-CRITÓ. Que faci el que vulgui...
-
-... qui sigui.
+CRITÓ. Que faci el que vulgui, qui sigui.
 
 Si continua dient el que vol dir, sentirà el que no vol sentir.
 
@@ -1888,7 +1880,7 @@ SIMÓ. Ja el coneixia, sí.
 
 CARÍ. Fugint de la guerra d'aquí, va marxar cap a l'Àsia per seguir-me a mi:
 
-i aquest va tenir por de deixar-la sola.~ Des d'aleshores, ara és la primera vegada que sento què se'n va fer.
+i aquest va tenir por de deixar-la sola. Des d'aleshores, ara és la primera vegada que sento què se'n va fer.
 
 PÀMFIL. Amb prou feines sé on sóc: tinc l'ànim tan trasbalsat de por, d'esperança, d'alegria, d'embadaliment davant una sort tan gran i tan de sobte!
 
