@@ -1,0 +1,39 @@
+data: 2026-10-29
+puntuacio: 8.0/10
+supervisor: Hermes (millora contínua, supervisió automàtica + verificació manual)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 8/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Convertits 127 marcadors de número de vers [N] (fins a [1350]) a ⟨N⟩: el build
+    els convertia tots en enllaços de nota i generava 119 anchors trencats
+    (#nota-11 … #nota-1350 inexistents). Ara la numeració de versos es conserva
+    sense enllaços falsos.
+
+verificacio:
+  - Completitud estructural: 10 seccions a l'original i 10 a la traducció, amb
+    correspondència de títols 1:1; el final de la traducció coincideix amb els
+    versos finals de l'original ("Tots hem de morir, vells i joves / ningú no
+    queda al món per sempre" = همه مرگرائیم پیر وجوان / بگیتی نماند کسی جاودان).
+  - El completion_pct de pre_supervisio (79,8%) és un fals positiu: compara bytes
+    i el persa ocupa 2 bytes per caràcter; per paraules la ràtio és 1,30.
+  - Mostreig anti-al·lucinació a §I (proemi sobre la mort) i §VII (Rostam armat,
+    els dos exèrcits a dos parasangs, Sohrab bevent vi amb Human): correspondència
+    vers a vers amb l'original persa.
+  - Sense blocs [ERROR], sense metadades JSON filtrades, sense capçaleres
+    duplicades (0 problemes a pre_supervisio --no-llm).
+
+millores_recomanades:
+  - Les 10 notes de notes.md no tenen referència en línia ([^N]); inserir-les als
+    versos corresponents (metre, bazuband, engany de Rostam) les faria accessibles.
+  - "bebr-e bayan" traduït com a "pell de lleó"; el terme persa designa la pell de
+    tigre/lleopard llegendària — revisar si es vol més precisió.
+
+observacions:
+  - Vers lliure català que respecta la cadència del mutaqārib sense forçar mètrica.
+  - Glossari de 20 termes amb transliteració acadèmica i notes erudites de context.
