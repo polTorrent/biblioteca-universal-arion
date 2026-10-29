@@ -24,13 +24,13 @@ obra:
     - ètica
     - calendari agrícola
 font_original: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0132"
-seccions: 8
+seccions: 11
 estadistiques:
   paraules_original: 5856
   paraules_traduccio: 7724
   notes: 29
   termes_glossari: 13
 revisio:
-  estat: en-procés
-  qualitat: 0.0
-  data_revisio: '2026-03-13'
+  estat: revisat
+  qualitat: 8.0
+  data_revisio: '2026-10-29'

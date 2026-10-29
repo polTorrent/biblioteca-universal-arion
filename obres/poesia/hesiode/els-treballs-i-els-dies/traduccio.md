@@ -441,7 +441,7 @@ Moriràs vell deixant un segon fill.
 Però Zeus fàcilment dóna riquesa immensa a molts.
 Més fills, més cura; més gran el guany.
 
-## El calendari agrícola (vv. 383-617)
+## El calendari agrícola i la navegació (vv. 383-694)
 
 Si el teu cor desitja riqueses,
 fes això: treballa feina sobre feina.

@@ -1,0 +1,33 @@
+data: 2026-10-29
+puntuacio: 8.0/10
+supervisor: Claude Code (revisió completa, quota subscripció)
+model: deepseek-v4-1-flash (agent Hermes) + verificació contra original grec (Perseus)
+
+dimensions:
+  catala: 8.0/10
+  fidelitat: 8.5/10
+  glossari: 8.5/10
+  format: 8.0/10
+  metadata: 7.5/10
+
+verificacio:
+  - Traducció COMPLETA: 828 versos; el final de traduccio.md coincideix amb el final de l'original (vv. 826-828, «Feliç i afortunat qui...»)
+  - Mostreig frase per frase contra l'original grec (Perseus): vv. 1-26, 42-105, 202-212 (faula esparver/rossinyol), 213-285, 383-533, 663-694, 765-828 — correspondència vers a vers, sense omissions
+  - 29 ancoratges [^1]-[^29] de traduccio.md coincideixen exactament amb les 29 notes de notes.md
+  - Cap [ERROR:], cap text pendent en anglès/castellà, cap bloc de metadades JSON filtrat
+  - Cap duplicació de línies ni de blocs (0 repeticions de >=8 paraules)
+  - 7724 paraules catalanes / 5856 gregues (ràtio 1,32) — inflació normal per al pas grec→català
+
+correccions_aplicades:
+  - metadata.yml: seccions 8 → 11 (hi ha 11 encapçalaments H2 reals)
+  - metadata.yml: revisio.estat «en-procés» → «revisat», qualitat 0.0 → 8.0, data_revisio 2026-10-29
+  - traduccio.md: encapçalament «El calendari agrícola (vv. 383-617)» → «El calendari agrícola i la navegació (vv. 383-694)» (el contingut dels vv. 618-694 ja hi era, però l'etiqueta el deixava fora)
+
+millores_recomanades:
+  - Falta introduccio.md (la resta d'obres del catàleg en tenen); afegir-hi context sobre la poesia didàctica arcaica i la transmissió textual
+  - vv. 213-216: «Els ocupaven les obres doloroses d'Ares» (ἔργʼ ἔμελεν) és una traducció lliure; valorar «es delien per les obres d'Ares»
+
+observacions:
+  - Versificació acurada i to didàctic ben sostingut: poesia, no prosa linificada
+  - Terminologia hesiòdica estable (Díke/desmesura, Eris, areté) coherent amb el glossari de 13 termes
+  - Les 29 notes cobreixen els passatges clau, inclosa la navegació (vv. 618-632) i la travessia a Calcis (vv. 650-659)
