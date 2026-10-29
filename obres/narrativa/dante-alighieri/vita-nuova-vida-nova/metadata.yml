@@ -9,7 +9,7 @@ obra:
   llengua_original: "italià"
   categoria: "narrativa"
   genere: "prosímetre"
-  font_original: "https://www.gutenberg.org/ebooks/41085"
+  font_original: "https://www.gutenberg.org/ebooks/71218"
   descripcio: >
     Obra juvenil de Dante que narra el seu amor per Beatriu, alternant
     prosa i poesia (prosímetre). Considerada fundacional de la literatura italiana
@@ -22,6 +22,7 @@ estadistiques:
   notes: 12
   termes_glossari: 13
 revisio:
-  estat: "pendent_revisio"
-  qualitat: 0.0
-  data_revisio: "2026-03-09"
+  estat: "validat"
+  qualitat: 8.5
+  data_revisio: "2026-10-29"
+  supervisor: "Hermes (millora contínua)"

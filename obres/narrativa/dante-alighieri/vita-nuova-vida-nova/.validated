@@ -1,0 +1,33 @@
+data: 2026-10-29
+puntuacio: 8.5/10
+supervisor: Hermes (millora contínua, quota Claude)
+
+dimensions:
+  catala: 8.5/10
+  fidelitat: 9/10
+  glossari: 8.5/10
+  format: 8/10
+  metadata: 7.5/10
+
+verificacions:
+  - Estructura completa: 42 capítols (I–XLII), coincidents amb l'estructura canònica de la Vita Nuova.
+  - Final correcte: el darrer paràgraf tradueix «...in faccia di Colui, qui est per omnia saecula benedictus».
+  - Fidelitat comprovada passatge a passatge contra l'original italià: cap. II (tres esperits), cap. III (somni d'Amor), cançó «Donna pietosa» (cap. XXIII, estrofa a estrofa), sonet «Tanto gentile» (cap. XXVI, vers a vers), cançó «Oltre la spera» (cap. XLI).
+  - Sense duplicacions de chunks ni capçaleres repetides; sense blocs de metadades ni JSON filtrat a traduccio.md.
+  - Glossari: 13 termes, 12 usats al text i tots resolts (cap data-term orfe).
+  - Notes: 12 referències [^N] i 12 definicions a notes.md, sense desajustos.
+  - Cap text pendent en italià, anglès o castellà; cap marca [ERROR:].
+  - Ratio traducció/original raonable (17.136 / 17.513 paraules); les línies llargues detectades són paràgrafs de prosa, no errors de chunking.
+
+correccions_aplicades:
+  - metadata.yml: estat de revisió actualitzat a «validat» amb qualitat 8.5 i data_revisio.
+  - metadata.yml: font_original corregida a l'edició realment emprada (Project Gutenberg #71218).
+
+millores_recomanades:
+  - Afegir introduccio.md (l'obra encara no en té) amb context del dolce stil novo i la divisió en prosa i poesia.
+  - Revisar manualment les 8 línies de més de 2.000 caràcters (paràgrafs molt llargs a les còpies II, III, XXIII): es podrien dividir per llegibilitat sense tocar el text.
+
+observacions:
+  - Traducció literàriament sòlida, amb veu pròpia i sintaxi catalana natural; manté el to confessional i el ritme dels versos.
+  - Els llatí i els incipits es conserven en cursiva; les «divisioni» de Dante es tradueixen i es mantenen separades del poema.
+  - Metadades completes pel que fa a obra, però el camp de revisió restava a 0.0 des del març.
