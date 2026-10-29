@@ -18,15 +18,17 @@ obra:
     '
 estadistiques:
   versos_original: 1111
-  versos_traduits: ~1111
+  versos_traduits: ~1120
   cobertura: 100% (46/46 chunks; el text arriba al darrer vers de l'original)
   paraules_original: ~7500
-  paraules_traduccio: 11047
+  paraules_traduccio: 11049
+  linies_traduccio: 1467
+  forma: una línia per hexàmetre (passada de forma 2026-10-29)
   notes: 35
   termes_glossari: 16
 revisio:
   estat: en_progress
-  data_revisio: '2026-10-22'
+  data_revisio: '2026-10-29'
   model_retraduccio: claude-opus-4-7
   comentari: >-
     TEXT COMPLET (46/46 chunks, 11.047 paraules, ràtio 1,51) i verificat amb
@@ -34,12 +36,14 @@ revisio:
     opus, subscripció): 4,53/10 — fidelitat 8,0, veu 5,0, fluïdesa 3,8. S'han corregit
     21 defectes concrets (vers duplicat, jerarquia d'Empèdocles, addició del foc a la
     llista de monistes, «àtoms» per «massa de matèria», metatext «[Vers repetit: …]»,
-    cometes trencades, terminologia, errors de català). El bloqueig és la FORMA: el
-    llibre alterna prosa i vers i cal reescriure en vers els trams en prosa. NO
-    validada, NO publicada. Vegeu .needs_fix.
+    cometes trencades, terminologia, errors de català). El bloqueig era la FORMA.
+    FET el 2026-10-29: 44 paràgrafs en prosa i 20 línies denses convertits en una
+    línia per hexàmetre, i 10 costures de chunk reparades, amb invariança de paraules
+    verificada per programa. Pendent reavaluar la puntuació (el 429 de la subscripció
+    ho va impedir). NO validada, NO publicada. Vegeu .needs_fix.
 avaluacio_final:
   data: '2026-10-22'
-  estat: pendent_millora_forma
+  estat: pendent_reavaluacio_post_forma (4,53 és del text amb prosa; 2026-10-29 no s'ha pogut reavaluar per 429)
   puntuacio: 4.53
   dimensions:
     fidelitat: 8.0

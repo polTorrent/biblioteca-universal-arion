@@ -1,101 +1,94 @@
-ALT — Text COMPLET i verificat, però avaluació dimensional global 4,5/10 (<7): NO es valida. Cal reformar la FORMA (vers), no retraduir.
+ALT — Passada de FORMA completada (2026-10-29): text íntegrament en vers, una línia per hexàmetre. Pendent la reavaluació dimensional (bloquejada pel límit de subscripció): NO es valida encara.
 
-## Estat (2026-10-22 00:50)
-- `traduccio.md`: 11.047 paraules / 1.205 línies, **46/46 chunks** de la caché; arriba al
-  darrer vers («…ita res accendent lumina rebus»). Cap `[ERROR:]`, cap bloc de metadades.
-  Ràtio paraules trad/orig = 1,51 (normal en vers llatí).
-  `check_completesa.py`: «Sense omissions confirmades», cap capítol amb desviació.
-- **Primera avaluació dimensional del text complet** (AvaluadorDimensional, opus,
-  subscripció, cost €0; `max_chars = len(text)+1000`): **4,14/10** —
-  Fidelitat 7,0 · Veu 5,0 · Fluïdesa 3,2. Log: `/tmp/lucreci-avaluacio-global.log`.
-- Després d'una passada de correcció dirigida (21 esmenes, vegeu «Fet»): **4,53/10** —
-  Fidelitat **8,0** · Veu 5,0 · Fluïdesa **3,8**. Log: `/tmp/lucreci-avaluacio-global2.log`.
-- ⚠ La fluïdesa està dominada per heurístiques sorolloses: LanguageTool dona 5
-  «barbarismes» que són el mateix fals positiu (`«cada» → cada`: el suggeriment és
-  idèntic al text) i el detector de calcs penalitza «Així doncs» (5 marques). La veu
-  (5,0) i la fidelitat (8,0) sí que són senyals reals.
+## Estat (2026-10-29 07:40)
+- `traduccio.md`: 11.049 paraules / 1.467 línies. **Cap paràgraf en prosa** i **cap línia de
+  més de 18 paraules**: tot el text és ara una línia per hexàmetre llatí (abans: 40 paràgrafs
+  en prosa + 20 línies que n'amagaven 2-4 versos). Cap `[ERROR:]`. Ràtio paraules trad/orig =
+  1,51 (estable).
+- La seqüència de paraules del document és **idèntica** abans i després de la reformatació
+  (invariant verificat per programa sobre les 11.563 paraules, capçalera inclosa).
+- `pre_supervisio.py --json --no-llm`: `real_errors: 0`, `payment_errors: 0`,
+  `completion_pct 121,4`, decisió SUPERVISAR. «Placeholder '...'» és el detector casant les
+  llacunes `[...]` del text (vegeu punt 4).
+- **Puntació dimensional vigent: 4,53/10** (2026-10-22: fidelitat 8,0 · veu 5,0 · fluïdesa 3,8).
+  No s'ha pogut reavaluar: el CLI de Claude ha tornat 429 `usage_limit_reached`
+  («resets 12:40am») en acabar la passada.
 
-## Fet en aquesta execució (2026-10-22)
-Corregits els defectes de fidelitat de gravetat 2-3 que havia detectat l'avaluador:
-1. Vers duplicat i subjecte equivocat a l'inici («Hi ha una cosa que temo… / Potser
-   tems») → «Una cosa temo en tot això: que potser pensis / que t'inicies en els
-   principis d'una doctrina impia i que entres pel camí del crim».
-2. Jerarquia invertida a l'elogi d'Empèdocles: «Amb tot, ell i els qui… li són
-   inferiors» → «Tanmateix, els qui hem esmentat abans són molt inferiors a aquest…».
-3. «perquè és part d'una altra cosa, la primera i l'única» → «perquè és ell mateix part
-   primera i única d'una altra cosa».
-4. Llista de monistes: s'hi havia afegit el foc quan el llatí només diu la humitat
-   («umorem… ipsum per se»); reescrita sense l'addició i amb el subjecte correcte.
-5. «El conjunt d'àtoms vagaria» → «la massa de matèria / vagaria deslligada pel gran
-   buit» (Lucreci no diu mai «àtoms»), unint la frase que quedava penjada.
-6. Metatext editorial dins el cos: «[Vers repetit: …]» → «[…]», com l'original.
-7. Cometes trencades: ««»Però —dius—» → ««Però —dius—»; «han espurnejat.«»» → «…han
-   espurnejat.»».
-8. Addicions: «fruits que alegrin els ulls» → «fruits joiosos»; «el foc, tot sol, forma
-   les coses», eliminat.
-9. Terminologia: «els primers elements de les coses» → «els primordis»; «ajuntament» →
-   «aplec»; «de debò i tant» (quare etiam atque etiam) → «una vegada i una altra».
-10. Català: «ales supersticions» → «a les»; «ja que tot / creixen» → «creix»; «sazó» →
-    «saó»; «es tombin» → «es vinclin».
-11. Veu: «van fracassar estrepitosament» → «van fer ruïna»; «Tu mateix, algun dia,
-    vençut per les paraules que fan basarda…» → «…un dia o altre, vençut pels mots
-    terribles dels endevins, voldràs desertar de nosaltres»; «de quantes ficcions et
-    poden inventar / somnis» → «quants somnis et poden inventar ja / que et poden
-    capgirar».
+## Fet en aquesta execució (2026-10-29, passada de FORMA)
+1. **44 paràgrafs en prosa convertits en vers.** Cada paràgraf s'ha partit en tantes línies com
+   hexàmetres llatins cobreix, amb l'original al costat (finestra alineada per posició de
+   paraula). Validació per programa: la concatenació de versos reprodueix el paràgraf paraula a
+   paraula, en el mateix ordre — zero canvis de contingut, només talls i majúscules.
+2. **20 línies que amagaven 2-4 versos, partides** (L128, 380, 381, 508, 526, 532, 742, 744,
+   746, 780, 882, 886, 906, 962, 976, 1044, 1045, 1047, 1058, 1142). Mateixa validació.
+3. **10 costures de chunk reparades** (frases partides per la concatenació de chunks), totes
+   ancorades al llatí:
+   - v. 140-142 `sed tua me virtus tamen…`: «Però el teu mèrit i el plaer que espero / de la
+     dolça amistat m'animen a suportar qualsevol fatiga» (abans: «…que espero...» + frase nova).
+   - v. 237-239 `inmortali sunt natura praedita`: «els cossos…, / són dotats… d'una natura
+     immortal» (abans: «... són dotades»).
+   - v. 330-332 `quod tibi cognosse in multis…`: un sol període en tres versos (abans tres
+     paràgrafs amb «…» inventat al davant).
+   - v. 426-428 `cui nisi prima fides…`: «no tindrem on recolzar-nos davant les coses ocultes, /
+     per poder afirmar res…» (abans: «perquè…» penjat).
+   - v. 877-878 `[praeterea tellus…] / ex alienigenis, quae lignis exoriuntur`: «…nodreix i fa
+     créixer] / venen de coses estranyes, que sorgeixen de la fusta» (abans: «...de coses
+     estranyes»).
+   - v. 933-934: «…he volgut per a tu… / exposar-te el nostre raonament en un cant pieri».
+   - v. 969-971 `si quis procurrat ad oras / ultimus extremas`: «…fins a les vores / últimes, i
+     llanci enlaire un dard que vola» (abans: «l'últim, i llanci…»).
+   - v. 1039-1040 `nec plagae possunt… summam / conservare omnem`: «…no poden pas conservar el
+     conjunt / de tot allò que s'ha anat aplegant».
+   - v. 826-829 `quae nos nativa videmus / esse et mortali cum corpore`: «…que són tous, / que
+     veiem que neixen i que han de ser també de cos mortal; / de manera que» (abans: «[…] ser
+     també de cos mortal»).
+   - v. 779-780 `oportet / naturam clandestinam caecamque adhibere`: «…cal tenir / una natura
+     amagada i cega» (abans: «cal […]»).
+4. Comprovat que els `[...]` que queden **no són defectes**: corresponen a llacunes reals del
+   text llatí (`* * *` a The Latin Library, p. ex. v. 1051-1057 i el final del llibre), i
+   `perv[...]` reprodueix literalment `amplexi quod habent perv * * *`. Cal, però, documentar la
+   convenció (`[...]` = llacuna; `⟨…⟩` = conjectura) a `notes.md`.
 
 ## Causes pendents (per què no arriba a 7)
-1. **FORMA (prioritat 1; veu 5,0, ritme 3,0).** El llibre alterna verset, prosa
-   continuada i versos solts; l'original és hexàmetre uniforme. Cal reescriure en una
-   forma única (vers lliure estable, una línia per hexàmetre) els trams en prosa: «Ja
-   que només tu governes…», tot l'episodi d'Ifigènia, «I és que una sola força…»,
-   «Finalment, les pluges moren…», Empèdocles i Anàxagores. **No cal retraduir el
-   contingut**: és reformatar el text existent amb l'original al costat.
-2. **Costures de chunk.** Frases truncades o represes amb minúscula («ni els arbres
-   donarien…», «que el foc, i que el tot…», «Però el teu mèrit i el plaer que espero… /
-   La dolça amistat») i frases sense verb principal («fins que arriba una força que la
-   trenqui d'un cop.», «si ho destrueix del tot, consumint-ne tota la matèria.»).
-   Eliminar els punts suspensius inventats («perquè…», «les vores…»).
-3. **Fidelitat 8,0 — resten 8 problemes menors (gravetat 1-2, log 2):**
-   «utrumque… pocula» traduït «les dues copes» (és la calor i el fred que travessen la
-   copa de plata); «suaviloquenti» concorda amb «carmine» (cant de parla dolça), no amb
-   Memmi; «montivagae» qualifica la fera, no els gossos; «primum» és adverbial, no «els
-   primers homes»; «[…]» inventat i omissió d'«adhibere» al passatge «Huc accedit
-   item…»; «divini pectoris» depèn de «carmina»; «eventa» traduït unes vegades
+1. **Reavaluació dimensional.** És el primer que cal fer: la forma ha canviat molt i la
+   puntuació de 4,53 correspon al text barrejat. Bloquejada avui pel 429 de la subscripció
+   (reset 00:40). Ordre suggerit: tornar a avaluar; si la veu (5,0) i el ritme (3,0) pugen,
+   atacar la fidelitat.
+2. **Fidelitat 8,0 — 8 problemes menors (gravetat 1-2):** «utrumque… pocula» («les dues
+   copes»: és la calor i el fred que travessen la copa de plata); «suaviloquenti» concorda amb
+   «carmine», no amb Memmi; «montivagae» qualifica la fera, no els gossos; «primum» és
+   adverbial; «[…]» inventat i omissió d'«adhibere» al passatge «Huc accedit item…» (aquest ja
+   apuntat al punt 3.10); «divini pectoris» depèn de «carmina»; «eventa» traduït unes vegades
    «accidents» i altres «esdeveniments»; «aestifer» és «ardent», no «d'estiu».
-4. **Registre.** Lucreci arcaïtza (genitius en -ai, «indugredi», «induperator», «escit»)
-   i la traducció no en conserva res; queden col·loquialismes («no tens més remei que
-   admetre», «a veure si»).
-5. **Nota de sistema (no del text):** `quality_score` de `validador_final` llegeix
-   `revisio.qualitat` de `metadata.yml`; és l'únic «error crític» que queda i no és cap
-   defecte del text.
-6. `notes.md` (35 notes) no té marques `[^n]` dins el text perquè la fase d'anotació
-   queda saltada a les represes. Els 8 `[...]` del text corresponen a llacunes reals
-   `* * *` de l'original llatí: cal un marcador únic (p. ex. `[llacuna]`) documentat a
-   `notes.md`.
-
-## Propera execució (recomanada)
-Passada de FORMA chunk a chunk sobre el text (no el pipeline sencer: la caché és
-completa i una represa reescriuria el mateix). Després, els 8 punts de fidelitat del
-punt 3 i reavaluar. Si ≥ 7 → `revisio.qualitat` a `metadata.yml` + `.validated`.
+3. **Registre.** Lucreci arcaïtza (genitius en -ai, «indugredi», «induperator», «escit») i la
+   traducció no en conserva res; queden col·loquialismes («no tens més remei que admetre»,
+   «a veure si»).
+4. **`notes.md`** (35 notes) no té marques `[^n]` dins el text perquè la fase d'anotació queda
+   saltada a les represes. Falta la llegenda de `[...]` / `⟨…⟩`.
+5. **Fluïdesa: el mesurador té un sostre estructural.** LanguageTool dona «barbarismes» que són
+   el mateix fals positiu («cada» → «cada») i el detector de calcs penalitza «Així doncs»
+   (5 marques) amb un topall dur a 5,0. Mateix problema a `terenci/andria`, `horaci/odes` i
+   `pseudo-longi/del-sublim`: **la mètrica de fluïdesa no és fiable i hauria de revisar-se al
+   codi** (`avaluador_dimensional.py`, `puntuacio_calculada = min(..., 5.0)`), no al text.
 
 ## Causes conegudes del pipeline (no arreglades, afecten qualsevol represa)
-- **L'AnotadorCritic pot substituir la traducció sencera per un text abreujat.**
-  Va passar el 2026-10-16 01:02-01:14: `text_anotat` de 4.831 caràcters (amb `[...]` i
-  talls a mig mot, «perv[...]») va sobreescrivint un text de 54.421 caràcters
-  (`pipeline_v2.py`: `if text_anotat: traduccio_final = text_anotat`). No hi ha guarda
-  de longitud per a l'anotació (el refinament sí que en té, la del 85 %). La traducció
-  es va recuperar de la caché. Demana vistiplau humà i prova sintètica a `/tmp`.
-- **El `ValidadorFinal` llegeix `traduccio.md` de disc** i, en una represa amb la
-  fase d'anotació saltada, valida el text vell: va dictaminar «Ratio sospitós: 0,09x»
-  i «INTEGRITAT FALLIDA» sobre el text resumit. Fals positiu sistemàtic.
+- **L'AnotadorCritic pot substituir la traducció sencera per un text abreujat.** Va passar el
+  2026-10-16: `text_anotat` de 4.831 caràcters va sobreescriure'n 54.421 (`pipeline_v2.py`:
+  `if text_anotat: traduccio_final = text_anotat`). No hi ha guarda de longitud per a
+  l'anotació (el refinament sí, la del 85 %). Demana vistiplau humà i prova a `/tmp`.
+- **El `ValidadorFinal` llegeix `traduccio.md` de disc** i, en una represa amb l'anotació
+  saltada, valida el text vell («Ratio sospitós: 0,09x»). Fals positiu sistemàtic.
+- **`check_completesa.py` no detecta talls locals**: només mira el ràtio global
+  (1,511, «sense desviació»), i les 10 costures d'aquí dalt hi passaven desapercebudes. Cal un
+  detector per línia (línia > 2 versos, frase sense verb principal, `...` no entre claudàtors).
 
 ## Historial
-- 2026-10-16 01:02-01:14: represa; l'anotador sobreescriu la traducció (recuperada de
-  la caché). `notes.md` (35 notes) sense referències dins el text.
-- 2026-10-16 01:20: estat documentat; sense avaluació global.
-- 2026-10-22 00:00-00:50: primera avaluació dimensional completa (4,14) + passada de
-  correcció dirigida (21 esmenes) → 4,53 (fidelitat 8,0). `.needs_fix` es manté.
+- 2026-10-16 01:02-01:14: represa; l'anotador sobreescriu la traducció (recuperada de la caché).
+- 2026-10-16 01:20: estat documentat.
+- 2026-10-22 00:00-00:50: avaluació dimensional completa (4,14) + 21 esmenes → 4,53.
+- 2026-10-29 07:00-07:40: **passada de FORMA** (44 paràgrafs + 20 línies denses en vers; 10
+  costures de chunk reparades). Sense reavaluació: 429 «resets 12:40am».
 
-## Data de supervisió: 2026-10-22
-## Models: claude-opus-4-7 (avaluació, subscripció, cost €0); esmenes aplicades pel
-## supervisor a partir de les correccions prescrites per l'avaluador.
+## Data de supervisió: 2026-10-29
+## Models: claude-opus-4-7 (reformatació i costures, subscripció, cost €0); validació de
+## contingut per programa (invariant de paraules), no pel model.
