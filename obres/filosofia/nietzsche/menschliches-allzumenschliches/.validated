@@ -1,0 +1,61 @@
+data: 2026-10-29
+puntuacio: 7.84/10
+supervisor: Hermes — AvaluadorDimensional per trams (claude-opus-4-7, subscripció, cost €0)
+
+dimensions:
+  fidelitat: 8.67/10
+  veu_autor: 7.62/10
+  fluidesa: 7.49/10
+
+metode: >-
+  Avaluació dimensional per trams (11 trams: pròleg, seccions I-IX i Nachspiel),
+  amb max_chars sense retall, longitud original i traducció senceres. Agregat
+  ponderat pels caràcters traduïts de cada tram (546.002 car). Eina:
+  sistema/scripts/avalua_obra_trams_nietzsche.py (represa incremental).
+
+puntuacions_per_tram:
+  proleg: 7.78      # fid 8,00 · veu 7,00 · flu 8,50
+  I: 7.75           # fid 9,00 · veu 7,00 · flu 7,70 (era 6,04)
+  II: 7.18          # fid 7,00 · veu 7,00 · flu 7,50 (era 6,33)
+  III: 8.14         # fid 9,00 · veu 8,00 · flu 7,70 (era 6,94)
+  IV: 7.48          # fid 9,00 · veu 8,00 · flu 5,80
+  V: 7.97           # fid 9,00 · veu 8,00 · flu 7,20
+  VI: 8.36          # fid 9,00 · veu 8,00 · flu 8,30
+  VII: 8.14         # fid 9,00 · veu 8,00 · flu 7,70
+  VIII: 8.06        # fid 9,00 · veu 7,00 · flu 8,60
+  IX: 8.14          # fid 9,00 · veu 8,00 · flu 7,70
+  nachspiel: 7.90   # fid 8,00 · veu 6,00 · flu 10,00
+
+correccions_aplicades:
+  - "§38: restituït el final truncat del període («…per servir aquesta època de mirall
+    i de presa de consciència de si mateixa? —») — era una omissió de gravetat 3"
+  - "§50: cita de Mérimée restaurada literalment (abans: «faire el mal pour li plaisir
+    de les faire»)"
+  - "§37: «fecunda i funesta» (fruchtbar/furchtbar), «agosarats i més gèlids»,
+    interrogativa oberta restituïda, període únic i anàfora «cal… cal…»"
+  - "§94: «irromp per primera vegada el domini lliure de la raó»"
+  - "§71: «es pensa que hi guarda vés a saber quin tresor» (Wunder was)"
+  - "§76: «L'asceta fa de la virtut una necessitat» (refrany capgirat)"
+  - "§77: «Honorem universalment» (ehrt allgemein)"
+  - "§107: «tot és en flux… però tot és també en corrent» (Fluss/Strom)"
+  - "Tram III: versos de Byron, Horaci, Goethe i Calderón tornats a la seva disposició
+    en vers i separats de la prosa; paràgrafs tallats a mitja frase reunits (§110, §111,
+    §141); notes [^1]/[^2] tretes del cos de §133 i collocades al final del tram"
+  - "Terminologia: unegoistisch unificat com a «no egoista»; Narrheit com a «niciesa»;
+    privatius «no-noble / no-grec»; «bramin» (era «braman»); daimonion a §126"
+  - "67 esmenes de llengua i fidelitat aplicades a mà sobre el text en aquesta sessió
+    (42 al tram II i 25 al tram III), més les 14 del tram I el 2026-10-29 i les 21 de
+    la passada del 2026-10-22. Cap retraducció: la caché era completa i el text bo;
+    els defectes eren de frontera de chunk, de format del vers i de lèxic."
+
+observacions:
+  - "Text complet: 420/420 chunks, 94.743 paraules enfront de 85.841 de l'original
+    (ràtio 1,103x). Cap marca [ERROR:], cap bloc de metadades del refinador, cap
+    passatge en alemany pendent."
+  - "check_completesa.py: sense omissions confirmades (1 capítol, r=1,102)."
+  - "pre_supervisio.py --json --no-llm: real_errors 0, payment_errors 0. Els avisos
+    «metadata.yml falta camp: title/author» són el fals positiu d'esquema conegut
+    (el fitxer fa servir obra.titol/obra.autor)."
+  - "Els trams IV (fluïdesa 5,80) i Nachspiel (veu 6,00) són els punts més fluixos,
+    però queden per damunt del llindar i el text hi és fidel i complet."
+  - "Pendent (no crític): no hi ha introduccio.md."
