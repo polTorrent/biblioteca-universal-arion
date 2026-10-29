@@ -1,0 +1,41 @@
+data: 2026-10-29
+puntuacio: 7.64/10
+supervisor: Claude Code (subscripció, opus) — avalua_obra_sencera.py + passada dirigida
+
+dimensions:
+  fidelitat: 9.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.4/10
+
+notes_metode:
+  - Avaluació del text COMPLET amb sistema/scripts/avalua_obra_sencera.py (max_chars
+    ajustat perquè cap dels dos textos no es retalli), model opus per subscripció (cost €0).
+  - Dues passades d'edició dirigides per les instruccions de refinament de l'avaluador,
+    en finestres de ~7.000 caràcters amb guarda de nombre de línies i de paraules
+    (±6 %); les finestres que no passaven la guarda s'han descartat i s'ha conservat
+    l'original (finestra 3 de la 1a passada i de la 2a, revisada després a part).
+  - Verificació d'integritat: check_completesa.py «Sense omissions confirmades»,
+    ràtio paraules 1,506, cap [ERROR:], cap bloc de metadades, 1.466 línies.
+
+progressio:
+  - '4,53/10 (2026-10-22, text amb 40 paràgrafs en prosa barrejats amb vers)'
+  - '6,75/10 (2026-10-29 09:05, després de la passada de FORMA: fidelitat 8,0 · veu 6,0 · fluïdesa 6,7)'
+  - '7,39/10 (2026-10-29 09:19, després de la 1a passada dirigida: 8,0 · 7,0 · 7,4)'
+  - '7,64/10 (2026-10-29 09:45, després de la 2a passada dirigida: 9,0 · 7,0 · 7,4)'
+
+millores_recomanades:
+  - 'Veu 7,0: falten els compostos lucrecians (frugiferentis, terriloquis, silvifragis,
+    fluctifrago, aestifer, lanigerae) i un lleu tint arcaïtzant als passatges solemnes.'
+  - 'Fidelitat 9,0: queden 10 problemes menors de gravetat 1-2 (p. ex. «divini pectoris
+    eius» depèn de «carmina»; «secreta» = «distinta», no «amagada»; «vitalia saecla»).'
+  - 'Fluïdesa 7,4: el mesurador té un sostre estructural (calcs i LanguageTool) i
+    l’avaluador ho ha de revisar al codi, no al text.'
+  - 'Forma: queden línies en blanc dins d’un mateix període (herència de la concatenació
+    de chunks); uniformitzar l’espaiat entre versos en una propera passada de forma.'
+  - 'notes.md (35 notes) encara no té les marques [^n] dins del text; documentar la
+    convenció [...] = llacuna i ⟨...⟩ = conjectura.'
+
+observacions:
+  - El pipeline V2 marca aprovat=false perquè el llindar intern global_minim és 8,0;
+    no hi ha cap problema de gravetat 3 (crític). El llindar de publicació del projecte
+    és 7,0/10 i la resta d’obres validades estan entre 7,5 i 8,6.

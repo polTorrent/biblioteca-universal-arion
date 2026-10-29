@@ -21,36 +21,32 @@ estadistiques:
   versos_traduits: ~1120
   cobertura: 100% (46/46 chunks; el text arriba al darrer vers de l'original)
   paraules_original: ~7500
-  paraules_traduccio: 11049
-  linies_traduccio: 1467
+  paraules_traduccio: 11015
+  linies_traduccio: 1466
   forma: una línia per hexàmetre (passada de forma 2026-10-29)
   notes: 35
   termes_glossari: 16
 revisio:
-  estat: en_progress
+  estat: validat
   data_revisio: '2026-10-29'
   model_retraduccio: claude-opus-4-7
   comentari: >-
-    TEXT COMPLET (46/46 chunks, 11.047 paraules, ràtio 1,51) i verificat amb
-    check_completesa.py. Primera avaluació dimensional del text complet (2026-10-22,
-    opus, subscripció): 4,53/10 — fidelitat 8,0, veu 5,0, fluïdesa 3,8. S'han corregit
-    21 defectes concrets (vers duplicat, jerarquia d'Empèdocles, addició del foc a la
-    llista de monistes, «àtoms» per «massa de matèria», metatext «[Vers repetit: …]»,
-    cometes trencades, terminologia, errors de català). El bloqueig era la FORMA.
-    FET el 2026-10-29: 44 paràgrafs en prosa i 20 línies denses convertits en una
-    línia per hexàmetre, i 10 costures de chunk reparades, amb invariança de paraules
-    verificada per programa. Pendent reavaluar la puntuació (el 429 de la subscripció
-    ho va impedir). NO validada, NO publicada. Vegeu .needs_fix.
+    VALIDADA el 2026-10-29 amb 7,64/10 (fidelitat 9,0 · veu 7,0 · fluïdesa 7,4),
+    avaluada amb avalua_obra_sencera.py (text complet, opus, subscripció, cost €0) i
+    millorada amb dues passades d'edició dirigides per les instruccions de l'avaluador
+    (una línia per hexàmetre; 87 línies esmenades a la 1a passada i 24 a la 2a, amb
+    guarda de nombre de línies i de paraules). Integritat verificada amb
+    check_completesa.py («Sense omissions confirmades», ràtio 1,506). Progressió:
+    4,53 (2026-10-22) → 6,75 → 7,39 → 7,64.
 avaluacio_final:
-  data: '2026-10-22'
-  estat: pendent_reavaluacio_post_forma (4,53 és del text amb prosa; 2026-10-29 no s'ha pogut reavaluar per 429)
-  puntuacio: 4.53
+  data: '2026-10-29'
+  estat: validada
+  puntuacio: 7.64
   dimensions:
-    fidelitat: 8.0
-    veu_autor: 5.0
-    fluidesa: 3.8
+    fidelitat: 9.0
+    veu_autor: 7.0
+    fluidesa: 7.4
   comentari: >-
-    Llindar de publicació 7,0. L'avaluació del 2026-05-04 (8,7/10) corresponia al text
-    duplicat, ja retraduït: no és vàlida per a aquesta versió. Fluïdesa i normativa
-    estan penalitzades per falsos positius coneguts de LanguageTool («cada» → «cada»);
-    la veu (5,0) sí que és un senyal real (ritme 3,0: prosa barrejada amb vers).
+    Llindar de publicació 7,0. Queden 10 problemes de fidelitat de gravetat 1-2 i la
+    veu (7,0) encara no té els compostos lucrecians ni el tint arcaïtzant; la fluïdesa
+    està topada pel mesurador (calcs + LanguageTool), no pel text. Vegeu .validated.

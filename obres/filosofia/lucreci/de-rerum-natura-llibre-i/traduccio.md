@@ -11,7 +11,7 @@ omples de vida el mar solcat de naus i les terres fèrtils,
 perquè per tu tota espècie d'éssers vius és concebuda
 i, un cop nascuda, veu la llum del sol:
 de tu, deessa, de tu fugen els vents, de tu els núvols del cel,
-i de la teva arribada; per a tu la terra, mestra en l'art,
+i de la teva arribada; per a tu la terra artesana
 fa néixer flors dolces, per a tu riuen les planures del mar
 i el cel, assossegat, resplendeix de llum escampada.
 Perquè tan bon punt s'obre la faç primaveral del dia
@@ -28,7 +28,7 @@ fas que, plens d'ànsia, perpetuïn la seva nissaga, generació rere generació.
 
 Ja que només tu governes la natura de les coses,
 i sense tu res no surt a la claror del dia,
-ni res no esdevé joiós ni amable,
+ni res esdevé joiós ni amable,
 vull que siguis la meva companya en els versos
 que m'esforço a compondre sobre la natura de les coses.
 Els dedico al nostre Memmiada, a qui tu, deessa,
@@ -42,8 +42,8 @@ Perquè només tu pots afavorir els mortals amb una pau serena,
 ja que les cruels tasques de la guerra les governa Mart,
 poderós en armes, que sovint es llança al teu si,
 vençut per l'eterna ferida de l'amor.
-Mirant cap amunt, amb el coll ben torn reclinat enrere,
-sadolla d'amor els seus ulls ansiosos, bocabadat de tu, deessa,
+Mirant cap amunt, amb el coll ben tornejat reclinat enrere,
+sadolla d'amor els seus ulls ansiosos, badant-se cap a tu, deessa,
 i el seu respir, ajagut d'esquena, penja dels teus llavis.
 
 Tu, divina, mentre ell reposa sobre el teu cos sagrat,
@@ -55,7 +55,7 @@ pot faltar al bé comú en circumstàncies com aquestes.
 
 Perquè cal, per força, que tota la natura dels déus per ella mateixa
 
-que gaudeixi d'una eternitat en la més alta pau,
+gaudeixi d'una eternitat en la més alta pau,
 
 apartada dels nostres afers, ben lluny de tot això;
 
@@ -85,7 +85,7 @@ l'ardor de l'ànim, fins a fer-li desitjar de ser el primer a trencar
 
 els forrellats estrets de les portes de la natura.
 
-Així, la vigorosa força de l'ànim vencé i s'allunyà molt,
+Així, la viva vigoria de l'ànim vencé i s'allunyà molt,
 
 més enllà de les muralles flamejants del món,
 
@@ -95,35 +95,35 @@ d'on, vencedor, ens porta la resposta: què pot néixer,
 
 què no pot, i per quina raó, en definitiva, cada cosa
 
-té un poder limitat i una fita ben arrelada.
+té un poder limitat i una fita ben clavada.
 
 Per això la religió, al seu torn, queda sota els peus i és trepitjada,
 
 i la victòria ens iguala al cel.
 
-Una cosa temo en tot això: que potser pensis
+En aquest punt, temo una cosa: que potser pensis
 
 que t'inicies en els principis d'una doctrina impia
 i que entres pel camí del crim. Però és tot al contrari:
 massa sovint ha estat aquesta religió la que ha engendrat fets criminals i impius.
 Així, a Àulida, els caps escollits dels dànaus,
 flor dels homes, van tacar vilment l'altar de la verge Trívia
-amb la sang d'Ifianassa.
-Quan li van cenyir la cinta de verge als cabells,
+amb la sang d'Ifianassa:
+quan li van cenyir la cinta de verge als cabells,
 que li queia a banda i banda de les galtes,
-va veure el pare dret davant l'altar, abatut,
+i va veure el pare dret davant l'altar, abatut,
 i els ministres al seu costat amagant el ganivet,
-i els conciutadans vessant llàgrimes en veure-la.
-Muda de por, es va deixar caure de genolls a terra.
-I de res no va servir a la pobra, en aquell moment,
-haver estat la primera a donar al rei el nom de pare.
-Perquè els homes la van alçar en volandes, tremolosa, i la van dur a l'altar.
-No la hi duien perquè, acabat el ritu solemne,
+i els conciutadans vessant llàgrimes en veure-la,
+muda de por, es va deixar caure de genolls a terra;
+i de res no va servir a la pobra, en aquell moment,
+haver estat la primera a donar al rei el nom de pare,
+perquè els homes la van alçar en volandes, tremolosa, i la van dur a l'altar,
+no perquè, acabat el ritu solemne,
 la pogués acompanyar el cant clar d'Himeneu,
-sinó perquè, casta, caigués de manera impura en l'hora mateixa de les noces,
+sinó perquè, casta, incestament, en l'hora mateixa de les noces, caigués
 víctima trista, immolada pel seu pare,
 perquè l'estol tingués una sortida feliç i favorable.
-Tant de mal va poder aconsellar la religió.
+Tant de mal va poder induir la religió.
 
 Tu mateix, un dia o altre,
 vençut pels mots terribles dels endevins, voldràs desertar de nosaltres.
@@ -137,7 +137,7 @@ I és ben natural; perquè si els homes veiessin que els afanys
 
 tenen una fi segura, tindrien algun mitjà per fer front
 
-a les supersticions i a les amenaces dels endevins.
+a les religions i a les amenaces dels endevins.
 
 Ara no hi ha manera d'oposar-s'hi, ni cap recurs,
 
@@ -191,7 +191,7 @@ Que els meus dons, que t'he preparat amb tant d'afany i amb tanta fidelitat,
 no els abandonis amb menyspreu abans d'haver-los entès.
 
 Perquè començaré a parlar-te de l'ordre més alt del cel i dels déus,
-i et desplegaré els principis primers de les coses:
+i et desplegaré els primordis de les coses:
 d'on la natura ho crea tot, ho fa créixer i ho nodreix,
 i on la mateixa natura ho torna a dissoldre quan les coses es corrompen.
 A això, quan en parlem, solem dir-ne matèria
@@ -224,10 +224,10 @@ allò que perseguim: d'on pot néixer cada cosa
 i de quina manera es fa tot sense l'obra dels déus.
 Perquè si les coses vinguessin del no-res, de qualsevol cosa
 podria néixer qualsevol espècie, sense necessitat de cap llavor.
-Del mar podrien sortir els primers homes, de la terra
+En primer lloc, del mar podrien sortir els homes, de la terra
 els peixos amb escates, i els ocells irrompre del cel;
 els ramats i la resta de bestiar, tota casta de feres,
-amb naixements a l'atzar ocuparien camps conreats i erms.
+amb naixements a l'atzar ocuparien camps conreats i erms;
 
 ni els arbres donarien sempre el mateix fruit,
 sinó que el canviarien, i tots ho podrien donar tot.
@@ -237,13 +237,13 @@ com podria cap d'elles tenir una mare segura?
 
 Ara, però, com que cada cosa es crea de llavors determinades,
 neix i surt a la llum d'allà on hi ha la matèria
-de cadascuna i els seus cossos primers.
+de cadascuna i els seus cossos primers,
 
 i per això no pot néixer tot de tot,
 perquè en cada cosa hi habita un poder amagat i propi.
 
 A més, per què veiem que la primavera ens dona la rosa, la calor el blat,
-i la tardor, quan ens hi convida, els raïms de la vinya,
+i la tardor, quan ens hi convida, el raïm de la vinya,
 si no és perquè, quan les llavors determinades de les coses
 s'han aplegat en el seu temps, es manifesta tot el que es crea,
 mentre les estacions hi són i la terra viva
@@ -252,7 +252,7 @@ fa sortir sense perill les coses tendres a la llum?
 Perquè, si sorgissin del no-res, brotarien de sobte,
 en un moment incert i en parts de l'any que no els pertoquen,
 ja que no hi hauria cap cos primer que, en temps advers,
-pogués ser aturat en la unió que engendra.
+pogués ser apartat de la unió generadora.
 
 I tampoc no els caldria un espai de temps
 per a la trobada de la llavor, si poguessin créixer del no-res;
@@ -282,7 +282,7 @@ ja que les coses necessiten una llavor, gràcies a la qual,
 un cop creades, puguin sortir cap a les tendres aures de l'aire.
 Finalment, ja que veiem que els llocs conreats
 són millors que els incultes i que, treballats per les mans, donen fruits més bons,
-és evident que a la terra hi ha els principis primers de les coses,
+és evident que a la terra hi ha els primordis de les coses,
 que nosaltres fem néixer
 quan removem amb la rella els terrossos fecunds
 i treballem la crosta de la terra.
@@ -296,26 +296,26 @@ en els seus cossos primers, i no ho redueix mai a no res.
 Perquè si alguna cosa fos mortal en totes les seves parts,
 desapareixeria de sobte davant els ulls;
 
-no hi hauria cap força capaç de separar-ne les parts
-i desfer-ne els lligams.
+no caldria cap força que en separés les parts
+i en desfés els lligams.
 
 Però ara, com que cada cosa està feta d'una llavor eterna,
-fins que arriba una força que la trenqui d'un cop.
+fins que arriba una força que la trenqui d'un cop
 
 o que penetri pels buits i la dissolgui,
 la natura no permet que es vegi la destrucció de res.
 
 A més, tot allò que el pas dels anys s'endú,
-si ho destrueix del tot, consumint-ne tota la matèria.
+si ho destrueix del tot, consumint-ne tota la matèria,
 
 d'on el torna Venus a la llum de la vida,
 el gènere animal, per espècies, o, un cop tornat,
 
-d'on l'alimenta i el fa créixer la terra enginyosa,
+d'on l'alimenta i el fa créixer la terra artesana,
 oferint-li aliment a cada espècie segons el seu gènere?
 
 D'on reben els mars les fonts perennes
-i els rius que vénen de lluny? D'on nodreix l'èter els astres?
+i els rius que venen de lluny? D'on nodreix l'èter els astres?
 
 Perquè tot el que té un cos mortal
 ho hauria consumit ja el temps infinit dels dies passats.
@@ -356,7 +356,7 @@ No moren pas del tot, doncs, les coses que veiem,
 perquè la natura nodreix una cosa amb una altra i la refà,
 i no deixa néixer res si no l'ajuda la mort d'una altra cosa.
 
-Ara, vinga: ja t'he ensenyat que res no pot crear-se
+Ara, doncs, au: ja t'he ensenyat que res no pot crear-se
 del no-res, ni, un cop nascut, tornar-hi;
 i perquè no et vingui l'escrúpol de dubtar de les meves paraules,
 ja que els ulls no poden veure els primordis de les coses,
@@ -368,28 +368,28 @@ enfonsa els vaixells enormes i dispersa els núvols;
 sovint, creuant els camps amb un remolí veloç,
 abat els grans arbres i fustiga els cims més alts de les muntanyes
 amb ràfegues que arrasen els boscos. Així el mar
-s'enfurisma amb un brogit aspre i s'enrabia amb una remor amenaçadora.
-Els vents són, sens dubte, cossos invisibles,
+s'enfurisma amb un brogit aspre i brama amb una remor amenaçadora.
+Els vents són, sens dubte, cossos cecs,
 que escombren la mar, les terres i fins els núvols del cel,
 i se'ls emporten sacsejant-los en un torb sobtat;
-no obren pas d'altra manera, i escampen la ruïna.
+i no flueixen ni escampen la ruïna d'altra manera
 
-I quan l'aigua, tova per natura, és arrossegada de cop
+que quan l'aigua, tova per natura, és arrossegada de cop
 en un riu desbordant, que fa créixer amb pluges abundoses
-la gran riuada baixada de les altes muntanyes.
+la gran riuada baixada de les altes muntanyes,
 
 llançant-hi estelles de bosc i arbustos sencers.
 I ni els ponts més sòlids no poden aguantar
 l'embat sobtat de l'aigua que arriba: així, enterbolit per la gran pluja,
 el riu s'estavella contra els estreps amb tota la seva força,
-Ho esbarria tot amb gran fragor, fa rodolar sota les ones
+ho esbarria tot amb gran fragor, fa rodolar sota les ones
 roques enormes, i s'ho emporta tot allà on alguna cosa s'oposa a l'onada.
 Així, doncs, també els bufs dels vents han de fer el mateix camí.
 Quan s'han llançat, com un riu cabalós,
 cap a una banda qualsevol, empenyen les coses endavant
 i les tomben amb embats repetits; de vegades les agafen en un vòrtex retorçat
 i se les enduen en un remolí que gira de pressa.
-Per això, una vegada i una altra, els vents són cossos invisibles,
+Per això, una vegada i una altra, els vents són cossos cecs,
 ja que en fets i en comportament es mostren rivals dels grans rius, que tenen un cos visible.
 
 A més, sentim les olors diverses de les coses,
@@ -426,7 +426,7 @@ no ho pot abastar cap mirada, per aguda que sigui;
 i tampoc allò que s'envelleix amb els anys i la flaquesa,
 ni les roques que pengen damunt el mar, rosegades per la sal voraç:
 no podries veure què perd cadascuna a cada instant.
-Així doncs, la natura obra mitjançant cossos invisibles.
+Així doncs, la natura obra mitjançant cossos cecs.
 
 Però no tot està ple de matèria sense deixar cap espai,
 perquè a les coses hi ha buit.
@@ -463,9 +463,9 @@ A més, per més sòlides que es creguin les coses,
 
 d'aquí pots veure, tanmateix, que el seu cos és porós.
 
-En les roques i en les coves traspua el líquid humor
+En les roques i en les coves traspua l'aigua,
 
-de les aigües, i tot ho plora amb gotes abundoses.
+i tot ho plora amb gotes abundoses.
 
 L'aliment es dispersa pel cos sencer de tot ésser viu;
 
@@ -494,7 +494,7 @@ que conté més matèria i molt menys buit.
 Existeix, doncs, això que busquem
 amb un raonament sagaç, barrejat amb les coses: allò que anomenem buit.
 
-Cal que em previngui d'una objecció que fan alguns,
+He d'avançar-me a una objecció que fan alguns,
 perquè no t'allunyi de la veritat en aquest punt.
 Diuen que l'aigua s'aparta davant dels peixos
 lluents d'escames i els obre camins líquids,
@@ -523,14 +523,14 @@ primer ha d'ocupar un lloc,
 i després tots els altres.
 
 Si algú pensa que, quan els cossos salten enrere,
-Això passa perquè l'aire es condensa,
-S'equivoca. Perquè llavors es fa un buit que abans no hi era,
-I també s'omple un buit que abans hi havia.
+això passa perquè l'aire es condensa,
+s'equivoca. Perquè llavors es fa un buit que abans no hi era,
+i també s'omple un buit que abans hi havia.
 L'aire no pot condensar-se d'aquesta manera;
-I, si ja pogués, tampoc no podria, crec, sense buit
-Replegar-se sobre si mateix i aplegar les seves parts en una sola unitat.
+i, encara que pogués, tampoc no podria, crec, sense buit
+replegar-se sobre si mateix i aplegar les seves parts en una sola unitat.
 
-Per això, per molt que t'entretinguis posant excuses,
+Per això, per molt que t'entretinguis amb objeccions,
 no tens més remei que admetre que a les coses hi ha buit.
 
 A més, et puc dir moltes altres coses per tal de
@@ -611,7 +611,7 @@ ni cap que mai no puguem copsar amb els sentits
 ni ningú no ho podria assolir amb el raonament.
 
 Tot el que té nom, ho trobaràs lligat a aquestes dues coses,
-o bé en veuràs els accidents.
+o bé en veuràs els esdeveniments.
 
 Propietat inseparable és allò que mai no es pot separar ni apartar
 de la cosa sense que aquesta es destrueixi:
@@ -620,7 +620,7 @@ el tacte en tots els cossos, la intangibilitat en el buit.
 En canvi, l'esclavitud, la pobresa i la riquesa,
 la llibertat, la guerra, la concòrdia, i tota la resta
 que, vinguin o se'n vagin, deixen intacta la naturalesa de la cosa,
-això és el que, amb tota raó, anomenem accidents.
+això és el que, amb tota raó, anomenem esdeveniments.
 
 El temps tampoc no existeix per ell mateix: és de les coses mateixes
 que ens ve la noció del que ha passat en el curs dels segles,
@@ -632,11 +632,11 @@ I encara: quan diuen que la filla de Tindàreu fou raptada
 i que els pobles descendents de Troia foren sotmesos per la guerra,
 cal vigilar que no ens vulguin forçar a admetre
 que aquests fets existeixen per ells mateixos,
-ja que aquelles generacions d'homes, de qui aquests foren accidents,
+ja que aquelles generacions d'homes, de qui aquests foren esdeveniments,
 se les ha endut el temps passat, que ningú no pot fer tornar.
 
 Perquè tot allò que s'hagi fet es podrà dir
-que és un accident, uns de les terres i uns altres de les regions mateixes.
+que és un esdeveniment, uns de les terres i uns altres de les regions mateixes.
 
 Si no hi hagués hagut mai matèria de les coses,
 ni lloc ni espai on tot succeeix,
@@ -661,10 +661,10 @@ igual que els crits i les veus; el ferro es torna roent al foc,
 i les pedres s'esberlen sota el vapor ardent i feroç;
 quan la rigidesa de l'or, afeblida, es dissol amb la calor,
 llavors la duresa gelada del bronze, vençuda per la flama, es fon;
-la calor s'escola per la plata, i el fred penetra fins al fons.
+la calor s'escola per la plata, i el fred penetra fins al fons,
 
-quan, amb les dues copes a les mans, tal com pertoca,
-hem sentit com ens ruixava l'aigua vessada des de dalt.
+quan, tenint la copa a la mà com pertoca,
+hem sentit totes dues coses en abocar-hi l'aigua des de dalt.
 Tant, que a les coses no hi sembla haver res de sòlid.
 
 Però com que la veritable raó i la natura de les coses
@@ -713,21 +713,21 @@ Així doncs, si els cossos primers són sòlids i sense buit,
 tal com he ensenyat, cal que siguin eterns.
 A més, si la matèria no hagués estat eterna,
 
-Altrament, fa temps que tot s'hauria desfet fins a quedar en no res,
+fa temps que tot s'hauria desfet fins a quedar en no res,
 i tot el que veiem hauria renascut del no-res.
 Ara bé, com que he demostrat més amunt que res no es pot crear
 del no-res, ni allò que ha nascut es pot reduir a no res,
-els principis han de ser de naturalesa immortal,
+els primordis han de ser de naturalesa immortal,
 perquè a l'hora final tot s'hi pugui dissoldre
 i hi hagi matèria per refer les coses.
-Els principis són, doncs, d'una simplicitat sòlida,
-i només així, mantenint aquest ordre, haurien pogut
-refer les coses al llarg dels segles, des de fa un temps infinit.
+Els primordis són, doncs, d'una simplicitat sòlida,
+i només així, conservats intactes al llarg dels segles, haurien pogut
+refer les coses, des de fa un temps infinit.
 I és que, si la natura no hagués posat cap límit
 a trencar les coses, els cossos de la matèria
 ja estarien tan desfets pel pas de les edats anteriors
 que res concebut a partir d'ells no podria,
-des d'un moment determinat, arribar al final de la vida.
+des d'un moment determinat, arribar a la plenitud de l'edat.
 Veiem, en efecte, que qualsevol cosa es dissol més de pressa
 que no pas es refà. Per això, tota la llarga i infinita durada
 del temps passat, que ho hauria trencat, sacsejat i dissolt tot fins ara,
@@ -743,7 +743,7 @@ tot el que és tou (l'aire, l'aigua, la terra, els vapors),
 i de quina manera i amb quina força es produeix cada cosa,
 ja que, un cop, el buit ha quedat barrejat en les coses.
 
-En canvi, si els principis de les coses fossin tous,
+En canvi, si els primordis de les coses fossin tous,
 no es podria explicar d'on poden sorgir els pedrenyals durs i el ferro.
 Tota la natura mancaria de tot fonament,
 des de l'arrel.
@@ -765,16 +765,16 @@ Finalment, consta que a les coses se'ls ha fixat, cadascuna segons la seva espè
 per créixer i per mantenir-se vives.
 També està establert per les lleis de la natura què pot fer cadascuna
 i què, en canvi, no pot.
-Res no canvia: tot es manté així.
+Res no canvia: tot es manté així;
 
 fins i tot les aus de tota mena de colors, cadascuna en la seva espècie,
 mostren damunt el cos les taques que li són pròpies.
 I també han de tenir, sens dubte, un cos de matèria immutable;
-perquè si els principis primers de les coses
+perquè si els primordis de les coses
 poguessin canviar, vençuts per alguna força,
 ja no es sabria què pot néixer
 i què no, ni per quina raó cada cosa té un poder limitat
-i una fita clavada ben endins;
+i una fita ben clavada;
 i les generacions no podrien, una rere l'altra i tantes vegades,
 reproduir el caràcter, els costums, el menjar i els moviments dels pares.
 
@@ -788,7 +788,7 @@ d'ella en surten, per ordre, altres parts i altres de semblants,
 que, en filera atapeïda, formen la naturalesa del cos.
 I com que aquestes parts no poden subsistir per elles soles,
 cal que quedin fermes al lloc d'on no se les pot arrencar de cap manera.
-Així doncs, els principis primers són d'una simplicitat sòlida,
+Així doncs, els primordis són d'una simplicitat sòlida,
 ben travats i estrets per parts mínimes,
 no pas formats per l'aplec d'aquelles,
 sinó més aviat forts gràcies a una simplicitat eterna.
@@ -822,15 +822,15 @@ trobades, moviments, gràcies als quals es fa cada cosa.
 
 Per això, els qui han cregut que la matèria de les coses era
 
-que el foc, i que el tot només es compon de foc,
+el foc, i que el tot només es compon de foc,
 em semblen ben allunyats del camí de la raó vertadera.
 Els encapçala Heraclit, el primer a entrar en combat,
-cèlebre per la seva parla obscura, més entre els ignorants
-que no pas entre els grecs assenyats, que busquen la veritat.
+il·lustre per la seva llengua fosca, més entre els buits de cap
+que entre els grecs seriosos que cerquen la veritat.
 Els ignorants, en efecte, admiren i estimen més que res
 allò que veuen amagat sota paraules capgirades,
 i donen per vertader tot el que sap afalagar l'orella
-i va maquillat amb una sonoritat graciosa.
+i va acolorit amb una sonoritat graciosa.
 Ara bé, em pregunto com podrien ser tan diverses les coses
 si totes han nascut d'un sol foc, d'un foc pur.
 De res no serviria que el foc ardent es condensés
@@ -839,13 +839,13 @@ la mateixa natura que té el foc sencer.
 L'ardor seria més intens amb les parts aplegades,
 i més feble, en canvi, amb les parts esparses i escampades.
 D'aquestes causes no pots esperar res més,
-i de bon tros que una varietat tan gran de coses
+i encara menys que una varietat tan gran de coses
 pugui sorgir de focs densos i tènues.
 I també això: si admetessin buit barrejat amb les coses,
 els focs es podrien condensar i quedar tènues;
 però com que veuen molts fets que els són contraris
 i es resisteixen a deixar buit pur dins les coses,
-per por de la pujada, perden la veritat pel camí.
+per por de les dificultats, perden la veritat pel camí.
 
 I tampoc no veuen, d'altra banda, que si a les coses els lleves el buit,
 tot s'espesseix i de totes elles es fa un sol
@@ -926,13 +926,13 @@ i els seus cants, fins i tot, proclamen a plena veu
 les troballes esplèndides d'aquell cor diví,
 fins al punt que amb prou feines sembla nascut d'estirp humana.
 
-Tanmateix, els qui hem esmentat abans són molt inferiors a aquest
-en molts aspectes, i molt més petits.
-Van fer moltes descobertes belles i dignes d'un déu,
-i des del fons del pit, com des d'un santuari, van donar respostes
+Tanmateix, tant aquest com els que hem esmentat abans, molt inferiors a ell
+en molts aspectes, i molt més petits,
+tot i fer moltes descobertes belles i dignes d'un déu,
+i donar, des del fons del pit, com des d'un santuari, respostes
 més sagrades i amb una raó molt més segura
-que la Pítia, que profetitza des del trípode de Febus i del llorer.
-Però en els principis de les coses van fer ruïna,
+que la Pítia, que profetitza des del trípode de Febus i del llorer,
+en els principis de les coses van fer ruïna,
 i allà, grans com eren, van caure amb una gran caiguda.
 
 Primer, perquè, havent tret el buit de les coses, admeten el moviment
@@ -980,7 +980,7 @@ amb la terra i, alhora, amb una mica de rosada.
 
 En canvi, els principis primers, en les coses que han d'engendrar, cal tenir
 
-Una natura amagada i cega,
+una natura amagada i cega,
 perquè no hi hagi res que s'hi oposi i li barri el pas,
 i impedeixi que cada cosa creada sigui realment allò que és.
 
@@ -996,13 +996,13 @@ Això els principis primers no ho han de fer de cap manera.
 Cal, en efecte, que quelcom d'immutable es mantingui,
 perquè totes les coses no es redueixin del tot a no res.
 
-Perquè tot allò que canvia i surt dels seus límits,
-a l'acte és la mort d'allò que abans era.
+Perquè tot allò que, mudat, surt dels seus límits,
+és tot seguit la mort d'allò que abans era.
 
 Per això, ja que les coses que fa poc hem dit
 canvien, cal que estiguin fetes
 d'altres principis que no es poden mai transmutar,
-no sigui que totes les coses et tornin del tot al no-res.
+perquè no et tornin les coses del tot al no-res.
 I per què no suposar, més aviat, que hi ha uns cossos
 d'una natura tal que, si per atzar han creat el foc,
 poden, treient-ne uns quants i afegint-n'hi uns altres,
@@ -1023,19 +1023,19 @@ Ens ajuden i ens nodreixen, ben segur,
 unes coses determinades, i a les altres, unes altres de ben diferents.
 
 Això és així perquè en moltes coses hi ha barrejats,
-de moltes maneres, molts principis comuns a moltes altres;
+de moltes maneres, molts primordis comuns a moltes altres;
 per això cada ésser s'alimenta de coses diferents.
 Sovint és molt important
-amb quins altres principis s'uneixen, en quina posició
+amb quins altres primordis s'uneixen, en quina posició
 i quins moviments es transmeten entre ells.
-Perquè els mateixos principis formen el cel, el mar, la terra, els rius i el sol;
+Perquè els mateixos primordis formen el cel, el mar, la terra, els rius i el sol;
 els mateixos formen les collites, els arbres i els animals,
 però combinats i en moviment de maneres diferents.
 
 I encara més: fins i tot en els meus versos
 veus molts elements comuns a moltes paraules,
 i, tanmateix, hauràs d'admetre que els versos i les paraules
-són distints entre ells, pel sentit i pel so.
+són distints entre ells, pel sentit i pel so;
 
 tan sols això poden els elements: canviar l'ordre;
 els primordis de les coses, en canvi, poden aportar-hi
@@ -1051,7 +1051,7 @@ petitíssimes i minúscules, i que la sang es crea
 quan s'ajunten moltes gotes de sang;
 que l'or pot constar de partícules d'or,
 la terra créixer de terres menudes,
-el foc sorgir de focs, la humitat de humitats;
+el foc sorgir de focs, la humitat d'humitats;
 i tota la resta ho imagina i ho pensa amb el mateix criteri.
 Però no admet que hi hagi buit enlloc entre les coses,
 ni que la divisió dels cossos tingui cap límit.
@@ -1103,7 +1103,7 @@ mentre que només es veu aquella
 
 que hi és present en més quantitat, la que és més a l'abast,
 
-la que té al capdavant.
+la que és situada al davant de tot.
 
 Però això queda ben lluny de la veritat.
 
@@ -1154,7 +1154,7 @@ els focs no podrien restar ocults cap temps:
 ho arrasarien tot, farien malbé boscos i cremarien arbusts.
 Ja veus, doncs, això que dèiem fa un moment:
 que importa moltíssim, sovint, amb quins altres elements
-i en quina posició es combinen els mateixos primers principis,
+i en quina posició es combinen els mateixos primordis,
 i quins moviments es transmeten i quins reben entre ells;
 i com, amb uns canvis mínims, aquests mateixos principis
 originen foc i llenya. Passa el mateix amb les paraules:
@@ -1163,11 +1163,11 @@ ja que distingim «llenya» i «focs» amb veus diferents.
 Finalment, si penses que tot el que veus en les coses evidents
 només pot ser si imagines els cossos de la matèria
 dotats d'una naturalesa semblant a la d'allò que formen,
-amb aquest raonament s'esvaeixen els primers principis de les coses.
+amb aquest raonament s'esvaeixen els primordis de les coses.
 Passarà que, sacsejats per un riure tremolós,
 esclafiran en riallades i es mullaran de llàgrimes salades
 la cara i les galtes.
-Ara, doncs, escolta la resta i entén-ho amb més claredat.
+Ara, doncs, au: escolta la resta i entén-ho amb més claredat.
 
 Sé prou bé com són d'obscures aquestes coses;
 però la gran esperança de la lloança m'ha travessat el cor amb un tirs punyent,
@@ -1192,24 +1192,24 @@ l'amarg suc de l'absenta, enganyada però no perjudicada,
 sinó que, refeta per aquest ardit, recobri la salut,
 així jo ara, ja que aquesta doctrina a molts sembla
 massa trista, a qui no l'ha tractada, i la gent
-l'esquiva esgarrifada, he volgut per a tu, que parles tan dolçament.
+l'esquiva esgarrifada, he volgut
 
-exposar-te el nostre raonament en un cant pieri
+exposar-te el nostre raonament en un cant pieri de parla dolça
 i untar-lo, per dir-ho així, amb la dolça mel de les Muses,
 a veure si d'aquesta manera podria retenir la teva atenció
 amb els meus versos, mentre vas penetrant tota
 la natura de les coses i la figura de què consta.
 
 Però ja he mostrat que els cossos més sòlids de la matèria
-es belluguen sense parar a través dels segles, indestructibles.
+voleien sense parar a través dels segles, indestructibles.
 Mirem ara si aquests cossos, tots plegats, tenen algun final
 o no en tenen; i també el buit que hem trobat,
-el lloc i l'espai on té lloc cada cosa:
+el lloc i l'espai on succeeix cada cosa:
 vegem bé si tot l'univers és finit
 de dalt a baix o s'obre immens, d'una fondària sense mesura.
 
 Tot el que existeix, doncs, no té límit en cap direcció;
-perquè hauria de tenir un extrem.
+altrament, hauria de tenir un extrem.
 I un extrem, ben mirat, només ho pot ser d'una cosa
 si més enllà n'hi ha alguna altra que la tanqui, de manera que es vegi
 fins on arriba la nostra percepció i no més enllà.
@@ -1221,9 +1221,9 @@ l'univers infinit li deixa igualment, en totes direccions, una extensió sense l
 
 A més, si ara es fixés que tot l'espai que existeix
 és finit, i algú corregués fins a les vores
-últimes, i llanci enlaire un dard que vola.
+últimes, i llancés enlaire un dard que vola:
 
-Vols que aquest, llançat amb braços vigorosos, vagi allà on l'han tirat i s'enlairi lluny,
+vols que aquest, llançat amb braços vigorosos, vagi allà on l'han tirat i s'enlairi lluny,
 
 o bé creus que alguna cosa pot aturar-lo i fer-li barrera?
 
@@ -1276,7 +1276,7 @@ els arriben cossos veloços de matèria.
 Finalment, davant dels ulls veiem que una cosa en limita una altra:
 l'aire separa els turons, i les muntanyes, l'aire;
 la terra delimita el mar, i el mar, al seu torn, totes les terres;
-el tot, en canvi, no té res enllà que el pugui limitar.
+el tot, en canvi, no té res més enllà que el pugui limitar.
 
 Així doncs, la natura del lloc i la fondària de l'espai són tals
 que ni els llamps resplendents, corrent en la seva carrera
@@ -1299,8 +1299,8 @@ podrien mantenir-se ni el curt espai d'una hora;
 perquè, escampada lluny del seu aplec, la massa de matèria
 
 vagaria deslligada pel gran buit,
-o, més aviat, unit no hauria creat mai cap cosa,
-perquè, dispers, no hauria pogut aplegar-se.
+o, més aviat, unida no hauria creat mai cap cosa,
+perquè, dispersa, no hauria pogut aplegar-se.
 És clar que els primordis de les coses no es van pas disposar,
 cadascun al seu lloc, amb una intenció i una ment sagaç,
 ni, certament, van convenir <quins moviments donaria cadascun>;
@@ -1342,9 +1342,9 @@ i perquè els cops mateixos no deixin de produir-se,
 
 cal una força infinita de matèria de totes bandes.
 
-En aquestes qüestions, Memmi, guarda't molt de creure
+En aquestes coses, Memmi, fuig ben lluny de creure:
 
-allò que diuen: que totes les coses tendeixen cap al centre del conjunt,
+allò que diuen, que totes les coses tendeixen cap al centre del conjunt,
 
 i que per això la natura del món es manté sense cap
 
@@ -1370,9 +1370,9 @@ volar per si sols cap als espais del cel;
 
 afirmen que quan ells veuen el sol, nosaltres veiem els estels de la nit,
 
-i que comparteixen amb nosaltres, per torns, les estacions i les hores del cel
+i que reparteixen amb nosaltres, per torns, els temps del cel
 
-[...] repartir les nits i fer-les passar igual que els dies.
+i passen nits iguals als dies.
 
 Però el qui parla en va, als insensats, aquestes coses [...]
 
@@ -1444,7 +1444,7 @@ marxin pel buit profund,
 
 de manera que en un instant no en quedi cap resta,
 
-fora de l'espai desert i els principis primers invisibles.
+fora de l'espai desert i els primordis invisibles.
 
 Perquè, per la part que sigui que primer decideixis que manquen cossos,
 
@@ -1459,7 +1459,7 @@ perquè una cosa s'aclarirà a partir d'una altra, i la nit cega
 no et prendrà el camí: podràs veure fins al fons
 
 els últims secrets de la natura.
-Així, unes coses faran llum a les altres.
+Així les coses encendran llums per a les coses.
 
 ---
 
