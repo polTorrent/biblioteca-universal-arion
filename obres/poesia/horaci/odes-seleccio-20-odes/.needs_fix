@@ -42,26 +42,38 @@ l'avaluador (log `/tmp/horaci-avaluacio-global.log`), sense retraduir: la caché
 
 Verificació: `«»`, `[…]`, `[ERROR:` i metatext residuals = 0; 103 seccions.
 
+## Fet en aquesta execució (2026-10-29, passada de fluïdesa/veu, sense retraduir)
+Aplicades les esmenes de `instruccions_refinament` de l'avaluació del 22/10
+(log `/tmp/horaci-avaluacio-global4.log`) sobre la caché completa (96/96):
+1. **Puntuació de vers a final d'estrofa** → coma quan la frase continua a l'estrofa
+   següent (65 conversions; la convenció coma+minúscula ja era majoritària al text).
+2. **Números de vers** sense punt final («20.» → «20», 9 casos) i sense número solt a
+   l'última línia de les 15 seccions que hi acabaven (feia saltar el detector de
+   truncament de `check_completesa.py`).
+3. **Encapçalaments** «## XXIII.», «## XXXII.», «## XXXVI.» separats del primer vers.
+4. **Passatges amb punts suspensius reconstruïts** (5): I.24 (la vara de Mercuri), I.35
+   (jovent / por dels déus), III.15 (Fòloe / Clòris), III.25 (grutes del Cèsar), IV.3
+   (aigües de Tíbur, «el faran famós»), i el tall de chunk IV.4 «per tot. / temps».
+5. **Català i lèxic**: «d'fustigar»→«de fustigar», «Genitàlis»→«Genitalis»,
+   «Mecenes»/«Mecenas»→«Mecenàs», «Diéspiter»→«Diespiter», «Jul.»→«Juli»,
+   «tothom qui»→«tothom que», «quelcom»→«alguna cosa», «Que s'afanyi»→«que s'afanyi»,
+   «Faré de bacant»→«faré de bacant»; ordre «no l'inquieta ni»; «ni les de Ceos».
+6. **Cometes**: el parlament d'Aníbal obria amb `»` en lloc de `«` (ara 32 = 32).
+Verificat: `…`=0, `[ERROR:`=0, encapçalaments enganxats=0, «N.»=0, cometes 32/32,
+103 seccions = 103 de l'original, ràtio 1,62x, `check_completesa.py` → «Sense omissions
+confirmades», `build.py` OK (97 obres).
+**No reavaluat**: el CLI de Claude ha tornat 429 `session limit` («reset 21:00
+Europe/Madrid»), així que la puntuació vigent continua essent la del 22/10 (6,35).
+
 ## Pendent (per què no arriba a 7)
-La fidelitat i la veu ja passen; **el bloqueig és la fluïdesa (3,7)**.
-1. **Puntuació de vers a final d'estrofa** (el que més pesa al detector): canviar el punt per
-   coma quan la frase continua a la línia següent i treure el punt dels números de vers
-   («15.», «20.», «40.»). Afecta I.2, I.5, I.12, I.16, I.17, I.35, II.3, II.11, III.16…
-2. **Encapçalaments enganxats al text**: «## XXIII.», «## XXXII.», «## XXXVI.» (títol i primer
-   vers a la mateixa línia).
-3. **Passatges amb suspensió o talls per reconstruir**: I.35 («D'on ha apartat la mà el
-   jovent… / hem deixat intacta?»), IV.3, IV.4 («… per tot. / temps»), III.15 («no vol pas
-   dir…»), I.24 («… Si Mercuri…» darrere «la vara esfereïdora,»).
-4. **Català**: «d'fustigar» → «de fustigar», «sóc» → «soc», «féu» → «feu»,
-   «Genitàlis» → «Genitalis», «tothom qui» → «tothom que», «quelcom» → «alguna cosa»,
-   «Faré de bacant» i «Que s'afanyi» en minúscula (continuen frase).
-5. **Lèxic**: unificar «Mecenàs» (hi ha «Mecenas») i «Diéspiter»; «A qui desitja només allò que
-   basta, ni no l'inquieta» → «…no l'inquieta ni»; «les píndariques / ni les de Ceos»; treure
-   l'abreviatura «Jul.».
-6. **Callidae iuncturae** que l'avaluador demana recuperar: III.11 («esplèndidament mentidera
-   envers el pare perjur»), I.34 («deixeble d'una saviesa delirant»), I.8 («que el vestit
-   viril no el llancés a la matança i als esquadrons licis»), I.4 (al·literació «la pàl·lida
-   Mort trepitja amb peu igual…»).
+**Reavaluar** (`/tmp/avalua_obra.py <ABS_OBRA>`, opus, cost €0) quan hi hagi quota: si
+la fluïdesa puja per sobre del sostre estructural de 5,0 la global pot arribar a 7.
+1. **Callidae iuncturae** que l'avaluador demana recuperar: III.11 («esplèndidament
+   mentidera envers el pare perjur»), I.34 («deixeble d'una saviesa delirant»), I.8
+   («que el vestit viril no el llancés a la matança i als esquadrons licis»), I.4
+   (al·literació «la pàl·lida Mort trepitja amb peu igual…»).
+2. Defectes puntuals ja detectats abans: l'oda I.1 va sense estrofes (les altres sí),
+   i «un senglar mars» (I.1) hauria de ser «un senglar marsi» (`Marsus aper`).
 
 ## Falsos positius que NO cal «arreglar»
 - **`[^N]` i `[T]` al cos del text** són la convenció del projecte (notes i glossari), no

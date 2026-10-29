@@ -53,7 +53,7 @@ ha fulminat les ciutadelles sagrades,
 Ha esglaiat les gents: temien que tornés
 l'edat feixuga en què Pirra es planyia de prodigis inaudits,
 quan Proteu va dur tot el seu ramat
-     fins als cims alts.
+     fins als cims alts,
 
 i els peixos es van aferrar al capdamunt de l'om
 que havia estat la casa coneguda dels coloms,
@@ -63,7 +63,7 @@ i per la mar abocada damunt la terra
 Hem vist el Tíber groc, que feia recular amb violència
 les ones des de la riba etrusca,
 llançar-se a enderrocar els monuments del rei
-     i els temples de Vesta.
+     i els temples de Vesta,
 
 mentre el riu, enamorat de l'esposa,
 es vanta de venjar Ília, que es planyia en excés,
@@ -103,7 +103,7 @@ fill de Maia nodridora, i acceptes
 Torna tard al cel, i per molt de temps               45
 viu joiós enmig del poble de Quirí,
 i que, ofès pels nostres vicis,
-     cap ventada no se t'emporti.
+     cap ventada no se t'emporti,
 
 abans d'hora; estima aquí, més que res, els grans triomfs;
 complau-te aquí que et diguin pare i príncep,               50
@@ -150,7 +150,7 @@ l'esforç d'Hèrcules va forçar l'Aqueront.
      Res no és ardu per als mortals:
 en la nostra follia assaltem el cel mateix,
      i per culpa del nostre crim no deixem
-que Júpiter deposi els seus llamps irats.               40
+que Júpiter deposi els seus llamps irats.
 
 ## IV
 Es desfà l'aspre hivern amb el grat relleu de la primavera i del Favoni,
@@ -172,18 +172,18 @@ la brevetat de la vida ens priva de covar llargues esperances.               15
 i la migrada casa de Plutó; i un cop hi hagis anat,
      ja no et tocarà als daus el regne del vi,
 ni admiraràs el tendre Lícidas, per qui ara s'abranda
-     tot el jovent, i aviat les noies s'escalfaran.               20
+     tot el jovent, i aviat les noies s'escalfaran.
 
 ## V
 Quin noi esvelt, entre roses a dojo,
 amarat d'essències líquides, et festeja, Pirra,
      dins la gruta grata?
-     Per a qui recolls la rossa cabellera.
+     Per a qui recolls la rossa cabellera,
 
 senzilla en la teva elegància? Ai, quantes vegades
 plorarà la fe trencada i la mudança dels déus,
 i, poc avesat, contemplarà esglaiat la mar
-     encrespada per vents negres.
+     encrespada per vents negres,
 
 ell, que ara gaudeix de tu, crèdul, i et creu tota d'or,
 que confia que seràs sempre lliure, sempre amable,
@@ -304,12 +304,12 @@ han abatut els vents que lluiten
 No vulguis saber què passarà demà,
 i cada dia que la sort et doni, compta'l
      com a guany, i no menyspreïs els dolços amors,
-     noi, ni tampoc les danses.
+     noi, ni tampoc les danses,
 
 mentre la canície rondinaire és lluny
 de la teva verdor. Ara, que tornin
 el Camp i les places, i els murmuris tendres
-     a boca de nit, a l'hora pactada.
+     a boca de nit, a l'hora pactada,
 
 ara, el riure dolç que, des del fons d'un racó,
 delata la noia que s'hi amaga,
@@ -321,7 +321,7 @@ delata la noia que s'hi amaga,
 Mercuri, nét eloqüent d'Atlant,
 tu que, astut, vas polir amb la paraula
 els costums ferotges dels primers homes
-     i amb l'hàbit elegant de la palestra.
+     i amb l'hàbit elegant de la palestra,
 
 a tu et cantaré, missatger del gran Júpiter
 i dels déus, pare de la lira corba,
@@ -389,7 +389,7 @@ de les feres salvatges, ni el teu, Febus,
 Cantaré també Alcides i els fills de Leda,
 l'un famós per les victòries a cavall, l'altre
 per les dels punys; i així que la seva estrella blanca
-     brilla als mariners.
+     brilla als mariners,
 
 l'aigua batuda s'escola de les roques,
 cauen els vents, fugen els núvols,
@@ -424,7 +424,7 @@ la cura del gran Cèsar: regna tu,
 Tant si porta en just triomf, domats,
 els parts que amenacen el Laci,
 com els seres i els indis sotmesos
-     a les vores d'Orient.
+     a les vores d'Orient,
 
 inferior a tu, regirà amb justícia el món joiós;
 tu, amb el carro feixuc, sacsejaràs l'Olimp,
@@ -486,7 +486,7 @@ i ara m'ets enyor i una inquietud gens lleu,
 Quan el pastor traïdor s'enduia per mar
 Helena, la dona del seu hoste, en naus fetes amb fusta de l'Ida,
 Nereu va sotmetre els vents veloços
-     a una calma enutjosa per cantar-li.
+     a una calma enutjosa per cantar-li,
 
 un destí cruel: «Amb mal auguri te l'emportes a casa,
 aquesta que Grècia vindrà a reclamar amb molts soldats,
@@ -501,7 +501,7 @@ al poble dardani! Ja Pal·las prepara el casc
 En va, orgullós de l'empara de Venus,
 et pentinaràs la cabellera i, amb la cítara pacífica,
 repartiràs les cançons que plauen a les dones;
-     en va, amagat a la cambra nupcial.
+     en va, amagat a la cambra nupcial,
 
 defugiràs les llances feixugues i els dards de canya de Cnossos,
 i el fragor, i Àiax, tan prest a encalçar:
@@ -538,7 +538,7 @@ posa als meus iambes acusadors
 No trasbalsa tant l'ànima dels sacerdots
 la Dindimena, ni el Pític que habita el santuari,
      ni Líber, ni els Coribants redoblen així
-     els bronzes estridents.
+     els bronzes estridents,
 
 com les ires amargues, que no espanta
 ni l'espasa del Nòric ni la mar dels naufragis,               10
@@ -553,12 +553,12 @@ al fang primigeni un bocí
 Les ires van portar Tiestes a una ruïna terrible
 i van ser la causa darrera
      que ciutats altives fossin arrasades
-     de soca-rel i que un exèrcit insolent               20.
+     de soca-rel i que un exèrcit insolent               20
 
 clavés als seus murs l'arada enemiga.
 Domina't: a mi també l'ardor
      del pit m'assaltà en la dolça
-     joventut, i als iambes veloços.
+     joventut, i als iambes veloços,
 
 em llançà enfollit. Ara jo vull               25
 canviar l'aspror per la dolcesa, si,
@@ -574,7 +574,7 @@ per l'amè Lucretil, i sempre
 Sense perill, pel bosc arrecerat, les esposes               5
 del marit pudent, esgarriades, busquen
      arboços amagats i farigola,
-     i no temen les serps verdes.
+     i no temen les serps verdes,
 
 ni els cabridets tenen por dels llops de Mart,
 cada cop que la dolça flauta, Tíndaris,               10
@@ -584,7 +584,7 @@ cada cop que la dolça flauta, Tíndaris,               10
 Els déus em protegeixen; als déus els plauen
 la meva pietat i la Musa. Aquí, per a tu, l'Abundància,
      carregada dels tresors del camp, rajarà
-     a mans plenes del corn generós;               15.
+     a mans plenes del corn generós;               15
 
 aquí, en una vall recòndita, defugiràs
 la calor de la Canícula, i amb la lira de Teos
@@ -664,7 +664,7 @@ no les omplen ni les vinyes de Falern
 Canteu Diana, tendres donzelles;
 canteu, nois, el Cinti de cabells llargs,
      i Latona, que el suprem Júpiter
-     va estimar fins al fons del cor.
+     va estimar fins al fons del cor,
 
 vosaltres, noies, lloeu la que es delita en els rius i en la cabellera dels boscos,               5
 tota la fronda que s'alça al gèlid Àlgid,
@@ -679,14 +679,14 @@ i Delos, bressol d'Apol·lo,               10
 Ell, mogut pels vostres precs, allunyarà
 del poble i del príncep Cèsar la guerra plorosa,
      la fam cruel i la pesta,
-     i les desviarà cap als perses i els britans.               15
+     i les desviarà cap als perses i els britans.
 
 ## XXII
 
 L'home de vida íntegra, net de tot crim,
 no necessita javelines mores ni arc
 ni, Fusc, el buirac
-     carregat de fletxes enverinades.
+     carregat de fletxes enverinades,
 
 tant si fa camí per les Sirtes abrusades               5
 com si ha de travessar l'inhòspit
@@ -706,14 +706,15 @@ ni n'engendra la terra de Juba,               15
 Posa'm en planes ermes on cap
 arbre no reviu amb l'oreig de l'estiu,
 en aquell flanc del món que oprimeixen les boires
-     i un Júpiter maligne;               20.
+     i un Júpiter maligne;               20
 
 posa'm sota el carro d'un sol
 massa proper, en una terra sense llars:
 jo estimaré Làlage, la que dolçament somriu,
      la que dolçament parla.
 
-## XXIII. Em fuges, Cloe, com un cervatell
+## XXIII
+Em fuges, Cloe, com un cervatell
 que busca per serres sense camins
      la mare espantada, amb un temor
      sense motiu de l'oreig i del bosc.
@@ -747,10 +748,10 @@ Tu, devot en va, ai!, reclames als déus
 I si fessis sonar, més dolç que l'Orfeu de Tràcia,
 la lira que escoltaven fins i tot els arbres?
 Tornaria mai la sang a l'ombra buida              15
-     que, un cop, la vara esfereïdora,
+     que, un cop, la vara esfereïdora
 
-… Si Mercuri, que no s'avé a tornar a obrir els destins per pregàries,
-l'ha empès amb la vara cap al ramat negre?
+de Mercuri —que no s'avé a obrir els destins
+per pregàries— ha empès cap al ramat negre?
 És dur. Però la paciència fa més lleu
      tot allò que no és lícit esmenar.
 
@@ -759,7 +760,7 @@ l'ha empès amb la vara cap al ramat negre?
 Ja sacsegen menys sovint les teves finestres tancades,
 a pedrades seguides, els joves insolents,
 ja no et prenen la son, i la porta
-     ja no es desenganxa del llindar.
+     ja no es desenganxa del llindar,
 
 ella, que abans girava tan fàcilment
 sobre els golfos. Cada cop sents menys aquell crit:
@@ -769,7 +770,7 @@ sobre els golfos. Cada cop sents menys aquell crit:
 Ara et tocarà a tu, vella, plorar els amants arrogants,
 sola i menyspreada en un carreró,
 mentre el vent de Tràcia s'enfolleix encara més, com una bacant,
-     en les nits sense lluna.
+     en les nits sense lluna,
 
 quan l'amor abrasador i el desig,
 aquell que enfureix les eugues,
@@ -791,7 +792,7 @@ les donaré als vents insolents
 què espanta Tiridates, a mi, més que a ningú,
 m'és del tot indiferent. Oh tu, que t'alegres en les fonts pures,
      trena les flors que s'obren al sol,
-     trena per al meu Làmia una corona.
+     trena per al meu Làmia una corona,
 
 dolça Piplea. Sense tu, de res no serveixen
 els honors que jo li reto: a ell, amb cordes noves,
@@ -818,7 +819,7 @@ d'aquest falern sever? Doncs que ens digui
 No en tens ganes? A cap altre preu no beuré.
 Sigui quina sigui la Venus que et domina,
      et crema amb focs dels quals
-     no t'has d'avergonyir: tu sempre peques.
+     no t'has d'avergonyir: tu sempre peques,
 
 amb amors de bona casa. Sigui el que sigui, au,
 confia-ho a unes orelles segures. — Ah, desgraciat!
@@ -919,7 +920,7 @@ rosega amb aigua mansa.
 Que podin amb la falç de Cales la vinya
 aquells a qui la Fortuna la va donar, i que el ric
      mercader buidi en copes d'or
-     els vins bescanviats per gèneres de Síria.
+     els vins bescanviats per gèneres de Síria,
 
 estimat pels mateixos déus, ja que tres i quatre cops
 l'any torna a veure la mar Atlàntica
@@ -931,10 +932,11 @@ amb bona salut i, et prego, amb el seny
      sencer, i de no passar una vellesa
      indigna, ni una vellesa sense cítara.
 
-## XXXII. Ens reclamen. Si alguna vegada, ociós, sota l'ombra
-he compost, jugant amb tu, quelcom que visqui
+## XXXII
+Ens reclamen. Si alguna vegada, ociós, sota l'ombra
+he compost, jugant amb tu, alguna cosa que visqui
 aquest any i molts més, vinga, entona un cant
-     llatí, bàrbitos.
+     llatí, bàrbitos,
 
 tu, que el ciutadà de Lesbos va fer sonar primer.
 Ell, ferotge en la guerra; tanmateix, cantava,
@@ -977,9 +979,9 @@ una liberta més brava que les aigües de l'Adriàtic,
 Jo, que he honorat els déus amb gasiveria i poca constància
 mentre vagava, expert en una saviesa
      insensata, ara he de girar
-     enrere les veles i reprendre les rutes.
+     enrere les veles i reprendre les rutes,
 
-abandonades, perquè Diéspiter,
+abandonades, perquè Diespiter,
 que sol esquinçar els núvols
      amb el foc del llamp, per un cel serè
      ha menat els cavalls tronadors i el carro alat,
@@ -999,17 +1001,17 @@ l'obscur. A l'un, la rapaç Fortuna,
 Oh deessa, que regnes sobre l'estimada Àntium,
 que tens poder d'alçar del graó més baix
      un cos mortal o de capgirar
-     en funerals els triomfs superbs.
+     en funerals els triomfs superbs,
 
 a tu, amb pregària neguitosa, t'implora
 el pagès pobre; a tu, senyora de la mar,
-     t'implora tothom qui amb quilla bitínia
+     t'implora tothom que amb quilla bitínia
      desafia el pèlag de Càrpatos.
 
 A tu el dac ferotge, a tu els escites errants,
 les ciutats i els pobles i el Laci bel·licós,
      i les mares dels reis bàrbars,
-     i els tirans de porpra et temen.
+     i els tirans de porpra et temen,
 
 que no enderroquis amb un cop de peu insolent
 la columna dreta, ni que el poble en massa
@@ -1019,7 +1021,7 @@ la columna dreta, ni que el poble en massa
 Davant teu camina sempre la Necessitat, la teva serventa,
 amb tascons i grans claus de biga a la mà de bronze;
      no hi falta el ganxo implacable
-     ni el plom fos.
+     ni el plom fos,
 
 a tu et veneren l'Esperança i la Fidelitat, tan rara,
 velada amb un drap blanc, que no et nega la companyia
@@ -1039,14 +1041,14 @@ els més llunyans del món, i el nou eixam
 Ai, ai, ens fan vergonya les cicatrius, el crim
 i els germans! De què ens hem abstingut,
      generació despietada? Quina impietat
-     hem deixat intacta? D'on ha apartat la mà el jovent…
+     hem deixat intacta? D'on ha apartat la mà el jovent
 
-ha retingut per por dels déus? Quins
-altars ha respectat? Oh, tant de bo
-     tornessis a forjar en una enclusa nova
-     el ferro esmussat contra els massagetes i els àrabs!               40.
+per por dels déus? Quins altars ha respectat?
+     Oh, tant de bo tornessis a forjar en una enclusa nova
+     el ferro esmussat contra els massagetes i els àrabs!
 
-## XXXVI. Ens plau aplacar amb encens i amb lires
+## XXXVI
+Ens plau aplacar amb encens i amb lires
 i amb la sang promesa d'un vedell
      els déus que han protegit Númida,
 que ara, sa i estalvi, tornat de l'extrem d'Hespèria,
@@ -1065,7 +1067,7 @@ ni l'api sempre verd, ni el lliri efímer.
      Tots clavaran en Dàmalis
 uns ulls lànguids, però Dàmalis
      no es deixarà arrencar del nou amant,
-més arrapada que l'heura lasciva.               20
+més arrapada que l'heura lasciva.
 
 ## XXXVII
 Ara cal beure, ara cal batre la terra
@@ -1076,7 +1078,7 @@ amb peu lliure, ara, companys, ja era hora
 Abans era sacrilegi treure el cècub               5
 dels cellers dels avis, mentre la reina,
      insensata, preparava la ruïna del Capitoli
-     i la mort de l'imperi.
+     i la mort de l'imperi,
 
 amb la seva colla corrupta d'homes
 infames, podrits pel vici, tan desfermada
@@ -1096,7 +1098,7 @@ els tendres coloms o el caçador àgil
 aquell monstre fatal. Però ella, que cercava
 una mort més noble, no va tremolar
      com una dona davant l'espasa, ni amb la flota ràpida
-     va anar a buscar refugi en costes amagades.
+     va anar a buscar refugi en costes amagades,
 
 i va gosar contemplar el seu palau abatut
 amb rostre serè, i, valenta, agafar
@@ -1195,7 +1197,7 @@ Quina riba no s'ha xopat de la nostra sang?    35
 Però, Musa atrevida, no deixis els jocs
 per reprendre els cants fúnebres de la Nènia de Ceos:
 cerca amb mi, dins la gruta de Dione,
-cadències d'un plectre més lleuger.    40
+cadències d'un plectre més lleuger.
 
 ## II
 
@@ -1234,7 +1236,7 @@ sense girar els ulls enrere.
 Recorda't de mantenir l'ànim serè
 quan les coses van mal dades, i en la bonança
 igual de lluny d'una alegria desmesurada,
-Del·li, que has de morir.
+Del·li, que has de morir,
 
 tant si has viscut trist tota la vida
 com si, ajagut en un prat apartat,
@@ -1271,7 +1273,7 @@ cap a l'exili etern.
 Que no et faci vergonya estimar una esclava,
 Xàntias de Focea: ja abans la serventa
 Briseida, de pell blanca com la neu, va commoure
-l'altiu Aquil·les.
+l'altiu Aquil·les,
 
 la bellesa de Tecmessa, la captiva,
 commogué el seu amo, Àiax, fill de Telamó;
@@ -1315,7 +1317,7 @@ pintarà de porpra els raïms lívids.
 Aviat serà ella qui et seguirà, perquè el temps
 corre implacable i li donarà
 els anys que t'haurà pres a tu; aviat,
-desvergonyidament, Làlage buscarà marit.
+desvergonyidament, Làlage buscarà marit,
 
 estimada com no ho fou Fòloe l'esquiva,
 ni Cloris, amb l'espatlla blanca lluent
@@ -1332,7 +1334,7 @@ amb els cabells deslligats i el rostre ambigu.
 Septimi, tu que vindries amb mi fins a Gades,
 fins a terres dels càntabres, que encara no saben dur el nostre jou,
 i a les Sirtes bàrbares, on sempre
-bull l'ona maura.
+bull l'ona maura,
 
 tant de bo Tíbur, fundada per un colon argiu,
 fos el recer de la meva vellesa;
@@ -1347,7 +1349,7 @@ el laconi Falant.
 Aquell racó del món, més que cap altre,
 em somriu: allà la mel no té res a envejar
 a la de l'Himet, i l'oliva rivalitza
-amb el verd Venafre.
+amb el verd Venafre,
 
 allà Júpiter regala una primavera llarga
 i hiverns tebis, i l'Aulon amic,
@@ -1418,7 +1420,7 @@ de murtra? A qui farà Venus àrbitre               25
 
 de la beguda? No pas amb més seny jo
 
-Faré de bacant com els edons: per l'amic recobrat
+faré de bacant com els edons: per l'amic recobrat
 
 m'és dolç perdre el seny.
 
@@ -1582,12 +1584,12 @@ mentre podem, i ungits de nard d'Assíria,
 no hem de beure? Evi dissipa
 les penes que rosegen. Quin noi, de pressa,
 temperarà el Falern ardent de les copes
-amb l'aigua que corre aquí a la vora?               20.
+amb l'aigua que corre aquí a la vora?               20
 
 Qui farà sortir de casa la cortesana esquiva,
 Lide? Au, digues-li, amb la lira d'ivori,
 
-Que s'afanyi, amb els cabells recollits
+que s'afanyi, amb els cabells recollits
 
 en un nus senzill, a la manera espartana.
 
@@ -1654,7 +1656,7 @@ i de vegades és ella qui s'avança a robar-los?
 Aquell que et plantà en un dia nefast,
 qui fos el primer, i amb mà sacrílega
 et féu créixer, arbre, per a la perdició dels néts
-i per a vergonya de tot el llogaret.
+i per a vergonya de tot el llogaret,
 
 aquell, n'estic segur, arribà a trencar
 el coll al seu propi pare, i ruixà
@@ -1669,7 +1671,7 @@ i totes les malvestats que enlloc es puguin concebre.
 Mai l'home no està prou previngut,
 d'un moment a l'altre, d'allò que ha d'evitar: el mariner púnic
 s'esglaia davant el Bòsfor, i no tem
-que d'enlloc més li vingui el destí cec.
+que d'enlloc més li vingui el destí cec,
 
 el soldat tem les sagetes i la fuga veloç
 dels parts; els parts, les cadenes i la força
@@ -1698,7 +1700,7 @@ de les Eumènides s'asserenen?
 I encara més: Prometeu i el pare de Pèlops,
 enganyats pel so dolç, s'obliden dels turments,
 i Orió ja no pensa a perseguir
-els lleons ni els linxs poruecs.                40
+els lleons ni els linxs poruecs.
 
 ## XIV
 
@@ -1761,7 +1763,7 @@ Repòs demana als déus qui es veu sorprès
 en l'Egeu obert, quan un núvol negre
 ha amagat la lluna i els mariners ja no veuen
 brillar estrelles segures;
-repòs, la Tràcia, furiosa en la guerra.
+repòs, la Tràcia, furiosa en la guerra,
 
 la pau que volen els medes, gloriosos per l'aljava,
 Grosf, i que no es compra amb gemmes ni amb porpra
@@ -1800,7 +1802,7 @@ allò que a tu t'haurà negat.
 A tu t'envolten, mugint, cent ramats
 i vaques de Sicília; per a tu renilla
 l'egua avesada a la quadriga; a tu, tenyides
-dos cops amb mùrex africà.
+dos cops amb mùrex africà,
 
 et vesteixen les llanes; a mi, uns camps petits i
 
@@ -1808,7 +1810,7 @@ l'alè subtil de la Camena grega
 
 m'ha donat la Parca, que no menteix, i el do
 
-de desdenyar el vulg malèvol.               40
+de desdenyar el vulg malèvol.
 
 ## XVII
 Per què m'esgotes l'ànima amb els teus planys?
@@ -1944,7 +1946,7 @@ per més que l'or el temptés. Ell té sotmès el superb
 Tàntal i el llinatge
 de Tàntal; ell, cridat o sense cridar,
 escolta el pobre que, acabades les penes,
-demana alleujament.              40
+demana alleujament.
 
 ## XIX
 
@@ -1971,7 +1973,7 @@ de les bistònides amb nusos de vípera.              20
 Tu, quan la cohort impia dels Gegants
 escalava per l'espadat el regne del teu pare,
 vas fer recular Ret amb les urpes
-i l'horrible mandíbula del lleó.
+i l'horrible mandíbula del lleó,
 
 i això que, més fet per a les danses, les festes
 i el joc, deien que no eres prou apte
@@ -1988,7 +1990,7 @@ de tres llengües et va tocar els peus i les cames.
 Amb una ala gens comuna ni feble
 volaré, poeta biforme, per l'èter clar,
 i ja no m'estaré a la terra
-gaire més: més gran que l'enveja.
+gaire més: més gran que l'enveja,
 
 deixaré enrere les ciutats. No, jo, fill
 de pares pobres, jo, a qui tu crides,
@@ -2007,7 +2009,7 @@ cantaire, i els camps hiperboris.
 
 A mi em coneixeran el de la Còlquida, i el daci que amaga
 la por de la cohort marsa, i els gelons
-de la fi del món; a mi, l'expert.
+de la fi del món; a mi, l'expert,
 
 em coneixeran l'ibèr i el qui beu del Roine.               20
 
@@ -2073,9 +2075,9 @@ ni la riba ombrosa,
 
 ni Tempe, sacsejada pels zèfirs.
 
-A qui desitja només allò que basta, ni               25
+A qui desitja només allò que basta, no               25
 
-no l'inquieta el mar tumultuós,
+l'inquieta el mar tumultuós,
 
 ni l'escomesa ferotge d'Arctur
 
@@ -2182,7 +2184,7 @@ impàvid, el colpirien les runes.
 Per aquest art, Pòl·lux i l'errant Hèrcules
 s'enlairaren fins a les ciutadelles de foc,               10
 i entre ells August, reclinat,
-beurà el nèctar amb llavis de porpra.
+beurà el nèctar amb llavis de porpra,
 
 per aquest art, pare Bacus, t'hi dugueren,
 com mereixies, els teus tigres, arrossegant el jou
@@ -2231,7 +2233,7 @@ allà on el Nil, crescut, rega els camps.
 Més valenta menyspreant l'or no descobert
 (millor on és, amagat sota terra)
 que no pas arrabassant-lo per a usos humans
-amb una mà que ho saqueja tot, fins i tot allò sagrat.
+amb una mà que ho saqueja tot, fins i tot allò sagrat,
 
 arribarà amb les armes fins a qualsevol límit
 que el món li oposi, delerosa de veure
@@ -2273,7 +2275,7 @@ aigües plaents i oreigs suaus.
 A mi, al Vúltur d'Apúlia, fora del llindar
 de Pul·lia, la meva dida, quan era un nen
 rendit pel joc i pel son,
-uns coloms de llegenda em van cobrir.
+uns coloms de llegenda em van cobrir,
 
 de fronda nova. Fou un prodigi per a tots
 els qui habiten el niu de l'enlairada Aceròntia,
@@ -2288,7 +2290,7 @@ infant coratjós gràcies als déus.
 Vostre sóc, Camenes, vostre, quan m'enfilo
 als alts Sabins, o quan m'atrauen
 la freda Preneste, Tíbur costeruda
-o les clares Baies.
+o les clares Baies,
 
 a mi, amic de les vostres fonts i dels vostres cors,
 ni l'exèrcit que a Filipos va girar cua,
@@ -2392,7 +2394,7 @@ els britans i els perses temibles.
 I el soldat de Cras ha viscut, marit infame
 d'una esposa bàrbara, i (oh cúria, oh costums capgirats!)
 ha envellit sota les armes
-dels sogres enemics.
+dels sogres enemics,
 
 el mars i l'àpul, sota un rei mede,
 oblidant els ancilis, el nom i la toga
@@ -2503,7 +2505,7 @@ cova en el pensament amors impurs.
 Aviat, enmig dels convits del marit, busca
 adúlters més joves; i no tria
 a qui donar, a correcuita,
-els plaers vedats a llums apagats.
+els plaers vedats a llums apagats,
 
 sinó que s'aixeca quan la criden, davant de tothom,
 i amb el marit al corrent, tant si qui la crida és un marxant[T]
@@ -2513,7 +2515,7 @@ que paga car les seves vergonyes.
 No va néixer de pares com aquests
 el jovent que va tenyir la mar de sang púnica[^4]
 i va abatre Pirros[^5], i el gran
-Antíoc[^6], i Anníbal el terrible.
+Antíoc[^6], i Anníbal el terrible,
 
 sinó la prole viril de soldats
 pagesos, avesada a girar terrossos
@@ -2550,7 +2552,7 @@ el tempta, astut, de mil maneres.
 Li conta com una dona pèrfida
 va empènyer el crèdul Pretos, amb falses acusacions,
 a precipitar la mort               15
-de Bel·lerofont, massa cast.
+de Bel·lerofont, massa cast,
 
 li explica que Peleu gairebé va anar a parar al Tàrtar
 per haver-se resistit a Hipòlita de Magnèsia,
@@ -2600,7 +2602,7 @@ d'una àmfora que va començar a beure fum
 
 en temps del cònsol Tul.
 
-Beu, Mecenes, cent copes per l'amic
+Beu, Mecenàs, cent copes per l'amic
 
 salvat, i fes durar els llums en vetlla
 
@@ -2715,7 +2717,7 @@ ni tens el cor més dolç que les serps mauritanes:
 
 aquest cos meu no podrà suportar sempre
 
-el teu llindar i la pluja.               20
+el teu llindar i la pluja.
 
 ## XI
 Mercuri (perquè, amb tu per mestre, el dòcil
@@ -2766,7 +2768,7 @@ amanyagaves les filles de Dànau.
 Que Lide escolti el crim i el càstig
 famós de les donzelles, la tina sempre buida,
 amb l'aigua que s'escola pel fons,
-i els destins tardans.
+i els destins tardans,
 
 que aguaiten les culpes fins i tot sota l'Orc.
 Impies (què podien fer de pitjor?),
@@ -2781,7 +2783,7 @@ il·lustre per tots els segles.
 «Aixeca't», va dir al jove marit,
 «aixeca't, no fos cas que, d'on menys t'ho esperes,
 t'arribi un son sense fi; enganya el sogre
-i les germanes criminals.
+i les germanes criminals,
 
 que, com lleones que han trobat vedells,
 esquincen, ai!, cadascuna el seu. Jo, més compassiva
@@ -2869,7 +2871,7 @@ des de la riba hispana.
 Que surti la dona, feliç amb el seu marit incomparable,
 un cop complerts els sacrificis deguts,
 i la germana de l'il·lustre capitost, i, ornades
-amb la cinta dels suplicants.
+amb la cinta dels suplicants,
 
 les mares de les donzelles i dels joves
 que fa poc han tornat sans i estalvis. Vosaltres, nois i noies,
@@ -2904,9 +2906,9 @@ ara que la mort ja et ve a prop amb els anys,
 deixa de jugar entre les donzelles
 i d'escampar boira sobre els estels lluents.
 Que una cosa li escaigui prou bé a Fòloe
-no vol pas dir…
+no vol pas dir que a tu no t'escaigui, Clòris:
 
-també a tu, Clòris, t'escau. Ta filla, amb més raó,
+Ta filla, amb més raó,
 assalta les cases dels joves,
 com una tíade enfollida pel timbal que retruny.
 A ella, l'amor de Nothus l'empeny
@@ -2939,7 +2941,7 @@ els capitans ferotges de les naus.
 Darrere els diners que creixen ve l'angoixa
 i la fam de més. Amb raó m'ha fet horror
 alçar un cap que es veu de tan lluny,
-Mecenas, honor dels cavallers.
+Mecenàs, honor dels cavallers.
 Com més coses es negui cadascú a si mateix,
 
 més rebrà dels déus. Nu, cerco el campament
@@ -3219,7 +3221,7 @@ encara que cap víctima sumptuosa no la faci més grata,
 
 amanseix els Penats hostils
 
-amb farro sagrat i un gra de sal que espetega.               20
+amb farro sagrat i un gra de sal que espetega.
 
 ## XXIV
      Encara que siguis més opulent que els tresors
@@ -3324,9 +3326,9 @@ a aquesta hisenda, sempre minvada, sempre li falta alguna cosa.
 On m'arrossegues, Bacus,
 ple de tu? A quins boscos, a quines coves em veig empès,
 veloç, amb un esperit nou? En quines
-grutes em sentiran, de l'insigne Cèsar…
+grutes em sentiran, cantant de l'insigne Cèsar,
 
-meditant com inserir la seva glòria eterna               5
+mentre medito com inserir la seva glòria eterna               5
 
 entre els estels i en el consell de Júpiter?
 
@@ -3356,7 +3358,7 @@ res de mortal no diré. És un perill dolç,
 
 oh Leneu, seguir el déu
 
-que es cenyeix les temples de pàmpol verd.               20
+que es cenyeix les temples de pàmpol verd.
 
 ## XXVI
 Fins fa poc encara era home per a les noies
@@ -3498,19 +3500,19 @@ l'àmfora remolona del cònsol Bíbul?
 Nosaltres cantarem per torns
 Neptú i les verdes cabelleres de les nereides;               10
 tu, amb la lira corbada, cantaràs al teu torn
-Latona i els dards de la ràpida Cíntia.
+Latona i els dards de la ràpida Cíntia,
 
 i, al final del cant, la que regna a Cnidos
 i a les Cíclades resplendents, i visita Pafos
 en un carro tirat per cignes;
-i també la Nit tindrà la cançó de bressol que es mereix.               15
+i també la Nit tindrà la cançó de bressol que es mereix.
 
 ## XXIX
 
 Llinatge de reis tirrens,
 un vi suau, d'una gerra encara intacta,
 amb flor de roses, Mecenàs, i
-oli de bàlan premsat per als teus cabells.
+oli de bàlan premsat per als teus cabells,
 
 fa temps que t'esperen a casa meva: no t'entretinguis més               5
 i no et passis la vida contemplant el Tíbur humit
@@ -3531,7 +3533,7 @@ els han desarrugat el front neguitós.
 Ja el pare il·lustre d'Andròmeda mostra
 el seu foc amagat, ja Procíon s'enfurisma
 i l'estel del Lleó embogit,
-ara que el sol ens torna els dies secs;               20.
+ara que el sol ens torna els dies secs;               20
 
 ja el pastor, cansat, amb el ramat llanguit,
 busca les ombres i el rierol, i els matolls
@@ -3546,7 +3548,7 @@ i el Tanais, sempre en lluita.
 El déu, previsor, colga en nit calitjosa
 el desenllaç del temps que ha de venir,               30
 i riu si un mortal s'angoixa
-més enllà del que és lícit. Pensa.
+més enllà del que és lícit. Pensa,
 
 a posar en ordre, serè, el present; la resta
 s'escola com un riu, que ara, pel mig de la llera,
@@ -3724,13 +3726,13 @@ ara et tinc captiu, ara et persegueixo mentre fuges
 
 per l'herba del Camp
 
-de Mart[^5], a tu, cruel, per les aigües que giravolten.[^6]               40
+de Mart[^5], a tu, cruel, per les aigües que giravolten.[^6]
 
 ## II
 
 Qui s'escarrassa a rivalitzar amb Píndar,
 
-Jul.[^7], s'enlaira amb ales de cera
+Juli[^7], s'enlaira amb ales de cera
 
 fetes per l'enginy de Dèdal, i donarà
 
@@ -3802,7 +3804,7 @@ als déus benignes.
 A tu et deslliuraran del vot deu toros
 i altres tantes vaques; a mi, un vedell tendre
 que, lluny de la mare, creix entre herbes abundants
-per complir els meus vots.
+per complir els meus vots,
 
 i duu al front, com un reflex, el foc corbat
 de la lluna quan surt per tercera nit:
@@ -3820,9 +3822,8 @@ ni les gestes de guerra el mostraran al Capitoli
 com un general coronat amb fulles de Delos
 per haver esclafat les amenaces superbes dels reis;
 sinó les aigües que llisquen davant la fèrtil Tíbur
-i l'espessa cabellera dels boscos…
-
-faran famós en el cant eoli.
+i l'espessa cabellera dels boscos
+el faran famós en el cant eoli.
 
 La nissaga de Roma, la primera de les ciutats,
 té a bé comptar-me entre els cors
@@ -3857,9 +3858,8 @@ i de la llet de la mare lleonada,               15
 i sota aquella dent novella havia de morir:
 així van veure els rets Drus fent la guerra
 sota els Alps; els vindèlics —a qui
-el costum, d'on els ve, per tot.
-
-temps, els arma les dretes amb la destral amazònica,
+el costum, d'on els ve, per tot temps,
+els arma les dretes amb la destral amazònica,
 no m'he aturat a esbrinar-ho,
 i no és lícit saber-ho tot—, però les hosts,
 tant de temps i tan lluny victorioses,
@@ -3873,7 +3873,7 @@ envers els joves Nerons[^1].
 Dels forts i dels bons neixen els forts;
 en els jònecs i en els cavalls perviu el valor[T]
 dels pares, i les àligues feroces
-no engendren un colom pacífic.
+no engendren un colom pacífic,
 
 però l'ensenyament fa créixer la força innata,
 i un conreu recte enforteix els cors;
@@ -3883,7 +3883,7 @@ les culpes deshonren allò que ha nascut noble.
 Què deus, oh Roma, als Nerons,
 ho testimonien el riu Metaure[^2] i Àsdrubal[^3]
 vençut, i aquell dia esplèndid que escombrà
-les tenebres del Laci.
+les tenebres del Laci,
 
 i fou el primer a somriure-li amb una glòria benefactora[T],
 des que el terrible africà cavalcà per les ciutats d'Itàlia
@@ -3893,11 +3893,11 @@ per les ones de Sicília.
 Des d'aleshores, amb esforços sempre reeixits,
 la joventut romana anà creixent, i els santuaris
 que l'impiu tumult dels púnics havia devastat
-tornaren a veure els seus déus dempeus.
+tornaren a veure els seus déus dempeus,
 
 i per fi digué el pèrfid Anníbal:
 
-»Cérvols, presa de llops rapinyaires,
+«Cérvols, presa de llops rapinyaires,
 som nosaltres qui encalcem
 aquells de qui esquivar-se i fugir
 ja seria el més esplèndid dels triomfs.
@@ -3969,7 +3969,7 @@ de la guerra de la ferotge Ibèria?
 Cadascú clou el dia entre els seus turons
 i casa la vinya amb els arbres vidus;               30
 després torna content al vi i, a les postres,
-t'invoca com a déu.
+t'invoca com a déu,
 
 a tu t'honora amb moltes pregàries, a tu amb el vi
 
@@ -3985,7 +3985,7 @@ llargues festes!», diem, en dejú, quan el dia
 
 tot just comença; ho diem amarats de vi
 
-quan el sol s'enfonsa sota l'Oceà.               40
+quan el sol s'enfonsa sota l'Oceà.
 
 ## VI
 Déu, a qui els fills de Níobe van conèixer
@@ -4216,7 +4216,7 @@ Si l'Homer de Meònia ocupa el lloc               5
 
 més alt, no per això resten en l'ombra les píndariques
 
-les de Ceos[^1], ni les amenaçadores d'Alceu[^2],
+ni les de Ceos[^1], ni les amenaçadores d'Alceu[^2],
 ni les Camenes greus d'Estesícor[^3];
 i allò que antany, jugant, cantà Anacreont,
 el temps no ho ha esborrat: encara alena l'amor
@@ -4251,7 +4251,7 @@ rosegui impunement tants treballs teus.
 Tens un esperit assenyat en els afers,
 i recte tant en temps pròspers com incerts,
 que castiga l'engany de la cobdícia i s'absté
-dels diners que tot ho arrosseguen cap a si.
+dels diners que tot ho arrosseguen cap a si,
 
 i cònsol no d'un sol any,
 
@@ -4470,7 +4470,7 @@ la torxa desfeta en cendres.
 Quin zel del senat o del poble romà,
 amb honors generosos,
 farà eternes, August, les teves virtuts
-amb inscripcions i anals que en guardin memòria.
+amb inscripcions i anals que en guardin memòria,
 
 oh tu, el més gran dels prínceps, arreu on el sol
 il·lumina les terres habitables?
@@ -4507,7 +4507,7 @@ indòmites quan el cor de les Plèiades
 
 esquinça els núvols; incansable a l'hora
 
-d'fustigar els esquadrons enemics i de llançar
+de fustigar els esquadrons enemics i de llançar
 
 el seu cavall furiós pel mig de les flames.
 
@@ -4586,7 +4586,7 @@ ni els nascuts vora el riu Tanais.
 I nosaltres, en dies feiners i en dies sagrats,               25
 entre els dons del jovial Líber,
 amb els fills i amb les nostres matrones,
-després d'haver pregat els déus com mana el ritu.
+després d'haver pregat els déus com mana el ritu,
 
 cantarem, segons el costum dels avis,
 els capitans que van complir la vida amb virtut,               30
@@ -4598,7 +4598,7 @@ CANT SECULAR
 Febus, i tu, Diana, senyora dels boscos,
 esplendor del cel, oh vosaltres,
 sempre dignes de culte i sempre honrats, doneu-nos
-el que us preguem en aquest temps sagrat.
+el que us preguem en aquest temps sagrat,
 
 en què els versos sibil·lins van manar               5
 que donzelles escollides i nois purs
@@ -4612,14 +4612,14 @@ res més gran que Roma.
 
 Tu que, benigna, obres a temps els parts madurs,
 Ilitia, empara les mares,
-tant si vols que t'invoquin com a Lucina               15.
+tant si vols que t'invoquin com a Lucina               15
 
-o bé Genitàlis:
+o bé Genitalis:
 
 Deessa, fes créixer la nissaga i fes prosperar
 els decrets dels pares sobre el casament
 de les dones i la llei del matrimoni,
-fèrtil en prole nova,               20.
+fèrtil en prole nova,               20
 
 perquè el cicle cert de deu vegades onze anys
 torni a portar els cants i els jocs, concorreguts per la multitud
@@ -4644,7 +4644,7 @@ Lluna, les noies.
 Si Roma és obra vostra, i les esquadres d'Ílion
 arribaren a la riba etrusca —la part
 a la qual es manà canviar de Lars i de ciutat
-en un viatge feliç;               40.
+en un viatge feliç;               40
 
 la part a la qual el pur Enees, supervivent de la pàtria,
 obrí un camí lliure, sense cap dany, per Troia en flames,
@@ -4664,7 +4664,7 @@ amb l'enemic abatut.
 Ja per mar i per terra el mede tem
 les mans poderoses i les destrals albanes;
 ja els escites demanen oracles, i els indis,               55
-fins fa poc altius.
+fins fa poc altius,
 
 ja la Fe i la Pau i l'Honor i el Pudor
 antic, i la Virtut oblidada, gosen
