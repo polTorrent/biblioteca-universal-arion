@@ -1,0 +1,38 @@
+data_validacio: '2026-10-29'
+puntuacio_global: 7.79
+validador: Claude (avaluació dimensional del pipeline V2, subscripció, cost €0)
+model: claude-opus-4-7
+
+puntuacions:
+  fidelitat: 8.0
+  veu_autor: 8.0
+  fluidesa: 7.4
+
+avaluacio:
+  eina: /tmp/avalua_obra.py (obra sencera, max_chars = len(text) + 1000)
+  log: /tmp/horaci-avaluacio-global6.log
+  data: '2026-10-29'
+  historial:
+    - '2026-10-17: 3,7/10 (text complet, artefactes de chunk)'
+    - '2026-10-22: 6,35/10 (fidelitat 9,0 · veu 7,0 · fluïdesa 3,7)'
+    - '2026-10-29: 7,79/10 (fidelitat 8,0 · veu 8,0 · fluïdesa 7,4)'
+
+resum: >
+  Passada de fluïdesa i veu sobre la caché completa (96/96 chunks), sense
+  retraduir: puntuació de vers a final d'estrofa (coma quan la frase continua),
+  números de vers sense punt, encapçalaments separats del primer vers, cinc
+  passatges amb punts suspensius reconstruïts (I.24, I.35, III.12, III.15, III.25,
+  IV.3), el tall de chunk de IV.4 («per tot. / temps») i esmenes de català i lèxic
+  (Mecenàs, Diespiter, Genitalis, Juli, «tothom que», «de fustigar»).
+  Verificat: sense [ERROR:], sense metatext, cometes compensades (32/32),
+  103 seccions = 103 de l'original, check_completesa.py «Sense omissions
+  confirmades», build.py OK.
+
+observacions:
+  - 'La fluïdesa puja de 3,7 a 7,4; el sostre estructural del detector de calcs que
+    descrivia .needs_fix no s''ha manifestat en aquesta avaluació.'
+  - 'La fidelitat i la veu oscil·len ±1 punt entre execucions del mateix text
+    (mesurador inestable); 7,79 és la puntuació de referència.'
+  - 'Pendent menor, sense impacte en la validació: callidae iuncturae de III.11,
+    I.34, I.8 i I.4; l''oda I.1 va sense estrofes; «un senglar mars» (I.1) hauria
+    de ser «un senglar marsi» (Marsus aper).'

@@ -265,7 +265,7 @@ amb mi n'heu passat de pitjors, ara foragiteu amb vi les penes:
 [^6]: El Not és el vent del sud. Habitualment porta pluja, però aquí és «serè» (albus, literalment «blanc»): el vent que esvaeix els núvols.
 [^7]: Luci Munaci Planc, home polític i militar de l'època de les guerres civils, cònsol el 42 aC. Es creu que era originari de Tíbur o que hi tenia possessions.
 [^8]: Teucre, fill de Telamó, rei de Salamina, i germanastre d'Àiax. Va tornar de Troia sense el germà, que s'havia donat mort, i el pare el va desterrar. Va fundar a Xipre una nova Salamina, d'aquí el nom «ambigu» que l'oracle anuncia.
-[^9]: Lieu (Lyaeus, «el que deslliura») és un epítet de Bacus. Aquí designa el vi per metonímia. El pollancre era l'arbre d'Hèrcules, protector dels viatgers.
+[^9]: Lieu (Lyaeus, «el que deslliura») és un epítet de Bacus. Aquí designa el vi per metonímia. El pollancre era l'arbre d'Hèrcules, que segons alguns comentaristes protegia els viatgers.
 
 ## VIII
      Lídia, digues-me, per tots
@@ -1471,7 +1471,7 @@ et temen els vells gasius, i les pobres noies
 
 acabades de casar, no fos cas que el teu encís
 
-retardés el retorn dels marits.
+retingués els marits.
 
 ## IX
 No sempre rajen els aiguats dels núvols
@@ -2802,10 +2802,8 @@ grava un plany en memòria meva.»
 
 ## XII
 
-Pobres de les noies que no poden donar curs a l'amor ni amb el dolç
-
-ni ofegar en vi les penes, o defallir,
-
+Pobres de les noies que no poden donar curs a l'amor
+ni rentar les penes amb vi dolç, o defallir,
 esporuguides per les fuetades de la llengua d'un oncle.
 
 A tu, Neobule, el cistell te'l pren l'infant alat de Citera; les teles
@@ -2905,8 +2903,8 @@ i a les teves escandaloses aventures;
 ara que la mort ja et ve a prop amb els anys,
 deixa de jugar entre les donzelles
 i d'escampar boira sobre els estels lluents.
-Que una cosa li escaigui prou bé a Fòloe
-no vol pas dir que a tu no t'escaigui, Clòris:
+Si una cosa escau prou bé a Fòloe,
+també t'escau a tu, Clòris:
 
 Ta filla, amb més raó,
 assalta les cases dels joves,
