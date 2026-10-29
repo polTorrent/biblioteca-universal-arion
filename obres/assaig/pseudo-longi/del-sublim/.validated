@@ -1,0 +1,37 @@
+data: 2026-10-29
+puntuacio: 7.57/10
+supervisor: Hermes (avaluació dimensional Claude opus, subscripció, cost €0)
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.9/10
+
+avaluacio:
+  eina: sistema/scripts/avalua_obra_sencera.py (obra sencera, max_chars complet)
+  log: /tmp/delsublim-eval-20261029b.log
+  pesos: fidelitat 0.25 · veu 0.40 · fluidesa 0.35
+  aprovat_evaluador: false (el seu llindar intern és global 8.0 i veu 7.5)
+  llindar_publicacio: 7.0 — superat
+
+correccions_aplicades:
+  - 4 omissions restituïdes (9.14 final de l'Odissea com a comèdia de costums; 13.4 final del combat per la glòria; 16.2 frase principal i conclusió del jurament; 22.1 citació de Dionís de Focea en Heròdot)
+  - referent perdut a 2.3 («aprenem de l'art» en lloc de la divisió natura/art)
+  - 15.8: subordinada d'Orestes i comentari de Longí fora de cometes
+  - 9.12: són els herois els coneguts, no els qui sabien res
+  - 23.2 «inexperta» → «innumerable»; 23.1 sintaxi del nombre i «és a dir» tret
+  - 22.1 «elements irracionals» → «coses pel mig sense cap raó»; «caràcter» → «senyal»
+  - 10.7 ἀριστίνδην «criteri d'aristòcrata» → «escollint el bo i millor»
+  - 1.2 pregunta inventada treta; 9.10 «si això vols» i glossa «mentre els altres lluiten» tretes
+  - terminologia: σχῆμα unificat a «figura» (17.1-17.2), 18.1 ἔμπρακτος «eficaços»
+  - cometes 20.1-20.3: cada citació de Demòstenes tancada; l'anàlisi de Longí ja no queda dins la cita
+  - fluïdesa: 17.1/17.3/18.1/20.1/21.1 reescrits (períodes llargs, «organitzar en paral·lel», «com una associació», «els treia» → «trauria»)
+
+pendent_menor:
+  - 11 problemes de fidelitat de gravetat 1-2: «Ho són les riqueses» (τὸ μέγα τὸ μικρὸν φρονεῖν), ambigüitat de subjecte a 9.5, Hèctor en singular, «tan sovint com» (brida/esperó), «on són tancats els vents» (addició), περιλαμπόμενον omès, δείνωσις traduït de dues maneres, ἐπιβουλή «conspiració» (no «assetjament»), κατακορέστατος «el qui més en fa ús» (no «abusa»), «quan hi ha estupor» per la força aclaparadora del meravellós
+  - veu 7.0: per sota del mínim intern de l'avaluador (7.5); el text és fidel i fluid però el registre encara no té el pols de l'original grec
+
+observacions:
+  - Abans d'aquesta passada: 5,4/10 (6,0 · 6,0 · 4,3). La fluïdesa s'havia mesurat amb el detector de calcs antic, que capava la nota; amb la correcció del detector (commit 5669191b) el mateix text dona 7,5-7,9.
+  - check_completesa.py: «Sense omissions confirmades»; cap desviació sospitosa per capítol.
+  - 46 « = 46 » ; cap [ERROR:]; cap bloc de metadades del refinador.
