@@ -21,18 +21,25 @@ llibres: 3
 
 estadistiques:
   paraules_original: 20921
-  paraules_traduccio: 19041
+  paraules_traduccio: 25605
   notes: 0
   termes_glossari: 17
-  cobertura_percentatge: 45
+  cobertura_percentatge: 100
 
 revisio:
   estat: validat
   qualitat: 7.8
-  data_revisio: '2026-05-03'
+  data_revisio: '2026-10-29'
   comentari: >
-    Traducció validada amb qualitat acceptable (7.8/10). Cobertura 45%.
-    Problemes menors de format (capçaleres repetides) detectats però no crítics.
+    Traducció validada amb qualitat acceptable (7.8/10). Cobertura completa:
+    els 3 llibres i els 30 capítols de l'original hi són, amb ràtio de paraules
+    traducció/original d'1.20-1.25 per llibre (check_completesa: sense omissions).
+    El percentatge de cobertura antic (45%) era un fals positiu de la mètrica per
+    caràcters, que compara grec (molt compacte) amb català.
+    Consolidació 2026-10-29: eliminades 12 capçaleres duplicades ("## Llibre II" i
+    "### Capítol N" repetits), unificat "## Llibre III" i corregides 30 formes no
+    catalanes (appetició/apetició -> apetència, substència -> substància,
+    ingèner -> inengendrat, "el corb" [curvum] -> "el corbat").
     Glossari complet amb 17 termes filosòfics.
-    Verificació anti-al·lucinació: PASSAT (ratio 91.1%).
+    Verificació anti-al·lucinació: PASSAT (ratio 91.1% original; 122% per paraules).
   model_recomanat: claude-opus-4-7

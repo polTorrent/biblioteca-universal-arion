@@ -1,0 +1,39 @@
+data: 2026-10-29
+puntuacio: 7.8/10
+supervisor: Hermes (consolidació) + revisió LLM llama-3.3-70b
+
+dimensions:
+  completesa: 9.5/10
+  fidelitat: 7.8/10
+  catala: 7.5/10
+  glossari: 8/10
+  format: 9/10
+  metadata: 8.5/10
+
+base_de_la_puntuacio:
+  - "Global 7.8/10: avaluació vigent de l'obra (metadata revisio.qualitat), mantinguda."
+  - "Completesa 9.5: check_completesa.py — 3 llibres / 30 capítols, ràtio 1.20-1.25 per llibre, cap omissió."
+  - "Català 7.5: 30 formes no catalanes corregides; queden construccions rígides (calc del grec) en passatges argumentals."
+  - "Format 9: 12 capçaleres duplicades eliminades; capçalera unificada a '## Llibre III'."
+  - "Glossari 8: 18 termes (17 declarats a metadata) amb original, transliteració i definició."
+  - "Metadata 8.5: camps complets; cobertura_percentatge corregida (45% era fals positiu per caràcters)."
+
+correccions_aplicades:
+  - Eliminades 12 capçaleres duplicades ('## Llibre II' i '### Capítol N' repetits sense cos entre elles)
+  - "'## Llibre 3' unificat a '## Llibre III' per coherència amb els altres dos llibres"
+  - "appetició / appeticions / apetició (26) -> apetència / apetències; 'la apetència' -> l'apetència"
+  - "substència -> substància"
+  - "ingèner -> inengendrat (οὐδὲ ἀγέννητον)"
+  - "'el corb' (καμπύλον, curvum) -> 'el corbat' (4 casos)"
+
+verificacions:
+  - "pre_supervisio.py --json (amb LLM): llm_verdict OK, 0 issues"
+  - "check_completesa.py: sense omissions confirmades"
+  - "Estructura de traducció idèntica a original.md: 3 llibres, 30 capítols"
+  - "Cap bloc [ERROR:] ni text pendent en anglès/castellà"
+  - "Ràtio de paraules 25605/20921 = 122% (normal per a grec -> català)"
+
+observacions:
+  - "pre_supervisio calcula la cobertura per caràcters i dona 61.5% (fals positiu: el grec ocupa molt menys per paraula); la completesa real està verificada per paraules i per estructura."
+  - "pre_supervisio busca els camps title/author/source_language/category a l'arrel de metadata.yml, però l'esquema del projecte els té sota 'obra:' (titol/autor/llengua_original/categoria): els avisos de camps absents són falsos positius sistemàtics."
+  - "Pendent de millora (no bloqueja): revisió de calc sintàctic del grec en els passatges doxogràfics del Llibre I."
