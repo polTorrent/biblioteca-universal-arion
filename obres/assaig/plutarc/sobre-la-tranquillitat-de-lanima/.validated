@@ -1,0 +1,27 @@
+data: 2026-10-29
+puntuacio: 7.5/10
+supervisor: Hermes (consolidació automàtica; puntuació de la revisió del 2026-03-26)
+
+dimensions:
+  catala: revisat 2026-03-26 (qualitat 7.5)
+  fidelitat: verificada per mostreig (inici, mig i final) + check_completesa
+  glossari: 17 termes
+  format: notes.md independent amb 12 notes
+  metadata: completa (title, author, source_language, obra.*, revisio.*)
+
+correccions_aplicades:
+  - '[465a] Reescrita la frase sobre el tràgic Merop, que quedava penjada sense oració principal («…no has patit allò del tràgic Merop, ni com a aquell a qui…»): ara «…ni has estat fora de juí, com ell, per «la multitud que et felicitava», que és una de les passions naturals.»'
+
+verificacions:
+  - check_completesa.py → ratio paraules trad/orig 1.173, sense omissions confirmades
+  - traduccio.md sense blocs [ERROR:]
+  - final de la traducció coincideix amb el final de l'original (477f)
+  - cap text pendent en grec o en una altra llengua
+
+millores_recomanades:
+  - pre_supervisio.py calcula el percentatge de compleció en BYTES: amb originals en grec politònic (2 bytes/caràcter) dona fals positiu d'incompletesa (55.9 % aquí, quan la ràtio real de paraules és 117 %). No usar aquest camp per decidir retraduccions en llengües no llatines.
+
+observacions:
+  - Traducció completa i fidel del tractat de Plutarc (Moralia, Περὶ εὐθυμίας), amb cites d'Hesíode, Homer, Píndar i Carnèades ben resoltes.
+  - Prosa catalana fluida i adequada al registre didàctic-moral.
+  - Font original verificada a Wikisource grega.
