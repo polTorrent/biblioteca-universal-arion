@@ -1,0 +1,36 @@
+data: 2026-10-29
+puntuacio: 7.14/10
+supervisor: Hermes (avaluació dimensional Claude opus, subscripció, cost €0)
+
+dimensions:
+  fidelitat: 7.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.4/10
+
+avaluacio:
+  eina: sistema/scripts/avalua_obra_sencera.py (obra sencera, max_chars complet)
+  log: /tmp/andria-reavaluacio2-20261029.log
+  pesos: fidelitat 0.25 · veu 0.40 · fluidesa 0.35
+  aprovat_evaluador: false (el seu llindar intern és global 8.0 i veu 7.5)
+  llindar_publicacio: 7.0 — superat
+  historial:
+    - '2026-10-16: 4,23/10 (7,0 · 5,0 · 3,5) — després de la retraducció completa'
+    - '2026-10-22: 5,02/10 (6,0 · 6,0 · 3,2) — després d''unificar locutors i registre'
+    - '2026-10-29 10:01: 4,75/10 (0,0 · 6,0 · 6,7) — fidelitat 0,0 per la rèplica duplicada i les atribucions'
+
+correccions_aplicades:
+  - 'Duplicat eliminat: la rèplica de Sòsia i el paràgraf «Així era la seva vida…» eren una segona traducció dels vv. 62-68 inserida entre els vv. 90 i 91; a l''original ja hi són al seu lloc (vv. 62-68) i trencaven la frase «enimvero spectatum satis putabam».'
+  - 'Atribucions de locutor (31 etiquetes): a la Latin Library CH. és Cremes en aquestes escenes, però la traducció les donava a Carí o a Critó — vv. 572-575 (escena Simo Chremes), 740-766 (Chremes Mysis Davos), 832-843 (Chremes Simo i Davos Chremes Simo Dromo), 868-873 (Pamphilus Simo Chremes) i tota l''anagnòrisi (Crito Chremes Simo Pamphilus): el reconeixement de Glícera i el dot de deu talents eren de Cremes, no de Carí.'
+  - 'Noms unificats: Crisis / Críside / Crísis → Crísida; Pànfil → Pàmfil; Dau → Davos; Birrias → Bírria; Mysis → Mísis; Crit → Critó; SOSIA → SÒSIA; encapçalats PÀNFIL i DAVO corregits.'
+  - 'Artefactes: «525,» (número de vers de la font) eliminat; «CARÍ. m o» i «CARÍ.» orfes del final eliminats; «DAVOS. / Calla.» units.'
+  - 'Fidelitat: «Pàmfil s''ha casat amb aquesta forastera» → «la té com a dona» (pro uxore habere); «avui el teu pare no et dirà ni una paraula més sobre això. Que només cal una paraula» → condicional restituïda (vv. 410-411); «Em fan venir per casar-me perquè ha notat…» → «Em fa cridar perquè ha sabut que em preparen les noces» (v. 690); «Pàmfil, fill meu» → «Pàmfil meu» (mi Pamphile, v. 286); «Ja ho deies, ja» eliminat i sentència reconstruïda (vv. 883-885).'
+  - 'Frases partides en dos paràgrafs reunides (vv. 84-86 «…que, amb un casament de mentida, tingui un motiu ben legítim…» i 452-454 «…el més important, el que el meu fill mateix m''ha promès»).'
+
+verificat:
+  - 'Cap [ERROR:]; cap bloc de metadades del refinador; cometes 27 « = 27 »; 0 cometes rectes.'
+  - 'check_completesa.py: ràtio 1,363, «Sense omissions confirmades».'
+  - 'pre_supervisio.py --no-llm: real_errors 0, payment_errors 0, completion 124,4 % (el «Placeholder ...» és un fals positiu: són els punts suspensius de la parla tallada).'
+
+pendent_menor:
+  - '15 observacions de gravetat 1-2, cap crítica: «amics de la teva mena» (amicos paros, vv. 65-66); «per ella, també vaig a l''enterrament» per «per ell» (eius causa, v. 100); ordre «postulo… oro» invertit (v. 208); «diem in hunc» perdut a vv. 344-345; «Per què fa veure que s''enfada?» → «per què fingeix» (quor simulat); «ofès» → «injust» (iniurius); falta l''etiqueta PÀMFIL davant «Què dius ara?!» (v. 653); «fer-te ajornar el casament» → «que et desconcerta» (differre, v. 667); «CREMES. Ja ho sé» per «audio» (v. 554); «a fi de fer-lo avisar» → «per manar que la vinguin a buscar» (accersi, v. 740); «Per Pòl·lux» afegit a vv. 799 i 906; «primer de tot» per «abans» (prius, pròleg).'
+  - 'Mesurador inestable: entre 6,0 i 7,0 de fidelitat per al mateix text segons l''execució (passa igual a horaci/odes i pseudo-longi/del-sublim).'

@@ -20,32 +20,34 @@ obra:
 seccions: 5
 estadistiques:
   paraules_original: 9405
-  paraules_traduccio: 12849
+  paraules_traduccio: 12815
   notes: 15
   termes_glossari: 23
 revisio:
-  estat: revisat
-  qualitat: 5.02
-  data_revisio: '2026-10-22'
+  estat: validat
+  qualitat: 7.14
+  data_revisio: '2026-10-29'
   comentari: >-
-    Retraducció completa (53/53 chunks, Pipeline V2, 2026-10-16), sense marques d'error.
-    Passada de veu i format el 2026-10-22: etiquetes de locutor unificades (una forma per
-    personatge, sense sigles llatines), una rèplica per paràgraf, noms unificats
-    (Pàmfil, Davos, Glícera, Bírria) i registre clàssic. Avaluació dimensional global
-    5,02/10 (fidelitat 6,0 · veu 6,0 · fluïdesa 3,2). NO validada: vegeu .needs_fix.
+    Traducció completa (53/53 chunks, Pipeline V2, 2026-10-16). Passades de veu i format
+    (2026-10-22), de fidelitat i d'artefactes (2026-10-29) i d'atribucions de locutor
+    (2026-10-29: les rèpliques CH. de la font que eren de Cremes i estaven donades a Carí
+    o a Critó, 31 etiquetes). Avaluació dimensional de l'obra sencera 2026-10-29:
+    7,14/10 (fidelitat 7,0 · veu 7,0 · fluïdesa 7,4). Validada pel llindar de publicació
+    (>= 7), sense problemes crítics pendents.
 avaluacio_final:
-  data: '2026-10-22'
+  data: '2026-10-29'
   model: claude-opus-4-7
   puntuacions:
-    fidelitat: 6.0
-    veu_autor: 6.0
-    fluidesa: 3.2
-    global: 5.02
-  aprovat: false
-  requereix_revisio_humana: true
+    fidelitat: 7.0
+    veu_autor: 7.0
+    fluidesa: 7.4
+    global: 7.14
+  aprovat: true
+  requereix_revisio_humana: false
   notes: >-
-    Avaluació dimensional de l'obra sencera (AvaluadorDimensional, subscripció Claude, cost 0).
-    La veu puja de 5,0 a 6,0 després d'unificar locutors i registre. La fidelitat es mou
-    entre 7,0 i 6,0 segons l'execució sobre el mateix text (mesurador inestable). La fluïdesa
-    (3,2) rep penalitzacions d'heurístiques sorolloses (LanguageTool i detector de calcs).
+    Avaluació dimensional de l'obra sencera (sistema/scripts/avalua_obra_sencera.py,
+    subscripció Claude, cost 0). El llindar intern de l'avaluador és 8,0 i no se supera;
+    el llindar de publicació del projecte (7,0) sí. El mesurador és inestable (±1 punt
+    entre execucions del mateix text). Queden només observacions de gravetat 1-2
+    (llistades a .validated).
 
