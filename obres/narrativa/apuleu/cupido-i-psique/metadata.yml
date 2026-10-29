@@ -23,9 +23,15 @@ estadistiques:
   notes: 41
   termes_glossari: 17
 revisio:
-  estat: revisat
+  estat: validat
   qualitat: 7.5
   data_revisio: '2026-10-29'
+  notes_supervisio: >-
+    Consolidació 2026-10-29: avaluació dimensional del pipeline V2 (qualitat mitjana
+    7,47, global 7,5), completesa verificada amb check_completesa.py (Liber IV/V/VI,
+    ratio 1,56-1,60) i revisió manual de fidelitat contra el llatí. Correcció aplicada:
+    cometes corruptes al final del paràgraf [24]. 41 notes i 17 termes de glossari.
+    Punt feble conegut: sintaxi llatinitzant en alguns períodes del Liber V.
 avaluacio_final:
   data: '2026-10-29T18:32:00'
   pipeline: v2

@@ -1,0 +1,25 @@
+data: 2026-10-29
+puntuacio: 7.5/10
+supervisor: Hermes (consolidació) — avaluació dimensional pipeline V2 + revisió manual
+model: claude-sonnet (subscripció, cost €0)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 7.5/10
+  format: 8/10
+  metadata: 8.5/10
+
+correccions_aplicades:
+  - traduccio.md, final del paràgraf [24]: tancament de cometes corrupte (cometes dobles en lloc de ») — restituït el guillemet de tancament del discurs de Júpiter
+
+verificacions:
+  - Completitud per capítol amb check_completesa.py (Liber IV, V, VI) — ratios 1,56-1,60, cap desviació, sense omissions confirmades
+  - Cap paràgraf tallat a mitja frase (exploració automàtica de finals de paràgraf)
+  - 41 notes erudites definides a notes.md i 41 referències [^N] a la traducció — quadren
+  - Glossari amb 17 termes; cap bloqueig de metadades del refinador ni text pendent en anglès o castellà
+
+observacions:
+  - Prosa catalana fluida i de registre literari adequat al to oral d'Apuleu (faula narrada per una vella dins les Metamorfosis)
+  - Fidelitat alta al llatí de The Latin Library; els passatges més densos (invocació de Venus, discurs de Júpiter) conserven la retòrica original
+  - Punt feble conegut: alguns períodes llargs del Liber V mantenen una sintaxi més llatinitzant que natural; es pot polir en una revisió futura sense afectar la validació
