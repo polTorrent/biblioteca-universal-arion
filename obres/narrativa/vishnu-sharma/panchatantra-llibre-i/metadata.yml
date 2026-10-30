@@ -8,6 +8,7 @@ obra:
   any_traduccio: 2026
   llengua_original: sànscrit
   llengua_font: anglès
+  llengua_intermedia: anglès
   descripcio: 'Llibre I del Panchatantra: ''La pèrdua dels amics'' (Mitrabheda). Col·lecció
     de faules i contes encadenats sobre la intriga, l''amistat i la traïció, amb morals
     en vers.'
@@ -18,9 +19,9 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 40464
-  paraules_traduccio: 12723
+  paraules_traduccio: 42818
   notes: 0
-  termes_glossari: 0
+  termes_glossari: 24
 revisio:
   estat: revisat
   qualitat: 0.0

@@ -1,14 +1,7 @@
 # Panchatantra (Llibre I: Mitrabheda)
 *Vishnu Sharma*
 
-Traduït del sànscrit per Biblioteca Arion
-
----
-
-# Panchatantra (Llibre I: Mitrabheda)
-*Vishnu Sharma*
-
-Traduït del sànscrit per Biblioteca Arion
+Traducció catalana de la versió anglesa d'Arthur W. Ryder (1925), domini públic.
 
 ---
 
