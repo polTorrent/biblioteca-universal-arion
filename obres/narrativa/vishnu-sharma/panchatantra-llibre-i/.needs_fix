@@ -38,8 +38,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; **capítol 4 FET sencer
    (19/19 gaps, 22 blocs rimats)**; **capítol 5 FET sencer (5/5 gaps, 5 blocs
    rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
-   sencer (7/7 estrofes, 34 versos)**; queden els capítols 8-34 (vegeu «Progrés»
-   avall).
+   sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
+   40 versos rimats)**; queden els capítols 9-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -69,6 +69,47 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 12a tongada)
+
+**Fet: capítol 8 — «El lleó i el moltó» ACABAT — 11/11 gaps, 40 versos rimats.**
+
+- **Mapa (el detector divergeix: 10 gaps a l'original i 11 a la traducció).** Dos gaps
+  de l'original porten dos quatrains separats per una línia de prosa: O4 = prosa
+  «To this the blessèd one replied…» entre els quatrains de 2031-2037 i 2043-2050, i
+  O9 = «And another thing…» entre 2113-2119 i 2125-2131. A més, O1 (1990-1992) i
+  O5 (2062-2064) són fragments de dos versos amb la cua «and the rest of it."» en
+  prosa, que a la traducció ja és línia pròpia («i tota la resta.» / «i la resta.»).
+  Mapa verificat llegint els parells: **T1=O1, T2=O2, T3=O3, T4=O4a, T5=O4b, T6=O5,
+  T7=O6, T8=O7, T9=O8, T10=O9a, T11=O9b**.
+- **Eina nova:** `/home/jo/scripts/pancha_cap8_vers.py`, amb RANGS de línies del
+  fitxer `original.md` (1990-1992, 2007-2013, 2019-2025, 2031-2037, 2043-2050,
+  2062-2064, 2077-2083, 2089-2095, 2101-2107, 2113-2119, 2125-2131), sense la prosa
+  de 2040, 2053 i 2122 ni les cues «and the rest of it».
+- **Retocs manuals (5)** a `/home/jo/scripts/pancha_retocs_12a.py`: G4 «d'aquella
+  baixa qualitat» (calc abstracte i rima fluixa) → «de fer res que li doni menyspreu /
+  … ni de baixar en l'estima que li té l'amo seu» (menyspreu/seu); G5 «fora de la
+  casa» desplaçava 'erase from service' → «mentre no foragiti del servei / la gent
+  cruel i de molt mala llei» (servei/llei), i fora «mala raça»; G6 «qui va al combat»
+  no deia 'fights before' i no rimava → «qui combat massa aviat / … no ha pesat…,»;
+  G9 «valent-se d'altra mà» (calc de 'vicariously') → «a costa d'un altre»; G10
+  «acera't el cor» no és català genuí → «fes-te d'acer el cor, sense pietat» (manté
+  la rima amb ensucrat).
+- **Rima comprovada bloc a bloc:** G1 necessitat/amagat · G2 servent/gent +
+  estimat/acabat · G3 contents/servents + honor/cor · G4 menyspreu/seu · G5 bé/té +
+  servei/llei · G6 aviat/pesat · G7 assentat/serrat · G8 llegit/esperit · G9
+  brutor/horror · G10 ensucrat/pietat · G11 avantatge/boscatge.
+- **Puntuació de cites:** el model va tancar amb punt els blocs que a Ryder no tanquen
+  la citació (G2 i G5). S'ha deixat així per fidelitat a l'original; el capítol queda
+  equilibrat (28 « i 28 »).
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; `detecta_gaps_pancha.py` → 11
+  gaps a la traducció (mapa correcte) i 10 a l'original; `pre_supervisio --no-llm` →
+  cobertura 103,7%, acció SUPERVISAR (cap error crític); `check_completesa.py` → cap
+  capítol amb desviació sospitosa, sense omissions.
+
+**Següent tongada: capítol 9 — «Smart, el xacal» (22 gaps i 129 línies a l'original,
+21 gaps i 125 a la traducció).** És el capítol més gran després del 2 i el 10: cal
+llegir els parells i fer servir `--mapa` o un `pancha_cap9_vers.py` amb rangs.
 
 ## Progrés de la passada de vers (2026-10-30, 11a tongada)
 

@@ -1232,8 +1232,8 @@ Però uns dies després el lleó va veure el mateix moltó menjant herba a terra
 
 «I per això dic:
 
-Els pobres tenen més motiu que ningú
-per menjar amagats,
+Els pobres tenen més necessitat
+que ningú de menjar d'amagat,
 
 i tota la resta.»
 
@@ -1243,31 +1243,31 @@ Mentre parlaven així, el missatger de Vishnu va tornar i va dir: «Garuda, el s
 
 Quan Vishnu va saber per boca del missatger que Garuda fingia ira, va pensar: «Ai, està terriblement enfadat. Aniré, doncs, jo mateix a parlar-li i el tornaré amb tots els honors. Perquè diu el proverbi:
 
-No avergonyeixis el servidor
-que és valent, lleial i de bona sang;
-estima'l sempre com un fill
-si vols que et faci bé la feina.
+No avergonyeixis el servent
+de vàlua, lleial i de noble gent;
+mima'l sempre com un fill estimat
+si vols el teu afer ben acabat.
 
 I encara:
 
-Els amos plenament satisfets
-paguen afalagant l'orgull;
-els servidors, per aquest preu d'honor,
-lliuren la vida de bon grat.»
+Els amos, plenament contents,
+paguen omplint d'orgull els servents;
+i ells, per tal paga d'honor,
+lliuren la vida amb tot el cor.»
 
 Presa aquesta decisió, va córrer a casa de Garuda. Garuda, en veure el seu senyor com a visita a casa seva, va abaixar els ulls amb modèstia, es va inclinar fins a terra i va dir: «Oh, Benaurat, l'oceà, envanit pel privilegi de ser el vostre jaç, ha robat —mireu!— els ous del meu servent, i així m'ha cobert de vergonya. Per respecte al Benaurat, he anat ajornant el càstig. Però si ningú no hi posa remei, avui mateix el convertiré en terra eixuta. Perquè diu el proverbi:
 
-El servent lleial prefereix morir
-que fer coses de tan baixa mena
-que la gent vulgar el miri amb menyspreu
-i l'amo el tingui en menys estima.»
+El servent lleial mor, però defuig
+de fer res que li doni menyspreu
+entre la gent corrent, ni de baixar
+en l'estima que li té l'amo seu.»
 
 El Benaurat li va respondre: «Fill de Vinata, tens raó en el que dius. Perquè
 
-els savis diuen que l'amo ha de respondre
-de les culpes del servent,
-mentre no hagi allunyat del seu servei
-la gent cruel i roïna.
+Que l'amo pagui, diu la gent de bé,
+els crims comesos pel criat que té,
+mentre no foragiti del servei
+la gent cruel i de molt mala llei.
 
 Vine, doncs: recuperarem els ous de l'oceà, acontentarem el corriol i després partirem cap a la ciutat celestial, a ocupar-nos dels afers dels déus.» Garuda hi va consentir. El Benaurat va renyar l'oceà, va posar la sageta de foc a l'arc i va dir: «Malvat, torna els ous al corriol. Si no, et convertiré en terra eixuta.»
 
@@ -1275,8 +1275,8 @@ En sentir-ho, l'oceà, mentre tot el seu seguici tremolava d'espant, va agafar e
 
 «I per això dic:
 
-Perd els combats qui combat abans
-de mesurar la força de l'enemic…, 
+Perd el combat qui combat massa aviat
+si abans la força enemiga no ha pesat…, 
 
 i la resta.»
 
@@ -1284,38 +1284,38 @@ Quan Vivaç va entendre la situació, va preguntar a Víctor: «Digues-me, compa
 
 Aleshores Víctor va anar a veure Descarat, que li va preguntar: «Què has aconseguit?» «Ja els he posat l'un contra l'altre», va respondre. «De debò que ho has fet?», va dir Descarat. I Víctor va contestar: «El resultat t'ho dirà.» «Ja ho crec», va dir Descarat, «no m'estranya. Perquè diu el proverbi:
 
-Un pla ben tramat de discòrdia
-sacseja la prudència més ferma,
-com l'aigua, que no para de córrer,
-esquerda les roques apilonades de la muntanya.»
+Un ardit ben pensat per desunir
+sacseja el seny més ferm i assentat,
+com les riuades, sense parar,
+esberlen els rocs apinyats del serrat.»
 
 Víctor va continuar: «Qui ha provocat una desavinença no ha de deixar de buscar-hi el seu profit. Com diu el vers:
 
-Qui es llegeix tots els llibres
-i els entén, però no mira
-el seu profit, ha estudiat debades:
-els llibres li són només fatiga de l'esperit.»
+Qui llegeix tots els llibres i els entén
+però al seu profit no para esment,
+aprèn en va: els llibres que ha llegit
+li són només fatiga de l'esperit.»
 
 «Però, en el fons», va dir Descarat, «no existeix cap profit personal. Perquè
 
-Com que s'hi enganxen cucs, brutícia i cendra,
-el cos és una cosa repugnant.
-Quin art de governar hi ha, doncs,
-en fer-li mal per mitjà d'altri?»
+Com que s'hi arrapen cucs, cendra i brutor,
+el cos és cosa de fàstic i d'horror;
+quin art de govern, doncs, és el que fa
+mal a aquest cos a costa d'un altre?»
 
 «Ah», va respondre Víctor, «no entens els viaranys de l'art de governar, el suport principal de l'ofici de conseller. Sobre això hi ha un vers:
 
-Tingues la paraula dolça com el sucre
-i el cor d'acer, sense pietat.
-No vacil·lis ni un instant:
-els greuges es paguen amb la mort.
+Que el teu parlar sigui ensucrat;
+fes-te d'acer el cor, sense pietat;
+mai no prenguis un alè incert:
+paga amb la mort el greuge sofert.
 
 I encara una altra cosa. Aquest Vivaç, fins i tot mort, ens servirà d'aliment. Perquè ja ho saps,
 
 El savi que fa mal a un altre
-per buscar el seu propi profit
-ha de mantenir els plans en secret,
-com Astut al bosc.»
+cercant el seu propi avantatge,
+ha de guardar els plans secrets,
+com va fer Astut al boscatge.»
 
 «I això, com va ser?», va preguntar Descarat. I Víctor va contar la història de
 
