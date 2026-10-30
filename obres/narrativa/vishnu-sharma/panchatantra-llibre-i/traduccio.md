@@ -840,21 +840,21 @@ MERCADER DENTFORT
 
 Hi ha a la terra una ciutat anomenada Ciutat Creixent. Hi vivia un mercader, Dentfort, que governava tota l'administració. Mentre es va fer càrrec dels afers de la ciutat i dels de palau, tots els habitants van estar contents. Per què allargar-ho? Mai ningú no havia vist ni sentit parlar d'un home tan espavilat. Per això el refrany diu, i amb molta raó:
 
-Si serveix el rei, el poble no el pot veure;
-si fa de poble, el príncep el maleeix.
-I com que els interessos en joc
-són del tot contraris,
-costa de trobar un administrador
-que faci guanyar tots dos bàndols.
+Si vetlla pel rei, el poble l'avorreix;
+si és del poble, el príncep el maleeix.
+I com que aquests interessos en lluita
+són del tot, de soca-rel, contraris,
+costa trobar un administrador
+que faci vèncer els dos adversaris.
 
 Estant ell en aquest càrrec, un dia va casar una filla. Va convidar a les noces tots els ciutadans i el seguici del rei, els va fer molts honors, els va donar un gran banquet i els va obsequiar amb vestits i altres presents. Quan les noces van acabar, va acompanyar el rei a palau amb les seves dames i li va mostrar tota mena de respecte.
 
 El rei tenia un criat de la neteja, de nom Brau, que es va asseure en un lloc que no li corresponia, i això dins el mateix palau i davant el mestre del rei. Dentfort li va clavar una bofetada i el va fer fora. Des d'aquell moment l'afront va coure tant a Brau, enfonsat dins seu, que ni de nit no tenia repòs. Però es deia: «Al capdavall, per què m'he de consumir? No en trec res. No hi ha manera que li faci mal. I té raó el que diu:
 
-No covis desitjos de venjança,
-enrabiat i sense vergonya, si no pots fer mal:
-el cigró que bota dins la paella
-no la trencarà mai.»
+No vulguis, irat i sense vergonya,
+fer mal, si no ets capaç de fer-ne:
+el cigró que bota no fa estella
+a la paella.»
 
 Un matí, escombrant prop del llit on el rei jeia mig despert, va dir: «Quin descaro! Dentfort besa la reina!». Quan el rei ho va sentir, es va aixecar d'una revolada i va cridar: «Vine, vine, Brau! És veritat això que remugaves? Dentfort ha besat la reina?»
 
@@ -862,67 +862,67 @@ Un matí, escombrant prop del llit on el rei jeia mig despert, va dir: «Quin de
 
 Però el rei, gelós, va pensar: «És cert que ell entra i surt de palau a plaer. Dentfort també. Potser sí que el va veure abraçant la reina. Perquè el refrany ho diu:
 
-Tot allò que un home desitja, veu o fa
-en ple dia,
-se'n recorda i ho dirà o ho farà
-adormit de nit.
+Tot el que l'home vol i veu
+i el que a ple dia fa,
+hi pensa encara, i adormit, de nit,
+tot ho dirà i ho farà.
 
 I també:
 
-Tots els secrets, bons o dolents,
-que els homes guarden al pit,
-es revelen aviat quan són beguts
-o parlen en somnis.
+Els secrets, bons o dolents,
+que l'home guarda en el pit,
+els esbomba aviat si va begut
+o si enraona adormit.
 
 Sigui com sigui, quin dubte pot haver-hi quan es tracta d'una dona?
 
-Amb un, fa petar la xerrada;
-amb un altre, fa l'ullet;
-al tercer se'l guarda al cor:
-a qui estima prou per no fer-li mal?
+Amb l'un fa safareig amb gran art;
+amb l'altre juga a fer-se l'ullet;
+un tercer se'l guarda dins del cor:
+a qui estima prou per fer-li mal?
 
 I també:
 
-El foc afamat s'afartarà de llenya,
-el mar assedegat s'afartarà de rius,
-la Mort s'afartarà de vides,
-abans que la coqueta s'afarti d'homes.
+El foc famèlic, de llenya, es saciarà;
+de rius, el desig del mar; i de vida,
+la Mort, el dia que la coqueta ja
+dels homes en vagi prou servida.
 
-Sense ocasió, sense racó fosc,
-sense ningú que la festegi:
-llavors, savi venerable,
-trobaràs una dona fidel.
+Ni una ocasió, ni un racó fosc,
+ni un home que la vingui a festejar:
+llavors, oh savi, pots comptar
+que la dona és de fiar.
 
 I encara més:
 
-L'ase que es pensa:
-"La meva estimada m'estima",
-el té ella a la mà per sempre:
-és un ocell domèstic.»
+L'ase que es pensa, refiat:
+“La meva amada m'estima”,
+viu sempre sotmès al seu dictat:
+és un ocell domesticat.»
 
 Després de tots aquests planys, va retirar a Dentfort el seu favor a l'instant. Per no fer-ho llarg, li va prohibir l'entrada a la cort.
 
 Quan Dentfort va veure que el monarca li havia retirat de cop el favor, va pensar: «Ai, pobre de mi! Té seny aquesta estrofa:
 
-A qui no fa orgullós la fortuna?
-A qui no abat la mort?
+A qui la fortuna no fa orgullós?
+I a qui la mort no abat?
 Quin llibertí no troba en les passions
-un dolor que no s'acaba mai?
-Quin captaire pot tenir dignitat?
-Quin cor no fereix una dona?
-Qui cau a les mans de canalles i se'n surt sa i estalvi?
-Qui és l'estimat dels reis?»
+un dolor mai acabat?
+Quin captaire pot ser digne?
+Quin cor cap dona no ha fiblat?
+Qui cau en mans de brètols i en surt sencer?
+Qui dels reis és estimat?»
 
 I encara:
 
-Qui ha vist mai, qui ha sentit dir
-que un jugador digui la veritat,
-que un corb sigui net i polit,
-que una dona sigui lenta en amors,
-que una serp tingui bon cor,
-que un eunuc tingui coratge,
-que un borratxo estimi la ciència,
-que un rei s'aliï amb amics?
+Qui ha vist mai, qui n'ha sentit a dir:
+un tafur que parli sense mentir,
+un corb que vagi net i endreçat,
+una dona d'amor reposat,
+una serp que tingui bon cor,
+un eunuc que no conegui la por,
+un borratxo que estimi la ciència,
+o un rei en aliança amb els amics?
 
 I jo, en canvi, mai no he fet cap acte hostil contra el rei, ni contra ningú més, ni en somnis ni de paraula. Per què, doncs, em retira el rei el seu favor?
 
@@ -930,21 +930,21 @@ Un dia, Brau, l'escombriaire, va veure Dentfort aturat a la porta del palau i va
 
 Dentfort, en sentir-ho, va pensar: «Ja ho veig. Això és cosa de Brau. Té raó, el proverbi:
 
-Per ximple, roí i sense amor propi que sigui,
-el servent que viu a l'ombra del rei
-sempre té l'honor ben guardat.
-Per covard de mena i per mesquí que sigui,
-un criat del rei sap girar-se
-contra l'afront de qualsevol.»
+Per ximple, vil i sense orgull que sigui,
+el servidor que el rei té al costat
+vol veure el seu honor ben reparat.
+Per covard i mesquí que l'hagin fet,
+un criat del rei bé que es ressent
+de l'afront de qualsevol de la gent.»
 
 Després de plànyer-se així, se'n va tornar a casa, avergonyit i amb el cor regirat. Al vespre va fer cridar Brau, li va donar dues peces de roba com a present d'honor i li va dir: «Bon home, jo no et vaig fer fora per ordre del rei. Et vaig humiliar perquè et vaig veure, davant del capellà de la cort, assegut on no et corresponia.»
 
 Brau va rebre les dues peces de roba com si fossin el regne del cel i, ple de satisfacció, va dir: «Amic mercader, et perdono. Aviat veuràs què val l'honor que em fa el rei amb el seu favor i totes aquestes coses.» I se'n va anar content com unes pasqües. Perquè la saviesa popular ho diu bé:
 
-Un no res l'enlaira,
-un no res l'enfonsa:
-entre la biga de la balança i el brètol
-no hi ha cap diferència.
+Un no-res l'enfila enlaire,
+un no-res el fa davallar:
+entre el braç de la balança i el bergant,
+res no els pot diferenciar.
 
 L'endemà, Brau va entrar al palau i es va posar a escombrar. I mentre el rei jeia mig despert, va dir: «Quin enginy! Quan el nostre rei fa de ventre, es menja un cogombre.»
 
@@ -958,8 +958,8 @@ Després de donar-hi voltes per tots els cantons, va fer cridar Dentfort, el va 
 
 «I per això dic:
 
-Qui sigui massa altiu per a retre
-als servents del rei l'honor degut,. . . .
+Qui per massa orgull no ha retut
+als servents del rei l'honor degut, . . . .
 
 i la resta.» «Amic meu», va dir Vivaç, «el teu raonament és ben convincent. Que sigui com dius.»
 
@@ -973,62 +973,62 @@ Així passava el temps, i l'afecte mutu dels dos creixia cada dia. Vivaç, que h
 
 Amb això, tots els altres animals del seguici van quedar apartats. Als dos xacals, ni tan sols els deixaven entrar. I encara més: com que ja no tenien la bravura del lleó, tota la colla, els dos xacals inclosos, passava una fam terrible i s'arraulia plegada. Com diu el refrany:
 
-Un rei pot ser altiu i de bon llinatge,
-però veurà com els servents abandonen
-una cort on no es guanya cap premi,
-com els ocells un arbre eixut.
+Un rei, per altiu i ben nascut,
+veurà fugir els seus servents
+d'una cort on no es guanya res,
+com els ocells de l'arbre eixut.
 
 I també:
 
-Poden ser homes d'honor,
-poden ser fidels i devots,
-però els servents deixen el monarca
-que s'oblida de la paga.
+Ja poden ser homes d'honor,
+ja poden ser ben lleials:
+els servents abandonen el rei
+que s'oblida dels jornals.
 
 En canvi:
 
-El rei pot renyar,
-que els servents es queden,
-si només paga
-el dia que toca.
+Encara que renyi el rei,
+els servents no deixen el servei
+sempre que el dia assenyalat
+el sou els hagi pagat.
 
 De fet, tots els éssers d'aquest món, amb l'afalac o amb algun dels altres tres recursos, viuen menjant-se els uns als altres. Per exemple:
 
-Alguns es mengen els països: són els reis;
-els metges, els qui pateixen malalties;
-els mercaders, els qui compren;
-i els savis, els ignorants.
+Uns mengen terres: són els reis;
+els metges, qui el mal va turmentant;
+els mercaders, qui els va comprant;
+i els savis, l'ignorant.
 
-Els casats són l'àpat del clergat;
-els lladres devoren els imprudents;
-les coquetes, els seus amants impacients;
-i el Treball ens menja a tots.
+Els casats, pastura del clergat;
+el lladre devora el descuidat;
+la coqueta, l'amant abrandat;
+i a tots ens menja el Treball.
 
-Parem paranys plens d'engany,
-aguaitem nit i dia,
-i quan se'ns presenta l'ocasió,
-cacem com el peix gros el petit.
+Paren paranys de falsia,
+aguaiten de nit i de dia
+i, si l'ocasió hi és, fan presa
+com el peix gros fa del menut.
 
 Ara Descarat i Víctor, privats del favor del seu amo, van fer consell, perquè la fam els estrenyia la gola. Víctor va dir: «Descarat, noble amic, em sembla que tots dos hem perdut la feina. Rovell gaudeix tant de la conversa de Vivaç que deixa de banda els seus deures. I tota la cort s'ha escampat cap a totes bandes. Què hem de fer?»
 
 Descarat va respondre: «Encara que l'amo no segueixi el teu consell, has d'advertir-lo perquè corregeixi els seus errors. Perquè diu el refrany:
 
-Els bons consellers han d'avisar el rei
-encara que no en faci cas
-(com Vidura va avisar el monarca cec)
-perquè deixi el mal camí.
+El bon conseller ha d'avisar
+el rei, encara que no el vulgui escoltar,
+com Vidura va gosar parlar
+perquè el mal obrar deixés estar.
 
 I també:
 
-Ni el bon conseller ni el bon cornac no han d'esquivar
-el rei o l'elefant que es desbocan.»
+Bon conseller i bon cornac no esquiven
+el rei o l'elefant quan s'abriven.»
 
 A més, en presentar aquest mastegaherbes al nostre senyor, remenaves brases vives.» I Víctor va respondre: «Tens raó. La culpa és meva, no del senyor. Com diu la dita:
 
-El xacal enmig dels moltons,
-els qui Juny va enredar,
-l'amic que es fica on no el demanen:
-cadascun es va condemnar.»
+El xacal a la lluita dels moltons,
+nosaltres, quan Juny ens va enredar,
+l'amic que es fica on ningú no el crida:
+tocàvem un son que ens va condemnar.»
 
 «Com va anar, això?», va preguntar Descarat. I Víctor va explicar tres històries en una, que es titula
 

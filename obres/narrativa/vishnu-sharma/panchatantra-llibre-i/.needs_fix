@@ -35,8 +35,8 @@ JSON parsejable; cal llegir-la amb prudència.
    dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
    literària del vers (metre i rima) mantenint el sentit.
    → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
-   **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; queden els capítols 4-34
-   (vegeu «Progrés» avall).
+   **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; **capítol 4 FET sencer
+   (19/19 gaps, 22 blocs rimats)**; queden els capítols 5-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -66,6 +66,33 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 8a tongada)
+
+**Fet: capítol 4 — «Merchant Strong-Tooth» ACABAT — 19/19 gaps, 22 blocs rimats.**
+
+- **Eina:** `/home/jo/scripts/pancha_cap4_vers.py`, com la del capítol 3 (rangs de línies
+  de l'original), però amb mapa propi perquè aquí les fronteres divergeixen encara que
+  els comptes coincideixin (19/19): el gap 4 de la traducció només cobreix la primera
+  meitat del gap 4 de l'original (la resta és el gap 5 de la traducció), i el gap 13 de
+  l'original queda partit entre els gaps 14 i 15 de la traducció. Mapa verificat
+  llegint els parells, 1-based sobre les 99 línies de vers (100-101 són el títol
+  «GODLY AND JUNE» i un separador, exclosos):
+  `1:1-8, 2:9-12, 3:13-16, 4:17-20, 5:21-25, 6:26-33, 7:34-37, 8:38-45, 9:46-53,
+  10:54-59, 11:60-63, 12:64-65, 13:66-69, 14:70-73, 15:74-78, 16:79-90, 17:91-93,
+  18:94-95, 19:96-99`.
+- **Retocs manuals (8)** a `/home/jo/scripts/pancha_retocs_8a.py` + `pancha_retoc_g2.py`
+  (aquest darrer per un problema d'UTF-8 en escriure el primer fitxer): G2 i G13 i G17
+  i G6 b2 sense cap rima (reescrits: estella/paella, nascut/eixut, monorime en -ar,
+  festejar/comptar/fer-se de fiar), «primor» → «amb gran art», «Twixt» → «entre»,
+  cometes interiors “” a G7 i rima final de G19 (condemnar).
+- Comprovat: `detecta_gaps_pancha.py` → capítol 4 amb 19 gaps a tots dos textos;
+  0 `[ERROR:`, 0 restes d'anglès al capítol; `pre_supervisio --no-llm` → cobertura
+  103,7%, acció SUPERVISAR (cap error crític).
+
+**Següent tongada: capítol 5 — «The Unteachable Monkey» (5 gaps a cada text, 29 línies
+a l'original i 24 a la traducció).** Com que les línies divergeixen, comprovar els
+parells abans de passar-los i fer servir `--mapa` o un `pancha_cap5_vers.py` amb rangs.
 
 ## Progrés de la passada de vers (2026-10-30, 7a tongada)
 
