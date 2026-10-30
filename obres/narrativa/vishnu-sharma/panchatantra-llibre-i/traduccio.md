@@ -1162,58 +1162,59 @@ Així que els tres van sortir a cercar el fuster. Encara eren lluny quan el fust
 Llavors el lleó es va acostar i va dir: «Bon home, per què has pujat a l'arbre quan m'has vist? Si sóc el teu amic, el lleó! Em dic Immaculat. No tinguis por.» Però el fuster, sense moure's d'allà dalt, va dir:
 
 El teu xacal no em dona confiança,
-el bec del corb és massa agut;
-per això em veus dalt de l'arbre:
-els teus amics no m'han convençut.
+del corb m'ofèn el bec tan esmolat;
+per això em veus enfilat a la branca:
+els teus amics no són pas del meu grat.
 
 «I per això dic que un rei amb consellers de mala mena no porta res de bo als seus súbdits.»
 
 Acabada la història, Vivaç va continuar: «Algú ha d'haver posat Rovell contra mi. A més:
 
-L'aigua mansa, a poc a poc,
-la muntanya altiva desgasta
-i la deixa ben minvada;
-qui té el truc per fer
-que un xiuxiueig faci forat
-acaba amb la mansuetud de l'home.
+L'aigua blana, amb sa manya,
+rosega l'escarpa de la muntanya
+i la deixa ben minvada:
+per qui té el do i el maneig
+de fer quallar un xiuxiueig,
+la dolcesa de l'home és acabada.
+
 Tal com estan les coses, què convé fer? Ben mirat, no queda res més que lluitar. Perquè diu el proverbi:
 
-Amb almoines i renúncies,
-amb sacrificis i penitències,
-alguns guanyen el cel a poc a poc;
+Amb almoines i abstinència,
+amb sacrificis i penitència,
+alguns guanyen el cel lentament;
 a qui lliura la vida
-en un combat joiós i heroic,
-la porta se li obre de seguida.
+en lluita joiosa i ardida,
+la porta se li obre prestament.
 
 I encara:
 
-Qui cau, guanya el cel;
-qui venç, viu joiós;
-als herois, tant els fa
-una sort com l'altra.
+Qui cau, assoleix el cel;
+qui venç, viu amb alegria;
+i els herois n'estan contents,
+sigui l'una o l'altra via.
 
 I una altra vegada:
 
-Donzelles alegres, guarnides d'or i de joies;
-el ventall reial, joguina de rei;
-tron, cavall, elefant i diners;
-el para-sol blanc, goig
-i emblema dels monarques: tot això fuig del covard,
+Donzelles gaies, de gemmes i tresor;
+l'espantamoscas, joguina del senyor;
+tron, cavall, elefant i cabal;
+el para-sol blanc, goig i senyal
+dels monarques: tot això fuig del covard,
 no és per al fillet de mamà.
 
 Quan ho va sentir, Víctor va pensar: «Aquest tipus té les banyes afilades i molt de nervi. Si el destí ho volia, potser podria tombar el nostre amo. Tampoc no convé això. I diu el proverbi:
 
-Fins als herois, la victòria
-els arriba per capritx.
-Prova primer els altres tres mitjans;
-lluita només en últim extrem.
+Fins i tot amb els herois
+la victòria pot caure per atzar.
+Prova primer tres altres mitjans;
+només en últim cas, lluitar.
 
 Així que faré servir l'enginy per treure-li del cap la idea de lluitar.» I va dir: «Amic meu, aquest no és un bon pla, perquè
 
-Perd el combat qui lluita
-sense haver mesurat l'enemic:
-l'oceà i el corriol es van barallar,
-i l'oceà en va quedar segon.»
+Perd qui combat sense comptar
+les forces del rival i el seu poder:
+l'oceà i el corriol van pugnar,
+i l'oceà en va sortir darrer.»
 
 «I com va anar?», va preguntar Vivaç. I Víctor li va explicar la història del
 

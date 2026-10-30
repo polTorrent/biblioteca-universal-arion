@@ -37,8 +37,9 @@ JSON parsejable; cal llegir-la amb prudència.
    → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
    **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; **capítol 4 FET sencer
    (19/19 gaps, 22 blocs rimats)**; **capítol 5 FET sencer (5/5 gaps, 5 blocs
-   rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; queden els capítols
-   7-34 (vegeu «Progrés» avall).
+   rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
+   sencer (7/7 estrofes, 34 versos)**; queden els capítols 8-34 (vegeu «Progrés»
+   avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -68,6 +69,44 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 11a tongada)
+
+**Fet: capítol 7 — «El lleó i el fuster» ACABAT — 7/7 estrofes, 34 versos rimats.**
+
+- **Arranjament estructural previ:** la prosa «Tal com estan les coses, què convé
+  fer? … Perquè diu el proverbi:» anava enganxada a l'última línia de l'estrofa de
+  l'aigua mansa (el detector la comptava com a vers i la feia versificar).
+  Separada en paràgraf propi; així el capítol passa de 6 a 7 gaps a la traducció
+  i queda 1:1 amb les 7 estrofes de Ryder.
+- **Eina nova:** `/home/jo/scripts/pancha_cap7_vers.py`, amb RANGS de línies del
+  **fitxer** `original.md` (no de la llista filtrada), perquè aquí el detector
+  parteix una estrofa en dos: «And leave it much diminished:» comença per «And» i
+  acaba en «:» i es llegeix com a prosa → sense el rang explícit, el model hauria
+  perdut la tercera línia de l'estrofa. Els rangs: 1871-1877, 1886-1896,
+  1902-1912, 1918-1924, 1930-1940, 1946-1952, 1958-1964.
+- **Retocs manuals (4)** a `/home/jo/scripts/pancha_retocs_11a.py`:
+  G2 «Les nafres de l'aigua blana / rosegen la muntanya sobirana» invertia el
+  subjecte (a Ryder és l'aigua qui esborra les nafres de la muntanya) i «rosegen»
+  no és forma del verb (→ roseguen); reescrit amb les rimes manya/muntanya,
+  minvada/acabada, maneig/xiuxiueig. G5 no tenia cap rima (→ tresor/senyor,
+  cabal/senyal) i havia perdut 'gems' (→ «de gemmes i tresor»). G6 «pot posar-se
+  a l'atzar» era calc (→ «pot caure per atzar», manté la rima amb «lluitar»).
+  G7 «les forces quines són» era farciment (→ comptar/pugnar, poder/darrer, i
+  «sortir darrer» per 'came out second').
+- **Rima comprovada estrofa a estrofa:** G1 esmolat/grat · G2 manya/muntanya +
+  minvada/acabada + maneig/xiuxiueig · G3 abstinència/penitència + lentament/
+  prestament · G4 alegria/via · G5 tresor/senyor + cabal/senyal · G6 atzar/
+  lluitar · G7 comptar/pugnar + poder/darrer.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; detector → 9 gaps a
+  l'original (els dos artefactes de prosa) i 7 a la traducció (el mapa correcte);
+  `pre_supervisio --no-llm` → cobertura 103,7%, acció SUPERVISAR (cap error
+  crític); `check_completesa.py` → cap capítol desviat, sense omissions.
+
+**Següent tongada: capítol 8 — «El lleó i el moltó» (10 gaps i 46 línies a
+l'original, 11 gaps i 40 a la traducció).** Aquí la traducció té MÉS gaps que
+l'original: cal llegir els parells i muntar el mapa a mà (probablement prosa
+incrustada dins algun bloc, com al capítol 3).
 
 ## Progrés de la passada de vers (2026-10-30, 10a tongada)
 
