@@ -35,7 +35,8 @@ JSON parsejable; cal llegir-la amb prudència.
    dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
    literària del vers (metre i rima) mantenint el sentit.
    → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
-   queden els capítols 3-34 (vegeu «Progrés» avall).
+   **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; queden els capítols 4-34
+   (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -65,6 +66,38 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 7a tongada)
+
+**Fet: capítol 3 — «El xacal i el tambor de guerra» ACABAT — 17/17 gaps, 18 blocs rimats.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap3_vers.py`, que treballa amb **rangs de línies
+  de l'original** (`RANGS` + `AFEGITS`) en lloc d'emparellar gaps per número. Cal perquè
+  en aquest capítol el detector dona 18 gaps a l'original i 17 a la traducció: «Yet with a
+  difference:» es llegeix com a prosa (comença per «Yet» i acaba en «:»), i a l'original el
+  gap O14 porta dos quatrains separats per «Again:» que la traducció té en dos paràgrafs.
+- **Mapa verificat** (línies de vers de l'original, 1-based): 1:1-4, 2:5-7, 3:8-11,
+  4:12-19, 5:20-23, 6:24-27, 7:29-36, 8:37-40, 9:41-44, 10:45-47 (+«Yet with a
+  difference:»), 11:48-51, 12:52-55, 13:56-59, 14:61-64, 15:65-68, 16:69-72, 17:73-76.
+  L28 («Thus he set his mind in order…») i L60 («Again:») són prosa i queden fora.
+  Alineació final: **75 línies de vers a tots dos textos** (78 de l'original menys
+  L28, L60 i el títol del capítol).
+- **Retocs manuals (5)** a `/home/jo/scripts/pancha_retocs_7a.py`: quatre blocs que el
+  model va tornar sense cap rima (T7 b2 → vigor/doctor, T10 → diferència/existència,
+  T12 → mar/acabar, T13 → provats/dreçats) i «allí» → «allà» (T1). També manualment
+  «pactar-ne abans el tenor» → «discutir-ne el tenor» (T4).
+- **Dos arranjaments estructurals previs a `traduccio.md`** (necessaris perquè el
+  detector veiés els blocs): separar el paràgraf de prosa «Armeu-vos, doncs…» que anava
+  enganxat al bloc del gap 3, i tornar a unir «Els bons servents, quan el seu senyor
+  mana,» amb la resta del seu bloc (estava separat per una línia en blanc i el detector
+  el llegia com a bloc d'una línia).
+- Comprovat: 0 `[ERROR:`, 0 restes d'anglès al capítol 3; `pre_supervisio --no-llm` →
+  cobertura 103,6%, acció SUPERVISAR (cap error crític).
+
+**Següent tongada: capítol 4 — «Merchant Strong-Tooth» (19 gaps a l'original i a la
+traducció, 26 blocs de vers).** Aquí els comptes coincideixen, però comprovar igualment
+els parells abans de passar-los: si un bloc porta prosa enganxada, separar-la primer
+(com al gap 3 del capítol 3) o fer servir `--afegits`/rangs.
 
 ## Progrés de la passada de vers (2026-10-30, 6a tongada)
 

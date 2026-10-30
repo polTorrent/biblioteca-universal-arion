@@ -645,16 +645,16 @@ Així va veure que no podia fer-li cap mal, i s'hi va acostar de mica en mica. F
 
 Amb aquesta idea, va triar un lloc, va rosegar un forat i s'hi va ficar. Tot i que la pell que el cobria era dura, va tenir la sort de no trencar-se les dents. Però es va endur una decepció en veure que només hi havia fusta i pell, i va recitar una estrofa:
 
-La veu era feroç; el creia ple
-de greix, i m'hi vaig colar;
-i no hi he trobat res
-llevat de fusta i pell.
+Feroç era la veu; el creia ple
+de greix, i em vaig ficar dins d'ell;
+i allà no hi vaig trobar res més
+que fusta i un tros de pell.
 
 Va sortir, doncs, a reculons, rient per sota el nas, i va dir:
 
 Al principi em pensava que era ple
 de greix…
-i així fins al final.
+i de tota la resta, ja se sap bé.
 
 «Per això dic que no ens hem de torbar per un simple soroll.»
 
@@ -662,55 +662,55 @@ i així fins al final.
 
 I Víctor va respondre: «Senyor, ells no en tenen la culpa. Els servents s'assemblen al senyor. Ja coneixeu el proverbi:
 
-Cavall, llibre o espasa,
-dona, home, llaüt o paraula:
-que serveixin o no serveixin
-depèn de qui els fa servir.
+Cavall o llibre, espasa o mot,
+dona, home o llaüt: de tot,
+si és útil o inútil, ho decideix
+la virtut que hi posa qui se'n serveix.
+
 Armeu-vos, doncs, de coratge i espereu en aquest lloc fins que jo torni, quan hagi esbrinat quina mena de criatura és. Aleshores feu allò que us sembli convenient.»
 
 «Com! —va dir Rovell—. Tens prou coratge per anar-hi?»
 
 I Víctor va respondre: «Quan el senyor mana, el bon servent no fa cap diferència entre “possible” i “impossible”. Com diu el proverbi:
 
-Els bons servents, quan el seu senyor mana,
-
-no veuen por enlloc,
-que travessi mars sense camins, si vol,
-o entri content dins el foc flamejant.
-El servent que, davant l'ordre del seu senyor,
-s'afanyi a discutir-ne els termes,
-siguin feines dures o fàcils,
-que no sigui mai conseller del rei.»
+Els bons servents, quan mana el seu senyor,
+no veuen enlloc cap motiu de por;
+travessen, si ell vol, mars sense via,
+o entren al foc ardent amb alegria.
+El servent que, a l'ordre del senyor,
+s'entesta a discutir-ne el tenor,
+segons si el treball és dur o lleuger,
+mai no ha de ser del rei conseller.»
 
 —Si ho veus així, amic meu —va dir Rovell—, ves-hi. Que el teu viatge sigui feliç.
 
 Així que Víctor es va inclinar profundament i se'n va anar cap al lloc d'on venia el soroll que feia Vivaç. Quan va haver marxat, Rovell va sentir un calfred de por i va pensar: «Ai, quin error que he comès! M'he refiat d'ell fins al punt de descobrir-li el que penso. Potser aquest Víctor em traïrà, cobrant d'una banda i de l'altra, o per despit d'haver perdut el càrrec. Perquè diu el proverbi:
 
-El servent a qui un rei
-va honrar i després humiliar,
-per més que sigui nascut i criat per servir,
-no pararà fins a arruïnar-lo.
+Servent que d'un rei, primer honrat,
+sofreix després la indignitat,
+per bé que nat i criat per servir,
+frisarà encara per fer-lo sucumbir.
 
 Així que me n'aniré a un altre lloc i esperaré, per saber què té al cap. Potser fins i tot Víctor vindrà amb la bèstia i intentarà matar-me. Com diu la dita:
 
-El fort que es refia
-cau amb facilitat en mans del feble;
-el feble que va amb compte
-es lliura del més poderós.»
+Al fort confiat, sense esforç,
+l'atrapa un més feble enemic;
+el feble caut està a l'abric
+dels adversaris més forts.»
 
 Amb aquests pensaments es va asserenar, se'n va anar a un altre lloc i es va quedar allà tot sol, observant com procedia Víctor.
 
 Mentrestant, Víctor es va acostar a Vivaç, va descobrir que era un bou i va pensar, tot content: «Que bé! Quina sort! Tindré Rovell a les mans: li posaré davant la guerra o la pau amb aquest individu. Perquè diu el proverbi:
 
-Tots els consellers treuen profit
-del rei encuitat de neguits,
-i per això sempre li desitgen
-maldecaps i destorbs.
+Tot conseller en treu partit
+d'un rei presoner del neguit;
+per això sempre li desitja
+que no se'n vegi mai eixit.
 
-Igual que qui està sa no demana
-cap remei per recobrar el vigor,
-el rei lliure de preocupacions
-ja no busca els seus consellers.»
+Com l'home sa, que té vigor,
+no vol remei ni doctor,
+el rei, deslliurat del neguit,
+no cerca cap conseller.»
 
 Tot rumiant això, va tornar on era Rovell. I Rovell, en veure'l arribar, va recuperar l'actitud d'abans, per dissimular la inquietud i fer bona cara. Així que Víctor es va acostar, es va inclinar profundament i es va asseure, Rovell li va dir:
 
@@ -724,31 +724,31 @@ I Víctor va respondre:
 
 —I què més podria explicar al meu senyor? Perquè diu el proverbi:
 
-Qui davant d'un rei diu,
-per poca cosa que sigui, una falsedat,
-porta la ruïna segura als seus déus
-i també al seu mestre.
+Qui, davant d'un rei, pronuncia
+una mentida, encara que lleu,
+porta ruïna certa als seus déus
+i, de retop, al mestre seu.
 
 I encara:
 
 El rei encarna tots els déus,
 canten els savis d'antany;
-tracta'l, doncs, com els déus:
-no li diguis cap mentida.
+tracta'l, doncs, com els déus: a ell
+no li diguis mai cap engany.
 
 I una vegada més:
 
 El rei encarna tots els déus,
 però amb una diferència:
-ell paga el bé i el mal a l'instant;
-els déus, una vida més tard.
+ell paga a l'instant el bé i el mal;
+els déus, al cap d'una existència.
 
 —Sí —va dir Rovell—, suposo que de debò l'has vist. Els grans no s'enfaden amb els petits. Com diu el proverbi:
 
-L'huracà passa sense mal
-sobre l'herba feble que s'abaixa,
-però arrenca els arbres alts:
-els grans mostren la força davant els grans.
+L'huracà sense mal per sobre passa
+de l'herba feble i humil que s'abaixa,
+però l'arbre alt l'esqueixa i el desarrela:
+el gran, la seva gran força revela.
 
 I Víctor va replicar:
 
@@ -772,10 +772,10 @@ Quan Vivaç ho va sentir, es va donar per mort i va caure en un abatiment profun
 
 —Tens tota la raó —va dir Víctor—. La teva petició demostra mà esquerra. Perquè
 
-La terra té un límit,
+La terra té un terme,
 les muntanyes, el mar;
 els pensaments pregons dels reis
-no tenen fi.
+no es poden acabar.
 
 Queda't, doncs, en aquest lloc. Més tard, quan n'hagi obtingut una promesa formal, et conduiré fins a ell.
 
@@ -794,39 +794,39 @@ Rovell se'n va alegrar molt i va dir:
 —Esplèndid, el meu servent llest, esplèndid! Deus haver consultat el meu propi cor abans de parlar. Li concedeixo el salconduit. Afanya't a portar-lo aquí, però no abans que ell també s'hagi lligat a mi amb un jurament. Sí, hi ha seny en el refrany:
 
 Polits i ben provats,
-robustos, drets també,
-han de ser els pilars
-d'una casa o d'un estat.
+robustos i ben dreçats:
+així han de ser els pilars
+d'una casa —o d'un estat.
 
 I també:
 
-L'enginy es mostra en l'hora crítica:
+L'enginy es mostra a l'hora del perill:
 el del metge, en la malaltia greu;
-el dels consellers, en refer l'amistat.
-En temps de calma, tothom és savi.
+el del conseller, en sargir l'amistat.
+En la bonança, tothom és assenyat.
 
 Víctor va pensar, mentre sortia a trobar Vivaç: «Vaja, vaja! El senyor m'afavoreix i està disposat a fer el que li demano. Ningú no és més beneït que jo. Perquè
 
-Quatre coses són nèctar: els aliments lactis;
-el foc quan fa fred;
-un honor que concedeix el rei;
-i els éssers estimats, tots plegats.»
+Són nèctar quatre coses: menjar de llet;
+un foc en dies glaçats;
+un honor que el rei atorga;
+i els qui estimes, tots aplegats.»
 
 Va trobar Vivaç i li va dir respectuosament:
 
 —Amic meu, he guanyat per a tu el favor del vell senyor i li he fet donar-te un salconduit. Pots venir sense por. Tanmateix, encara que tinguis el favor del rei, has d'obrar d'acord amb mi. No t'has de comportar com un senyor altiu. Jo, per la meva banda, aliat amb tu, faré de conseller i duré tot el pes de l'administració. Així tots dos gaudirem de l'opulència reial. Perquè
 
-És cacera pecaminosa, però els homes encalcen
-els tresors de la corona:
-un fa sortir la presa del cau;
-un altre l'abat.
+És caça pecadora, mes l'home encalça
+els tresors del tron reial:
+l'un fa sortir la presa del cau,
+i un altre li dona el cop mortal.
 
 I també:
 
-Qui és massa altiu per retre
-als servidors del rei l'honor degut,
-veurà que li trontollen els peus,
-com al mercader Dentfort amb el rei.
+Qui és massa altiu per honrar
+els servents reials com és de llei,
+veurà els seus peus trontollar,
+com Dentfort, el mercader, amb el rei.
 
 —I això, com va anar? —va preguntar Vivaç.
 
