@@ -40,7 +40,8 @@ JSON parsejable; cal llegir-la amb prudència.
    rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
    sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
    40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
-   queden els capítols 10-34 (vegeu «Progrés» avall).
+   **capítol 10 EN CURS: gaps 1-13 de 30 fets (21 blocs, 108 versos)**;
+   queden els gaps 14-30 del capítol 10 i els capítols 11-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -70,6 +71,48 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 14a tongada)
+
+**Fet: capítol 10 — «El teixidor enamorat de la princesa» — gaps 1-13 de 30 (21 blocs, 108 versos).**
+
+- **Mapa muntat amb rangs de línia REALS** (`/home/jo/scripts/pancha_cap10_vers.py`), un
+  rang per bloc de la traducció units amb «---», perquè aquest capítol és el més llarg
+  del llibre (35 gaps/264 línies a l'original, 30/260 a la traducció) i aquí el detector
+  de gaps s'equivoca molt: pren per prosa línies de vers que comencen amb cometa
+  («Lord Vishnu's discus drinks in flood…») o amb «And» («And strikes no mortal flat:»).
+  Mapa: T1 2558-2572 · T2 2575-2584 · T3 2587-2693 (9 blocs: 2587+2590-2596, 2599-2605,
+  2608-2618, 2621-2632, 2635-2641, 2644-2658, 2661-2675, 2678-2684, 2687-2693) ·
+  T4 2699-2709 · T5 2718-2724 · T6 2733-2739 · T7 2772-2778 · T8 2784-2790 ·
+  T9 2796-2806 · T10 2828-2834 · T11 2853-2864 · T12 2883-2893 (inclou P138 i P140,
+  que el detector llegeix com a prosa) · T13 2899-2905.
+- **Retocs manuals (3)** a `/home/jo/scripts/pancha_retocs_14a.py`: G1 «incessantment /
+  present» no rimava (→ cruelment / eternament); G2 bloc sencer sense cap rima (→ cor /
+  amor + fi / mi, amb «un altre es mor de mal d'amor» per *pines as if to die*); G3 bloc 8
+  sense rima (→ estimada / alçada + clamor / Senyor).
+- **Rima comprovada bloc a bloc** (el validador només mira estructura): T1 cançó /
+  contradicció + cruelment / eternament · T2 cor / amor + fi / mi · T3.b1 guany / dany ·
+  T3.b2 estada / despietada · T3.b3 jovenesa / encesa + neta / feta · T3.b4 incerta /
+  desperta · T3.b5 morir / camí · T3.b6 teu / meu + dol / sol · T3.b7 apagada / acusada ·
+  T3.b8 estimada / alçada + clamor / Senyor · T3.b9 errat / infinitat · T4 irat / espantat
+  + refies / fies · T5 encara / clara + cordial / final · T6 honrada / encegada ·
+  T7 nascut / abatut + malapert / cert · T8 robat / amistat + deshonor / dolor ·
+  T9 filla / vacil·la + cal / natural · T10 mar / matar · T11 voluntat / estat / girat +
+  alçada / aliada / desbandada · T12 beu / déu + elefant / esgarrifant · T13 destresa /
+  princesa.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès als 21 blocs treballats; `detecta_gaps_pancha.py`
+  → capítol 10 amb 35 gaps/264 línies a l'original i 30/260 a la traducció (igual que
+  abans de la tongada: l'estructura no s'ha mogut); `pre_supervisio --no-llm` → cobertura
+  103,8%, acció SUPERVISAR (cap error crític); `check_completesa.py` → cap capítol amb
+  desviació sospitosa, sense omissions.
+
+**Següent tongada: capítol 10, gaps 14-30.** T14 2926-2931 · T15 2940-2946 · T16 2952-2958
+(i així successivament). Aquí el detector torna a divergir (35 vs 30 gaps): els gaps T25,
+T26, T27 i T28 de la traducció porten prosa incrustada dins els blocs (p. ex. «Per tant,
+per molt estimat que sigui, cal abandonar-lo…», «A més, la pietat que sentiu per ell…»),
+i el T12 de l'original (un sol vers «The hostile demons' gushing blood,») queda fusionat
+amb el T13 de la traducció. Cal llegir els parells i afegir rangs a `RANGS` abans de
+llençar res.
 
 ## Progrés de la passada de vers (2026-10-30, 13a tongada)
 

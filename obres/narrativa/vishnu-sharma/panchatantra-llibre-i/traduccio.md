@@ -1566,106 +1566,106 @@ Un dia hi va haver una gran festa, d'aquelles en què tot el poble, guarnit amb 
 
 I el teixidor, embriagat per tanta bellesa, ja que el déu de l'amor li havia travessat el cor amb cinc fletxes cruels, va amagar el que sentia amb un esforç suprem de voluntat i se'n va tornar a casa tentinejant, sense veure en tot l'horitzó res més que la princesa. Amb sospirs llargs i abrandats es va deixar caure al llit (tot i que el llit no estava fet), i allà es va quedar. No veia ni pensava res més que ella, tal com l'havia vista, i allà es va quedar, recitant versos:
 
-Virtut i bellesa viuen plegades:
-així ho canten els poetes,
-sense pensar en la contradicció
+Virtut i bellesa van plegades:
+ho canten els poetes en cançó,
+i no hi veuen la contradicció:
 que ella, tan cruel i tan dolça,
-lluny, ben lluny,
-em turmenta el cos
-i em viu dins el cor.
+lluny, ben lluny de mi, apartada,
+em turmenta el cos cruelment
+i em viu al cor eternament.
 
 O potser això ho explica?
 
-Un cor se me'l va prendre l'estimada;
-un altre llangueix i es mor;
-un altre batega, pur:
-quants cors tinc, jo?
+L'estimada se m'endú un cor;
+un altre es mor de mal d'amor;
+un altre batega, pur i fi:
+quants cors, ai, tinc dins de mi?
 
 I, tanmateix,
 
-si tothom de la virtut en treu
-benefici i bé,
-per què tota la virtut de la meva donzella,
-la donzella d'ulls de cérvola, em fa mal?
+si el món sencer de la virtut
+en treu benefici i guany,
+per què, en ma donzella d'ulls de cérvola,
+tota virtut em fa dany?
 
-Cadascú guarda la seva llar, diuen;
-però tu et quedes dins el meu cor
-i sempre hi cremes la teva pròpia llar,
-dolça sense cor!
+Tothom guarda la seva llar, diu la gent;
+però tu, que en el meu cor fas estada,
+hi cremes la teva llar contínuament,
+dolça i despietada!
 
-Que aquests —l'orgull jove del seu pit,
-els cabells arrissats, el flanc sinuós,
-el llavi vermell com la sang, la cintura menuda—
-em facin mal, no té res d'estrany:
-però que les galtes, tan netes, tan clares,
-em torturin, no és gens just.
+Que el pit, orgull de la seva jovenesa,
+els rinxols, el flanc sinuós, la cintura
+menuda i el llavi de sang encesa
+em facin mal, no és cap cosa estranya:
+però que em turmenti sa galta tan neta,
+tan clara, ja no és cosa ben feta.
 
 El seu pit, com el front d'un elefant,
-s'infla, perfumat de safrà. Com, ai, com
-hi podré recolzar el meu pit,
-quan l'amor, cansat de jugar, reposa,
-per retenir-me, encadenat als seus braços,
-en una vetlla mig desvetllada, mig adormida?
+s'infla, flairós de safrà. Com, ai, com podré,
+quan l'amor, de tant jugar, es vagi cansant,
+reposar-hi el meu pit i, així presoner
+dels seus braços, fer una vetlla incerta,
+mig adormida i mig desperta?
 
-Si el destí ha decidit
-que jo m'hagi de morir,
-no hi ha cap altre mitjà
-llevat d'aquest ull tan suau?
+Si el destí ha volgut
+que jo hagi de morir,
+no hi ha cap altre camí
+que aquest ull tan suau?
 
-Tu, cor meu, veus l'estimada,
-per lluny que sigui, sempre al davant!
-Si la vista ja no et basta,
-ensenya la teva màgia als meus ulls:
-perquè fins i tot la seva presència fa patir
-si es paga amb massa soledat,
-ja que ningú —benaurats els misericordiosos—
-no pot confessar-se lliure d'egoisme.
+Tu veus sempre l'estimada davant teu,
+per lluny que sigui, oh tu, cor meu!
+Si la visió deixés de satisfer-te,
+ensenya als meus ulls la teva màgia:
+car fins i tot la seva presència dol
+si es compra al preu de quedar massa sol,
+ja que ningú —benaurat el pietós!—
+no pot confessar-se culpable d'egoisme.
 
-Va robar a la lluna la lluentor —
-la lluna és opaca i freda;
-als ulls li brilla el lliri —
-ningú no la podria acusar de robatori;
-va prendre la majestat de l'elefant —
-ell no sap res de l'art d'ella;
-a mi, l'esvelta donzella em va prendre
-—quin estrany!— un cor sensible.
+A la lluna ha robat la lluentor —
+la lluna és freda, apagada;
+la brillantor del lliri té als ulls —
+de furt no pot ser acusada;
+a l'elefant ha pres la majestat —
+ell, del seu art, no en sap res;
+i a mi, l'esvelta donzella,
+—que estrany!— un cor sensible m'ha pres.
 
 A mig aire veig la meva estimada,
-a la terra de sota, al cel de dalt;
-a l'hora de morir, l'invocaré:
-ella ho és tot, com Vishnu.
+a la terra de sota i a l'alçada;
+en l'hora darrera, a ella faig clamor:
+ella ho és tot, com Vishnu, el Senyor.
 
-Tots els estats de la ment, deia el Buda,
-són passatgers; s'equivocava:
-les meves meditacions sobre l'estimada
-són infinitament llargues.
+Tot estat de la ment —deia el Buda—
+és passatger; i anava errat:
+el meu meditar en l'estimada
+dura una infinitat.
 
 Entre aquests laments, amb el pensament que li anava d'una banda a l'altra, la nit se li va fer llarga i feixuga. L'endemà, a l'hora de costum, el fuster, vestit amb elegància, va arribar com sempre a casa del teixidor. Hi va trobar l'home estirat al llit sense fer, amb braços i cames escampats, i va sentir els seus sospirs llargs i abrusadors. Va veure també les galtes pàl·lides i les llàgrimes que li rodolaven. En trobar-lo en aquest estat, li va dir: «Amic meu, amic meu, per què estàs avui d'aquesta manera?». Però el pobre teixidor, per més que li ho preguntés, tenia tanta vergonya que no va badar boca. Al capdavall, el fuster es va cansar i es va posar a versificar:
 
-No és amic qui s'enutja
-i et fa tremolar de por,
-ni aquell a qui tothom serveix amb recel;
-però si et fies d'algú com d'una mare,
-no és pas un conegut qualsevol:
-és un amic de cor.
+No és amic aquell que, irat,
+et deixa abatut i espantat,
+ni el qui tothom ha de servir amb neguit;
+però quan d'algú et refies
+tal com de la mare et fies,
+no és un simple conegut, sinó un amic.
 
 Aleshores va palpar el cor i la resta del cos del teixidor amb una mà avesada a descobrir els símptomes, i li va dir: «Company, si no m'erro en el diagnòstic, el teu mal no ve de la febre, sinó de l'amor».
 
 Quan el fuster va treure el tema sense que ningú l'hi demanés, el teixidor es va asseure al llit i va recitar una estrofa:
 
-Quan et cau el món al damunt, trobes repòs
-si ho confies a l'amo perspicaç,
-al servent honest, a l'amic bondadós
-o a l'esposa que t'estima fins al darrer alè.
+En el desastre, trobes repòs encara
+si ho dius a l'amo de mirada clara,
+al servent virtuós, a l'amic cordial
+o a l'esposa amorosa fins al final.
 
 I llavors li va explicar tot el que li havia passat des del moment que va posar els ulls en la princesa. El fuster, després de rumiar-hi una estona, va dir: «El rei és de la casta dels guerrers, i tu ets mercader. Que no et fa cap respecte la llei sagrada?».
 
 Però el teixidor va respondre: «La llei sagrada permet tres esposes a un guerrer. Potser la noia és filla d'una dona de la meva casta, i això explicaria que l'estimi. Què diu el rei, a la comèdia?
 
-Bé pot ser l'esposa d'un guerrer;
-si no, per què aquests anhels en un cor sincer?
-El batec d'un cor sense taca ens assenyala
-què és just i què no, quan la raó s'encega».
+Ben cert, pot ser l'esposa d'un guerrer;
+si no, d'on ve l'anhel d'una ànima honrada?
+Un cor sense culpa, en moure's, tria el bé
+del mal, quan tenim la raó encegada».
 
 Aleshores el fuster, veient-lo tan decidit, li va preguntar: «Company, i ara què cal fer?». I el teixidor va respondre: «No ho sé. T'ho he dit perquè ets el meu amic». I no hi va afegir ni una paraula més.
 
@@ -1687,25 +1687,25 @@ Un dia, els guardians de les estances de les dones van notar senyals que la prin
 
 A aquesta notícia, el rei va reflexionar amb l'ànim torbat:
 
-Ja t'amoïnes quan sents que ha nascut,
-i buscar-li marit et treu el son;
-casada, tindrà un home groller i brut?
-Ser pare d'una filla és gran afront.
+Ja t'amoïnes quan sents que ha nascut;
+triar-li espòs t'angoixa i et té abatut;
+quan es casi, tindrà un marit malapert?
+Ser pare d'una filla és dur, ben cert.
 
 I encara:
 
-En néixer, roba el cor de la mare;
-de gran, es perden amistats i amors;
-casada, encara pot tacar el nom del pare:
-tenir filles és un negoci ple de plors.
+En néixer, el cor de la mare ha robat;
+de gran, separa amics d'estreta amistat;
+i, fins casada, sol portar deshonor:
+tenir filles, negoci ple de dolor.
 
 I encara:
 
 Quan surt un poema o una filla,
-l'autor, neguitós, vacil·la,
-i els seus dubtes el delaten:
-Arribarà a bones mans?
-Plaurà als qui la miraran?
+l'autor, torbat pel dubte, vacil·la,
+dubte que es delata quan va preguntant:
+Arribarà a les mans que cal?
+Plaurà tal com és, al natural?
 I els crítics, què en diran?
 
 Després d'haver donat voltes a l'afer des de tots els costats, va anar a trobar la reina i li va dir: «Estimada reina, fes cas, et prego, del que aquests camarlencs t'han de dir. Qui és aquest culpable que el déu de la mort ve a buscar avui?»
@@ -1728,10 +1728,10 @@ El rei, per tota resposta, els va ensenyar les natges. Ells se'n van tornar al s
 
 Llavors el sobirà del sud va marxar contra el rei amb les seves tropes i la seva cort, al capdavant d'un exèrcit de quatre cossos. I cridava, furiós:
 
-Que s'enfili al cim del cel
-o s'enfonsi dins la mar:
-el miserable, ho prometo,
-aviat el vindré a matar.
+Que aquest rei pugi al mont del cel
+o s'enfonsi sota el mar:
+però el miserable —ho prometo—
+ben aviat l'haig de matar.
 
 Així, Valor, per etapes sense cap aturada, va arribar al país i el va arrasar. Els habitants que havien sobreviscut a la matança van assetjar la porta del palau del rei de la Ciutat de la Canya de Sucre i el van omplir d'insults. Però el rei, tot i sentir allò, no es va neguitejar ni una mica.
 
@@ -1759,12 +1759,12 @@ Mentrestant, el teixidor, oblidades les dolceses de l'amor, es va posar a rumiar
 
 —Ara, què faig? Si pujo a la màquina i me'n vaig volant, no tornaré a veure mai més la meva perla, la meva dona. El rei Coratge l'arrossegarà fora del palau, després d'haver matat el meu pobre sogre. I si accepto la batalla, em trobaré amb la mort, que posa fi a tots els desitjos del cor. Però la mort també és meva si la perdo a ella. Per què allargar-ho? Mort, mort segura, ho miri com ho miri. Més val, doncs, morir amb honor. A més, és ben possible que els enemics, si em veuen acceptar la batalla muntat sobre Garuda, em prenguin pel Vishnu de debò i fugin esperitats. Perquè diu el proverbi:
 
-Que el gran es guiï per la fermesa,
-per desesperada que sigui l'hora,
-per adversa que es mostri la sort:
-amb la fermesa que l'enlaira
-i el seny agut per aliat,
-veurà fugir el mal més negre.
+Que guiï el gran la ferma voluntat,
+per desesperat que sigui el seu estat,
+per cruel que el destí se li hagi girat:
+per la fermesa enlairat a gran alçada,
+fent de la decisió astuta aliada,
+veu, sever, el mal sever en desbandada.
 
 Quan el teixidor va decidir plantar batalla, el Garuda de debò es va adreçar respectuosament al Vishnu de debò, al cel.
 
@@ -1783,19 +1783,19 @@ Al bram de la petxina, els elefants, els cavalls, els carros i els soldats de pe
 En aquell moment tots els déus, atrets per la curiositat de veure el combat, van acudir al lloc, i Indra va dir a Brahma: «Brahma, és això algun follet o algun dimoni que cal matar? Perquè el benaurat Vishnu, muntat sobre Garuda, ha sortit en persona a la batalla.» Davant aquestes paraules, Brahma va reflexionar:
 
 «El disc del senyor Vishnu beu
-la sang que raja a doll
-dels dimonis enemics,
-i no abat cap mortal:
-el lleó de la selva, que amb l'urpa terrible
-pot arrencar la vida a l'elefant,
-no es digna d'aixafar un mosquit.
+la sang que brolla a doll
+dels dimonis, enemics del déu,
+i cap mortal no fa tombar:
+el lleó de la selva, que a l'elefant
+pren la vida amb urpa esgarrifant,
+un mosquit no es digna d'aixafar.
 
 Quin prodigi és, això?» Així, el mateix Brahma va quedar astorat. Per això us vaig dir:
 
-Ni Brahma no veu la fi
-de l'engany ben urdit:
-el teixidor, amb la forma de Vishnu,
-va abraçar la bella princesa.
+Ni Brahma mateix no veu la fi
+d'un engany urdit amb destresa:
+el teixidor, prenent forma de Vishnu,
+va abraçar la dolça princesa.
 
 Mentre els déus mateixos reflexionaven així, plens d'atenció, el teixidor va llançar el seu disc contra Coratge. El disc, després de partir el rei en dues meitats, va tornar a la seva mà. En veure-ho, tots els reis, sense excepció, van saltar dels seus vehicles i, amb les mans, els peus i el cap abatuts en una reverència submisa, van suplicar aquell que duia la forma de Vishnu: «Oh Senyor,
 
