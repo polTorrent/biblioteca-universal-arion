@@ -37,7 +37,8 @@ JSON parsejable; cal llegir-la amb prudència.
    → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
    **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; **capítol 4 FET sencer
    (19/19 gaps, 22 blocs rimats)**; **capítol 5 FET sencer (5/5 gaps, 5 blocs
-   rimats)**; queden els capítols 6-34 (vegeu «Progrés» avall).
+   rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; queden els capítols
+   7-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -67,6 +68,41 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 10a tongada)
+
+**Fet: capítol 6 — «Right-Mind and Wrong-Mind» ACABAT — 4/4 gaps, 16 versos rimats.**
+
+- **Defecte estructural previ, arreglat primer:** el quart quarteta (T4) tenia la
+  darrera línia fora del bloc —«un àpat per a la mangosta.»» anava després d'una
+  línia en blanc, en minúscula i sense el «». El detector el llegia com a bloc de
+  3 línies i la frase quedava òrfena. S'ha tornat a enganxar al bloc (4 línies)
+  abans de passar-lo al model; si no, la validació de comptes l'hauria refusat.
+- **Mapa:** els comptes divergeixen (6 gaps a l'original, 4 a la traducció) perquè
+  O1 és una línia de prosa trencada («…and their names were Right-Mind and») i O6
+  és el títol del capítol següent amb el separador. Els quatre quatrains reals
+  van 1:1 amb desfasament constant: **T1=O2, T2=O3, T3=O4, T4=O5**
+  (`--mapa "1=2,2=3,3=4,4=5"`).
+- **Retocs manuals (4)**, fets aquí mateix (no calgué script a part):
+  T1 l4 «tot ésser viu, per sa vida tan cara» → «en tot ésser viu veu sa vida cara»
+  (l'original diu *In all that lives, his own dear life*: hi veu sa pròpia vida);
+  T2 l1 «el que hi ha escrit» → «el mot escrit» (calc + línia de 12 síl·labes);
+  T3 l3 «i encara menys» → «i molt menys» (12 → 10 síl·labes);
+  T4 l3 «va veure els fills» → «veié els pollets» (l'original diu *chicks* i la
+  línia anterior ho havia empobrit a «fills»).
+- **Rima comprovada bloc a bloc** (el validador només mira estructura, no rima):
+  T1 veu/preu + mare/cara · T2 escrit/sentit + decideixi/defalleixi ·
+  T3 preferir/tenir + tosc/bosc · T4 esbrinar/menjar.
+- Es manté **«beneit»** per a *stupid*: és la forma ja fixada al llibre (12 usos)
+  i en català vol dir eixelebrat, no «beneït» en sentit religiós.
+- Comprovat: 4 gaps/16 versos a la traducció contra 4 quatrains a l'original;
+  0 `[ERROR:`; 0 restes d'anglès al capítol; `pre_supervisio --no-llm` →
+  cobertura 103,7%, acció SUPERVISAR (cap error crític).
+
+**Següent tongada: capítol 7 — «The Lion and the Carpenter» (9 gaps i 36 línies a
+l'original, 6 gaps i 35 a la traducció).** Els comptes divergeixen força: cal
+llegir els parells i fer servir rangs de línies (`pancha_capN_vers.py`) o un
+`--mapa` explícit, com als capítols 3-6.
 
 ## Progrés de la passada de vers (2026-10-30, 9a tongada)
 

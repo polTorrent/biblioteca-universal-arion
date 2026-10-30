@@ -1107,23 +1107,23 @@ Passat només un mes, va prendre la iniciativa. Va anar a trobar Benpensat i li 
 
 «Calla, bergant!», va respondre l'altre. «Em dic Benpensat. Aquests robatoris no són pas el meu ofici. Ja saps el vers:
 
-L'home de seny, l'or d'altri el creu
-terrossos i brossa sense preu;
-la dona del veí, una mare;
-tot ésser, la seva pròpia vida estimada.»
+L'home de seny, en l'or d'altri, hi veu
+només brossa i terrossos sense preu;
+la dona del veí, la té per mare;
+en tot ésser viu veu sa vida cara.»
 
 Així que van portar plegats la disputa al tribunal i van explicar el robatori dels diners. Quan els magistrats se'n van assabentar, van decretar una ordalia per a cadascun. Però Malpensat va dir: «Au, aquesta sentència no és correcta! Perquè la màxima legal diu:
 
-La millor prova és l'escrit;
-segueix el testimoni que ho ha vist i sentit;
-només si els testimonis fallen del tot,
-que l'ordalia hi digui la seva.
+La millor prova és el mot escrit;
+després, qui ho ha vist i qui ho ha sentit;
+que l'ordalia només decideixi
+quan el testimoni del tot defalleixi.
 
 En aquest cas tinc un testimoni: la deessa del bosc. Ella us revelarà quin dels dos és culpable i quin innocent.» I ells van respondre: «Teniu tota la raó, senyor. Perquè hi ha encara un altre dit:
 
-Al testimoni més humil
-l'ordalia no se li ha de preferir;
-molt menys, és clar, si hom té
+L'ordalia mai no s'ha de preferir
+ni al testimoni més humil i tosc;
+i molt menys, és clar, si pots tenir
 la paraula d'una deessa del bosc.
 
 A nosaltres també ens interessa molt aquest afer. Demà al matí heu de venir tots dos amb nosaltres a aquell indret del bosc.» Dit això, van acceptar una fiança de cadascun i els van enviar a casa.
@@ -1133,10 +1133,9 @@ Llavors Malpensat se'n va anar a casa i va demanar ajuda al seu pare. «Pare est
 «Ai, fill meu», va dir el pare, «som perduts tots dos. Aquest pla no val res. Hi ha molt de seny en la vella història:
 
 De cada pla, el bé i el mal
-l'home assenyat ho ha de veure primer:
-l'agró beneit va veure els seus pollets.
-
-un àpat per a la mangosta.»
+el seny primer ha d'esbrinar:
+l'agró beneit veié els pollets
+que la mangosta es va menjar.»
 
 «Com així?», va preguntar Malpensat. I el seu pare li va explicar la història de
 
