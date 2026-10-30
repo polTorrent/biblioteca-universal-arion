@@ -34,8 +34,8 @@ JSON parsejable; cal llegir-la amb prudència.
 1. **Veu de l'autor 6.0** (ritme 5.0, idiosincràsia 5.0): Ryder fa rimar els
    dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
    literària del vers (metre i rima) mantenint el sentit.
-   → **EN CURS**: capítol 1 fet; capítol 2 fins al gap 26 (de 36); queden la resta
-   del capítol 2 i els capítols 3-34 (vegeu «Progrés» avall).
+   → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
+   queden els capítols 3-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -65,6 +65,32 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 6a tongada)
+
+**Fet: capítol 2 ACABAT — gaps 27-36 de la traducció (9 blocs de la tongada anterior
+que quedaven, més 9 blocs nous = 18 blocs rimats).** Amb això el capítol 2 té els
+36/36 gaps de traducció en vers rimat.
+
+- **G27 resolt amb eina nova**: `/home/jo/scripts/arion_passada_vers_gap27.py` treu la
+  darrera línia de prosa dels blocs indicats (`--blocs-prosa 4,5,6,7`) abans de la
+  crida i la torna a enganxar després. Així el model només versifica el vers. Mapes
+  confirmats llegint els parells: **T27 = O28+O29+O30+O31+O32+O33** (9 blocs: blocs
+  1-4 = O28, bloc 5 = O29, bloc 6 = O30 + els 2 versos finals d'O31, bloc 7 = O32,
+  bloc 8 = 1a estrofa d'O33, bloc 9 = estrofes 2-3 d'O33).
+- **G28-G36 amb `arion_passada_vers_gap.py --mapa`**: `28=34,29=35,30=36,31=37,
+  32=38,33=39,34=40,35=41,36=42`. Tots 9 validats pel script i revisats un a un.
+- **Retocs manuals (8)** de la 6a tongada, a `/home/jo/scripts/pancha_retocs_6a.py`:
+  G27 b5 línia massa llarga, G27 b7 rima mal/casal, T30 xerrar/badar, T32 quatrain
+  sense rima («a l'espera» era calc) → violent/turment, T33 amenaçant → cansa/avança,
+  T34 guiador/dolor, T36 calc «em vaig pensar».
+- Comprovat: 0 restes d'anglès i 0 `[ERROR:` al capítol 2; cap gap perdut (36/36).
+
+**Següent tongada: capítol 3 — «El xacal i el tambor de guerra» (21 blocs de vers).**
+Allà els comptes de gaps entre original i traducció poden tornar a divergir: llegir
+el parell abans de passar-lo i, si cal, fer servir `--mapa`. Si un gap té prosa
+incrustada dins un bloc, `arion_passada_vers_gap27.py` l'accepta amb `--gap`/`--orig`
+de qualsevol capítol.
 
 ## Progrés de la passada de vers (2026-10-30, 5a tongada)
 

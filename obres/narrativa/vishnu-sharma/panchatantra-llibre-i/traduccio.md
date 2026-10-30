@@ -476,64 +476,64 @@ per a cada empresa que hagi encetat.
 
 «I pel que fa a l'observació del meu senyor, “Fa temps que no us deixàveu veure”, escolteu-ne, si us plau, el motiu:
 
-On no es fa just distinció
-entre l'esquerra i la dreta,
-qui té dignitat, si pot,
-no trigarà a marxar.
-
-Si els amos no fan diferències
-entre els seus servents, perdran
-el zel i els bons serveis
-dels homes enèrgics.
-
-I en un mercat on sembla
-que no hi ha distincions
-entre el vidre vermell i el robí,
-com es vendran les pedres fines?
-
-Cal que hi hagi lligams d'unió
-en tots els seus tractes, perquè
-cap príncep no pot passar sense servidors
-ni cap servidor sense príncep.
+On no es fa justa distinció
+entre la dreta i l'esquerra,
+qui té amor propi, si pot,
+fuig de pressa i no s'hi aferra.
+---
+Si els amos no fan diferència
+entre tots els seus servidors,
+perden el zel i el bon servei
+dels homes més emprenedors.
+---
+I dins d'un mercat on sembla
+que ningú no discrimina
+entre el vidre roig i el robí,
+com s'hi vendrà cap pedra fina?
+---
+Cal que en tots els tractes que fan
+hi hagi lligams d'unió,
+car no hi ha príncep sense servents
+ni servent sense senyor.
 Però el caràcter del servidor també depèn de la qualitat de l'amo. Com diu la dita:
-
-Cavall, llibre o espasa,
-dona, home, llaüt o paraula:
-l'ús o la inutilitat depenen
-de les qualitats que hi posa qui els fa servir.
+---
+Cavall, llibre, espasa o mot,
+dona, home o llaüt: en tot,
+ser útil o inútil vindrà
+de les dots que hi posa qui el fa servir.
 I encara una cosa més. Feu mal fet de menysprear-me perquè sóc un xacal. Perquè
-
-la seda ve dels cucs, i l'or, de la pedra;
-de pèl de vaca creix l'herba sagrada;
-el nenúfar neix del fang;
-del fem de vaca brota el poncell del lotus;
-la lluna s'alça de l'oceà;
-les gemmes surten dels capells de les serps;
-del fel de les vaques, els tints grocs;
-i el foc dorm dins la llenya com a casa seva:
-qui val, quan mostra què val,
-s'alça pels seus mèrits, no pel bressol.
+---
+La seda ve dels cucs; l'or, de la pedra;
+del pèl de vaca, l'herba sagrada medra;
+el nenúfar neix del llot;
+del fem de vaca, el lotus treu el brot;
+la lluna s'alça de la mar al cel;
+la gemma surt de la serp, del capell;
+del fel de vaca, els tints grocs;
+dins la llenya, com a casa, dorm el foc:
+qui val, mostrant el que val, es distingeix,
+i no pas pel bressol on neix.
 I també:
-
-Mata el ratolí nascut a casa
-si fa mal;
-suborna un gat forà
-que t'ajudi a netejar la llar.
+---
+Mata, per més que hagi nascut a casa,
+el ratolí que et fa mal;
+i suborna un gat foraster
+perquè et deixi net el casal.
 I una vegada més:
-
-De què serveixen els fidels sense poder?
-I els forts que fan el mal?
-Però a mi, senyor, no em menyspreeu,
-que sóc fort i lleial.
-
+---
+Què en fareu, dels fidels sense poder,
+o bé dels forts que fan el mal?
+Però a mi, oh rei, no em menyspreeu,
+que sóc fort i sóc lleial.
+---
 No menyspreeu els savis que penetren
-la llei universal de la veritat;
-no són homes que es deixin frenar
-per la palla menuda dels diners:
-quan la bellesa lluu a les galtes
-amb l'humor de la fogositat que els regalima,
-els elefants mascles no senten
-els cordills de lotus com cap destorb.»
+de la veritat la llei universal;
+no són homes que es deixin retenir
+per la palla menuda del cabal:
+quan la bellesa els llueix a les galtes,
+prestada per l'icor que hi va caient,
+els elefants mascles, els lligams de lotus
+no els senten com cap impediment.»
 
 —Vinga, no diguis aquestes coses —va dir Rovell—. Ets el fill del nostre conseller i un vell servidor de la casa.
 
@@ -553,17 +553,17 @@ I Rovell, dissimulant el que sentia, va dir:
 
 —Senyor —va dir el xacal—, si no és cosa que es pugui revelar, deixem-ho estar.
 
-Hi ha coses que l'home confia a l'esposa,
-d'altres a l'amic o al fill;
-d'aquests pot refiar-se,
-però no ho ha de dir tot a tothom.
+Diu l'home unes coses a l'esposa,
+d'altres a l'amic i d'altres al fill;
+de tots ells pot refiar-se. Però mai
+no ha de dir a tothom tota cosa.
 
 Aleshores Rovell va pensar: «Sembla de fiar. Li diré què tinc al cap. Perquè diu el proverbi:
 
-Trobes repòs en el pitjor dels mals
-confiant-te a l'amo poderós,
-al servent honrat, a l'amic fidel
-o a l'esposa que t'estima fins al final.
+En la desgràcia greu trobes repòs
+si et confies a un senyor poderós,
+a un servent honrat, a un amic lleial
+o a l'esposa que t'ama fins al final.
 
 Amic Víctor, has sentit una veu immensa, allà lluny?»
 
@@ -579,53 +579,53 @@ Rovell va continuar:
 
 —Com! —va dir Víctor—. El nostre senyor s'espanta d'una simple veu? Ja coneixeu el proverbi:
 
-L'aigua soscava els dics;
-l'amor es trenca quan hi ha mala voluntat;
-els secrets s'esvaeixen quan comença la xerrameca;
-els cors covards es desfan amb quatre paraules.
+L'aigua soscava els dics mica a mica;
+l'amor es fon quan la malícia hi pica;
+el secret es fon quan es comença a xerrar;
+un mot senzill el cor covard fa badar.
 
 —Així doncs, no estaria bé que el nostre senyor abandonés de cop el bosc que van guanyar els seus avantpassats i que és de la família des de fa tant de temps. Perquè diuen:
 
-Cal moure un peu amb seny; l'altre
-s'ha de mantenir ferm
-fins que hi hagi assegurada alguna nova llar.
+Mou un dels dos peus amb seny,
+i l'altre, que guardi el terreny;
+sense un nou sostre cert, no deixis el vell.
 
 No abandonis el que és vell.
 
 «A més, aquí se senten sorolls de moltes menes. Però no són més que sorolls, no pas un avís de perill. Per exemple, sentim el tro, el vent entre les canyes, llaüts, tambors, panderetes, caragols marins, campanes, carros, portes que es tanquen de cop, màquines i altres coses. No hi ha res a témer. Com diu el vers:
 
-Si el rei és valent, per feroç
-i sinistre que sigui l'enemic,
-les penes de la humiliació
-mai no l'esperen.
+Si el rei és valent, per fera
+que sigui l'host i violent,
+no l'espera la vergonya
+ni el turment de l'abaixament.
 
 I també:
 
-Els cors més valents no tremolen
-davant l'amenaça del cel:
-l'estiu asseca els estanys; l'Indus
-creix, encara més gran.
+Els cors més braus no defalleixen
+per por del cel, que mai no cansa:
+l'estiu eixuga les basses; l'Indus
+s'alça, i encara més creix i avança.
 
 I encara:
 
-Ben poques vegades una mare
-dóna al món un cabdill,
-alegre en la fortuna, valent en el combat,
-i que no s'abat en el dolor.
+Només de tard en tard la mare
+dona al món un guiador:
+joiós en la sort, valent a la lluita,
+que no s'abat davant cap dolor.
 
 I un cop més:
 
 No facis com el bri d'herba,
-sense orgull digne,
-que s'acota amb vil feblesa
-i el més lleu toc l'aparta.
+sense una honrada altivesa,
+que s'acota, mesquí i feble,
+i un frec l'aparta amb lleugeresa.
 
 El senyor ha de veure-ho així i reforçar la seva determinació, sense témer un simple soroll. Com diu el proverbi:
 
-Al principi em pensava que era ple
-de greix; m'hi vaig colar,
-i no hi vaig trobar res
-llevat de fusta i pell.»
+Primer vaig pensar que era ben ple
+de greix, i m'hi vaig esmunyir dins;
+i allà no hi vaig trobar res
+llevat de fusta i de pell.»
 
 «Com és això?», va preguntar Rovell. I Víctor va explicar la història
 
