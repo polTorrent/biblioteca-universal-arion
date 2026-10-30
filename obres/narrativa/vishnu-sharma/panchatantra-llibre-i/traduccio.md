@@ -1879,85 +1879,91 @@ enigma que ni un sant no resol mai.»
 Al sentir-ho, Rovell va dir: «Al cap i a la fi, és un servidor meu. Per què hauria de canviar de cor envers mi?» Però Víctor va respondre: «Servidor o no, això no demostra res. Perquè la dita diu:
 
 Qui no estima la reialesa
-i només serveix mentre
-no troba res que valgui més la pena,
-no és un home lleial.»
+i la serveix mentre no ha trobat
+res que li valgui més que els afanys,
+no és un home de lleialtat.»
 
 «Amic meu —digué el lleó—, tot i així, no tinc cor per girar-me contra ell. Perquè
 
-Per fals i capriciós que s'hagi tornat,
-qui un dia fou estimat, ho és per sempre:
-qui no estima el seu cos, per decrèpit,
-tarat o estrany que sigui?
+Per fals i voluble que s'hagi fet,
+qui un cop ens fou car, sempre ens és car:
+qui no estima el seu cos, per bé que sigui
+ja decrèpit, tacat i rar?
 
 I encara:
 
-Potser els seus actes són durs de suportar,
-i les seves paraules, aspres d'escoltar;
+Potser els seus fets són durs d'aguantar,
+i els seus mots, aspres d'escoltar;
 
-El cor s'aferra, joiós,
-a qui estimem de debò.»
+El cor s'aferra, encara joiós,
+a qui de debò li és preciós.»
 
 «Precisament per això —replicà Víctor—, hi ha un defecte greu en l'art de fer-se un lloc al món. Observeu, senyor, aquest home: vós li heu concedit tota la vostra atenció, sense mirar ni un sol dels altres animals, i ara ell mateix vol manar. Com diu el vers:
 
-Sigui de casa bona o un ningú,
-si l'ull del rei només el mira a ell,
-aspira a seure al tron.
+De gran llinatge o un home sens passat,
+si el rei només a ell té l'ull clavat,
+ja vol apoderar-se del tron.
+
 Per tant, per molt estimat que sigui, cal abandonar-lo, perquè és un traïdor, com si mai no hagués estat estimat. Bé ho diu la dita:
 
-Segueix el teu propòsit i deixa enrere
-els ximples avesats al pecat,
-els companys, els germans, els amics o els fills,
-i la parentela honorable.
-Ja saps la cançó que canten les dones
-i que se sent arreu:
-de què serveixen unes arracades d'or
-si t'esquincen l'orella?
+Segueix el teu propòsit i deixa
+els necis donats als pecats,
+companys, germans, amics o fills,
+o parents, per bé que honrats:
+ja saps la cançó de les dones,
+que arreu se sent cantada:
+de què et serveixen arracades d'or
+si et deixen l'orella esquinçada?
 
 I si us imagineu que serà útil perquè té el cos corpulent, us equivoqueu de ple. Perquè
 
-de què serveix un elefant orgullós
-que no vol servir el rei?
-Més val un home, gras o prim,
-que fa el que cal.
+Què en fas, d'un elefant orgullós
+que al rei no vol servir?
+Més val un home, gras o prim
+que fa el que cal complir.
+
 A més, la pietat que sentiu per ell, senyor, és del tot fora de lloc. Perquè
 
-qui deixa el camí dels justos
-per una via injusta,
-tard o d'hora trobarà la desgràcia
-i es consumirà de remordiments.
-Qui no vol rebre dels amics
-el millor consell,
-alegrarà els enemics i, caient aviat,
-pagarà el preu de la follia.
+Qui deixa el camí dels justos
+per un camí pecaminós,
+trobarà amb el temps la desgràcia
+i un remordiment dolorós.
+Qui no vol prendre dels amics
+el consell de més saviesa,
+alegrarà els enemics i, caient,
+pagarà car la seva insensatesa.
+
 I encara:
 
-Entestat en la mala jugada,
-el tossut no té orella per sentir
-(tan cega és la seva ment) el que els proverbis
-mostren clar: l'origen del bé i del mal.
+Abocat de ple a l'ardit malvat,
+el tossut no té orella per oir
+(tan cec de seny!) la causa del bé i el mal,
+que en els proverbis clar es pot llegir.
+
 A més:
 
-On un parla i l'altre escolta
-el que al capdavall és bo,
-per més que de moment desagradi,
-allí la riquesa hi fa estada de bon grat.
+On l'un parla i l'altre escolta
+el que a la fi és cosa honrada,
+tot i que al moment desplagui,
+allí la riquesa hi fa estada.
+
 I encara:
 
-Cap servidor del rei no ha de tramar
-un engany, que els espies són els ulls del rei.
-Suporteu, doncs, l'aspre com el dolç, senyor:
-la veritat poques vegades afalaga.
-Els servents provats no s'han d'abandonar,
-ni s'han d'acollir els desconeguts:
-no hi ha mal que ensorri més de pressa
-la salut d'un regne.»
+Cap servent del rei no ordeixi falsies,
+que els ulls del rei són sos espies.
+Suporteu, doncs, rei, l'aspre com el plaent:
+la veritat afalaga rarament.
+No abandoneu el servent ja provat
+ni acolliu el desconegut:
+cap mal no sacseja més aviat
+d'un reialme la salut.»
 
 «Bon amic —digué el lleó—, et prego que no diguis aquestes coses. Perquè
 
-mai no difamis en públic
-un nom que abans has lloat:
-trencar la paraula és una vergonya.
+No difamis mai davant la gent
+el nom que un dia has lloat:
+la paraula trencada és indignitat.
+
 Jo li vaig donar abans un salconduit, perquè es va presentar com a suplicant. Com pot, doncs, mostrar-se ingrat?»
 
 Però Víctor replicà:

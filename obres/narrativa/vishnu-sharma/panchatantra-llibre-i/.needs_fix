@@ -40,9 +40,10 @@ JSON parsejable; cal llegir-la amb prudència.
    rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
    sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
    40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
-   **capítol 10 EN CURS: gaps 1-21 de 30 fets (15a tongada: gaps 14-21, 10 blocs,
-   32 versos)**;
-   queden els gaps 22-30 del capítol 10 i els capítols 11-34 (vegeu «Progrés» avall).
+   **capítol 10 EN CURS: gaps 1-32 de 35 fets** (el 31/10 la prosa incrustada
+   s'ha separat en paràgraf propi: el capítol passa de 30 a 35 gaps i ara quadra
+   35/35 amb l'original; 16a tongada = gaps 22-32, 12 blocs, 54 versos);
+   queden els gaps 33-35 del capítol 10 i els capítols 11-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -72,6 +73,43 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 16a tongada)
+
+**Fet: capítol 10 — gaps 22-32 (12 blocs, 54 versos rimats).**
+
+- **Arranjament estructural previ** (`/home/jo/scripts/pancha_separa_prosa_cap10b.py`):
+  sis frases de prosa de Ryder anaven enganxades com a darrera línia del bloc de vers
+  («Per tant, per molt estimat que sigui… Bé ho diu la dita:», «A més, la pietat…»,
+  «I encara:» ×3, «A més:», «Jo li vaig donar abans un salconduit…»). Posades en
+  paràgraf propi → el capítol passa de 30 a **35 gaps a la traducció i ara quadra
+  exactament amb els 35 de l'original** (abans 30 vs 35). Això renumera els gaps
+  del capítol a partir del 25: el mapa nou és el de `RANGS` a
+  `/home/jo/scripts/pancha_cap10_vers.py` (22-32 afegits).
+- **Mapa verificat amb rangs de línia REALS d'`original.md`:** T22=3047-3053 ·
+  T23=3059-3065 · T24=3071-3073 | 3075-3077 · T25=3083-3087 · T26=3093-3107 ·
+  T27=3113-3119 · T28=3125-3140 · T29=3146-3152 · T30=3158-3164 · T31=3170-3185 ·
+  T32=3191-3195. Tots 1:1, sense divergència de comptes.
+- **Retocs manuals (10)** a `/home/jo/scripts/pancha_retocs_16a.py`: el model va
+  tornar **4 blocs sense cap rima** (G24 b1 pair/sentir → aguantar/escoltar;
+  G27 rei/servei → servir/complir; G29 sentir/llegir → oir/llegir; G30 cap rima →
+  honrada/estada), «volúbil» (no és català) → voluble, «una persona de veres cara»
+  (no és català) → «a qui de debò li és preciós» (rim amb joiós), «vingut de qui sap
+  on» → «un home sens passat» (rim amb clavat), una línia de 14 síl·labes a G28
+  («i, caient aviat» → «i, caient»), G29 «d'on neix» trencava la sintaxi → «(tan cec
+  de seny!) la causa del bé i el mal», G31 «les seves espies» → «sos espies».
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès; `detecta_gaps_pancha.py` → capítol 10
+  amb **35 gaps a tots dos textos** (254 línies de vers a la traducció contra 264 a
+  l'original); `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap
+  error crític); `check_completesa.py` → cap capítol amb desviació sospitosa, sense
+  omissions.
+
+**Següent tongada: capítol 10, gaps 33-35.** T33 = 5 blocs (3201-3207 · 3213-3219 ·
+3225-3231 · **3237-3278**, que són 20 versos a Ryder i 18 a la traducció → aquí sí
+que divergeix i caldrà retocar a mà o deixar el model amb el recompte de la
+traducció · 3284-3298). T34 = 3304-3318 (8 versos, «Munyeix un brau…»). T35 =
+3324-3330 (4 versos, «What tiger, monkey, snake advised…»). Després, capítol 11
+(25 gaps a l'original, 22 a la traducció).
 
 ## Progrés de la passada de vers (2026-10-30, 15a tongada)
 
