@@ -1809,8 +1809,8 @@ Després el teixidor va donar a Cota-Forta tots els béns del seu rival: homes, 
 
 «I per això dic:
 
-Els déus afavoreixen l'home que s'enfila
-fins a l'alçada de la determinació,. . . .
+Els déus són amics de qui ha escalat
+el cim de la ferma voluntat, . . . .
 
 i la resta.»
 
@@ -1818,63 +1818,63 @@ Quan ho va haver escoltat, Descarat va dir: «Si també tu t'enfiles així fins 
 
 Aleshores Víctor va anar a trobar el lleó, que, quan ell s'hagué inclinat i assegut, li digué: «Com és que fa tant de temps que no et deixes veure?» I Víctor va respondre: «Oh rei, avui hi ha uns afers urgents que esperen el meu senyor. Per això he vingut, portador de noves desagradables però profitoses. Els servidors no ho desitgen, certament, de portar-ne, de noves així, però en porten quan temen que es descuidi una acció immediata i necessària. Com diu la dita:
 
-Quan els consellers diuen la veritat que convé,
-tothom s'estranya d'aquest excés
-tan extraordinari
-de devoció apassionada.
+Quan el conseller diu, amb lleialtat,
+veritat sana, tothom s'ha estranyat
+per aquest extraordinari excés
+de devoció ardent i encesa.
 
 I encara:
 
-Qui t'afalagui, oh rei, es troba de seguida;
-però qui estigui disposat a dir o a sentir
-una veritat amarga, cal anar-lo a cercar ben lluny.»
+Qui t'afalagui, oh rei, es troba a l'instant;
+però qui gosi dir o vulgui escoltar
+la veritat amarga, és mal de trobar.»
 
 Rovell, convençut que podia fiar-se de les seves paraules, li va preguntar amb respecte: «Què vols dir?» I Víctor va respondre: «Oh rei, Vivaç s'ha ficat dins la teva confiança amb propòsits de traïdor. Més d'un cop m'ha xiuxiuejat, en confidència: "He examinat els punts forts i els febles del poder del teu senyor: el seu prestigi, els seus consellers i els seus recursos. Penso matar-lo i fer-me amb el poder reial sense gaire dificultat." Avui mateix aquest Vivaç vol dur a terme el seu pla. Per això sóc aquí: per avisar el senyor a qui serveixo per herència.»
 
 Per a Rovell, aquella notícia fou més terrible que la caiguda d'un llamp. Es va quedar enfonsat en un estupor ple de pànic, sense dir ni una paraula. Llavors Víctor, que veia com se sentia, va continuar: «Aquesta és la gran pena de l'ofici de conseller. Ben dit està allò que diu la dita:
 
-Quan un conseller o un rei
-s'enlaira més del que cal,
-debades Fortuna s'esforça
-a mantenir el peu en dos llocs alhora;
-com que és dona, es cansa
-i aviat n'abandona un dels dos.
+Quan algun conseller o algun rei
+puja més del que és convenient,
+debades Fortuna s'escarrassa
+per tenir els dos peus fermament;
+com que és dona, l'esforç no aguanta
+i ben aviat un dels dos planta.
 
 I és que
 
-una estella clavada, una dent que balla,
-un conseller que falla a la veritat:
-arrenca'ls d'arrel, que només així
-el dolor trobarà un alleujament durable.
+Estella trencada, dent que balla,
+conseller que en la veritat falla:
+arrenca'ls de soca-rel; només així
+el dolor tindrà un repòs sense fi.
 
 I encara:
 
-Cap rei no hauria de confiar mai
-a un sol home els poders de l'Estat:
-primer el pren la follia, després l'orgull,
-i llavors el servei ja no li basta;
-impacient,
-es mor de ganes de governar sol el regne,
-i aquestes ànsies el duen
-a conspirar per matar el seu rei.
+Cap rei no ha de donar tot el poder
+de l'Estat a un sol home: perquè, primer,
+el pren la follia, i l'orgull després,
+i el servei ja no li plau mai més;
+i així, impacient, ja només vol
+governar el regne ell tot sol;
+i aquest desig impacient el durà
+a conspirar per matar el sobirà.
 
 Ara mateix, aquest Vivaç porta tots els afers com li ve de gust, sense cap mena de fre. Per això s'hi apliquen les paraules ben conegudes:
 
-El conseller que s'obre pas a empentes
-en els afers, per net que tingui el cor,
-no pot passar sense que ningú ho vegi,
-perquè els dies que vénen paguen l'avui.
+El conseller que als afers va a trepitjades,
+tot i tenir intencions honrades,
+no pot seguir sense que s'hi pari esment,
+perquè el demà paga el present.
 
 Però els reis són així. Ho diu el poeta:
 
-Hi ha gestos suaus, nascuts de l'amor,
-que desperten pensaments d'odi viu;
-hi ha ofenses de traïdor
-que reben premi de benvolença;
-l'ànim d'un rei, ningú no el domestica,
-perquè mai no és dues vegades el mateix:
-servir així fa defallir l'esperit,
-enigma dur fins i tot per a un sant.»
+Hi ha gestos dolços, nats d'amor,
+que encenen l'odi més ardent;
+hi ha ofenses pròpies d'un traïdor
+que obtenen premi benevolent;
+ningú no pot domar l'ànim reial,
+perquè mai dos cops no és igual:
+tal servei duu l'esperit al desmai,
+enigma que ni un sant no resol mai.»
 
 Al sentir-ho, Rovell va dir: «Al cap i a la fi, és un servidor meu. Per què hauria de canviar de cor envers mi?» Però Víctor va respondre: «Servidor o no, això no demostra res. Perquè la dita diu:
 

@@ -40,8 +40,9 @@ JSON parsejable; cal llegir-la amb prudència.
    rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
    sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
    40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
-   **capítol 10 EN CURS: gaps 1-13 de 30 fets (21 blocs, 108 versos)**;
-   queden els gaps 14-30 del capítol 10 i els capítols 11-34 (vegeu «Progrés» avall).
+   **capítol 10 EN CURS: gaps 1-21 de 30 fets (15a tongada: gaps 14-21, 10 blocs,
+   32 versos)**;
+   queden els gaps 22-30 del capítol 10 i els capítols 11-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -71,6 +72,36 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 15a tongada)
+
+**Fet: capítol 10 — «El teixidor enamorat de la princesa» — gaps 14-21 (10 blocs, 32 versos rimats).**
+
+- **Mapa ampliat amb rangs REALS verificats** a `pancha_cap10_vers.py` (llegint els
+  parells, no endevinant): **T14 = 2926-2928** (calia treure el 2931, que és la prosa
+  «and the rest of it.» — amb el rang vell 2926-2931 el model hauria versificat la
+  prosa), **T15 = 2940-2946 · T16 = 2952-2958 · T17 = 2967-2977 · T18 = 2983-2989 ·
+  T19 = 2995-3009 · T20 = 3015-3021 · T21 = 3027-3041**. Tots 1:1 amb la traducció,
+  sense prosa incrustada (a diferència de T25-T28, que encara en tenen).
+- **Retocs manuals (2)** a `/home/jo/scripts/pancha_retocs_15a.py`: G15 no rimava enlloc
+  («conseller / sorpresa / esment / encesa»; l'original fa advise/surprise,
+  excess/devotedness) → bloc reescrit amb lleialtat/estranyat; G18 «arrenca'ls amb
+  l'arrel» no és català genuí per *Pull roots and all* → «arrenca'ls de soca-rel».
+- **Rima comprovada bloc a bloc** (el validador només mira estructura): T14 escalat /
+  voluntat · T15 lleialtat / estranyat · T16 escoltar / trobar · T17 fermament /
+  escarrassa… (aguanta / planta) · T18 balla / falla + així / fi · T19 vol / sol +
+  durà / sobirà · T20 trepitjades / honrades + esment / present · T21 reial / igual +
+  desmai / mai.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès als 10 blocs nous; capítol 10 amb 30 gaps
+  a la traducció (l'estructura no s'ha mogut); `pre_supervisio --no-llm` → cobertura
+  103,8%, acció SUPERVISAR (cap error crític); `check_completesa.py` → cap capítol amb
+  desviació sospitosa, sense omissions.
+
+**Següent tongada: capítol 10, gaps 22-30.** T22 = 3047-3053 · T23 = 3059-3065 ·
+T24 = 3071-3077 (dues parelles separades per «And again:», un bloc per parella) ·
+T25 = 3083-3087 + prosa incrustada (cal separar-la abans de passar el gap) ·
+T26 = 3093-3107 (8 versos) · T27 = 3113-3119. Per a T25-T28 cal treure la prosa que
+va dins els blocs (o fer servir `--blocs-prosa` d'`arion_passada_vers_gap27.py`).
 
 ## Progrés de la passada de vers (2026-10-30, 14a tongada)
 
