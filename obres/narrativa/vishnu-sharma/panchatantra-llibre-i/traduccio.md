@@ -1331,10 +1331,10 @@ Feia set dies que no menjava, tenia el cos eixut de fam, i va dir als seus conse
 
 Aleshores Astut va pensar: «Si Orella-de-Punxa, aquí present, morís, ens alimentaríem tots durant uns quants dies. Però l'amo no el matarà, perquè li té afecte. Tanmateix, el meu enginy disposarà l'amo a matar-lo. I és que
 
-tot enteniment es pot guanyar,
-tot ésser es pot matar,
-i tot es pot fer, si hi ha prou enginy:
-jo en faig ús, i el faig servir bé.»
+tot saber es pot guanyar,
+tot es pot fer i tot matar,
+si els mortals tenen prou enginy;
+i jo, el meu, l'empro amb seny.»
 
 Després d'aquestes reflexions, va dir a Orella-de-Punxa: «Amic Orella-de-Punxa, l'amo no té res de bo per menjar i es mor de gana. Si l'amo se'n va, la nostra mort també és segura. Tinc, doncs, una proposta que et convé a tu i a l'amo. Escolta-m'ho amb atenció.» «Amic —va dir Orella-de-Punxa—, afanya't a dir-me-la, i faré sense dubtar el que em diguis. A més, qui serveix el seu amo es guanya el mèrit de cent bones obres.»
 
@@ -1358,196 +1358,197 @@ En sentir això, el lleó també va abandonar el camell mort i es va escapolir p
 
 «I per això dic:
 
-El savi que fa mal a un altre
-per anar darrere el seu profit… 
+El savi que a un altre fa dany
+cercant el seu propi guany… 
 
 i la resta del vers.»
 
 Quan Víctor se'n va haver anat, Vivaç va rumiar: «Què haig de fer? Si me'n vaig a un altre lloc, qualsevol altra bèstia sense pietat em matarà, que això és un bosc salvatge. I és que, quan l'amo està furiós, ni tan sols no es pot marxar. Perquè diu el proverbi:
 
-Fugint ben lluny
-no s'escapa ningú del càstig:
-els braços llargs dels astuts
-fan pagar els pecadors descuidats.
+La impunitat no arriba
+a qui fuig lluny per escapar:
+els llargs braços dels astuts
+al pecador incaut fan pagar.
 
 El millor que puc fer és atansar-me al lleó. Potser em tindrà per un suplicant i fins i tot em perdonarà la vida.»
 
 Un cop decidit, es va posar en marxa molt a poc a poc, amb l'esperit torbat. Quan va veure el lleó en la postura que Víctor havia anunciat, es va ajupir a una certa distància, pensant: «Ai, el caràcter insondable dels reis! Perquè diu el proverbi:
 
-Casa on s'arrosseguen serps,
-bosc amb feres que fan por,
-estany de lotus florits
-amb un cocodril al fons,
-lloc que embruten els brètols
-amb calúmnies i més calúmnies:
-el servent tímid no sap mai
-cap on s'inclina el cor del rei.»
+Casa on les serps van reptant,
+bosc on les feres fan espant,
+estany on el lotus florit somriu
+damunt el cocodril furtiu,
+lloc que el brètol embruta sens parar
+amb calúmnies vils, sense cessar—
+el servent tímid mai no aprèn
+cap on va allò que el rei pretén.»
 
 Rovell, per la seva banda, en veure el bou en l'actitud que Víctor havia predit, es va llançar de cop contra ell. I Vivaç, tot i que tenia el cos esquinçat per unes urpes agudes i temibles com llamps, també va ferir el ventre del lleó a cornades, va aconseguir deslliurar-se'n i es va quedar plantat, en guàrdia, a punt per tornar a embestir.
 
 Llavors Descarat va veure que tots dos, vermells com els arbres dhak en flor, només volien matar-se l'un a l'altre, i va dir a Víctor, retraient-li-ho: «Talòs! En posar aquests dos a mal, has fet una mala acció. Has portat el trasbals i la confusió a tot aquest bosc, i això demostra que no tens ni idea de l'autèntica essència de l'art de governar. Perquè diu el proverbi:
 
-Consellers de debò són
-els qui, savis en l'art de governar,
-saben apaivagar la disputa temerària
-que, si no s'atura, amenaça la vida.
-Els qui s'obstinen en menudeses,
-ansiosos de castigar,
-ràpids a l'ofensa i a la follia,
+Són consellers de veritat,
+savis en afers d'estat,
+els qui apaivaguen la lluita atrevida
+que, sense fre, amenaça la vida.
+Els qui, amb propòsit mesquí,
+delerosos de punir,
+són ràpids en el tort i en la follia,
 posen en perill el regne i el rei.
 
 Ah, pobre ximple!
 
-Els homes de veritable criteri
-comencen per la conciliació,
-perquè les victòries de la pau
-no coneixen frustració.
+Els homes de seny veritable
+proven primer la conciliació,
+car les victòries de la pau
+no sofreixen frustració.
 
 Ah, pobre babau! Vols ser conseller i ni tan sols saps què vol dir conciliació. La teva ambició no val res, perquè t'estimes els mètodes bruscos. Com diu el proverbi:
 
 El déu Brahma mana al governant
-provar primer la conciliació,
-i ajornar o evitar (es pot fer)
-els actes durs, que són els pitjors de tots.
+que comenci conciliant;
+i que ajorni o defugi, si es pot fer,
+els actes durs, pitjors que tota acció.
 
-Ni el sol, ni la joia que espurneja,
-ni la guspira de foc:
-és la pau la que fa fugir les tenebres
-del cor dels enemics acarnissats.
+No és el sol, ni la gemma que espurneja,
+ni la guspira del foc abrandat:
+és la pau, del cor dels enemics acerbs,
+la que foragita l'obscuritat.
 
 I encara:
 
-Fes fugir la baralla
-amb bones maneres, no amb males:
-per a l'atac de bilis, pren sucre,
-no pas cogombre.
+La brega, fes-la fugir
+amb la pau, i no amb mà dura:
+per a l'atac de bilis, sucre,
+no pas cogombre, és la cura.
 
 I una vegada més:
 
 Tres són les portes que l'enginy obre:
-la pau, la intriga astuta i el suborn;
-el quart recurs que dona l'èxit
-en la lluita és, simplement, la virilitat.
+la pau, l'astuta intriga i el suborn;
+el quart recurs que en la brega compta
+és virilitat, l'home que afronta.
 
-Cosa de dones, ben cert, és mostrar
-poca força i molt de seny;
-però el poder és només bestial
-si no va amb la intel·ligència.
+És cosa de dones, sens dubte, mostrar
+poca força i gran enteniment;
+però el poder no és més que bestial
+si no és un poder intel·ligent.
 
 La serp, el lleó, l'elefant i el foc,
 amb l'aigua, el vent i el sol,
-tenen poder. Del poder sense direcció
-se'n treu ben poc profit.
+tenen poder. Del poder sense guia
+només se'n treu profit ben poc.
 
 «Ara bé, si ha estat l'orgull desmesurat de ser fill d'un conseller el que t'ha dut a ultratjar el decòrum, només hi guanyaràs la teva pròpia ruïna. Com diu el proverbi:
 
-De què serveix un saber que, un cop assolit,
-no calma la passió ni dona pas
-a l'amor i al domini d'un mateix?
-Que no fa de la ment una serventa,
-que no troba en la virtut
-camí grat ni fita final?
-Que només és un esforç
-per fer-se un nom, sense guanyar mai
-ni fama ni pau de l'ànima?
+Què val saber que, un cop assolit,
+no veu minvar passió, ni ha establit
+el regne de si mateix i de l'amor?
+Que no fa de la ment humil servent,
+ni troba en la virtut camí plaent
+i el terme darrer, la fita major?
+Que, un cop pres, no és res més que afany
+per fer-se un nom, sense cap guany,
+ni fama ni pau de l'esperit.
 
 Els tractats sobre la matèria resumeixen la ciència de governar en cinc apartats, a saber: el bon començament; els recursos, humans i materials; la tria del lloc i del moment; les contramesures davant la desgràcia; i l'èxit final. Ara mateix, el senyor es troba en greu perill. Per tant, si en tens alguna capacitat, cerca la manera de conjurar la seva desgràcia. Perquè el seny d'un conseller es posa a prova a l'hora de remendar l'amistat. Ah, beneit! Això no ho pots fer, perquè tens la ment pervertida. Com diu la dita:
 
-Cap bergant no pot afavorir l'obra dels altres,
-només corrompre-la:
+Cap bergant no fa avançar l'obra d'altri,
+només la pot espatllar:
 el talp arrenca la morera,
 però no la pot salvar.
+
 Al cap i a la fi, la culpa no és teva, sinó del senyor, que es refia de les teves paraules, curt d'enteniment com ets. I diu el proverbi:
 
-Instruir un enteniment mandrós
-no mata l'orgull: el nodreix.
-A la llum del sol els altres hi troben
-ajut per veure; els mussols s'enceguen.
+Instruir un enginy mandrós
+no li mata l'orgull: el fa més gros.
+Al sol, els altres hi veuen millor;
+el mussol s'encega amb la resplendor.
 
-L'educació aparta de l'home
-la ximpleria i l'orgull;
-si els alimenta, qui podrà
-guarir l'home instruït?
+L'educació treu de la humanitat
+l'orgull i la fatuïtat;
+si els fa créixer, quin remei hi val
+per guarir l'home docte d'aquest mal?
 
-Els remeis no serveixen de res
-quan el nèctar del cel enverina els homes.»
+No hi valen remeis ni medicina
+quan el nèctar del cel l'home enverina.»
 
 I Descarat, en veure el seu senyor en aquell estat llastimós, va caure en un abatiment profund. «Esfereïdor —va exclamar—, esfereïdor és el càstig que paga el senyor per haver seguit un mal consell! Ben cert que hi ha seny en aquest vers:
 
-Els monarques que adopten un pla
-d'un home vil i viciós,
-i es neguen a seguir el camí
-que aconsellen els prudents,
-entren a la gàbia de la desgràcia
-on els adversaris es desfoguen;
-d'allí, la porta de l'alliberament
-només s'obre a una sortida aspra i estreta.
+Els reis que adopten el pla
+de l'home vil i malvat,
+i no volen seguir la via
+que els prudents han aconsellat,
+entren a la gàbia de la dissort
+on l'enemic s'acarnissa fort;
+d'allí, la porta que els deslliura
+s'obre al cap d'una via estreta i dura.
 
 —Neci! Neci! Tothom busca servir un amo que té un seguici de gent honrada. Com pot, doncs, un conseller tan roí com tu, que com una bèstia no entén res fora de la destrucció, enriquir l'amo amb companys honrats? Perquè diu el proverbi:
 
-Els reis mal aconsellats allunyen
-qui els vol bé, per bona que sigui la intenció:
-l'aigua dolça i queda somriu,
-però el cocodril s'hi amaga.
+Els reis mal aconsellats fan fugir,
+encara que pretenguin un bon fi:
+somriu l'aigua dolça i tranquil·la,
+però del cocodril, vigila!
 
 Tu, en canvi, buscant el teu profit, suposo que voldries tenir el rei ben sol. Ai, neci! No coneixes aquell vers?
 
-Els reis llueixen voltats de gent,
-no pas sols i sense ningú;
-qui els vol solitaris
-és un enemic seu.
+Els reis brillen en companyia
+i no pas en soledat;
+qui solitaris els voldria
+és que els porta enemistat.
 
 I encara:
 
 Treu profit de les paraules dures:
-no són cap metzina.
-Veges traïció en l'afalac,
-i no la joia del vertader nèctar.
+en elles no hi ha verí.
+Veges en l'afalac la traïció,
+no el goig del nèctar genuí.
 
 I si et dol de veure els altres feliços i pròspers, això també és una vilesa. Fer-ho així és un error quan els amics han acomplert la seva naturalesa. Perquè
 
-qui busca amics amb la traïció,
-una causa justa amb la hipocresia,
-béns fent mal als veïns,
-el tresor del saber sense esforç,
-l'amor d'una dona amb orgull cruel:
-tots són necis, que s'enfonsen ells mateixos.
+Qui busca amics amb la traïció,
+i un fi just amb la simulació,
+qui vol béns fent mal al seu veí,
+i el tresor del saber sense patir,
+l'amor de dona amb orgull despietat:
+són necis que tot sols s'han enfonsat.
 
 Igualment:
 
 La felicitat dels súbdits fa
-alegre i valent el monarca.
-I si no, què seria la dansa del mar
-sense l'onada que llampega de gemmes?
+el monarca alegre i valent.
+I què fóra, si no, el mar que dansa
+sense l'ona de gemmes resplendent?
 
 A més, a qui ha gaudit del favor de l'amo, la modèstia li escau d'una manera especial. Com diu el vers:
 
-Segons el favor que té,
-al servidor li escau
-un caminar modest i humil.
+Segons el favor que li és donat,
+al servidor li escau, en veritat,
+un pas modest i ple d'humilitat.
 
 El teu caràcter, en canvi, es distingeix per la lleugeresa. I diu el proverbi:
 
-Els grans, per més que els maltractin, resten tan ferms com abans;
-el gran oceà no s'enterboleix si la riba s'esfondra.
-Per no res canvien i passen els inconstants:
-la brisa més suau esbulla l'herba tendra.
+Ferm resta el gran, colpit, com sempre ha estat;
+no embruta el mar immens un marge ensorrat.
+Per no res, el voluble muda i declina:
+l'airet més dolç l'herba dòcil despentina.
 
 Al capdavall, la culpa és de l'amo. Perquè, en la recerca de la virtut, la riquesa i l'amor, es deixa aconsellar amb imprudència per algú com tu, que vius només de l'aparença de saber administrar, sense conèixer els sis recursos ni els quatre mitjans per assolir l'èxit. Sí, hi ha seny en aquest vers:
 
-Si els reis es conformen
-amb servidors al seu costat
-que saben adular amb la llengua
-i mai no tensen l'arc,
-la glòria reial se'n va
-a abraçar enemics més virils.
+Si els reis es donen per contents
+de tenir al costat servents
+que tenen llengua afalagadora
+i l'arc sense corda a tota hora,
+llavors la glòria reial se'n va
+i enemics més virils abraçarà.
 
 I amb raó: la història que resumeix el conegut vers té molt de sentit:
 
 El conseller que es deia Fort
-va assolir el que el cor més desitjava:
-va guanyar el favor del rei
-i va cremar el monjo nu.
+va assolir el desig més car del cor:
+del seu rei es guanyà el favor
+i va cremar amb foc el monjo nu.
 
 —Com va anar això? —va preguntar Víctor.
 

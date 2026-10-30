@@ -39,7 +39,8 @@ JSON parsejable; cal llegir-la amb prudència.
    (19/19 gaps, 22 blocs rimats)**; **capítol 5 FET sencer (5/5 gaps, 5 blocs
    rimats)**; **capítol 6 FET sencer (4/4 gaps, 16 versos)**; **capítol 7 FET
    sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
-   40 versos rimats)**; queden els capítols 9-34 (vegeu «Progrés» avall).
+   40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
+   queden els capítols 10-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -69,6 +70,47 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 13a tongada)
+
+**Fet: capítol 9 — «Astut, el xacal» ACABAT — 22/22 gaps, 124 versos rimats.**
+
+- **Arranjament estructural previ:** la prosa «Al cap i a la fi, la culpa no és
+  teva…» anava enganxada com a cinquena línia del bloc del talp, i així la
+  traducció donava 21 gaps contra els 22 de l'original. Separada en paràgraf
+  propi: ara tots dos textos donen 22 gaps (22 ↔ 22).
+- **Eina nova:** `/home/jo/scripts/pancha_cap9_vers.py`, amb RANGS de línies de
+  `original.md` (2157-2163, 2204-2206, 2215-2221, 2230-2244, 2253-2267,
+  2273-2279, 2285-2300, 2306-2312, 2318-2342, 2348-2364, 2370-2376, 2382-2401,
+  2407-2421, 2427-2433, 2439-2445, 2451-2457, 2463-2473, 2479-2485, 2491-2495,
+  2501-2507, 2514-2524, 2530-2536), sense les línies de prosa (2166, 2209, 2270,
+  2303, 2315, 2345, 2367, 2379, 2404, 2424, 2436, 2448, 2460, 2476, 2488, 2498,
+  2511, 2527, 2539).
+- **Mapa:** T1=O1, T2=O2, T3=O3, T4=O4, T5=O5a, T6=O5b, T7=O6 (dos quatrains),
+  T8=O7, T9=O8 (tres blocs), T10=O9, **T11=O10+O11**, T12=O12 (4/4/2),
+  T13-T22 = O13-O21 1:1.
+- **Retocs manuals (5)** a `/home/jo/scripts/pancha_retocs_13a.py`: G1 no rimava
+  gens («talent / sàviament») → enginy/seny; G4 «lloc que el brètol,
+  furtivament» repetia «furtiu» i no rimava amb «insistent» → parar/cessar amb
+  «repeated slanders» conservat; G7 b1 sense cap rima → governant/conciliant;
+  G9 b1 «l'enginy sap desbarrar» era un calc sense sentit per «the doors that
+  wit unlocks» i «el subornar» no és nom → obre/suborn + compta/afronta;
+  G10 «maldar / guanyar / interior» → afany/guany. També «gàbia del dissort» →
+  «de la dissort».
+- **El model va tornar G9 amb metatext** («Wait — order. Let me give the final
+  answer…») dins el bloc 1 i el validador el va rebutjar; a la segona crida va
+  sortir net. Cal rellegir sempre la sortida: el validador només comprova blocs
+  i línies, no rima ni sentit.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; `detecta_gaps_pancha.py`
+  → 22 gaps a tots dos textos; `pre_supervisio --no-llm` → cobertura 103,7%,
+  acció SUPERVISAR (cap error crític); `check_completesa.py` (amb
+  `/usr/bin/python3`) → capítol 9 amb ràtio 1.104, cap capítol desviat, sense
+  omissions.
+
+**Següent tongada: capítol 10 — «The Weaver Who Loved a Princess» (35 gaps i
+264 línies a l'original, 30 gaps i 260 a la traducció).** És el capítol més
+llarg del llibre: convé fer-lo en tongades de 6-8 gaps i comprovar els parells
+abans de passar-los, perquè els comptes divergeixen força (35 vs 30).
 
 ## Progrés de la passada de vers (2026-10-30, 12a tongada)
 
