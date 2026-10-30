@@ -214,161 +214,161 @@ Però Descarat va objectar:
 
 —Sí —va dir Víctor—, en això tens raó. Però jo també sé triar el moment. I hi ha regles, que diuen així:
 
-Si el Senyor del Saber
-parla fora d'hora,
-topa amb l'odi i, naturalment,
-no convenç ningú.
+Si el Senyor del Saber parla
+davant una falsa ocasió,
+es guanyarà l'odi de tothom
+i no tindrà cap persuasió.
 
 I encara:
 
-Al rei li fa nosa de seguida l'afer del favorit
-si el troba pensarós, provant perfums,
-retirat o en consell.
+De sobte enutja el rei l'afer del privat
+si està pensiu o provant perfums,
+reunit en consell o bé retirat.
 
 I també:
 
-Quan es parla o es renya grollerament,
-quan hi ha metge, barber, festeig o taula,
-un home ben educat no hi intervé.
+En llarga xerrada o brega descarada,
+de metge, barber, festeig, taula parada,
+l'home de bé no hi fica cullerada.
 
-Que tothom vagi amb compte
-als palaus dels reis;
+Als palaus on regnen reis,
+que tothom vagi amb cautela,
 i que l'alumne no regiri
-les coses del mestre:
-perquè els tafaners descarats
-cauen de pressa i sense remei,
-com els ciris del vespre
-encesos a casa dels pobres.
+les coses de qui el tutela;
+perquè els tafaners dolents
+tenen la ruïna a sobre,
+prompta i certa, com l'espelma
+encesa al vespre a cal pobre.
 
 O digues-ho així:
 
 Quan entris en un palau,
-vesteix-te amb modèstia;
-camina a poc a poc, fent reverències fondes,
-amb humilitat quan toca;
-i sondeja l'humor del rei,
-i també els seus capricis.
+porta un vestit mesurat;
+ves a poc a poc, cap cot,
+amb oportuna humilitat;
+sondeja l'humor del rei
+i el capritx de sa voluntat.
 
 O així:
 
-Encara que ignorants i vulgars,
-indignes de tot honor,
-els homes guanyen el favor reial
-posant-se al costat del rei:
-perquè els reis, les enfiladisses i les noies
-s'abracen a qui tenen més a prop.
+Per ignorants i vulgars que siguin,
+que ningú no hauria d'honrar,
+els homes guanyen la gràcia reial
+si s'estan del rei a tocar:
+car reis, parres i donzelles
+s'arrapen a qui tenen més a mà.
 
 I aquesta altra:
 
 El servent, a la cara del senyor,
-hi llegeix la ira i el favor;
-i per més que el senyor s'espolsi i canviï de rumb,
-el servent, a poc a poc, li puja a l'esquena.
+destria els senyals d'ira i de favor;
+i, per més que s'espolsi i faci tombs,
+el servent, a poc a poc, li puja als lloms.
 
 I, per acabar:
 
-El valent, l'erudit i qui s'obre camí
-fins al poder dels càrrecs:
-només aquests tres, entre tots els homes,
-poden collir la flor d'or de la terra.
+El valent, el savi i qui s'obre pas
+fins al poder d'alt administrador:
+sols aquests tres, d'entre tots els homes,
+poden collir de la terra la flor d'or.
 
 —Ara t'explicaré com s'assoleix el poder servint un senyor de prop.
 
 Guanya't els consellers amics
-que el monarca estima;
-guanya't els bons parladors:
-així faràs que el rei t'escolti.
+que són cars al sobirà;
+guanya't els qui persuadeixen:
+així el rei t'escoltarà.
 
-Amb la multitud sense criteri
-no val la pena afanyar-se:
-ningú no fa collita
-llaurant terra erma.
+Per la turba sense seny
+no és de savi treballar:
+qui llaura la terra eixorca
+mai no hi té res a segar.
 
-Serveix un rei de mèrit, encara que
-sigui sense amics i sense res;
-passat un temps, colliràs
-un fruit que perdura.
+Serveix un rei que tingui mèrit,
+encara que sense amics i en fretura;
+després d'esperar, colliràs
+un fruit que llarg temps perdura.
 
-Odia el teu senyor, i tindràs
-la pitjor condició de servent:
+Odia el senyor, i seràs
+el servent més baix que existeix:
 si no saps a qui servir,
-és a tu mateix que odies.
+t'odies a tu mateix.
 
-Tracta la reina mare, la reina
-i el príncep hereu,
-el capellà, el porter, el conseller,
-amb tota mena de deferències.
+La reina mare, la reina
+i el príncep que ha de regnar,
+capellà, porter, conseller,
+amb tot l'obsequi els has de tractar.
 
-Qui al combat va al davant,
-al palau no es separa del rei
-i a la ciutat el segueix un pas enrere:
-els reis l'estimen.
+Qui al combat busca el davant,
+a palau sempre és al costat
+i a ciutat camina darrere,
+aquest, dels reis és estimat.
 
-Qui adula quan li parlen,
-fa el que escau
-i actua sense manifestar dubtes:
-els reis l'estimen.
+Qui afalaga quan li parlen,
+fa sempre el que és adequat
+i obra sense mostrar dubtes,
+aquest, dels reis és estimat.
 
-Qui gasta amb seny
-els diners que el rei li dona
-i duu els vestits que ell li regala:
-els reis l'estimen.
+Qui reparteix amb seny els diners
+que en regal el rei li ha donat
+i vesteix les robes rebudes,
+aquest, dels reis és estimat.
 
-Qui mai no respon
-res que ofengui el seu senyor,
-ni mai no riu sorollosament:
-els reis l'estimen.
+Qui mai no dona resposta
+que deixi el senyor picat,
+ni riu mai a grans riallades,
+aquest, dels reis és estimat.
 
-Qui mai no escolta
-els xiuxiueigs de les reines
-i a les cambres de les dones és mut:
-els reis l'estimen.
+Qui mai no para l'orella
+al que les reines han xiuxiuejat
+i a les cambres de les dones és mut,
+aquest, dels reis és estimat.
 
-Qui, ni en la desgràcia,
-es vanta ni canta
-el favor que el senyor li fa:
-els reis l'estimen.
+Qui, fins i tot en la desgràcia,
+mai no pregona, amb vanitat,
+el favor que el senyor li fa,
+aquest, dels reis és estimat.
 
-Qui odia l'enemic del seu senyor,
-estima el seu amic
-i porta pena a l'un i alegria a l'altre:
-els reis l'estimen.
+Qui odia l'enemic del senyor,
+n'estima l'amic, i a cada costat
+porta pena o bé alegria,
+aquest, dels reis és estimat.
 
-Qui mai no contradiu,
-ni retreu, ni mou els fils
-d'intrigues amb l'enemic:
-els reis l'estimen.
+Qui mai no porta la contrària,
+ni retreu, ni mai no ha estirat
+els fils d'intriga amb l'enemic,
+aquest, dels reis és estimat.
 
-Qui troba pau enmig de la batalla,
-sense fer preguntes,
-i veu l'exili com la pròpia llar:
-els reis l'estimen.
+Qui en la batalla troba pau
+que cap pregunta no ha torbat,
+i té l'exili per casa seva,
+aquest, dels reis és estimat.
 
-Qui veu la mort en els daus,
-un verí en el vi
-i una estàtua en la dona d'altri:
-els reis l'estimen.
+Qui té els daus per la mort,
+el vi per fibló enverinat
+i les dones d'altri per estàtues,
+aquest, dels reis és estimat.
 
 —Bé —va dir Descarat—, quan siguis davant seu, què penses dir primer? Digues-m'ho, si et plau.
 
 I Víctor va respondre:
 
-«Les rèpliques, quan la paraula comença,
-en fan néixer d'altres,
-com una llavor, amb la pluja a l'hora,
-en madura d'altres.»
+«Quan un cop la paraula has dit,
+la resposta en porta una altra;
+com la llavor amb pluja a temps,
+l'una fa madurar l'altra.»
 
 —I encara:
 
-El servent llest mostra al seu senyor
-si el camí duu a l'èxit o al desastre,
-bo o dolent, segons com l'hagi triat,
-i li dona un seny que ajuda a decidir.
+El servent destre mostra al seu senyor
+del triomf o el desastre la resplendor
+que del bon camí o del mal ha de sorgir,
+i li dona un enginy per decidir.
 
-L'home que té aquest enginy
-l'ha d'enaltir i fer créixer:
-així es guanya el pa
-i l'honra pública dels bons.
+Qui té un enginy així, que l'enalteixi
+i que en tingui cura perquè creixi:
+així es guanya el pa, i obté també
+l'honra pública de la gent de bé.
 
 I hi ha un proverbi que diu:
 

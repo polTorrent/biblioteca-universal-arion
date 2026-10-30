@@ -65,6 +65,30 @@ cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràt
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
 
+## Progrés de la passada de vers (2026-10-30, 4a tongada)
+
+**Fet: capítol 2 — «El mico que treia la falca», gaps 9-18 (26 blocs rimats).**
+Mateixa metodologia per gaps (`arion_passada_vers_gap.py`, opus per subscripció, €0).
+Els gaps 9-18 encara van 1:1 amb l'original (verificat parell a parell abans de
+passar-los al model). El gap 16 és el gran (15 blocs, 60 línies d'original: la lletania
+«Is beloved of kings») i ha quedat amb el torn repetit «aquest, dels reis és estimat».
+
+Revisió manual posterior (3 retocs):
+- G9: la rima anglesa *occasion/persuasion* s'havia perdut → «davant una falsa ocasió
+  … cap persuasió».
+- G17: error ortogràfic del model («convinent» → el bloc s'ha reescrit sencer) i bloc
+  reescrit perquè rimi («…l'una fa madurar l'altra»).
+- Comprovat que la resta de blocs tenen almenys una parella rimada i que no hi ha
+  calcs ni anglès residual.
+
+**Següent tongada:** capítol 2 a partir del gap 19. ATENCIÓ: aquí es trenca el 1:1 —
+el gap 19 de la traducció fusiona els gaps 19 i 20 de l'original («…Els altres són
+d'una altra mena» = *The other kind are different.*), i a partir d'aquí la traducció
+va 1-2 gaps per darrere (el gap 36 de la traducció correspon al 42 de l'original).
+Cal llegir el parell abans de passar-lo: si el model només rep l'original del gap N,
+**ometrà** el fragment que la traducció va fusionar. O es passa l'origen fusionat
+(gaps N+N+1) o s'afegeix una opció de mapa explícit a l'script.
+
 ## Progrés de la passada de vers (2026-10-30, 3a tongada)
 
 **Fet: capítol 2 — «El mico que treia la falca», gaps 1-8 (15 blocs rimats).**
