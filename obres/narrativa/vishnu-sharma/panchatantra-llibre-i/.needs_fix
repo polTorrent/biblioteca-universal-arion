@@ -34,7 +34,8 @@ JSON parsejable; cal llegir-la amb prudència.
 1. **Veu de l'autor 6.0** (ritme 5.0, idiosincràsia 5.0): Ryder fa rimar els
    dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
    literària del vers (metre i rima) mantenint el sentit.
-   → **EN CURS**: capítol 1 fet; queden els capítols 2-34 (vegeu «Progrés» avall).
+   → **EN CURS**: capítol 1 fet; capítol 2 fins al gap 26 (de 36); queden la resta
+   del capítol 2 i els capítols 3-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -64,6 +65,34 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 5a tongada)
+
+**Fet: capítol 2 — «El mico que treia la falca», gaps 19-26 de la traducció (14 blocs rimats).**
+
+Aquí el 1:1 entre gaps es trenca, així que `arion_passada_vers_gap.py` té ara una opció
+`--mapa` que diu, per a cada gap de traducció, quin(s) gap(s) de l'original li toquen.
+Mapa usat: `19=19+20,20=21,21=22,22=23,23=24,24=25,25=26,26=27`.
+- T19 fusiona O19+O20: l'original té «So act at least the excellent:» com a línia solta
+  que el detector llegeix com a prosa i parteix el gap en dos.
+- De T20 a T26 el desfasament és constant: O = T+1.
+
+Revisió manual posterior (2 retocs): G19 reescrit perquè rimés sense perdre el sentit de
+«So act at least the excellent»; G25 b1 corregit («posa'ls on els escau bé» no era català).
+
+**Mapa ja verificat per a la resta del capítol 2** (llegint els parells, no endevinat):
+`27=28-33` — T27 absorbeix sis gaps de l'original (O28, O29, O30, O31, O32, O33) — i a
+partir d'aquí el desfasament és constant O = T+6:
+`28=34,29=35,30=36,31=37,32=38,33=39,34=40,35=41,36=42`.
+
+**Pitfalls per a la 6a tongada:**
+- T27 té **prosa incrustada dins els blocs de vers** (al final dels blocs 4, 5, 6 i 7:
+  «Però el caràcter del servidor també depèn…», «I encara una cosa més…», «I també:»,
+  «I una vegada més:»). Cal separar-la abans de passar el gap al model o el model la
+  versificarà. Els blocs 8 i 9 de T27 corresponen a l'estrofa 1 i a les estrofes 2+3 de O33.
+- El detector parteix un gap quan una línia de vers comença per And/But/So/Now/Yet i acaba
+  en «:» (així s'han separat O19/O20 i O30/O31, i a O30 li falta «And fire in wood is quite
+  at home:»). Mirar sempre l'`original.md` cru abans de donar un gap per complet.
 
 ## Progrés de la passada de vers (2026-10-30, 4a tongada)
 

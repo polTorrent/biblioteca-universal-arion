@@ -372,67 +372,67 @@ l'honra pública de la gent de bé.
 
 I hi ha un proverbi que diu:
 
-Qui no vol la caiguda del senyor
-que no parli si no li ho demanen;
-així actua, si més no, la gent de bé.
-Els altres són d'una altra mena.
+Qui no vol la caiguda del senyor,
+que parli, sens pregar i sens temor;
+així obren almenys els qui més valen:
+els altres són d'una altra mena.
 
 —Però —va dir Descarat—, els reis són difícils d'acontentar. Diu el proverbi:
 
-Replecs i plaers,
-feina sense pietat,
-camí tortuós
-i força armada,
-danys salvatges
-que els encanteris amanseixen:
-en tot això
-les serps són com els reis.
+En l'espiral del plaer,
+en l'afany cruel i sever,
+en la via sinuosa,
+en la cuirassa poderosa,
+en el mal salvatge que fereix
+i a l'encanteri obeeix:
+en tot això, ben mirat,
+són les serps iguals als reis.
 
-Desiguals, abruptes
-i prou altes,
-però la gent humil
-hi té casa pels vessants,
-i les feres hi ronden
-famolenques i magres:
-en tot això
-les muntanyes són com els reis.
+Són desiguals i escarpats,
+i alts com cal, ben enlairats;
+però la gent humil passeja
+pels seus vessants com casa seva,
+i les feres hi fan la ronda,
+magres, amb una gana fonda:
+en tot això, ben mirat,
+són les muntanyes com els reis.
 
-Els que esgarrapen i els que cornegen
-no són gens de fiar,
-tampoc no ho és l'home que duu l'espasa,
+Les bèsties d'urpa i les bèsties de banya
+no són coses de fiar;
+tampoc no ho és l'home amb l'espasa a la mà,
 ni els rius, ni les dones, ni els reis.
 
 —Ben cert —va dir Víctor—. Tanmateix:
 
-L'home llest aviat endevina
-l'ànim d'aquell a qui vol guanyar, i el captiva.
-Abaixa el cap i afalaga'l quan s'enfada;
-estima el seu amic i odia el seu enemic;
-pregona com cal els seus regals.
-No et fiïs de màgies: així el guanyaràs.
+L'home llest aviat ha penetrat
+l'ànim d'aquell, i el té captivat.
+Quan s'irrita, ajup-te i afalaga'l;
+ama el seu amic i odia l'enemic seu;
+proclama com escau els seus presents;
+no et fiïs de màgia: així el fas teu.
 
 I encara:
 
-Si un home excel·leix en l'acció,
-en l'estudi, en la paraula fàcil,
+Si algú excel·leix en l'acció,
+en saber, en parlar eloqüent,
 fes-te'n el servent humil
-mentre la seva força es desplega,
-i deixa'l de pressa en el moment
-que es torni ridícul.
+mentre el seu poder és vigent,
+i abandona'l tan bon punt
+es torni absurd i incoherent.
 
-Planta les paraules on hi ha profit:
-la tela més blanca pren millor el tint.
-Fins que no coneguis el seu poder i coratge,
-l'esforç no té on posar-se:
-la resplendor de la lluna debades
-rivalitza amb el vessant de l'Himàlaia.
+Planta els mots on el profit és major:
+la tela més blanca pren més prest color.
+Fins que en coneguis la força i el coratge,
+l'esforç no té camp on obrar:
+debades la lluïssor de la lluna
+competeix amb el vessant himalaià.
 
 I Descarat va respondre:
 
 —Si ja t'has decidit, presenta't als peus del rei. Bon viatge, i que acompleixis el teu propòsit.
 
-Vés amb compte davant el rei;
-nosaltres també vetllem per la teva salut i la teva sort.
+Davant del rei, estigues previngut;
+també vetllem per ta sort i ta salut.
 
 Aleshores Víctor es va inclinar davant l'amic i se'n va anar a trobar Rovell.
 
@@ -440,39 +440,39 @@ Quan Rovell va veure que Víctor s'acostava, va dir al porter: —Fora aquesta v
 
 Rovell va allargar la pota dreta, armada d'urpes tan temibles com llamps, i va dir amb deferència: —Estàs bé de salut? Per què ha passat tant de temps sense que et veiéssim? —I Víctor va respondre: —Encara que el meu senyor i rei no em necessiti ara, tinc el deure de presentar-me quan toca. Perquè no hi ha res que no pugui servir un rei. Com diu el proverbi:
 
-Per netejar-se una dent o gratar-se l'orella
-un rei pot servir-se d'una palla:
-un home, amb la paraula i els fets,
-és d'una mena més alta.
+Escurar una dent, gratar-se l'orella,
+a un rei li pot servir una palla;
+l'home, amb paraula i amb obra,
+és cosa de més alta talla.
 
 —A més, nosaltres, que servim el nostre senyor de pares a fills, el seguim fins i tot en les desgràcies. No tenim cap altre camí. Per això diu el proverbi:
 
-Posa cada cosa al seu lloc,
-gemma o servent:
-no es posen diademes als peus
-només perquè es pot.
+Posa cada gemma i criat
+al lloc que li escau i li és grat;
+no posis diademes als peus
+només perquè en tens poder.
 
 Els servents deixen els reis
-que ignoren les seves qualitats,
-fins i tot els reis de llinatge alt,
-rics, servits des de fa temps.
+que n'ignoren la qualitat,
+fins i tot reis d'alt llinatge,
+rics i servits de temps passat.
 
-Sense l'honra dels iguals,
-sense feina, desclassats,
-els servents fan saber al senyor
-que plegaran.
+Sense l'honor dels seus iguals,
+sense feina i sense estat,
+els servents avisen el senyor
+que no seguiran al seu costat.
 
 I encara:
 
-Una gemma engastada en estany,
-que adornaria un marc d'or,
-no cridarà ni deixarà de brillar,
-però delata la vergonya de qui la porta.
+Si en estany és engastada
+la gemma digna d'un marc d'or,
+no crida ni perd la lluïssor,
+mes diu de qui la porta el deshonor.
 
-El rei que sap llegir l'ànim del servent
-—espès, deslleial, lleial, savi—
+El rei que llegeix l'ànim del servent
+—obtús, deslleial, lleial o assenyat—
 trobarà servents de tota mena
-per a cada empresa.
+per a cada empresa que hagi encetat.
 
 «I pel que fa a l'observació del meu senyor, “Fa temps que no us deixàveu veure”, escolteu-ne, si us plau, el motiu:
 
