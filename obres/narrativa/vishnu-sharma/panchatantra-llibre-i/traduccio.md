@@ -1044,46 +1044,46 @@ Llavors un ocell que es deia Cara-agulla, condemnada pel destí, va baixar volan
 
 «I per això dic:
 
-Cap ganivet no pot amb la pedra… »
+Cap ganivet no pot amb la pedra…
 
-i la resta del vers. Perquè, al capdavall,
+i la resta del vers.» Perquè, al capdavall,
 
-Educar uns esperits ineptes
-no desvetlla els enteniments adormits,
-com els llums de casa es malbaraten
-quan els tanquen dins d'un càntir.
+Ensenyar l'esperit inepte
+no salva el seny endormiscat,
+com es malgasta el llum de casa
+posat dins d'un gerro tapat.
 
 «Es veu de lluny que ets d'aquells que en diuen 'degenerats'. L'explicació tècnica és aquesta:
 
-Els ben instruïts distingeixen
-quatre menes de fills:
-el 'nat', l'igual', el 'millor'
-i, menyspreat de tots, el 'degenerat'.
-El 'nat' reflecteix la mare;
-l'igual' viu com el pare;
-el 'millor' obra amb més noblesa;
-el 'degenerat' deshonra la nissaga.
+Quatre menes de fills ha distingit
+tot esperit ben instruït:
+el “nat”, l'“igual”, el “millor nat”,
+i el “mal nat”, que ells tenen menyspreat.
+El “nat” és la imatge de la mare;
+l'“igual” viu talment com el pare;
+el “millor nat” obra amb més noblesa;
+el “mal nat” minva en honradesa.
 
 «Ah, que n'hi ha, de seny, en la dita:
 
-Aquell que guanya un saber que arriba lluny,
-o gran riquesa, o poder,
-per alçar la família:
-només en ell la mare té un fill de veritat.
+Qui guanya un saber que arriba lluny,
+o gran riquesa, o autoritat,
+per enaltir el seu llinatge:
+la mare hi troba un fill de veritat.
 
 I encara:
 
-Una bellesa que enlluerna
-no costa gaire de trobar;
-la joia més rara és el seny,
-una ment que arriba lluny.
+La bellesa que només enlluerna
+no és pas tan difícil de trobar;
+més rara joia és el seny:
+una ment que molt lluny atény.
 
 «Sí, el conte té sentit:
 
-Bon Seny n'era un, i Mal Seny, dos;
-m'ho sé de memòria, el conte:
-el fill, a força de ser massa llest,
-va fer ofegar de fum el pare.»
+Bon Seny n'era un, Mal Seny, dos;
+me'l sé de cor, aquest relat:
+el fill ofegà el pare amb fum
+per ser massa espavilat.»
 
 «Com va anar, això?», va preguntar Víctor. I Descarat va explicar la història de
 

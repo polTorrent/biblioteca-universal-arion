@@ -36,7 +36,8 @@ JSON parsejable; cal llegir-la amb prudència.
    literària del vers (metre i rima) mantenint el sentit.
    → **EN CURS**: capítol 1 fet; **capítol 2 FET sencer (36/36 gaps de traducció)**;
    **capítol 3 FET sencer (17/17 gaps, 18 blocs rimats)**; **capítol 4 FET sencer
-   (19/19 gaps, 22 blocs rimats)**; queden els capítols 5-34 (vegeu «Progrés» avall).
+   (19/19 gaps, 22 blocs rimats)**; **capítol 5 FET sencer (5/5 gaps, 5 blocs
+   rimats)**; queden els capítols 6-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -66,6 +67,33 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 9a tongada)
+
+**Fet: capítol 5 — «The Unteachable Monkey» ACABAT — 5/5 gaps, 5 blocs rimats.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap5_vers.py`, amb rangs de línies de
+  l'original com la del capítol 4. Aquí el detector dona 5 gaps a tots dos textos,
+  però l'original barreja prosa dins la llista de vers: O1 porta el fragment citat
+  («No knife prevails against a stone, . . . .») i «and the rest of it. For, after
+  all,» abans del quatrain, i O3 porta dos quatrains separats per la línia «Again:»
+  (a la traducció són dos gaps, T3 i T4). Mapa verificat llegint els parells:
+  `1:3-6, 2:7-14, 3:15-18, 4:20-23, 5:24-27` (1-based sobre les 29 línies filtrades).
+- **Retocs manuals (4)** a `/home/jo/scripts/pancha_retocs_9a.py`: el model va tornar
+  **G3 i G4 sense cap rima** (el validador només comprova estructura, no rima — cal
+  llegir sempre la sortida); reescrits amb parella rimada autoritat/veritat i
+  seny/atény. Termes de la classificació passats de «» a “” (`l'«igual»` → `l'“igual”`)
+  i «més ben nat» → «millor nat». I la citació «I per això dic: … i la resta del
+  vers.» tancava la cometa abans d'«i la resta del vers», que a l'original forma part
+  de la citació («and the rest of it»): ja corregit.
+- Comprovat: `detecta_gaps_pancha.py` → 5 gaps a tots dos textos; 0 `[ERROR:`;
+  0 restes d'anglès al capítol; `pre_supervisio --no-llm` → cobertura 103,7%,
+  acció SUPERVISAR (cap error crític).
+
+**Següent tongada: capítol 6 — «Right-Mind and Wrong-Mind» (6 gaps a l'original i 4 a
+la traducció, 19 línies a l'original i 15 a la traducció).** Els comptes divergeixen:
+cal llegir els parells abans de passar-los i fer servir `--mapa` o un
+`pancha_cap6_vers.py` amb rangs.
 
 ## Progrés de la passada de vers (2026-10-30, 8a tongada)
 
