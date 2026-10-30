@@ -34,11 +34,20 @@ JSON parsejable; cal llegir-la amb prudència.
 1. **Veu de l'autor 6.0** (ritme 5.0, idiosincràsia 5.0): Ryder fa rimar els
    dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
    literària del vers (metre i rima) mantenint el sentit.
+   → **EN CURS**: capítol 1 fet; queden els capítols 2-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
+   *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
+   «», va dir X,» d'acotació exterior. Les acotacions exteriors són català
+   correcte quan la citació s'ha acabat; el que cal unificar és el guió intern
+   quan la parla continua. No s'ha tocat encara.)*
 3. **Registre:** «Fotem el camp», «merder», «Puta» conviuen amb prosa culta.
    L'original té col·loquialismes deliberats (*vamoose*, *mumpsimus*), però cal
    decidir si es mantenen o es modulen, i fer-ho de manera uniforme.
+   *(Comprovat 30/10 contra l'original: «Puta!» tradueix «You wench! You whore!»
+   i «Fotem el camp» tradueix «We are going to vamoose» — tots dos són fidels.
+   **Decisió de producte pendent d'en Pol**: manter el registre cru on l'original
+   el té, o modular-lo. No s'ha canviat res.)*
 4. **Calcs detectats:** 18 ablàtius absoluts («Dit això», «vist la prova»),
    6 calcs sintàctics, 4 gerundis anglesos, 3 participis pesats.
 5. **Falta `notes.md`:** l'anotació va morir amb un 429 el 30/10 a la 01:25 i,
@@ -55,3 +64,64 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-30, 2a tongada)
+
+**Fet: capítol 1 — «La pèrdua dels amics» (8 blocs de vers, tots rimats).**
+S'ha reescrit el vers amb opus via `claude -p` (subscripció, €0) amb l'eina
+`/home/jo/scripts/arion_passada_vers.py` (parelles original/català → vers català
+rimat → validació → substitució selectiva a `traduccio.md`). Les sis peces que
+eren vers blanc o mal rimades ara rimen (p. ex. «plegats/lligats/enemistat/maldat»,
+«guanyat/guardat/contenir/sortir», «domat/resultat», «mester/saber/grei/rei/vol»,
+«mancar/rosegarà»). També s'ha unificat el nom del mercader: «Creixent» →
+**Creixença** (el topònim «Ciutat Creixent» es manté, és un altre nom).
+
+**Regles d'estil fixades per a la resta del llibre** (mantenir-les per coherència):
+- Mateix nombre de línies que l'original; ritme de 7-10 síl·labes.
+- Rima als mateixos llocs que Ryder quan el català ho permet; si no, com a mínim
+  una parella rimada. Mai forçar la rima a costa del sentit.
+- Registre de proverbial culte i popular alhora; català genuí, sense calcs.
+- Sempre opus per subscripció (mai Venice/DIEM ni cap model econòmic per al vers).
+
+**Inventari de blocs de vers detectats per capítol** (per continuar en ordre):
+```
+1. The Loss of Friends                          9 OK
+ 2. The Wedge-pulling Monkey                    80
+ 3. The Jackal and the War-Drum                 21
+ 4. Merchant Strong-Tooth                       26
+ 5. The Unteachable Monkey                       7
+ 6. Right-Mind and Wrong-Mind                    5
+ 7. The Lion and the Carpenter                   8
+ 8. The Lion and the Ram                        13
+ 9. Smart, the Jackal                           27
+10. The Weaver Who Loved a Princess             55
+11. The Weaver's Wife                           34
+12. The Ungrateful Man                          10
+13. The Results of Education                     3
+14. Numskull and the Rabbit                     26
+15. The Jackal at the Ram-Fight                  0
+16. Shell-Neck, Slim, and Grim                   2
+17. The Shrewd Old Gander                        2
+18. How the Crow-Hen Killed the Black Snake      6
+19. The Plover Who Fought the Ocean             11
+20. The Duel between Elephant and Sparrow        9
+21. Ugly's Trust Abused                         15
+22. The Monk Who Left His Body Behind            1
+23. The Girl Who Married a Snake                 3
+24. Poor Blossom                                 4
+25. Godly and June                               7
+26. Forethought, Readywit, and Fatalist         11
+27. The Foolish Friend                          25
+28. The Blue Jackal                             22
+29. The Heron That Liked Crab-Meat               8
+30. Leap and Creep                               5
+31. The Sensible Enemy                           3
+32. A Remedy Worse than the Disease             13
+33. The Mice That Ate Iron                      16
+34. Passion and the Owl                         18
+TOTAL blocs detectats: 505
+```
+Nota: el detector sobrecompta (blocs de prosa curta amb salts interns i artefactes
+de capçalera). El capítol 1 en té 8 de reals (el detector en marca 9). Cal revisar
+cada bloc abans de tocar-lo i **comprovar que el bloc actual apareix una sola
+vegada** a `traduccio.md` (el script ho fa) abans de substituir-lo.

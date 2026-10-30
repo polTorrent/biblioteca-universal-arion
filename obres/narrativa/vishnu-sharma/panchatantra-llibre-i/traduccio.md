@@ -10,10 +10,10 @@ per Biblioteca Arion
 
 Comença aquí el Llibre I, anomenat «La pèrdua dels amics». El primer vers diu:
 
-El lleó del bosc i el brau
-eren amics, i l'amistat creixia;
-un xacal, per cobdícia i mala fe,
-els va separar.
+El lleó del bosc i el brau, plegats,
+en amistat plena i creixent lligats:
+llavors un xacal els ha enemistat
+per fins de cobdícia i de maldat.
 
 I va anar així.
 
@@ -23,20 +23,20 @@ En aquesta ciutat vivia un mercader que es deia Creixença. Tenia un gran cúmul
 
 Una nit, en plena nit, estava rumiant i va arribar a aquestes conclusions: «Fins i tot un cabal abundant, si només hi piquen, s'enfonsa com un munt de sutge. Una engruna, si s'hi va afegint, creix com un formiguer. Per això, encara que els diners siguin abundants, cal fer-los créixer. Les riqueses que encara no es tenen, cal guanyar-les. Allò que s'ha guanyat, cal guardar-ho. Allò que es guarda, cal fer-ho créixer i invertir-ho amb seny. Els diners, si es guarden a la manera corrent, poden fondre's en un tres i no res, perquè els obstacles són molts. Els diners parats quan es presenta l'ocasió són com si no es tinguessin. Així, doncs, els diners un cop guanyats cal guardar-los, fer-los créixer i emprar-los. Com diu el proverbi:
 
-Fes córrer els diners guanyats,
-que així els tindràs ben guardats:
-com l'aigua sobrera d'un estany,
-que ha de trobar per on sortir.
+Fes córrer el diner guanyat,
+que així el tindràs ben guardat:
+l'aigua que l'estany no pot contenir
+per algun lloc ha de sortir.
 
-Amb elefants mansos es cacen els salvatges;
-amb el capital passa igual: els diners en fan més.
-En el negoci no hi té lloc el captaire,
-que per tot cabal només té l'esperança.
+Cau l'elefant salvatge pel domat,
+i amb els diners, el mateix resultat:
+al negoci no hi té lloc el captaire
+que per cabal té esperances d'aire.
 
 Qui no fa servir la seva sort
-per gaudir en aquesta vida o en la de després,
-té unes riqueses que són cadenes de beneit:
-les guarda només per als qui valen més que ell.»
+per gaudir ara o després de la mort,
+les riqueses li són grillons de babau:
+les guarda per als millors, sota clau.»
 
 Amb la ment així posada en ordre, va reunir mercaderies destinades a la ciutat de Mathura, va aplegar els seus servents i, després d'acomiadar-se dels pares quan l'asterisme i la mansió lunar eren propicis, va sortir de la ciutat. La seva gent el seguia, i al davant sonaven les caracoles i els tambors. En arribar a la primera aigua, va demanar als amics que tornessin enrere i ell va continuar el camí.
 
@@ -46,7 +46,7 @@ Aviat va arribar a un bosc encisador, ple de grislees, acàcies, dhaks i sals, i
 
 Allà el brau Vivaç va quedar vençut, en part pel pes excessiu del carro, en part perquè un peu se li va enfonsar, sense remei, en un indret enfangat per l'aigua escampada per les cascades. En aquell indret el brau, no se sap com, va trencar el jou i es va desplomar. Quan el carreter el va veure a terra, va saltar tot neguitós del carro, va córrer cap al mercader, que no era lluny, i, fent una reverència humil, va dir: «Ai, senyor meu! Vivaç s'ha cansat pel camí i s'ha enfonsat al fang.»
 
-En sentir això, el mercader Creixent va quedar molt abatut. Es va aturar cinc nits, però com que el pobre brau no es refeia, hi va deixar uns vigilants amb provisió de farratge i els digué: «Més endavant m'heu de venir a trobar, portant Vivaç si viu; i si mor, després d'haver-li fet els tristos ritus fúnebres.» Donades aquestes ordres, va emprendre el camí cap a la seva destinació.
+En sentir això, el mercader Creixença va quedar molt abatut. Es va aturar cinc nits, però com que el pobre brau no es refeia, hi va deixar uns vigilants amb provisió de farratge i els digué: «Més endavant m'heu de venir a trobar, portant Vivaç si viu; i si mor, després d'haver-li fet els tristos ritus fúnebres.» Donades aquestes ordres, va emprendre el camí cap a la seva destinació.
 
 L'endemà, els homes, que temien els molts perills del bosc, es van posar també en marxa i van donar al seu amo un informe fals. «El pobre Vivaç ha mort —van dir—, i li hem fet els ritus fúnebres amb foc i tota la resta.» I el mercader, afligit només un instant, va fer per gratitud una cerimònia que incloïa els ritus pels difunts, i després va viatjar sense destorbs fins a Mathura.
 
@@ -58,12 +58,12 @@ Les divisions del Cercle de Quatre s'enuncien així: (1) el lleó, (2) la guàrd
 
 Rovell, amb els seus consellers i gent de confiança, regnava d'aquesta manera. La seva dignitat reial, tot i mancar de la pompa del para-sol, l'espantamosques, el ventall, el carruatge i l'ostentació amorosa, es sostenia només sobre l'orgull d'un coratge natural, sense afectació. Mostrava una altivesa sense esquerdes i una confiança en si mateix que no tenia mesura. Palesava un zel natural per un poder sense traves, que no suportava cap rival. No sabia parlar com un llagoter, i deixava aquest llenguatge als qui hi troben gust. Obrava per impaciència, ira, pressa i fatxenderia. Tenia per meta viril la intrepidesa: menyspreava l'adulació, no sabia què era la servitud, no s'esglaiava de res. No feia servir cap artifici de llagoteria, sinó que lluïa confiat en l'empresa, el valor i la dignitat. Era independent, sense lligams, lliure de preocupacions egoistes. Revelava la recompensa del seu coratge en el gust d'ajudar els altres. Era invicte, lliure de coaccions i de mesquinesa, i ni pensava a bastir defenses. No duia comptes d'ingressos ni de despeses. No coneixia la tortuositat ni l'art de seguir el vent, sinó que s'eriçava amb l'energia que dóna la grandesa d'esperit. No perdia el temps rumiant els sis recursos de costum, ni arreplegava armes ni joies. Tenia una gana poc comuna de poder, no va recórrer mai a subterfugis, mai no va ser objecte de sospita. No feia cas d'esposes ni dels qui armen emboscades, ni dels seus torrents de llàgrimes ni dels seus xisclets. Era irreprotxable. No tenia cap ensinistrament en l'ús de les armes, però no decebia mai les esperances. Trobava aliment i recer prou bons sense dependre de servidors. No temia cap bosc forà, ni coneixia els sobresalts. Duia el cap ben alt. Com diu el proverbi:
 
-El lleó, al seu bosc, no vol guarniments
-ni cap ensenyament,
-només poder i orgull, com a llei;
-el cant dels vassalls és ben breu:
-«Oh rei! Oh rei!», i res de nou,
-cap altre títol, que ja és rei.
+Al bosc, el lleó no ha mester
+ni guarniments ni cap saber,
+sinó poder i orgull, tot sol;
+i tot el cant que entona la grei
+cap en els mots: «Oh rei! Oh rei!»
+Cap més epítet; no en vol.
 
 I encara:
 
@@ -72,10 +72,10 @@ cerimònia ni ungiment sagrat:
 les gestes de valor li han donat
 fortuna, i la natura l'ha coronat.
 
-El lleó s'alimenta d'elefant,
-amb dolç icor que va regalimant;
-i si mai li'n faltés l'ocasió,
-herba no rosega, el lleó.
+Menja el lleó carn d'elefant
+de dolç icor regalimant;
+i, si mai n'hagués de mancar,
+l'herba no la rosegarà.
 
 Rovell tenia al seguici dos xacals, fills de consellers, però sense feina. Es deien Descarat i Víctor. Els dos van parlar en secret, i Víctor va dir: «Estimat Descarat, mira el nostre amo Rovell. Ha vingut per aquí a beure aigua. Per quin motiu s'està ajupit aquí, tan desolat?» «I a tu què t'hi va, company?», va dir Descarat. «Diu la dita:
 

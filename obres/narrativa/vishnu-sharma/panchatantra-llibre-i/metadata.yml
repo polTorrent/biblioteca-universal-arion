@@ -19,7 +19,7 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 40464
-  paraules_traduccio: 43145
+  paraules_traduccio: 43155
   notes: 0
   termes_glossari: 24
 revisio:
@@ -39,5 +39,6 @@ avaluacio_final:
     de diàleg i notes crítiques. Vegeu .needs_fix.'
   aprovat: false
   requereix_revisio_humana: true
-  correccions_aplicades: 45
+  correccions_aplicades: 54
   correccions_pendents: 4
+  vers: 'passada de vers iniciada: capítol 1 (8 blocs) rimat amb opus; queden 2-34'
