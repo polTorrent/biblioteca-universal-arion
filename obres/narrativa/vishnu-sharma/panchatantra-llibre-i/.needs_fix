@@ -65,6 +65,30 @@ cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràt
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
 
+## Progrés de la passada de vers (2026-10-30, 3a tongada)
+
+**Fet: capítol 2 — «El mico que treia la falca», gaps 1-8 (15 blocs rimats).**
+Metodologia nova, més fiable que la parella a parella de la 2a tongada: el detector
+`detecta_gaps_pancha.py` agrupa els versos en «gaps» (blocs consecutius sense prosa
+entremig) i `arion_passada_vers_gap.py` demana a opus, per a cada gap, la reescriptura
+en vers rimat conservant el nombre de blocs i de línies de cada bloc. Així no cal
+emparellar línia a línia (la traducció condensa alguns versos i les fronteres no
+coincideixen amb l'original).
+Revisió manual posterior: 5 línies corregides per mà (calcs i vers forçat):
+«la grapa d'un ratolí» → «les potes», «menja ufana» → «un festí honrat», «el ceny
+d'algú» → «la cara que li fa algú», «el mèrit que l'obrar encerra» → «el valor que
+l'obra enclou», i el bloc de la pedra muntanya amunt reescrit sencer.
+
+**Important per a la represa:** `.chunks_traduïts.json` NO conté la passada de vers
+(només les substitucions lèxiques de la 1a tongada). Si algú torna a llançar
+`traduir_pipeline.py` sobre aquesta obra, reescriurà `traduccio.md` des de la caché i
+**es perdrà tot el vers rimat** dels capítols 1 i 2. No re-executis el pipeline sense
+sincronitzar abans la caché o sense desar `traduccio.md`.
+
+**Següent tongada:** capítol 2, gaps 9 en endavant (el capítol en té 36 de traducció,
+43 a l'original: la correspondència 1:1 de gaps es trenca cap al final del capítol,
+cal verificar el parell abans de passar-lo al model).
+
 ## Progrés de la passada de vers (2026-10-30, 2a tongada)
 
 **Fet: capítol 1 — «La pèrdua dels amics» (8 blocs de vers, tots rimats).**

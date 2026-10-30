@@ -100,100 +100,100 @@ Els micos es van posar a fer gatzara pels arbres, per la teulada alta i per la p
 
 —Sí, però —va dir Víctor—, com vols servir de primera només per l'afany de menjar, sense gens de ganes de destacar? Té raó qui diu:
 
-Ferir l'enemic, ajudar l'amic:
-aquest és el fi que els savis veuen
-en servir els reis. Acontentar la panxa
-no és cap ofici.
+Ferir l'enemic, l'amic assistir:
+hi veu el savi el fi just del servir
+dels reis. Fer cas del ventre i del seu crit
+no és ofici, ni gran ni petit.
 
 I encara:
 
-Qui té molts que en depenen
-viu de debò la vida.
-També el corb, amb el bec,
-s'omple la panxa, i prou.
+Quan moltes vides depenen d'una,
+llavors viure és viure plenament;
+un corb, amb el bec per eina, pot
+omplir el pap egoista igualment.
 
-Si no hi ha bondat
-per als amics ni per als qui pateixen,
-per als mestres, els criats i un mateix,
-de què serveix viure? Quin guany en treus?
-El corb viu molts anys
-i menja el gra que li donen.
+Si no mostres bondat amorosa
+als amics, als qui sofreixen pena,
+als mestres, als criats i a tu mateix,
+de què et serveix la vida? Quins guanys?
+També el corb, menjant el gra que li donen,
+pot viure molts i molts anys.
 
-Al gos li basta un os sense carn,
-brut, tot cartílags i corretges,
-amb un bri de moll i res més,
-i tan poc, que la panxa encara es queixa.
+El gos ja en té prou amb un os pelat,
+brut, amb tendrums com cordills,
+i el greix del moll, només, per tot consol,
+i tan poc, que el ventre encara es dol.
 
-El lleó menysprea el xacal, encara
-que el tingui sota les urpes, i se'n va
-a abatre l'elefant. Perquè tothom,
-per trista que sigui la seva sort,
-vol la paga que creu que li toca per dret.
+El lleó, que té el xacal entre les urpes,
+el menysté i va a abatre l'elefant.
+Car tothom, per trist que sigui el seu destret,
+exigeix la recompensa que creu
+que li pertoca per propi dret.
 
-Els gossos mouen la cua, s'arrosseguen i es rebolquen,
-ensenyen boca i panxa als teus peus;
-els elefants mascles tenen dignitat:
-cal fer-los molts afalacs abans que mengin.
+El gos cueja, fa festes, es rebolca,
+i als teus peus boca i panxa et vol mostrar;
+l'elefant mascle té amor propi:
+abans de menjar, es fa molt pregar.
 
-Un rierol petit
-s'omple en un tres i no res,
-i també les potes d'un ratolí;
-així la gent mesquina
-s'ho agraeix tot
-per ben poca cosa.
+Un rierol, si és menut,
+s'omple tot en un minut,
+i aviat, les potes d'un ratolí;
+així també l'home mesquí
+es mostra tot agraït,
+per poc motiu que hagi tingut.
 
-Si no hi ha seny
-que pesi el bé i el mal,
-si la religió
-no posa fre a la voluntat,
+Si no hi ha seny que sospesi
+el que és mal i el que és bé,
+si la religió no envia
+cap desafiament al voler,
 si només hi ha cobdícia
 d'algun festí material,
-on és la frontera
-entre l'home-bèstia i la bèstia?
+com hem de traçar la ratlla
+entre l'home-bèstia i l'animal?
 
 O, encara amb més justesa:
 
-Els bous estiren l'arada
-per terra aspra i per terra plana,
-abaixen el coll pacient
-sota el pes dels carros,
-són mansos, d'innocent naixença,
-i troben un festí en l'herba:
-qui els pot comparar
-amb cap bèstia humana?
+Els bous, que estiren l'arada
+per terra aspra i per planura,
+i vinclen el coll pacient
+sota els carros de càrrega dura,
+mansos, nascuts sense pecat,
+que troben en l'herba un festí honrat,
+com és possible comparar-los
+amb cap mena de bèstia humana?
 
 —Però ara —va dir Descarat— tu i jo no tenim cap càrrec a la cort. Per què hi hem de ficar cullerada? —Estimat amic —va dir Víctor—, l'home sense feina, d'aquí a poc en té. Com diu el refrany:
 
-Qui no té càrrec, el contracten
-si serveix amb cura;
-qui en té, el poden despatxar
-si no se'l mereix.
-Cap caràcter no puja ni baixa
-pel somriure o la mala cara d'altri;
-l'honor o el menyspreu d'aquest món
-segueixen el valor íntim de la conducta.
+Qui no té feina és llogat
+si amb diligència serveix;
+qui en té, pot ser despatxat
+si la feina no mereix.
+Ni puja ni baixa ningú
+per la cara que li fa algú;
+però l'honor o el despit de la terra
+van darrere el valor que l'obra enclou.
 
 I una vegada més:
 
-Costa esforç
-pujar pedres muntanya amunt;
-cauen en un tres i no res:
-amb la virtut i el vici passa el mateix.
+Pujar pedres fa suar de valent;
+baixen rodolant en un moment.
+Així la virtut i així el vici:
+l'una costa, l'altre és un precipici.
 
 —Bé —va dir Descarat—, què vols dir amb això? —Mira —va respondre Víctor—, el nostre senyor té por, els seus servidors tenen por, i ell no sap què fer. —Com pots estar-ne tan segur? —va preguntar Descarat. —Que no és evident? —va dir Víctor—.
 
-Un bou entén, és clar,
-la paraula dita; el cavall que guien
-o l'elefant hi posen la força;
-però els savis endevinen
-el pensament no dit pel moviment del rostre,
-perquè l'enginy premia qui el venera.
+Prou que un bou entén la paraula dita;
+cavall o elefant, si algú els incita,
+despleguen tota la força que els habita;
+però el savi, al rostre que es mou i s'altera,
+endevina el pensament que no s'expressa,
+perquè l'enginy recompensa qui el venera.
 
 I encara:
 
-Pel posat, pel gest, pel pas,
+Pels trets, pel gest i pel pas,
 per un tic o una paraula,
-per un canvi d'ull o de cara
+pel canvi d'ulls o de la faç,
 s'endevina el pensament.
 
 Així, gràcies a la meva intel·ligència natural, penso tenir-lo a la mà avui mateix.
@@ -202,11 +202,11 @@ Així, gràcies a la meva intel·ligència natural, penso tenir-lo a la mà avui
 
 —I per què, bon amic, no sé fer-me útil? —va dir Víctor—. El sant poeta Vyasa va cantar l'entrada dels prínceps de Pandu a la cort de Virata. En aquell poema vaig aprendre tot el deure d'un funcionari. Coneixes el proverbi:
 
-Cap càrrega no afebleix el fort;
-a qui emprèn, cap camí no li és llarg;
+Cap càrrega no fa el fort defallir;
+qui emprèn no troba llarg cap camí;
 
-«Qui està ben informat, arreu es mou;
-per a l'adulador, ningú no és un estrany.»
+«El ben informat va pel món sencer;
+a l'adulador, ningú no és foraster.»
 
 Però Descarat va objectar:
 
