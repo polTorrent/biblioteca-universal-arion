@@ -1,0 +1,57 @@
+# Panchatantra (Llibre I) — correcció pendent
+
+**estat:** ALTRA (el text és llegible i complet; bloqueja la validació, no la lectura)
+**data:** 2026-10-30
+**avaluació:** 7.62/10 global — fidelitat 7.0 · veu de l'autor 6.0 · fluidesa 9.9*
+**eina:** `sistema/scripts/avalua_obra_sencera.py` (opus, subscripció, cost €0)
+
+\* la fluidesa la va mesurar el detector automàtic perquè el LLM no va retornar
+JSON parsejable; cal llegir-la amb prudència.
+
+## Fet en aquesta sessió (2026-10-30)
+
+- **Inversió semàntica crítica:** «ningú tan maleït com tu i jo» → «beneït»
+  (original: *so blest as you and I*; `traduccio.md` ja corregit).
+- **Noms de personatge unificats** segons `glossari.yml`:
+  Cheek → Descarat (era Barra/Barrut), Strong-Tooth → Dentfort (era Queixalfort),
+  Godly → Devot (era Deodat/Pietós/Devaśarman/Devaixarman), June → Juny
+  (era Ashadhabhuti i «juny» en minúscula), Numskull → Babau (era Cap-buit i Bhāsuraka),
+  rabbit → conill (4 «llebre»).
+- **Noms sànscrits absents de l'original anglès eliminats:** Sañjīvaka → Vivaç,
+  Hiraṇyakaśipu → Estora-d'Or, Paraśurāma → Rama-de-la-Destral, Iama → Yama.
+- **Capçalera corregida:** l'original de treball és la versió anglesa d'Arthur W.
+  Ryder (1925), no el sànscrit (ho diu ja `metadata.yml`: `llengua_font: anglès`).
+- **Puntuació:** 29 guillemets dobles «» i 38 » a inici de línia normalitzats;
+  «d''» → «de» (2).
+- **Llengua:** mala fior → mala espina, fornícula → nínxol, plànyer-se, un nyap,
+  el vessant (3), el front, em van educar, li dono metzina, Maneu-me, n'endureu,
+  hi ronden, s'enceguen, d'acontentar, elefants d'ullals, no veuen por enlloc.
+- **Caché sincronitzada:** `.chunks_traduïts.json` porta les mateixes substitucions,
+  perquè una represa del pipeline no reintrodueixi les formes antigues.
+
+## Pendent (motiu pel qual NO es valida)
+
+1. **Veu de l'autor 6.0** (ritme 5.0, idiosincràsia 5.0): Ryder fa rimar els
+   dístics-proverbi i la traducció els deixa en vers blanc. Cal una passada
+   literària del vers (metre i rima) mantenint el sentit.
+2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
+   («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
+3. **Registre:** «Fotem el camp», «merder», «Puta» conviuen amb prosa culta.
+   L'original té col·loquialismes deliberats (*vamoose*, *mumpsimus*), però cal
+   decidir si es mantenen o es modulen, i fer-ho de manera uniforme.
+4. **Calcs detectats:** 18 ablàtius absoluts («Dit això», «vist la prova»),
+   6 calcs sintàctics, 4 gerundis anglesos, 3 participis pesats.
+5. **Falta `notes.md`:** l'anotació va morir amb un 429 el 30/10 a la 01:25 i,
+   tot i així, la fase es va marcar completada — `pipeline_v2.py:1303-1306` crida
+   `completar_fase("anotacio")` dins del `except`. Conseqüència: tornar a llançar
+   el pipeline **salta** l'anotació i mai no genera les notes.
+6. **Glossarista bloquejat per a obres índies:** `GlossaryRequest.llengua_original`
+   és un `Literal` sense «sànscrit», així que el glossari no es regenera mai
+   (`Error glossari: … Input should be 'llatí', 'grec', … input_value='sànscrit'`).
+
+## Recomanació
+
+**No retraduir sencer.** La base és sòlida: 69/69 chunks, cobertura 103.4%,
+cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
+1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
+i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
