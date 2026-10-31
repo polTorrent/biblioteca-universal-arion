@@ -48,8 +48,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 19 ACABAT (5 blocs, 40 versos: 22a tongada)**;
    **capítol 20 ACABAT (8 blocs, 32 versos: 23a tongada)**; **capítol 21 ACABAT
    (12 blocs, 48 versos: 24a tongada)**; **capítol 23 ACABAT (2 blocs, 8 versos:
-   25a tongada)**;
-   queden els capítols 24-34 (el 15 i el 22 no tenen vers a l'original: són
+   25a tongada)**; **capítol 24 ACABAT (3 blocs, 12 versos: 26a tongada)**;
+   queden els capítols 25-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -80,6 +80,40 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 26a tongada)
+
+**Fet: capítol 24 — «La pobra Flor» (Poor Blossom) ACABAT — 3 blocs, 12 versos rimats.**
+
+- **Arranjament estructural previ:** el bloc del paó anava partit en dos paràgrafs de 2
+  línies (una línia en blanc entremig, «Quin esforç…» amb majúscula després d'una coma).
+  Units en un sol paràgraf de 4 línies, com la resta de blocs del llibre.
+- **Eina nova:** `/home/jo/scripts/pancha_cap24_vers.py`, amb rangs de línia REALS
+  d'`original.md`: B1 = 5172-5178 · B2 = 5184-5190 · B3 = 5196-5202. El detector dona
+  7 gaps i 17 línies a l'original perquè hi barreja els fragments d'el·lipsi en prosa
+  («All fated happenings, . . . .» a 5146, «The counselor whose name was Strong, . . . .»
+  a 5166), la línia de prosa 5129 («One day he was resting on the palm of great») i el
+  títol del capítol següent («THE UNTEACHABLE MONKEY» + «---», 5208-5210).
+- **Retocs manuals (5)** a `pancha_retocs_26a.py` i `26b.py`:
+  · B1 reescrit: el model va tornar «el pare sempre el mostrarà» (futur, no el present de
+    «reflects») i una rima fluixa mostrarà/pandà → **«el pare el reflecteix: / qui d'un
+    pandà espera / l'emblic que no hi neix?»** (reflecteix/neix, com reflects/expects).
+  · B2: «paó neci» → **«paó beneit»** (forma fixada al llibre per a *silly*, 12 usos).
+  · B3: «Cap ganivet no venç la pedra» → **«Cap ganivet no pot amb la pedra»** (mateixa
+    fórmula que el capítol 5 per al mateix vers de Ryder), i «Cara d'Agulla» →
+    **«Cara-agulla»** (nom de l'ocell al capítol 5). La darrera línia feia 13 síl·labes
+    («no ajudaren l'indòcil, que no es plega») → **«no ajuden l'indòcil que no plega»** (11).
+- **Rimes finals:** B1 reflecteix/neix · B2 giravoltés/ressonés/esforcés (monorima 1-3,
+  com wheel/peal/reveal; l4 lliure com nakedness) · B3 doblega/plega.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; cometes equilibrades
+  (13 « i 13 »); `compta_sil.py --capitol 24` → cap línia de vers fora de 5-11 síl·labes
+  (només surten les dues línies de prosa, com a l'original); `detecta_gaps_pancha.py` →
+  capítol 24 amb 5 gaps i 16 línies (l'estructura no s'ha mogut); `check_completesa.py` →
+  capítol 24 amb ràtio 1,043, cap capítol desviat, sense omissions;
+  `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap error crític nou).
+- **Pendent:** capítol 25 «Devot i Juny» (7 gaps/37 línies a l'original, 5/36 a la
+  traducció) i la resta (26-34). **No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 25a tongada)
 

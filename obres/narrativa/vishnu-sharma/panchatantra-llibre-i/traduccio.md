@@ -3230,24 +3230,23 @@ El conseller que es deia Fort,. . . .
 i la resta. Pobre ximple! Aquests sí que són consellers de debò, i no criatures com tu, que et guanyes la vida fent veure que saps administrar, sense conèixer res de l'art de governar. La teva mala conducta demostra una manca de capacitat de govern que portes a la sang. Segurament el teu pare era de la mateixa mena. Perquè
 
 El caràcter dels fills
-el pare sempre el mostra:
-d'un pandà, qui s'espera
-fruita d'emblic?
+el pare el reflecteix:
+qui d'un pandà espera
+l'emblic que no hi neix?
 
 En canvi, en els homes de saber i de dignitat natural, la feblesa interior no es descobreix ni amb el pas del temps. Queda amagada, tret que ells mateixos llencin la dignitat i mostrin el punt vulnerable de la seva ment. Perquè
 
-No va giravoltar el paó beneit
-en una dansa estabornida al tro que ressona,
-
-Quin esforç d'ull escrutador
-podria descobrir-ne la nuesa?
+Si el paó beneit no giravoltés
+en dansa folla quan el tro ressonés,
+quin ull atent, per molt que s'hi esforcés,
+li veuria la nuesa?
 
 «Ja que ets un malvat, els bons consells amb tu són cosa perduda. Com diu la dita:
 
-El ganivet no talla la pedra,
-l'arbre rígid no es doblega;
-els bons consells de Cara d'Agulla
-no van servir a qui no volia aprendre.»
+Cap ganivet no pot amb la pedra,
+ni l'arbre inflexible es doblega;
+els bons consells de Cara-agulla
+no ajuden l'indòcil que no plega.»
 
 «Com va anar, això?», va preguntar Víctor. I Descarat va explicar la història
 

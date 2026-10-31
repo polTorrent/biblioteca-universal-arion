@@ -19,7 +19,7 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 40464
-  paraules_traduccio: 43462
+  paraules_traduccio: 43503
   notes: 0
   termes_glossari: 24
 revisio:
@@ -41,9 +41,10 @@ avaluacio_final:
   requereix_revisio_humana: true
   correccions_aplicades: 74
   correccions_pendents: 3
-  vers: 'passada de vers en curs (opus, subscripció): fets els capítols 1-14, 16-21 i
-    23 — 1 (8 blocs), 2 (36/36 gaps), 3 (17/17), 4 (19/19), 5 (5/5), 6 (4/4), 7 (7/7), 8 (11/11),
+  vers: 'passada de vers en curs (opus, subscripció): fets els capítols 1-14, 16-21,
+    23 i 24 — 1 (8 blocs), 2 (36/36 gaps), 3 (17/17), 4 (19/19), 5 (5/5), 6 (4/4), 7 (7/7), 8 (11/11),
     9 (22/22), 10 (35/35), 11 (21 gaps), 12 (9 blocs, 42 versos), 13 (2 proverbs),
     14 (21 blocs, 100 versos), 16 (1 apariat), 17 (1 quarteta), 18 (5 quartetes, 20
     versos), 19 (5 blocs, 40 versos), 20 (8 blocs, 32 versos), 21 (12 blocs, 48
-    versos) i 23 (2 blocs, 8 versos); queden els capítols 24-34 (15 i 22 no tenen vers)'
+    versos), 23 (2 blocs, 8 versos) i 24 (3 blocs, 12 versos); queden els capítols
+    25-34 (15 i 22 no tenen vers)'
