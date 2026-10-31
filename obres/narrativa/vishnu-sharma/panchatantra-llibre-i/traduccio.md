@@ -2700,12 +2700,12 @@ Quan ho va sentir, la tortuga, que ja tenia el destí escrit, va ser prou imprud
 
 «I per això dic:
 
-Seguir el consell dels amics benvolents,. . . .
+Seguir el consell dels amics benvolents…
 
 i la resta.» I Constància va continuar:
 
-Previsió i Enginy-Llest viuen bé;
-Fatalista no se'n sortirà.
+Previsió i Enginy-Llest es fan forts;
+Fatalista acaba entre els morts.
 
 «Com és això?», va preguntar Estirat. I ella va explicar la història de
 
@@ -2734,10 +2734,10 @@ Quan va acabar el conte, tots els ocells van anar a trobar el vell oc i li van e
 
 Garuda acabava de rebre la crida del benaurat Vishnu per prendre part en una batalla imminent entre déus i dimonis. Just en aquell moment els ocells van fer saber al seu senyor, el rei dels ocells, quin dolor era haver de separar-se dels seus estimats quan l'oceà els va prendre els pollets. «Ocell diví», van dir, «tu brilles amb esplendor reial, i nosaltres hem de viure del poc que guanyem treballant amb el bec. Com que no tenim més remei que menjar, febles com som, l'oceà, amb prepotència, s'ha endut les nostres cries. Hi ha una dita que ho diu:
 
-El pobre, quan s'asseu a menjar,
-hauria de saber-se amagar.
-El moltó, que la gana no va frenar,
-el lleó el va matar.»
+Al pobre, més que a ningú, li convé
+menjar d'amagat i fer-ho bé:
+al moltó, que no sabia contenir
+la gana, el lleó el va fer morir.»
 
 «Com va ser, això?», va preguntar Garuda. I un ocell vell va explicar el conte de
 
@@ -2749,26 +2749,26 @@ EL LLEÓ I EL MOLTÓ
 
 Al capdavall, la corba es va llançar als peus del seu marit i li va dir: «Espòs meu, aquella serp horrible s'ha menjat molts dels meus fills. I el dolor pels que he estimat i he perdut em persegueix fins a fer-me pensar en marxar. Anem a viure en un altre arbre. Perquè
 
-Cap amic com la salut,
-cap enemic com la malaltia;
-cap amor com el dels fills,
-cap pena com la fam que turmenta.
+Salut: no hi ha amic més lleial;
+malaltia: cap enemic tan fer;
+fills: cap amor més cabal;
+fam: cap pena que faci més mal.
 
 I encara:
 
-Camps a tocar del riu,
-esposa que fa l'ullet als altres,
-casa on hi viuen serps:
-en cap d'aquests llocs ningú no hi viu content.
+Camps que pengen sobre el riu,
+esposa de lleuger pensament,
+casa on la serp té el niu:
+cap home no hi viu content.
 
 Vivim en perill de mort.»
 
 El corb es va abatre molt, i va dir: «Fa molt de temps que vivim en aquest arbre, esposa meva. No podem abandonar-lo. Perquè
 
-On hi ha aigua per beure i herba per pasturar,
-un cérvol hi pot viure content;
-l'ofensa no el farà fugir del bosc
-on ha viscut tota la vida.
+On pot beure i herba pasturar,
+un cérvol hi podria viure content;
+però l'ofensa no el farà marxar
+del bosc on ha viscut sempre.
 
 A més, amb algun ardit fi faré caure la mort damunt d'aquest enemic poderós i malvat.»
 
@@ -2778,17 +2778,17 @@ Després d'aquest discurs ple d'indignació, se'n va anar de seguida a un altre 
 
 «Amic meu —va dir el xacal—, m'ho he pensat bé. No t'amoïnis. Aquesta serp negra i malvada té la fi a tocar per culpa de la seva crueltat sense entranyes. Perquè
 
-Per abatre un enemic cruel
-no cal rumiar-hi gaire:
+Per ferir un enemic brutal
+no cal rumiar-hi gens:
 cauen tots sols, com els arbres
-a la vora del riu.
+a la vora d'un riu cabal.
 
 I hi ha un conte:
 
-L'agró es menjava els peixos que podia,
-els dolents, els mitjans i els bons;
-mai no en tenia prou, de tan golut,
-fins que un cranc l'estrangulà i en morí.»
+Menjava l'agró els peixos que podia:
+el mal, el mig i el bo s'ho engolia;
+mai la cobdícia el deixà sadollat,
+fins que morí, per un cranc escanyat.»
 
 «Com va ser, això?» va preguntar el corb. I el xacal va explicar el conte de
 

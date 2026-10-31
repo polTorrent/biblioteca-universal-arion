@@ -43,7 +43,9 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 10 FET sencer (35/35 gaps, 48 blocs, 254 versos; 17a tongada = gaps 33-35:
    7 blocs, 49 versos)**; capítol 11 FET sencer (21 gaps de vers, 141 línies: 18a tongada);
    **capítol 12 ACABAT (9 blocs, 42 versos rimats: 19a tongada)**;
-   queden els capítols 15-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 14 ACABAT (21 blocs, 100 versos: 20a tongada)**; **capítols 16, 17 i 18
+   ACABATS (21a tongada: 16 = 1 apariat, 17 = 1 quarteta, 18 = 5 quartetes)**;
+   queden els capítols 19-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -74,6 +76,49 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 21a tongada)
+
+**Fet: capítols 16, 17 i 18 ACABATS** — 16 «Coll-de-Closca, Prim i Sever» (1 apariat),
+17 «El vell ànsar astut» (1 quarteta) i 18 «Com la corba va matar la serp negra»
+(5 quartetes, 20 versos).
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap16_18_vers.py`, amb `BLOCS` per als tres
+  capítols (rangs de línia REALS d'`original.md` + primera línia exacta del paràgraf a
+  `traduccio.md`, com als capítols 12 i 14). Retocs a mà: `pancha_retocs_21a.py` i
+  `pancha_retocs_21b.py`.
+- **Capítol 16:** el detector dona 2 gaps a l'original i 1 a la traducció; el segon
+  (2 línies) és el títol «FORETHOUGHT, READYWIT, AND FATALIST» + `---`, i el primer
+  és el fragment d'el·lipsi «To take advice from kindly friends, . . . . / and the
+  rest of it.», que ha de quedar en prosa. L'únic vers real és l'apariat
+  *Forethought and Readywit thrive; / Fatalist can't keep alive.* →
+  **«Previsió i Enginy-Llest es fan forts; / Fatalista acaba entre els morts.»**
+  (rima forts/morts). Arreglada també la puntuació del fragment («benvolents,. . . .» →
+  «benvolents…», com al capítol 17).
+- **Capítol 17:** una sola quarteta (la resta de «gaps» del detector són prosa amb salt
+  de línia intern, igual a l'original). *The poor are in peculiar need…* →
+  **«Al pobre, més que a ningú, li convé / menjar d'amagat i fer-ho bé: / al moltó, que
+  no sabia contenir / la gana, el lleó el va fer morir.»** (AABB, com Ryder).
+- **Capítol 18:** cinc quartetes que eren vers blanc. Esquemes: B1 rima en -al
+  (lleial/cabal/mal), B2 riu/niu + pensament/content (ABAB, com l'anglès),
+  B3 pasturar/marxar, B4 brutal/cabal, B5 podia/engolia + sadollat/escanyat (AABB).
+  **El model va tornar els blocs 1-5 sense cap rima** i amb pèrdues de sentit
+  («cap enemic com el mal» per *disease*; «marges fluvials» no és català genuí): s'han
+  reescrit tots cinc a mà. Comprovat que *grass be cropped* i *the bad, indifferent,
+  and good* hi són.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès als tres capítols; cometes
+  equilibrades (16: 12/12 · 17: 9/9 · 18: 8/8); `compta_sil.py` → cap línia de vers
+  fora de 5-11 síl·labes (només surten les dues línies de prosa del capítol 17, que
+  també van així a l'original); `detecta_gaps_pancha.py` → estructura intacta
+  (16: 2/1 · 17: 3/2 · 18: 6/5, les mateixes diferències d'abans);
+  `check_completesa.py` → ràtios 0,998 / 1,007 / 1,056, cap capítol desviat ni
+  omissions; `pre_supervisio --no-llm` → cobertura 103,7 %, acció SUPERVISAR.
+- **Pendent:** 19 «El corriol que va desafiar l'oceà» (6 gaps a l'original i 42 línies,
+  5 i 40 a la traducció) i 20 «El duel entre l'elefant i el pardal» (10/36): demanen
+  tongada pròpia i mapa a mà, com els capítols 9-12.
+- **ATENCIÓ (igual que a les tongades 3-20):** la caché `.chunks_traduïts.json` no conté
+  la passada de vers. No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`.
 
 ## Progrés de la passada de vers (2026-10-31, 20a tongada)
 
