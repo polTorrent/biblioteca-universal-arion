@@ -54,7 +54,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 27 ACABAT (20 gaps, 98 versos: 29a tongada)**;
    **capítol 28 ACABAT (9 gaps, 86 versos: 30a tongada)**;
    **capítol 29 ACABAT (7 blocs, 27 versos rimats: 31a tongada)**;
-   queden els capítols 30-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 30 ACABAT (4 blocs, 18 versos rimats: 32a tongada)**;
+   queden els capítols 31-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -85,6 +86,43 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 32a tongada)
+
+**Fet: capítol 30 — «Salt i Arrossega» (Leap and Creep) ACABAT — 4 blocs, 18 versos rimats.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap30_vers.py`, amb mapa explícit gap de
+  traducció → rangs de línia REALS d'`original.md`: G1 6218-6224 · G2 6233-6243 ·
+  G3 6249-6255 · G4 6277-6283. Els quatre blocs van 1:1 amb Ryder (4·6·4·4 = 18 versos).
+  El cinquè «gap» que compta el detector és el fragment citat d'una sola línia
+  «With no stranger share your house, . . . .» (6271), que a la traducció ja és línia
+  pròpia dins la prosa i no s'ha de versificar.
+- **Retocs manuals (3)** a `/home/jo/scripts/pancha_retocs_32a.py`: G1 «però l'hoste,
+  de tots ha de ser honrat» (sintaxi tortuosa) → «però l'hoste ha de ser per tots
+  honrat»; G3 «Qui, ni que l'ira el tingui dominat» (concessiu forçat) → «Qui, tot i
+  que l'ira l'ha dominat»; G4 «el neci Udol-Feroç» → «el beneit Udol Fer» (el nom fixat
+  al capítol 28 és **Udol Fer**, i «beneit» és el terme propi del llibre per *foolish*).
+- **Arranjaments previs** a `traduccio.md`: títol «## Salt i arrossega» → «## Salt i
+  Arrossega» (són noms propis); «Saltadora» → «Salt» i «Reptadora» → «Arrossega»
+  (noms unificats amb l'inici del capítol); «espantada» → «espantat» (Salt és mascle
+  a Ryder).
+- **Tipografia:** 11 comes sense espai davant l'elisió del vers citat (",. . . .")
+  normalitzades a ", . . . ." a tot el llibre.
+- **Rimes:** G1 foc/lloc + estimat/honrat · G2 val/rival + paratge/coratge + camí/fi ·
+  G3 dominat/implorat/menyspreat/Trinitat (monorima, com el be/enemy/he/Trinity de
+  Ryder) · G4 estranys/anys (mirall de cherish/perish; les línies 1 i 3 no rimen a
+  l'original i no s'hi ha forçat rima).
+- **Comprovat:** `compta_sil.py --capitol 30` → **cap línia fora de 5-11 síl·labes**;
+  0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol; cometes equilibrades (6 « i 6 »);
+  `pancha_gaps_cap.py 30` → 4 gaps i 18 línies (estructura intacta); `check_completesa.py`
+  → capítol «Leap and Creep» 741 → 792 (ràtio 1,069), cap capítol desviat, sense
+  omissions; `pre_supervisio --no-llm` → cobertura 103,9 %, acció SUPERVISAR (cap error
+  crític nou).
+- **Pendent:** capítols 31-34. El 31 «The Sensible Enemy» té 3 blocs; el 32
+  «A Remedy Worse than the Disease» divergeix molt (11 gaps/61 línies a l'original
+  contra 2/46 a la traducció: els versos hi són en prosa); el 33 i el 34 són llargs
+  (16 i 18 blocs). **No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 31a tongada)
 

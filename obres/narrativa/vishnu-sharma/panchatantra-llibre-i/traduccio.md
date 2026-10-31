@@ -2276,7 +2276,7 @@ Ara bé, ella ha perdut el nas pels seus propis actes. Com a càstig addicional 
 
 «I per això dic:
 
-El xacal a la baralla dels moltons,. . . .
+El xacal a la baralla dels moltons, . . . .
 
 i la resta.»
 
@@ -2309,7 +2309,7 @@ Per començar, el vici anomenat “mancança” vol dir que falta un d'aquests e
 En segon lloc, quan els súbdits, ja siguin estrangers o del país, s'inquieten, sigui un per un o tots plegats, sorgeix la situació de vici anomenada “corrupció”.
 La “passió” ja s'ha explicat més amunt, amb aquestes paraules:
 
-Vi, dones, caça,. . . .
+Vi, dones, caça, . . . .
 
 i la resta. Aquí hi ha un grup del desig (beure, dones, caça, daus) i un grup de la ira (la bronca i la resta). Qui es veu contrariat en el grup del desig cau en mans del grup de la ira. El grup del desig no necessita cap explicació. El de la ira, en canvi, que ja hem dit que és triple, cal precisar-lo una mica més. La «bronca» és atribuir una culpa a la lleugera, amb ganes de fer mal a l'adversari. La «crueltat» vol dir refinaments despietats i injustificats a l'hora de matar, empresonar o mutilar. La «cobdícia» és una set de tenir que no coneix pietat. Aquestes són les set branques del vici de la passió.
 
@@ -2639,7 +2639,7 @@ I així el conill li va ensenyar el pou. I el lleó, que era un ruc de mena, va 
 
 «I per això dic:
 
-L'enginy és poder,. . . .
+L'enginy és poder, . . . .
 
 i la resta.»
 
@@ -2934,7 +2934,7 @@ Van dur el pla a terme. L'elefant, amb la febre, va tancar els ulls de delit amb
 
 «I per això dic:
 
-Picot i pardal,. . . .
+Picot i pardal, . . . .
 
 i tota la resta.»
 
@@ -3212,7 +3212,7 @@ Van endur-se, doncs, Floreta, van anar a visitar el Temps i li van fer la mateix
 Però, quan ho van fer, el lloro va morir només de veure la Mort. Tots es van afligir davant d'aquell fet i van dir a Yama: «Què vol dir això?» I Yama va respondre: «Estava escrit que moriria només de veure la Mort.» Amb aquesta resposta, van tornar al cel.
 I per això dic:
 
-Tot allò que el destí ha disposat,. . . .
+Tot allò que el destí ha disposat, . . . .
 
 i la resta. A més, no vull que s'acusi el meu pare de fer doble joc per culpa de la seva filla.» Dit això, amb el permís de les seves companyes, es va casar amb la serp i de seguida es va posar a servir-la amb devoció: li oferia llet per beure i li feia tota mena d'atencions.
 
@@ -3225,7 +3225,7 @@ Ara bé, el pare, el brahman, es va llevar de bon matí i va descobrir com anave
 Quan Fort va haver explicat aquest cas semblant al rei, va calar foc a la cel·la on hi havia el monjo nu.
 «I per això dic:
 
-El conseller que es deia Fort,. . . .
+El conseller que es deia Fort, . . . .
 
 i la resta. Pobre ximple! Aquests sí que són consellers de debò, i no criatures com tu, que et guanyes la vida fent veure que saps administrar, sense conèixer res de l'art de governar. La teva mala conducta demostra una manca de capacitat de govern que portes a la sang. Segurament el teu pare era de la mateixa mena. Perquè
 
@@ -3813,7 +3813,7 @@ Després el cranc va tornar a l'estany a poc a poc i amb dificultat, arrossegant
 
 «I per això dic:
 
-Un bernat es va menjar els peixos que va poder,. . . .
+Un bernat es va menjar els peixos que va poder, . . . .
 
 i la resta.»
 
@@ -3827,7 +3827,7 @@ Quan els homes del rei van enfilar-se a l'arbre, hi van trobar un forat i, dins,
 
 «I per això dic:
 
-Quan la força bruta no és prou,. . . .
+Quan la força bruta no és prou, . . . .
 
 i la resta. A més:
 
@@ -3849,7 +3849,7 @@ TALÒS I EL CONILL
 
 ---
 
-## Salt i arrossega
+## Salt i Arrossega
 
 Al palau d'un cert rei hi havia un llit incomparable, beneït amb totes les virtuts cubiculàries. En un racó de la seva flassada vivia una femella de poll que es deia Arrossega. Voltada d'una família pròspera de fills i filles, dels fills i filles dels seus fills i filles, i de descendents encara més llunyans, bevia la sang del rei mentre dormia. Amb aquesta dieta es va fer grassa i bonica.
 
@@ -3859,45 +3859,45 @@ Mentre vivia allà d'aquesta manera, una puça que es deia Salt va arribar porta
 
 —Senyora —va respondre ell—, no hauríeu de dir aquestes coses. Perquè
 
-El brahman venera el foc,
-les castes baixes, el brahman;
-l'esposa venera l'espòs estimat,
-però a l'hoste l'han de venerar tots.
+El brahman venera el foc;
+al brahman, les castes de baix lloc;
+l'esposa venera l'espòs estimat;
+però l'hoste ha de ser per tots honrat.
 
 Ara bé, sóc el vostre hoste. Fa poc he tastat la sang diversa de brahmans, guerrers, mercaders i serfs, però l'he trobada àcida, viscosa, ben poc saludable. En canvi, qui reposa en aquest llit ha de tenir un fluid vital deliciós, com el nèctar. Ha d'estar lliure de malaltia, ja que el vent, la bilis i la flegma es mantenen en harmonia amb l'ús constant i atent de pocions preparades pels metges. Ha d'estar enriquit amb menjars sucosos i tendres, que es desfan a la boca; menjars fets amb la carn de les criatures més selectes de la terra, de l'aigua i de l'aire, i condimentats a més amb sucre, magrana, gingebre i pebre. A mi em sembla un elixir de vida. Per tant, amb el vostre amable permís, penso tastar aquesta substància dolça i fragant, i unir així el plaer i el profit.
 
 —No —va dir ella—. Per a bestioles de picada ardent com tu, ni parlar-ne. Deixa aquest llit. Ja saps la dita:
 
-El neci que no coneix
-els seus recursos ni el seu enemic,
-el deure, el moment i el lloc,
-i avança temerari,
-caurà pel camí
-i no en collirà cap fruit.
+El neci que no sap què val
+el seu recurs, ni el seu rival,
+ni el deure, l'hora ni el paratge,
+i corre amb temerari coratge,
+caurà a la vora del camí
+i no en collirà fruit a la fi.
 
 Aleshores ell es va prosternar als seus peus i li va repetir la súplica. Ella hi va consentir, perquè la cortesia era la seva afició, i perquè, un dia que jeia en un racó del cobrellit mentre explicaven al rei la història d'aquell príncep dels trampistes, Muladeva, havia sentit com aquest, responent a la pregunta d'una donzella, citava aquest vers:
 
-Qui, per irat que estigui,
-menysprea un enemic que suplica,
-ha ofès la Trinitat santa:
-Xiva, Vixnú i Brahma.
+Qui, tot i que l'ira l'ha dominat,
+refusa l'enemic que l'ha implorat,
+en Xiva, Vixnú i Brahma ha menyspreat
+tota la santa Trinitat.
 
 Recordant-ho, hi va consentir, però va afegir: «Això sí, no vinguis a sopar en un lloc o en un moment inadequats.» «Quins són el lloc i el moment adequats? —va preguntar ell—. Com que sóc nouvingut, no estic al corrent de res.» I ella va respondre: «Quan el cos del rei estigui vençut pel vi, pel cansament o pel son, llavors el pots mossegar als peus, sense fer soroll. Aquest és el lloc i el moment adequats.» Ell va acceptar aquestes condicions.
 
 Malgrat l'acord, el matusser, afamat, va mossegar el rei a l'esquena just quan aquest acabava d'adormir-se, a primera hora del vespre. I el pobre rei, com si l'hagués cremat un tió, com si l'hagués picat un escorpí, com si l'hagués tocat una torxa, es va posar dret d'un salt, es va gratar l'esquena i va cridar un criat: «Bergant! Algú m'ha mossegat. Has de regirar aquest llit fins que trobis el bitxo.»
 
-Saltadora va sentir l'ordre del rei i, espantada i amb pressa, es va colar en una escletxa del llit. Llavors van entrar els criats del rei i, seguint les ordres del seu amo, van portar un llum i van fer una inspecció minuciosa. Per mala sort, van topar amb Reptadora, arraulida entre els pèls de la tela, i la van matar, ella i tota la seva família.
+Salt va sentir l'ordre del rei i, espantat i amb pressa, es va colar en una escletxa del llit. Llavors van entrar els criats del rei i, seguint les ordres del seu amo, van portar un llum i van fer una inspecció minuciosa. Per mala sort, van topar amb Arrossega, arraulida entre els pèls de la tela, i la van matar, ella i tota la seva família.
 
 «I per això dic:
 
-Amb cap foraster no comparteixis casa,. . . .
+Amb cap foraster no comparteixis casa, . . . .
 
 i la resta. I encara una altra cosa. El meu senyor i rei s'equivoca en descuidar els servidors que li vénen d'herència. Perquè
 
-Qui deixa els amics
-per fer costat als estranys,
-com el beneit Udol-Feroç
-morirà abans d'hora.»
+Qui abandona els amics
+per estimar els estranys,
+com el beneit Udol Fer,
+morirà en la flor dels anys.»
 
 «Com va ser, això?», va preguntar Rovell. I Víctor li va explicar la història de
 
@@ -3983,7 +3983,7 @@ Un cop fet això, la mangosta va seguir els trossets de peix i va matar la malva
 
 «I per això dic:
 
-El bé i el mal dels plans proposats,. . . .
+El bé i el mal dels plans proposats, . . . .
 
 i la resta.»
 
@@ -4007,7 +4007,7 @@ Mentrestant, Bonaseny va amuntegar matèria inflamable al voltant del forat de l
 
 «I per això dic:
 
-Bonaseny era un, i Malasenya dos,. . . .
+Bonaseny era un, i Malasenya dos, . . . .
 
 i la resta.»
 
