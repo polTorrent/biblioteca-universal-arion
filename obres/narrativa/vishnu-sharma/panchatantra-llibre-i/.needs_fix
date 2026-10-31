@@ -49,7 +49,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 20 ACABAT (8 blocs, 32 versos: 23a tongada)**; **capítol 21 ACABAT
    (12 blocs, 48 versos: 24a tongada)**; **capítol 23 ACABAT (2 blocs, 8 versos:
    25a tongada)**; **capítol 24 ACABAT (3 blocs, 12 versos: 26a tongada)**;
-   queden els capítols 25-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 25 ACABAT (6 blocs, 35 versos rimats: 27a tongada)**;
+   queden els capítols 26-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -80,6 +81,46 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 27a tongada)
+
+**Fet: capítol 25 — «Devot i Juny» (Godly and June) ACABAT — 6 blocs, 35 versos rimats.**
+
+- **Arranjament estructural previ:** la prosa «I pel que fa a la teva recerca d'una manera
+  de creuar sense perill el mar de moltes vides, escolta això:» (Ryder 5266) anava
+  enganxada com a cinquena línia del bloc 4, de manera que el detector fusionava els
+  blocs 4 i 5 en un de 13 línies. Separada amb `pancha_cap25_fix_prosa.py`: ara la
+  traducció dona 6 gaps i 35 línies, 1:1 amb els 6 blocs reals de l'original
+  (4+4+4+4+8+11).
+- **Eina nova:** `/home/jo/scripts/pancha_cap25_vers.py`, amb rangs de línia REALS
+  d'`original.md`: B1 = 5218-5224 · B2 = 5230-5236 · B3 = 5245-5251 · B4 = 5257-5263 ·
+  B5 = 5269-5284 · B6 = 5290-5310. El detector dona 7 gaps i 37 línies a l'original
+  perquè hi compta la prosa «So, after taking the vow, you must sleep in a hut of
+  thatch…» (5313, no acaba en «:» i per això no la reconeix com a prosa) i el
+  separador final «---» (5327).
+- **Retocs manuals (4)** a `pancha_retocs_27a.py` i **(3)** a `27b.py`: B1 tenia
+  «rosegor» (forma no genuïna), cap rima i una línia de 12 síl·labes → reescrit amb
+  dolor/suor i mal/perpetual; B2 l1 feia 12 síl·labes; B5 «i ni turment» trencava la
+  sintaxi → «i cap turment / a la terra, ni cap altre naixement» (manté la rima
+  turment/naixement); B6 «per malesa» (mot dubtós) i dues línies de 12 síl·labes a la
+  cua → «cau per malícia; i l'or que es desa, / per descuit o per massa lleugeresa»;
+  B6 l8 «sense amable deferència» (12) → «per poca deferència»; B5 l7 (12) → «sobre el
+  signe de Xiva: cap turment»; B2 l1 → «Qui no és astut no afalaga bé».
+- **Cometes:** la citació oberta a «estic disposat a complaure't… Com diu la dita:»
+  (línia 3300) no es tancava enlloc — l'original tanca a 5313. Afegit el » final de la
+  frase de prosa «…a la porta del monestir.»»; el capítol queda equilibrat (10 « i 10 »).
+- **Rimes finals:** B1 dolor/suor + mal/perpetual · B2 jutjar/parlar · B3 veritat/edat +
+  sant/minvant · B4 ment/dolent · B5 embullats/adreçats + turment/naixement ·
+  B6 cobejar/escoltar + vi/roí + estudiats/malvats + negligència/deferència +
+  riquesa/desa/lleugeresa.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; `compta_sil.py --capitol 25`
+  → **cap línia fora de 5-11**; `pancha_gaps_cap.py 25` → 6 gaps/35 línies a la
+  traducció (estructura 1:1); `check_completesa.py` → capítol «Godly and June»
+  798 → 853 (ràtio 1,069), cap capítol desviat, sense omissions; `pre_supervisio
+  --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap error crític nou).
+- **Pendent:** capítol 26 «Previsor, Enginy-àgil i Fatalista» (11 blocs detectats) i la
+  resta (27-34). **No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 26a tongada)
 

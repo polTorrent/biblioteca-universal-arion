@@ -3258,59 +3258,60 @@ DEL MICO QUE NO VOLIA APRENDRE
 
 En un cert districte hi havia un monestir, en un indret apartat. Hi vivia un asceta anomenat Devot. Amb el temps havia reunit una gran suma de diners venent robes de fil finíssim, que li donaven en abundància els fidels per als quals oficiava sacrificis. Per això no es fiava de ningú, i el tresor el duia sota el braç nit i dia. Perquè la saviesa popular ho diu ben clar:
 
-Guanyar-los costa penes i afanys,
-guardar-los dóna neguits tamanys;
-perdre'ls o gastar-los fa mal:
-maleït el pesar sense final!
+Guanyar-los és tota una dolor;
+guardar-los, turment i suor;
+perdre'ls o gastar-los fa mal,
+quin neguit més perpetual!
 
 Ara bé, un bergant anomenat Juny, que vivia de prendre els diners dels altres, va veure el tresor sota el braç de l'asceta i va pensar: «Com li puc treure aquest tresor? Per començar, no puc foradar el mur de la cel·la, que és de pedra massissa i ben atapeïda. I no puc entrar per la porta, que és massa alta. Li parlaré, em guanyaré la seva confiança i em faré deixeble seu. Quan tingui la seva confiança, el tindré a les meves mans. Com diu la dita:
 
-Qui no és astut no sap afalagar;
-només l'enamorat fa el pinxo;
-als seients de jutge no hi ha cap home pur;
-qui parla net i clar no enganya.»
+Qui no és astut no afalaga bé;
+el pinxo el fa només l'enamorat;
+ningú no és sant al seient de jutjar,
+ni enganya qui clar sap parlar.»
 
 Un cop decidit, es va acostar a Devot, va dir: «Homenatge a Xiva», es va estirar de cara a terra i li va parlar amb deferència: «Oh, venerable senyor! Tota vida és vanitat. La joventut s'esmuny com un torrent de muntanya. Els dies de la nostra vida són com un foc de palla. Els plaers de la carn són com l'ombra d'un núvol. La unió amb el fill, l'amic, el servent o l'esposa no és sinó un somni. Tot això ho veig molt clar. Què haig de fer per creuar sense perill el mar de moltes vides?»
 
 En sentir-lo, Devot li va dir amb respecte: «Fill meu, benaurat ets, que ja de ben jove et mostres tan indiferent al món. Què diu la dita?
 
-És home de bé de debò
-només qui ho és de jove:
-ai, qui no és virtuós
-quan les passions s'esvaeixen?
+Sols és sant de veritat
+qui ho és en la verda edat:
+ai, qui no seria sant
+quan les passions van minvant?
 
 I també:
 
-En els savis, primer envelleix
-l'esperit, i el cos després;
-en els pitjors, el cos primer,
-i l'esperit, mai.
+Al savi sant, primer la ment
+es fa vella, i el cos després;
+el cos primer, en el dolent,
+i la ment no envelleix per res.
+
 I pel que fa a la teva recerca d'una manera de creuar sense perill el mar de moltes vides, escolta això:
 
 Un botxí de cabells embullats,
-un serf o qualsevol altre home,
-amb la pregària a Xiva canvia de casta
-i acaba fet brahman pur.
-Sis síl·labes, una pregària breu;
-una sola flor posada
-sobre l'emblema de Xiva, i a la terra
-ja no hi ha més pena ni nou naixement.»
+un serf o un altre, amb precs adreçats
+al sant Xiva, canvia de casta
+i és brahman pur quan tot s'acaba.
+Sis síl·labes, pregària breu;
+una flor sola que reposa
+sobre el signe de Xiva: cap turment
+a la terra, ni cap altre naixement.»
 
 Quan ho va haver sentit, Juny va abraçar els peus de l'asceta i li va dir amb deferència: «Si és així, venerable senyor, feu-me el favor d'imposar-me un vot.» «Fill meu», va respondre Devot, «estic disposat a complaure't. Però no pots entrar a la meva cel·la de nit. Perquè la renúncia és la norma dels ascetes, de tu i de mi igualment. Com diu la dita:
 
-L'asceta es perd per la cobdícia;
-el rei, per fer cas de mals consells;
-el fill, per massa mimar; l'esposa, pel vi;
-la nissaga noble, per fills dolents;
-el brahman, per llibres sense estudiar;
-el caràcter, per companyies de bergants;
-el camp, per descuit;
-l'amistat, per manca d'afecte;
-l'amor mor amb l'absència; les fortunes s'enfonsen
-per la malícia; i els diners guardats,
-per descuit o per donar sense mesura.
+L'asceta cau per cobejar;
+el rei, per mals consells escoltar;
+els fills, per mims; l'esposa, pel vi;
+el noble llinatge, pel fill roí;
+el brahman, pels llibres no estudiats;
+el caràcter, pel tracte amb malvats;
+el camp es perd per negligència;
+l'amistat, per poca deferència;
+l'amor mor per l'absència; la riquesa
+cau per malícia; i l'or que es desa,
+per descuit o per massa lleugeresa.
 
-Així doncs, un cop fet el vot, hauràs de dormir en una cabana de palla, a la porta del monestir.
+Així doncs, un cop fet el vot, hauràs de dormir en una cabana de palla, a la porta del monestir.»
 
 —Venerable —va dir l'altre—, el vostre manament és la llei de la meva vida. En necessitaré el mèrit en l'altre món.
 
