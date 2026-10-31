@@ -47,8 +47,9 @@ JSON parsejable; cal llegir-la amb prudència.
    ACABATS (21a tongada: 16 = 1 apariat, 17 = 1 quarteta, 18 = 5 quartetes)**;
    **capítol 19 ACABAT (5 blocs, 40 versos: 22a tongada)**;
    **capítol 20 ACABAT (8 blocs, 32 versos: 23a tongada)**; **capítol 21 ACABAT
-   (12 blocs, 48 versos: 24a tongada)**;
-   queden els capítols 23-34 (el 15 i el 22 no tenen vers a l'original: són
+   (12 blocs, 48 versos: 24a tongada)**; **capítol 23 ACABAT (2 blocs, 8 versos:
+   25a tongada)**;
+   queden els capítols 24-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -79,6 +80,31 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 25a tongada)
+
+**Fet: capítol 23 — «La noia que es va casar amb una serp» ACABAT — 2 blocs, 8 versos rimats.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap23_vers.py`, amb rangs de línia REALS
+  d'`original.md`: B1 = 5095-5101, B2 = 5107-5113. El detector dona 11 línies a
+  l'original perquè hi compta la prosa de Ryder (5116 «Whereupon they all asked…»),
+  el títol del capítol següent (5119 «POOR BLOSSOM») i el separador (5121); la
+  traducció ja tenia 2 gaps i 8 línies, així que **no calia cap arranjament estructural**.
+- **Retocs manuals (1)** a `pancha_retocs_25a.py`: el model va tornar el B1 amb l2 de
+  13 síl·labes i l4 de 12, i l3/l4 sense rima. Bloc reescrit amb dues parelles rimades
+  (prou/mou i fallarà/casarà), com l'AABB de Ryder (things/kings · miscarriage/marriage).
+  B2 acceptat tal com va sortir (rima anterior/Flor, com state/fate a l'anglès).
+- **Cometes:** el model va obrir un « al començament del B2 que trencava la citació (la
+  parla de la noia s'obre a «Prou de burles! Recordeu el que diu el text:» i es tanca al
+  final del B2); eliminat. El capítol queda equilibrat (13 « i 13 »).
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; `compta_sil.py --capitol 23`
+  → **cap línia fora de 5-11 síl·labes**; `detecta_gaps_pancha.py` → capítol 23 amb
+  2 gaps i 8 línies a la traducció (estructura intacta); `check_completesa.py` → capítol 23
+  amb ràtio 1,100, cap capítol desviat, sense omissions; `pre_supervisio --no-llm` →
+  cobertura 103,8 %, acció SUPERVISAR (cap error crític).
+- **Pendent:** capítol 24 «La pobra Flor» (7 gaps/17 línies a l'original, 5/16 a la
+  traducció) i la resta (25-34). **No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 24a tongada)
 

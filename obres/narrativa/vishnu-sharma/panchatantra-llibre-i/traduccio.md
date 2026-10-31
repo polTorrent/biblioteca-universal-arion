@@ -3179,16 +3179,16 @@ Ell va respondre: «He vingut a buscar una esposa digna per al meu fill.» «Si 
 
 Però quan la gent del país va veure la seva bellesa sense igual, la seva formosor suprema i les seves gràcies sobrehumanes, es van quedar bocabadats de plaer i van dir a les acompanyants: «Com poden persones assenyades donar una perla de noia com aquesta a una serp?» En sentir-ho, tots els parents grans de la noia, sense excepció, es van entristir de cor i van dir: «Que se l'enduguin lluny d'aquesta criatura endimoniada.» Però la noia va dir: «Prou de burles! Recordeu el que diu el text:
 
-Tres coses només es fan un sol cop:
-la paraula del rei, que un cop dita roman;
-la dels sants, que mai no falla;
-i la noia, que es dóna una sola vegada en matrimoni.
+Tres coses es fan un sol cop, i prou:
+la paraula del rei, dita, no es mou;
+la dels sants, que mai no fallarà;
+i la noia un sol cop es casarà.
 
 I també:
 
-Tot allò que el destí ha disposat,
-vingut d'un estat anterior,
-ha de romandre immutable: fins i tot els déus
+Allò que el fat ha decretat,
+nascut d'un estat anterior,
+no pot mudar-se: els déus mateixos
 van patir la sort de la pobra Flor.»
 
 Aleshores tots van preguntar a l'una: «Qui era, aquesta Flor?» I la noia va explicar la història de
