@@ -5,6 +5,46 @@
 **avaluació:** 7.43/10 global — fidelitat 8.0 · veu de l'autor 7.0 · fluïdesa 7.5
 **eina:** `sistema/scripts/avalua_obra_sencera.py` (opus, subscripció, cost €0)
 
+## Fet en la 2a tongada (2026-10-31, vesprada) — defectes grossos de fidelitat i de veu
+
+- **Còpia de seguretat:** `/tmp/traduccio.1793480585.bak` (227.851 B, 939 línies) abans de tocar res.
+- **32 substitucions aplicades** amb script (`~/.hermes/cache/scratch/werther_pendent.py` i
+  `werther_veu2.py`), cadascuna amb assert d'ocurrència única; cap no s'ha aplicat a cegues.
+- **Fidelitat — tots els punts de la llista anterior resolts** llevat del de la nota del 9 de maig:
+  - 26 de maig: «A uns tres quarts d'hora» → «A una hora…, aproximadament» (*Eine Stunde*).
+  - 1 de juliol: «el seu nét més petit» → «el seu fill més petit» (*jüngsten Buben*).
+  - 16 de juny: «vaig perdre l'ull» → «vaig quedar fora de mi» (*kam ganz außer mich*).
+  - 16 de juny: «atribuït sempre a la frescor del temps» → «sempre havia fet passar per
+    simples llampecs de calor» (*für Wetterkühlen ausgegeben*).
+  - 16 de juny: «es plega les butxaques de les mànigues i s'estira un riçol» → «es plega els
+    punys de la camisa i s'estira la gorgera» (*Manschetten* / *Krause*).
+  - Escena final: «a la vànova de la butaca» → «al respatller de la butaca» (*Lehne*);
+    «el projectil li havia travessat el crani» → «el cervell li havia sortit»
+    (*das Gehirn war herausgetrieben*).
+  - Carta final: «A Ell me'n quedaré» → «A Ell m'hi queixaré» (*Dem will ich's klagen*).
+  - 22 de maig: «tots els mestres d'escola» → «tots els doctíssims mestres d'escola i
+    preceptors» (*Schul- und Hofmeister*).
+  - Encapçalament «Zur Nachricht» restituït com a `### Per a notícia` davant la carta del
+    19 d'abril (dues línies noves; el fitxer passa de 939 a 942 línies amb el joc de la 2a tongada).
+  - «Noble poeta!» → «Noble!» (*Edler!*).
+  - Terminologia: *Amtmann* unificat en **batlle** (abans «administrador del príncep» i
+    «administrador S.»); *Schulze* (15 de setembre) passa a **batlle del poble**, distint.
+- **Veu de l'autor: tractament unificat en «vós».** S'han convertit les set formes de «vostè»
+  que quedaven (carta del 10 de setembre; escena del 20 de desembre sencera; escena d'Ossian
+  del 21) i, amb elles, els pronoms febles, possessius i imperatius que hi anaven lligats
+  («Us ho prego», «modereu-vos», «Deixeu-me», «Venceu-vos», «el vostre cor», «No heu complert
+  la vostra paraula»). L'escena del 20 de desembre s'ha rellegida sencera: ja no barreja
+  registres i la veu de Lotte és la mateixa del llibre I.
+- **Comprovat:** `0` restes de «vostè», «administrador», «Noble poeta», «vànova», «projectil»;
+  cometes 306 « / 340 » (idèntic a abans: el desequilibri és tipogràfic del cant d'Ossian);
+  `0` `[ERROR:`; `pre_supervisio.py --no-llm` → CONTINUAR, sense cap error real nou (els avisos
+  de capçaleres duplicades són legítims: són dates repetides de 1771 i 1772, i els de
+  `metadata.yml` són el fals positiu conegut de les claus niuades sota `obra:`).
+  `AvaluadorFluidesa` (LanguageTool) → **10 errors, 9,6/10** (abans rebia rèplica lèxica 5,0).
+- **Bloqueig:** la re-avaluació sencera (`avalua_obra_sencera.py`) va morir a la dimensió de
+  veu de l'autor amb **429 `usage_limit_reached`** («weekly limit · resets Nov 4, 7am»). Per
+  tant **la puntuació global no s'ha actualitzat** i l'obra no es valida en aquesta tongada.
+
 ## Fet en aquesta sessió (2026-10-31)
 
 - **Còpia de seguretat:** `/tmp/traduccio.<epoch>.bak` abans de tocar res (939 línies).
@@ -47,43 +87,29 @@
 - **Norma de 2016/2017:** 28 «sóc»→«soc», 7 «Sóc»→«Soc», 4 «vénen»→«venen»,
   10 «dóna»→«dona» (diacrític suprimit).
 
-## Pendent (motiu pel qual NO es valida)
+## Pendent després de la 2a tongada (motiu pel qual encara NO es valida)
 
 L'avaluador dona 7,22 / 7,83 / 7,43 en tres passades seguides del mateix text: el jutge
 té una variància d'unes 4 dècimes, així que **no persegueixis el 8,0 amb micro-passades**;
-cal atacar els defectes grossos d'una vegada.
+cal atacar els defectes grossos d'una vegada. La 2a tongada (vesprada del 31/10) ha escomès
+els de fidelitat i el tractament, que eren els grossos. Queda això:
 
-1. **Fidelitat (8.0):**
-   - 26 de maig: «A uns tres quarts d'hora» → «A una hora, aproximadament» (*eine Stunde*).
-   - 1 de juliol: «el seu nét més petit» → «el seu fill més petit» (*Buben*).
-   - 16 de juny: «vaig perdre l'ull» (*kam ich ganz außer mich*) → «vaig quedar fora de mi».
-   - 16 de juny: «atribuït sempre a la frescor del temps» → «que jo sempre havia fet passar
-     per simples llampecs de calor».
-   - 16 de juny: «es plega les butxaques de les mànigues i s'estira un riçol» → «es plega els
-     punys i s'estira la gorgera» (*Manschetten* / *Kräusel*).
-   - Escena final: «Per la sang a la vànova de la butaca» → «al respatller de la butaca»
-     (*Lehne*), i «el projectil li havia travessat el crani» → restaurar «el cervell li havia
-     sortit» (*das Gehirn war herausgetrieben*).
-   - Carta final: «A Ell me'n quedaré» (*Dem will ich's klagen*) → «A Ell m'hi queixaré».
-   - 22 de maig: «tots els mestres d'escola» → «tots els doctíssims mestres d'escola i
-     preceptors» (*Schul- und Hofmeister*).
-   - Falta l'encapçalament «Zur Nachricht» («Per a notícia») abans de la carta del 19 d'abril.
-   - «Edler!» → «Noble!» (ara diu «Noble poeta!», que explicita Klopstock).
-   - Terminologia: *Amtmann* apareix com «administrador del príncep», «administrador S.» i
-     «batlle» → unificar en un sol terme; *Schulze* (15 de setembre) ha de ser diferent.
-   - 9 de maig: el passatge completat a partir de l'edició canònica hauria de portar una nota
-     editorial.
-2. **Veu de l'autor (7.0):** el tractament de Lotte a Werther oscil·la entre «vós» (llibre I)
-   i «vostè» (10 de setembre i tota l'escena del 20 de desembre, *Sie* sempre) → unificar en
-   «vós». Perdre els gal·licismes d'idiòlecte de Werther (*radotieren*, *inkommodieren*,
-   *Deraisonnement*, *Prätension*) neutralitza una capa del personatge → conservar-ne uns
-   quants. Restituir la repetició «martell» de *Gefällt!* (10 de juliol) i el joc
-   *gebildet/verbildet* («els formats — deformats fins al no-res»). «Was man ein Kind ist!»
-   → «Quin infant que és un!» (ara «Que n'és, d'infant!»).
+1. **Fidelitat — resolt** llevat de dos punts:
+   - **Nota editorial del 9 de maig:** cal identificar exactament quin passatge es va completar
+     a partir de l'edició canònica abans d'escriure la nota; no s'ha pogut determinar llegint
+     `original.md` (ve de Gutenberg 2407) contra la traducció, i no s'inventa.
+2. **Veu de l'autor — tractament resolt** (tot en «vós»); queden tres detalls d'idiòlecte:
+   - Conservar uns quants gal·licismes de Werther (*radotieren*, *inkommodieren*,
+     *Deraisonnement*, *Prätension*), que ara queden neutres.
+   - Restituir la repetició «martell» de *Gefällt!* (10 de juliol).
+   - El joc *gebildet/verbildet* («els formats — deformats fins al no-res») i
+     «Was man ein Kind ist!» → «Quin infant que és un!» (ara «Que n'és, d'infant!»).
 3. **Fluïdesa (7.5):** queden perfets simples barrejats amb perifràstics dins el mateix
-   paràgraf («m'esperonà», «s'enfonsà», «s'abandonà») → passar-ho a perifràstic. I el
-   lèxic encara rep rèplica cada passada (5.0): val la pena una lectura de dalt a baix amb
-   LanguageTool abans de tornar a avaluar.
+   paràgraf («m'esperonà», «s'enfonsà», «s'abandonà») → passar-ho a perifràstic. El lèxic,
+   però, ja ha millorat molt: LanguageTool dona **10 errors i 9,6/10** (abans 5,0).
+4. **Re-avaluació pendent:** la passada de `avalua_obra_sencera.py` del 31/10 a la vesprada va
+   morir amb 429 de la subscripció (límit setmanal, reinici el 4/11 a les 7:00). Tornar-la a
+   llançar quan hi hagi quota; si surt ≥ 7 sense crítics, crear `.validated`.
 
 ## ⚠️ Fals positiu important del detector de calcs
 
