@@ -43,7 +43,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 10 FET sencer (35/35 gaps, 48 blocs, 254 versos; 17a tongada = gaps 33-35:
    7 blocs, 49 versos)**; capítol 11 FET sencer (21 gaps de vers, 141 línies: 18a tongada);
    **capítol 12 ACABAT (9 blocs, 42 versos rimats: 19a tongada)**;
-   queden els capítols 13-34 (vegeu «Progrés» avall).
+   queden els capítols 15-34 (el 15 i el 22 no tenen vers a l'original: són
+   artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -73,6 +74,59 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 20a tongada)
+
+**Fet: capítol 14 — «Numskull and the Rabbit» («Babau i el conill») ACABAT —
+21 blocs, 100 línies de vers rimat.**
+
+- **Comprovació prèvia:** el capítol 13 («Els fruits de l'educació») ja tenia els
+  dos proverbs en vers rimat (rebem/serem, assenyat/despistat): no s'hi ha tocat res.
+  El 15 («El xacal i el combat dels moltons») **no té cap vers** a l'original: el
+  «gap» que marca el detector és el separador `---` del títol del capítol següent.
+- **Eina nova:** `/home/jo/scripts/pancha_cap14_vers.py`. A diferència de la del
+  capítol 12, aquí els blocs ja eren paràgrafs units (cap vers solt), així que només
+  fa la passada de rima. Localitza cada bloc per la **primera línia exacta** del
+  paràgraf (no cal copiar el text sencer: menys risc de transcripció) i accepta un
+  nombre de línies objectiu diferent de l'actual (B14 17→16, B19 3→4).
+  Complement: `/home/jo/scripts/compta_sil.py` (comptador aproximat de síl·labes
+  per capítol) i `pancha_mostra_vers_trad.py` (llista els blocs de vers de la
+  traducció d'un capítol).
+- **Mapa** (rangs de línia REALS d'`original.md`): B1 4062-4068 · B2 4074-4080 ·
+  B3 4086-4092 · B4 4098-4104 · B5 4107-4113 · B6 4116-4122 · B7 4125-4131 ·
+  B8 4134-4140 · B9 4143-4149 · B10 4152-4158 · B11 4161-4167 · B12 4176-4182 ·
+  B13 4203-4209 + 4212-4218 · B14 4224-4230 + 4233-4239 + 4242-4248 + 4251-4257 ·
+  B15 4263-4269 · B16 4275-4281 · B17 4287-4293 · B18 4299-4305 · B19 4326-4332 ·
+  B20 4338-4344 · B21 4350-4356. Fora del mapa: 4317-4320 («Intelligence is
+  power, . . . . and the rest of it.») i 4335 («Furthermore, the very gods…»), que
+  són prosa.
+- **Retocs manuals (6)** a `pancha_retocs_20a.py`, `20b.py`, `20c.py` i `20d.py`:
+  B5 i B6 el model els va tornar sense cap rima (→ res/després/més i funest/tests);
+  B11 duia un farciment inventat («veritat plana») → rima comú/opulència/evidència
+  amb el sentit intacte; B12 havia perdut el terme fix «seny» per «saviesa» i duia
+  «llagoteria» (vàlid però estrany) → «seny» i «afalac», amb rima fermesa/empresa.
+  També s'ha unificat un «cap-buit» que quedava a la prosa del capítol → «Babau».
+- **Rimes principals:** B1 pena/amena · B2 forta/porta · B3 embrutat/pecat ·
+  B4 lentament/plenament · B5 no-res/més · B6 funest/tests · B8 claror/interior ·
+  B9 descurat/guardat · B10 abastats/grapats · B11 opulència/evidència ·
+  B12 fermesa/empresa · B13 batalla/falla + perdràs/tindràs · B14 dóna/corona,
+  elefants/galopants, muralla/ratlla, assotà/alçà, bastir/desdir · B15 néixer/créixer ·
+  B16 mal/Destral · B17 ganes/flames · B18 combat/abaixat · B19 sort/tort ·
+  B20 voluntat/combat · B21 destresa/princesa.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; 22 « i 22 » (equilibrat);
+  `compta_sil.py` → cap línia fora de 5-11 síl·labes; `detecta_gaps_pancha.py` →
+  capítol 14 amb **14 gaps i 100 línies a tots dos textos** (B14 -1 i B19 +1 es
+  compensen); `check_completesa.py` → cap capítol amb desviació sospitosa, sense
+  omissions; `pre_supervisio --no-llm` → cobertura 103,7 %, acció SUPERVISAR (cap
+  error crític).
+- **ATENCIÓ:** la caché `.chunks_traduïts.json` no conté la passada de vers. No
+  re-executis `traduir_pipeline.py` sobre aquesta obra sense desar abans
+  `traduccio.md`: es perdrien les 14 tongades de vers.
+
+**Següent tongada: capítol 16 — «Shell-Neck, Slim, and Grim»** (2 gaps i 6 línies a
+l'original, 1 gap i 2 línies a la traducció: cal mirar els parells i muntar el mapa
+a mà). Després, 17 (3/8) i 18 (6/24) són curts; el 19 (6/42) i el 20 (10/36) ja
+demanen tongada pròpia.
 
 ## Progrés de la passada de vers (2026-10-31, 19a tongada)
 

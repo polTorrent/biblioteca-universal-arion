@@ -2495,75 +2495,75 @@ Llavors, tots els habitants del bosc —cérvols, senglars, búfals, bous salvat
 
 «Prou, oh rei, d'aquesta matança despietada i sense sentit de tota mena de criatures. Això tanca el camí de la felicitat a l'altre món. Perquè l'Escriptura diu:
 
-Mil vides per venir
-es passaran en la misèria
-pels pecats que comet un neci
-per gaudir de la vida present.
+Mil vides que han de venir
+passaran en dura pena
+pels pecats que un neci comet
+per fer la vida d'ara amena.
 
 I també:
 
-Quin seny hi ha en un acte
-que porta una deshonra terrible,
+Quin seny hi ha en aquell acte
+que du una deshonra forta,
 que fa perdre la confiança,
-que aplana el camí de l'infern?
+que a l'infern obre la porta?
 
 I encara:
 
-El cos desagraït, fràgil
-i ple de brutícia per dins,
+Aquest cos ingrat i fràgil
+i per dins pudent i embrutat
 és tal que només els necis
-per ell s'enfonsen en el pecat.
+per ell s'enfonsen al pecat.
 
 Considereu això i deixeu, us ho preguem, de matar la nostra gent. Perquè, si el senyor es queda a casa, nosaltres mateixos, de bon grat, li enviarem cada dia un animal del bosc perquè mengi. Així no li mancarà el sosteniment reial ni quedaran delmades les nostres famílies. Així es complirà el deure del rei. Perquè el proverbi diu:
 
-El rei que tasta el regne
-com un elixir, a glopets,
-que no l'esgota amb tributs,
-l'assaborirà del tot.
+El rei que tasta el seu regne
+com un elixir, lentament,
+sense esprémer-ne la vida,
+en gaudirà plenament.
 
-El rei que, boig, mata homes
-i en fa tan poc cabal de la vida
-com de la de les cabres, fa un bon àpat,
-però només un: mai no en farà un segon.
+El rei que, foll, degolla els homes
+i com cabres les té, en no-res,
+s'atipa un sol bon àpat,
+però un segon, mai més.
 
-El rei que busca profit guarda
-el seu món de les desgràcies;
-el rega amb dons i honors
-com els floristes reguen les plantes.
+El rei que el profit desitja
+guarda el seu món de l'atzar funest;
+el rega amb honors i amb dons
+com el florista amb sos tests.
 
-Guarda els súbdits com una vaca:
-no li demanis llet a cada hora.
-Primer cal regar la vinya,
-i llavors madura fruit i flor.
+Guarda els súbdits com la vaca,
+no en vulguis llet a tota estona:
+primer cal ruixar la vinya,
+i fruit i flor madurs et dona.
 
-El rei-llàntia treu dels súbdits
-l'oli dels tributs per brillar.
-Ha vist mai ningú un rei
-que brillés amb llum pròpia?
+El rei-llàntia pren dels súbdits
+l'oli del tribut per fer claror:
+qui ha vist mai cap monarca
+que brillés amb llum interior?
 
-La plançó és una cosa tendra
-i, tanmateix, si no es descuida,
-amb el temps acaba donant fruit;
-igual passa amb els súbdits ben protegits.
+Un plançó és cosa tendra,
+però, si no és descurat,
+a la llarga dona fruit:
+així el súbdit ben guardat.
 
 Els súbdits són l'única font
-d'on arriben als reis
-l'or, el gra, les gemmes, les begudes diverses
-i moltes altres coses.
+d'on els reis són abastats
+d'or, gra, gemmes, begudes variades
+i d'altres béns a grapats.
 
 Els reis que serveixen el bé comú
-broten amb exuberància;
+brosten amb opulència;
 la pèrdua comuna és pèrdua del rei,
-sense ombra de dubte.»
+sens ombra de dubte, evidència.»
 
-Quan va sentir aquest discurs, cap-buit va dir: «Bé, senyors, sou molt convincents. Però si cada dia no em ve un animal mentre sóc aquí assegut, us prometo que us menjaré tots.» Ells hi van consentir, molt alleujats, i van tornar a rondar pel bosc sense por. Cada dia, a migdia, es presentava un d'ells com a dinar seu. Cada espècie feia el seu torn i hi posava algú que ja s'havia fet vell, o que era devot, o colpit pel dolor, o que temia perdre el fill o l'esposa.
+Quan va sentir aquest discurs, Babau va dir: «Bé, senyors, sou molt convincents. Però si cada dia no em ve un animal mentre sóc aquí assegut, us prometo que us menjaré tots.» Ells hi van consentir, molt alleujats, i van tornar a rondar pel bosc sense por. Cada dia, a migdia, es presentava un d'ells com a dinar seu. Cada espècie feia el seu torn i hi posava algú que ja s'havia fet vell, o que era devot, o colpit pel dolor, o que temia perdre el fill o l'esposa.
 
 Un dia li va tocar el torn a un conill, perquè era el dia dels conills. Quan tots els animals, en tropell, li van haver donat les instruccions, va pensar: «Com és possible matar aquest lleó —maleït sia! Però, al capdavall,
 
-En què no pot prevaldre el seny?
-En què pot fallar la fermesa?
+En què no preval el seny?
+Què no ateny la fermesa?
 Què no sotmet l'afalac?
-Què no du a terme l'empenta?
+Què no duu a terme l'empresa?
 
 Puc matar fins i tot un lleó.»
 
@@ -2578,61 +2578,60 @@ Aleshores el conill es va inclinar de nou i va dir, ple de deferència: «Senyor
 En sentir-ho, Babau va dir: «Au, bon amic, ensenya'm aquest lladregot de lleó, i de pressa! No tindré repòs fins que no hagi descarregat damunt seu la ira que covo contra els animals. Ell hauria de recordar la sentència:
 
 Terra, amics i or, com a molt,
-es guanyen quan la guerra calla;
-si en falta un de sol, no pensis
-a trencar la pau.
-Si el guany no és gran,
-si la derrota és quasi segura,
-no busquis mai raons: més val
-saber aguantar.»
+es guanyen quan cessa la batalla;
+si tan sols un d'aquests et falla,
+no pensis a trencar la pau.
+On no hi ha gran premi a guanyar,
+on quasi de segur perdràs,
+no moguis mai brega, i tindràs
+per més assenyat aguantar.»
 
 «Així és, senyor —va dir el conill—. Els guerrers lluiten per la pàtria quan els han ofès. Però aquest individu s'amaga dins una fortalesa. Ja sabeu que en va sortir d'una quan ens va aturar. I un enemic encastellat costa de combatre. Com diu la dita:
 
-Una sola fortalesa reial
-dóna a l'exèrcit més força
-que mil elefants
-i cent mil cavalls.
-Un sol arquer des d'un mur
-en deté cent, d'enemics;
+Un sol castell més força dóna
+a l'exèrcit de la corona
+que no pas mil elefants
+ni cent mil cavalls galopants.
+Un sol arquer dalt de la muralla
+cent enemics manté a ratlla;
 per això l'art de la guerra
-recomana els castells.
-Fa molt de temps, el déu Indra
-va fer servir l'enginy dels déus
-per alçar una fortalesa
-quan el dimoni Estora-d'Or
-torbava el món.
-I va decretar que tot rei
-que bastís un bon fortí
-venceria els enemics. Per això
-els fortins són arreu.»
+recomana la fortalesa.
+Antany, quan el dimoni
+Estora-d'Or el món assotà,
+el déu Indra, amb art i enginy divins,
+una fortalesa alçà.
+I decretà que tot rei
+que un castell ferm fes bastir
+venceria els enemics: per això
+n'hi ha, de fortaleses, a desdir.»
 
 En sentir-ho, Babau va dir: «Bon amic, ensenya'm aquest lladre. Encara que s'amagui en una fortalesa, el mataré. Perquè el proverbi diu:
 
-L'home més fort que no esclafa
-en néixer la malaltia o l'enemic
-acabarà destruït
+L'home més fort, si no esclafa
+el mal o l'enemic en néixer,
+més tard serà destruït
 per allò que ha deixat créixer.
 
 I també:
 
-Qui sospesa bé la seva força
-i no va escàs d'orgull ni de vigor
-pot abatre sol els enemics,
-com Rama-de-la-Destral.»
+Qui sap sospesar bé la seva força
+i d'orgull i vigor no va mal,
+tot sol pot abatre els enemics
+com féu Rama-de-la-Destral.»
 
 «Ben cert —va dir el conill—. Però, al capdavall, el lleó que vaig veure era poderós. Per això el senyor no hauria de sortir sense haver calculat la capacitat de l'enemic. Com diu la dita:
 
 El guerrer que no compara
-els dos exèrcits, boig de ganes
-de batalla, es llança com l'arna
-de cap al foc.
+dues hosts i, foll de ganes
+de combatre, es llança, com l'arna,
+de cap dins de les flames.
 
 I també:
 
-Els febles que desafien els poderosos
-per sostenir un combat
-tornen, com els elefants d'ullals trencats,
-amb l'orgull abaixat.»
+Els febles que repten els forts
+a sostenir amb ells combat,
+com elefants d'ullals trencats
+tornen amb l'orgull abaixat.»
 
 Però Babau va dir: «I a tu què t'importa? Ensenya'm-el, ni que sigui dins la seva fortalesa.» «Molt bé —va dir el conill—. Seguiu-me, senyor.» I el va guiar fins a un pou, i allà li va dir al lleó: «Senyor, qui podria suportar la vostra majestat? Tan bon punt us ha vist, aquest lladre s'ha arrossegat fins al fons del cau. Veniu, que us el mostraré.» «Afanya't, bon amic», va dir Babau.
 
@@ -2646,22 +2645,23 @@ i la resta.»
 
 «Però —va dir Descarat— això és com un coco que cau al cap d'un corb: un cas ben excepcional. Encara que el conill se'n sortís, un home de poques forces no ha d'enganyar els poderosos.» I Víctor va replicar: «Feble o fort, cal decidir-se a actuar amb empenta. Ja coneixeu el refrany:
 
-L'esforç sense treva duu l'èxit;
-“Destí, tot és destí”, que ploriquin els covards:
-Colpeix el destí i mostra't home; quina culpa té l'audàcia, si falla?
+L'esforç sense treva porta l'èxit;
+que plorin els covards: «Tot és la sort!»;
+colpeix la sort i mostra't home:
+si falla l'intent audaç, on és el tort?
 
 A més, els mateixos déus ajuden els qui no ceden mai en l'esforç. Com diu la història:
 
-Els déus ajuden qui s'enfila
-fins al cim de la determinació:
-Així Vishnu, el disc i l'ocell van sostenir
-el teixidor en el combat.
+Els déus es fan amics de qui escala
+el cim de la ferma voluntat:
+així Vishnu, el disc i l'ocell
+van sostenir el teixidor al combat.
 
 I encara:
 
-Ni Brahma no veu el final
-d'un engany ben pensat:
-El teixidor, amb la forma de Vishnu,
+Ni Brahma no veu on acaba
+l'engany ordit amb destresa:
+el teixidor, en forma de Vishnu,
 va abraçar la dolça princesa.»
 
 «Com així?», va preguntar Descarat. «Els projectes reïxen fins i tot amb l'engany, si és ben pensat i es porta amb decisió?» I Víctor va explicar la història següent:
