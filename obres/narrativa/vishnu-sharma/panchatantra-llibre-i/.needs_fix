@@ -46,7 +46,9 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 14 ACABAT (21 blocs, 100 versos: 20a tongada)**; **capítols 16, 17 i 18
    ACABATS (21a tongada: 16 = 1 apariat, 17 = 1 quarteta, 18 = 5 quartetes)**;
    **capítol 19 ACABAT (5 blocs, 40 versos: 22a tongada)**;
-   queden els capítols 21-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 20 ACABAT (8 blocs, 32 versos: 23a tongada)**; **capítol 21 ACABAT
+   (12 blocs, 48 versos: 24a tongada)**;
+   queden els capítols 23-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -77,6 +79,45 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 24a tongada)
+
+**Fet: capítol 21 — «L'abús de la confiança de Lleig» ACABAT — 12 blocs, 48 versos rimats.**
+
+- **Arranjament estructural previ:** el bloc del proverbi «Ja que la vida dels servents
+  depèn dels senyors» tenia la primera línia en paràgraf propi i la resta tancada entre
+  «…» (residu d'una condensació): el detector el llegia com a bloc de 3 línies i la
+  traducció donava 12 gaps i 47 línies contra 13 blocs reals. Unit amb
+  `pancha_cap21_fix_orfena.py` → 12 gaps i 48 línies, 1:1 amb els 12 blocs de Ryder.
+- **Eina nova:** `/home/jo/scripts/pancha_cap21_vers.py`, amb rangs de línia REALS
+  d'`original.md` (com els capítols 7-20). El detector dona 14 gaps i 56 línies a
+  l'original perquè pren per vers cinc línies de prosa de Ryder (4878, 4893, 4945, 4957,
+  4987), el fragment d'el·lipsi «All who live upon their wits, . . . . / and the rest of
+  it.» (5009+5012, que queda en prosa) i el títol del capítol següent (5030+5032).
+- **Mapa:** B1 4857-4863 · B2 4869-4875 · B3 4884-4890 · B4 4899-4905 · B5 4911-4918 ·
+  B6 4924-4930 · B7 4936-4942 · B8 4948-4954 · B9 4963-4969 · B10 4978-4984 ·
+  B11 4993-5000 · B12 5018-5024. Tots de 4 línies, 1:1 (B12 és el bloc final de la
+  dita del voltor, no pas un artefacte).
+- **Retocs manuals (7)** a `pancha_retocs_24a.py`: B1 tenia línies de 12 i 13 síl·labes
+  → retallades mantenint la rima entès/és; B2 «cap raig no val» (un raig és de llum, no
+  un *spoke*) → «cap radi no val»; B3 va tornar «sencers/senders» sense rima consonant →
+  reescrit amb aquí/camí; B5 «que no t'arriba a sadollar» (2a persona) → impersonal;
+  B6 «si se l'emporta» → «quan se l'emporta» (l'original no és condicional); B7 la
+  darrera línia feia 12 síl·labes → «tement perdre el bé del cel i terra»; B8
+  «sorprèn/gens» no rima → reescrit amb estranya/enganya.
+- **Rimes finals:** B1 entès/és · B2 mal/val · B3 aquí/camí · B4 lleial/celestial ·
+  B5 passar/sadollar · B6 pagat/pecat (com *pay/away* a Ryder) · B7 joc/poc ·
+  B8 estranya/enganya · B9 amor/honor · B10 segur/impur · B11 sant/tant ·
+  B12 punyent/gent.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; cometes equilibrades
+  (8 « i 8 »); `compta_sil.py --capitol 21` → **cap línia fora de 5-11 síl·labes**;
+  `detecta_gaps_pancha.py` → capítol 21 amb 12 gaps i 48 línies a la traducció
+  (estructura 1:1); `check_completesa.py` → cap capítol desviat, sense omissions;
+  `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap error crític).
+- **Pendent:** capítol 23 «La noia que es va casar amb una serp» (2 gaps a tots dos
+  textos, 11 línies a l'original i 8 a la traducció) i la resta (24-34). **No re-executis
+  `traduir_pipeline.py` sense desar abans `traduccio.md`**: la caché
+  `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 23a tongada)
 

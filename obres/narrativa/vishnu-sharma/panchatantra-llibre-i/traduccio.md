@@ -3015,17 +3015,17 @@ Quan el lleó va sentir aquella proposta tan cruel, va cridar ple de ràbia:
 
 —Vergonya hauria de fer-te, pecador miserable! Tan bon punt tornis a dir aquestes paraules, et mataré d'un cop. Si jo li vaig garantir la seguretat! Com el puc matar amb la meva pròpia grapa? Ja coneixes la sentència:
 
-Ni vaca, ni blat, ni terra
-—els savis ho tenen sabut—
-no igualen, entre tots els dons,
-l'empara a qui l'ha demanada.
+Els savis ho diuen i ho han entès:
+cap do —vaca, menjar o terra— no és,
+de tots els presents, un present tan gran
+com l'empara que hom demana.
 
 —Senyor —va respondre el xacal—, si el matéssiu després d'haver-li garantit la seguretat, ben cert que en seríeu culpable. Però si ell, de ben grat i per pura devoció, ofereix la vida al seu senyor i rei, no hi ha cap culpa. Així, el podeu matar si ell mateix s'ofereix al sacrifici. Si no, mengeu-ne algun de nosaltres. Perquè el rei fa dieta, i si li falta menjar, empitjorarà. I llavors, de què ens serviran aquestes vides nostres, que ja no es gastaran al servei del senyor? Si al nostre bondadós senyor li passa res de dolent, nosaltres l'hem de seguir fins al foc. Perquè diu el proverbi:
 
-Salva el cap de la tribu,
-sigui quin sigui el dolor;
-perdut ell, la tribu es perd:
-sense cub, els radis són debades.
+Salva el cabdill del teu clan
+per molt que et pugui fer mal;
+si el perds, tot el clan es perd:
+sense cub, cap radi no val.
 
 Després d'escoltar-lo, Altiu va dir:
 
@@ -3035,10 +3035,10 @@ El xacal se'n va anar de pressa a dir als altres:
 
 —Bé, amics, el senyor està molt decaigut. Se li escola la vida pel nas. Si ens deixa, qui serà el nostre protector en aquest bosc? Per tant, ja que la fam l'empeny cap a l'altre món, anem a oferir-li de bon grat els nostres cossos. Pagarem així el deute que tenim amb el nostre bondadós senyor. I diu el proverbi:
 
-Quan cau la desgràcia
-sobre el seu senyor,
-els servents que viuen sans
-van camí de l'infern.
+Si la desgràcia arriba aquí,
+i toca el seu senyor,
+els servents vius i sans
+cap a l'infern prenen camí.
 
 I tots plegats hi van anar, amb els ulls plens de llàgrimes, es van inclinar profundament davant d'Altiu i es van asseure.
 
@@ -3051,17 +3051,17 @@ I el corb va respondre:
 —Senyor, per més que hem voltat arreu, no n'hem atrapat cap ni n'hem vista cap. Senyor, mengeu-me, si us plau, i sostingueu la vida un dia. Amb això el senyor quedarà saciat, i jo pujaré al cel. Perquè diu la dita:
 
 El servent que, per amor lleial,
-ha lliurat el seu alè,
-adorna un alt seient al cel,
-lliure de vellesa i de mort.
+ha lliurat el seu darrer alè,
+adorna un alt seient celestial,
+a recer de la vellesa i la mort.
 
 En sentir-ho, el xacal va dir:
 
 —El teu cos és petit. Si el senyor se't mengés, a penes allargaria la vida. A més, hi ha un impediment moral. Perquè ho diu el vers:
 
-La carn de corb i altres engrunes
-més val deixar-les passar:
-per què menjar un mal tros
+La carn de corb i engrunes semblants
+són coses que cal deixar passar:
+per què menjar quelcom dolent
 que no arriba a sadollar?
 
 —Has mostrat la teva lleialtat i t'has guanyat fama de sant en tots dos móns. Ara fes lloc, que he de parlar amb el senyor.
@@ -3070,52 +3070,51 @@ Després el xacal es va inclinar respectuosament i va dir:
 
 —Senyor, serviu-vos del meu cos per sostenir la vida avui, i concediu-me així el millor de la terra i del cel. Perquè diu el proverbi:
 
-Ja que la vida dels servents depèn dels senyors
-
-«… En pèrdua del seu jornal,
-el senyor no comet pecat
-quan se'ls emporta.»
+La vida del servent penja de l'amo,
+penyora del jornal que li és pagat:
+per això l'amo, quan se l'emporta,
+no comet cap pecat.
 
 En sentir-ho, el lleopard va dir: «Molt lloable, amic meu, de debò. Però el teu cos també és massa petit. A més, el senyor no s'ha de menjar algú de la seva mateixa nissaga unguipugnaç, com tu. Ja saps el proverbi:
 
-L'assenyat, tot jugant-se la vida,
-defuig l'aliment vedat
-(i més si és tan magre) per por de perdre
-el bé del cel i de la terra.
+El prudent, amb la vida en joc,
+defuig el menjar vedat
+—i encara més si n'hi ha poc—:
+tement perdre el bé del cel i terra.
 
 En fi, t'has mostrat un servidor lleial. L'estrofa diu la veritat:
 
-Que els cavallers facin goig
-als reis no té res d'estrany:
-d'abans, d'ara i de sempre
-l'honor no els canvia.
+Que un estol de cavallers
+faci el goig d'un rei, no és estrany:
+d'antuvi, a la fi i entremig,
+l'honor no els falla ni els enganya.
 
 Fes-me lloc, doncs, que jo també vull guanyar-me la gràcia del senyor.»
 
 Acte seguit, el lleopard va fer una gran reverència i va dir: «Senyor, allargueu la vida un dia a costa de la meva. Concediu-me una llar eterna al cel i feu córrer el meu nom per tota la terra. No ho dubteu, us ho prego. Perquè el proverbi diu:
 
-El servent que per amor lleial
+El servent que amb lleial amor
 ha demostrat el seu valor
-guanya estada eterna a dalt
-i a la terra, anomenada.»
+obté una llar perenne al cel
+i a la terra, glòria i honor.»
 
 Al seu torn, el pobre Lleig va pensar: «Han parlat amb les frases més elegants i, tanmateix, el senyor no n'ha matat cap. Així que jo també faré un discurs a l'altura. Estic segur que els tres em contradiran.»
 
 Amb aquesta idea, va dir: «Molt admirable, amic lleopard. Però tu també ets unguipugnaç. Com et pot menjar, doncs, el senyor? Hi ha un proverbi que ve al cas:
 
-Només de pensar un mal
-contra els parents, ja és segur
-que es perden cel i terra: tals bergants
-esdevenen cucs impurs.
+Només d'imaginar un greuge
+fet als parents, ja és segur
+que es perden el cel i la terra,
+i el bergant torna cuc impur.
 
 Fes-me lloc, doncs, que jo també m'adreci al senyor.»
 
 Així, el pobre Lleig es va plantar davant del lleó, va fer una gran reverència i va dir: «Senyor, a aquests no us els podeu menjar, de cap manera. Allargueu la vida amb la meva, i que jo guanyi el millor de la terra i del cel. Perquè el proverbi diu:
 
 Cap sacrificador ni cap sant
-no pot pujar tan amunt
-com el servent humil
-que mor pel seu senyor.»
+no s'enlairarà mai tant
+com la gent senzilla de servei
+que dona la vida pel seu senyor.»
 
 Aleshores el lleó va donar l'ordre: el lleopard i el xacal van esquinçar el cos del pobre Lleig, el corb li va arrencar els ulls a becades, el pobre Lleig va rendir l'ànima, i tots els altres se'l van cruspir golafrement.
 
@@ -3127,10 +3126,10 @@ i la resta.»
 
 Acabat el conte, Vivaç va continuar, adreçant-se a Víctor: «Amic meu, aquest rei, amb uns consellers tan miserables, no porta res de bo als seus dependents. Més val tenir per rei un voltor aconsellat per cignes que no pas un cigne aconsellat per voltors. Perquè dels consellers voltors el senyor en pren molts vicis, prou per arruïnar-lo. Dels dos, doncs, cal triar el primer com a rei. Però un rei esperonat per mals consells no és capaç de reflexionar. Ja coneixes la dita:
 
-Del xacal no me'n refio,
-del bec del corb me'n guardo:
-per això em veus dalt de l'arbre;
-dels teus amics, no me n'agrado.»
+El teu xacal no em dona confiança,
+del corb m'ofèn el bec punyent:
+per això em veus dalt d'aquest arbre;
+no em fa cap goig la teva gent.»
 
 «Com va anar, això?», va preguntar Víctor. I Vivaç va explicar el conte de
 
