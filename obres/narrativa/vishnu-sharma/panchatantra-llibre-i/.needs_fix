@@ -53,7 +53,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 26 ACABAT (9 blocs, 38 versos: 28a tongada)**;
    **capítol 27 ACABAT (20 gaps, 98 versos: 29a tongada)**;
    **capítol 28 ACABAT (9 gaps, 86 versos: 30a tongada)**;
-   queden els capítols 29-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 29 ACABAT (7 blocs, 27 versos rimats: 31a tongada)**;
+   queden els capítols 30-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -84,6 +85,45 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 31a tongada)
+
+**Fet: capítol 29 — «L'agró a qui agradava la carn de cranc» (The Heron That Liked
+Crab-Meat) ACABAT — 7 blocs, 27 versos rimats.**
+
+- **Arranjaments estructurals previs** (`traduccio.md`): (a) el darrer vers del primer
+  proverbi («… Amb la gentilesa d'ajudar un amic.»») anava orfe, separat del bloc per una
+  línia en blanc i amb un «…» al davant → reenganxat al bloc, que ara té 4 línies com
+  Ryder (6076-6082); (b) el bloc «Cal castigar l'home…» tenia 3 línies per condensació →
+  desdoblat en 4, 1:1 amb Ryder (6119-6125); (c) «—I per això dic:» (segon proverbi) →
+  «I per això dic:», com el primer; (d) faltava el » de tancament del segon proverbi
+  (Ryder tanca a 6197) → afegit; el capítol queda amb 21 « i 21 ».
+- **Eina nova:** `/home/jo/scripts/pancha_cap29_vers.py`, amb el mapa explícit
+  G1 6076-6082 · G2 6097-6101 · G3 6107-6113 · G4 6119-6125 · G5 6131-6137 ·
+  G6 6179-6185 · G7 6191-6197. El detector dona 6 gaps/37 línies a l'original perquè
+  hi compta els fragments de cita en prosa («A heron ate what fish he could, . . . .»,
+  «and the rest of it. Furthermore:») i el títol del capítol següent (6203-6205).
+- **Retocs manuals (8)** a `/home/jo/scripts/pancha_retocs_31a.py` i a mà: G1 «el preu de
+  lliurar-se» (ambigu) → «el preu del sacrifici»; G2 dues línies de 12 síl·labes →
+  «L'amic, enemic; l'enemic, amic,» / «segons que et fa servei o et ruïna»; G4 «Ens és
+  manat de castigar» (calc de *Man is bidden*) → «Cal castigar, sense dubtar,», i «fins
+  els» → «fins als»; G6 línia de 13 → «fins que el qui era un ningú abans»; G7 línia de
+  12 → «El conill jugà amb l'orgull, i així».
+- **Rimes finals:** G1 joiosos/pietosos + fina/benigna · G2 ruïna/inclina · G3
+  serpent/ven + fals/mals · G4 dubtar/traçar + arrogants/ignorants · G5 encara/cara ·
+  G6 previngut/menut + abans/mans · G7 trobat/aparellat + així/morí.
+- **Comprovat:** `compta_sil.py --capitol 29` → **cap línia fora de 5-11 síl·labes**;
+  0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol; `pancha_gaps_cap.py 29` → 7 gaps i
+  27 línies (1:1 amb els 27 versos reals de Ryder); `check_completesa.py` → capítol
+  «The Heron That Liked Crab-Me» 1152 → 1232 (ràtio 1,069), cap capítol desviat, sense
+  omissions; `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap error
+  crític nou; els detectats són els ja coneguts de glossari sànscrit i d'anotació).
+- **Pendent:** capítols 30-34. El 30 «Leap and Creep» té 5 gaps i sembla alineat, però
+  cal comprovar els parells abans de passar-lo; el 32 «A Remedy Worse than the Disease»
+  divergeix molt (11 gaps/61 línies contra 2/46: la traducció deixa els versos en prosa)
+  i el 33 i el 34 són llargs (16 i 18 blocs). **No re-executis `traduir_pipeline.py`
+  sense desar abans `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la
+  passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 30a tongada)
 

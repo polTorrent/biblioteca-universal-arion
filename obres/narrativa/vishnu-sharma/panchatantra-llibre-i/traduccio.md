@@ -3767,11 +3767,10 @@ Quan els habitants de l'aigua van sentir les paraules de l'engalipador, tots van
 
 Aleshores l'agró va dir: «Sóc un ocell, no puc enfrontar-me als homes. Però això sí que ho puc fer: puc traslladar-vos d'aquest estany a un altre, que no té fons.» Amb una parla tan astuta els va ensarronar de tal manera que van dir: «Oncle! Amic! Parent generós! Porteu-me primer a mi! A mi primer! No ho heu sentit mai dir?
 
-Els cors valents es delecten de pagar el preu
-del sacrifici compassiu d'un mateix;
-no compten la vida per res, si s'acaba.
-
-… Amb la gentilesa d'ajudar un amic.»
+Els cors valents paguen joiosos
+el preu del sacrifici, pietosos;
+tenen la vida en no-res, si fina
+servint l'amic amb dolcesa benigna.»
 
 Llavors el vell bandarra va riure per dins i va raonar així amb si mateix: «La meva astúcia m'ha posat aquests peixos a les mans. Me'ls podré menjar la mar de bé.» Quan ho va tenir ben pensat, va prometre el que li suplicava la munió de peixos, en va agafar uns quants amb el bec, els va portar una mica més lluny, fins a una llosa de pedra, i allà se'ls va menjar. Dia rere dia feia el viatge amb un plaer i una satisfacció immensos, i cada cop que es trobava amb els peixos, es guanyava la seva confiança amb invents sempre nous.
 
@@ -3781,29 +3780,30 @@ Però com que defugia totes les masses d'aigua i semblava que volia posar-se sob
 
 Tot seguit el cranc va mirar avall i va veure una gran pedra de sacrificis, esfereïdora pels munts d'esquelets de peix. I va pensar: «Ai, pobre de mi!
 
-Els amics són enemics, i els enemics, amics,
-segons que et perjudiquin o et serveixin;
-pocs saben veure on van a parar els guanys.
+L'amic, enemic; l'enemic, amic,
+segons que et fa servei o et ruïna;
+pocs veuen cap on el profit s'inclina.
 
 I encara:
 
-Juga amb serps, si et ve de gust;
-viu amb enemics traïdors;
-fuig dels falsos amics, beneits,
-inconstants i de mals fins.
+Juga, si vols, amb la serpent;
+viu amb l'enemic que et ven;
+fuig de l'amic neci i fals,
+voluble, de propòsits mals.
 
 Mira, ja s'ha menjat tots aquests peixos: té els esquelets escampats en munts! Què puc fer, doncs, que em convingui? Però, per què hi he de pensar tant?
 
-Cal castigar l'home, encara que sigui gran,
-quan segueix camins tortuosos,
-ple d'orgull i oblidat del seu deure.
+Cal castigar, sense dubtar,
+fins als més grans que volen traçar
+camins tortuosos, arrogants,
+del propi deure ignorants.
 
 I encara:
 
-Tem el temible mentre encara
-no s'ha mostrat cap perill;
-quan hi has de fer front,
-copeja i oblida la por.
+Tem allò que fa temor
+quan res temible no es veu encara;
+quan l'has d'afrontar cara a cara,
+colpeja i oblida la por.
 
 Així doncs, abans que em deixi caure allà, li agafaré el coll amb les quatre pinces.»
 
@@ -3825,23 +3825,23 @@ Però quan els camarlencs i els eunucs van veure el robatori, van agafar garrots
 
 Quan els homes del rei van enfilar-se a l'arbre, hi van trobar un forat i, dins, una serp negra amb la caputxa inflada. La van matar a garrotades, van recuperar el collaret d'or i se'n van anar pel seu camí. Des d'aleshores, el corb i la seva dona van viure en pau.
 
-—I per això dic:
+«I per això dic:
 
 Quan la força bruta no és prou,. . . .
 
 i la resta. A més:
 
-Hi ha qui, per badoqueria i mala vista,
+Hi ha qui, mig cec i ben poc previngut,
 deixa créixer un enemic menut,
-fins que el qui feia un paper petit
-creix com un mal que ningú no atura.
+fins que el qui era un ningú abans
+creix com un mal i s'escapa de les mans.
 
 De fet, al món no hi ha res que l'home intel·ligent no pugui dominar. Ho diu la dita:
 
-El seny és poder. Però on s'ha vist
-que el poder i la necedat vagin units?
-El conill va jugar amb l'orgull del lleó
-per enganyar-lo, i el lleó va morir.
+El seny és poder. Però, on s'ha trobat
+el poder amb la follia aparellat?
+El conill jugà amb l'orgull, i així
+el va entabanar; i el lleó morí.»
 
 —Com va ser, això? —va preguntar Descarat. I Víctor li va explicar la història de
 
