@@ -2804,58 +2804,58 @@ Al cap d'un temps, ella es va quedar prenyada i ja era a punt de pondre els ous.
 
 Però el corriol va respondre: «Estimada, ell em coneix, coneix Espatarrat. El gran oceà no em pot ser tan hostil. No has sentit mai això?
 
-Quin home és prou temerari
-per prendre a la serp la gemma lluent del cap?
-Qui desperta la ira d'un ésser tan temible
-que amb una mirada pot matar?
-Per més que la calor de l'estiu t'ofegui
-en un erm salvatge, sense arbres,
-qui, a la fi, buscaria l'ombra
-que fa el cos d'un elefant embogit?
+Qui, temerari, pren la gemma lluent
+que porta al cap una serpent?
+O encén la ira d'un ésser temut,
+que mata amb un esguard qui l'ha mogut?
+Per més que t'ofegui l'estiu,
+en l'erm feréstec on cap arbre viu,
+qui buscaria l'ombra, al capdavall,
+del cos d'un elefant sol i brutal?
 
 I també:
 
-Quan el matí bufa amb vents gelats
-i giravolten flocs de neu,
-quin home amb seny
-combatria el fred amb un bany d'aigua?
-Qui vol anar a trobar la Mort
-i desvetlla el foc del lleó que dorm,
-cansat de matar elefants,
-ajagut en un son passatger?
-Qui s'atreveix a visitar i desafiar
-el déu de la mort? Qui gosa cridar:
-“Et desafio a combat singular;
-si tens el poder, pren-me la vida”?
-Quin fill d'home, de poc seny,
-desafia el foc i s'hi fica a dins,
-la flama sense fum que espanta,
-que amb cent llengües llepa el cel?»
+Quan bufa al matí l'aura gelada
+amb neu menuda arremolinada,
+quin savi de mesura segura,
+per al fred cerca en l'aigua la cura?
+Qui, per anar la Mort a trobar,
+el foc dormit del lleó vol desvetllar,
+que, cansat de matar elefants,
+jeu en un son de breus instants?
+Qui gosa visitar i reptar
+el déu de la mort i, sens por, cridar:
+“Et repto a un combat a mort;
+pren-me la vida, si ets tan fort”?
+Quin fill d'home, de seny escàs,
+desafia el foc i hi fa el pas,
+la flama sense fum, que fa espavent,
+que amb cent llengües llepa el firmament?»
 
 Però mentre ell encara parlava, la seva dona es va posar a riure, perquè sabia ben bé de quin peu coixejava, i va dir: «Molt bonic, ben bonic. De paraules com aquestes, n'hi ha per donar i vendre. Rei dels ocells,
 
-Les teves fanfarronades espanten i escandalitzen
-i et converteixen en el riure de tothom:
-un es pregunta si el conill
-pot fer un munt de fem com l'elefant.
+Tes bravates fan esglai i fan espant,
+i el riure de tothom ets a l'instant:
+hom es demana si el conill pot tant
+que faci un munt de fems com l'elefant.
 
 Com és que no t'adones de la teva força i de la teva feblesa? Diuen:
 
-Conèixer-se un mateix és difícil; conèixer
-l'esforç assenyat, l'esforç debades;
-però els qui es jutgen amb exactitud
-van segurs quan el temps s'enfosqueix.
-Fins aquí arriba l'esforç que reïx:
-tinc el poder; puc:
-Pensa, doncs, actua, i cull el fruit
-d'un pla ben calculat.
+Costa conèixer-se i saber
+quin esforç val i quin és và;
+però qui es jutja sense error
+en l'hora adversa ferm està.
+Aquest esforç porta a bon port;
+tinc poder i capacitat:
+pensa, doncs, obra, i cull el fruit
+del pla que amb seny has calculat.
 
 I això també és de seny:
 
-Dels bons amics accepta el consell
-i dóna-te'n per satisfet:
-la tortuga ximple va deixar anar el pal
-i va morir.»
+Dels bons amics, el bon consell
+pren-lo sempre amb alegria:
+la tortuga ximple amollà el pal
+i morí aquell mateix dia.»
 
 «Com va ser, això?» va preguntar Espatarrat. I Constança va explicar el conte de
 

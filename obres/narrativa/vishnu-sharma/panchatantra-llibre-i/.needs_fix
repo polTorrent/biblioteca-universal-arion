@@ -45,7 +45,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 12 ACABAT (9 blocs, 42 versos rimats: 19a tongada)**;
    **capítol 14 ACABAT (21 blocs, 100 versos: 20a tongada)**; **capítols 16, 17 i 18
    ACABATS (21a tongada: 16 = 1 apariat, 17 = 1 quarteta, 18 = 5 quartetes)**;
-   queden els capítols 19-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 19 ACABAT (5 blocs, 40 versos: 22a tongada)**;
+   queden els capítols 20-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -76,6 +77,49 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 22a tongada)
+
+**Fet: capítol 19 — «El corriol que va desafiar l'oceà» ACABAT — 5 blocs, 40 versos rimats.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap19_vers.py`, amb rangs de línia REALS
+  d'`original.md`, com als capítols 7-18. Mapa: B1 = 4570-4576 + 4579-4585 (8 línies,
+  dos quartets AABB) · B2 = 4591-4597, 4600-4606, 4609-4615, 4618-4624 (16 línies,
+  quatre quartets AABB) · B3 = 4630-4636 (4) · B4 = 4642-4648 + 4651-4657 (8) ·
+  B5 = 4663-4669 (4). Fora de mapa: 4588 «And again:», 4639 «How can you fail…»,
+  4660 «And there is sound sense in this:» (prosa) i 4675-4677 (títol del capítol
+  següent + separador).
+- **Divergència del detector (6 gaps a l'original, 5 a la traducció):** «And make of
+  you a laughingstock:» comença per «And» i acaba en «:», així que es llegeix com a
+  prosa i parteix el quartet de B3 en dos (O3 = 1 línia, O4 = la resta). No cal cap
+  arranjament estructural: els blocs de la traducció ja eren correctes.
+- **Retocs manuals (4 + 1)** a `pancha_retocs_22a.py` i `22b.py`:
+  **B1 reescrit sencer** perquè el model va tornar tres versos de 12-13 síl·labes
+  («O encén la ira d'un ésser tan temut», «Per molt que ofegui la calor de l'estiu»,
+  «qui cercaria, a la fi, l'ombra al redós») — ara llueixen/serpent, temut/mogut,
+  estiu/viu, capdavall/brutal. B2: «cos a cos / poderós» no rimava i «si et plau» no
+  és a Ryder → **«Et repto a un combat a mort; / pren-me la vida, si ets tan fort»**
+  (mort/fort). B3: «fan esglai i escàndol» feia 14 síl·labes i no rimava → **«fan
+  esglai i fan espant / i el riure de tothom ets a l'instant»** (espant/instant).
+  B5: «acontenta't de dir que sí» no deia *be satisfied* → **«el bon consell / pren-lo
+  sempre amb alegria: … i morí aquell mateix dia»** (alegria/dia, com satisfet/died a
+  Ryder). I 22b: dos versos de 12 síl·labes a B2 («quin home sensat, de mesura
+  segura» / «contra el fred, cerca en l'aigua la cura?») → «quin savi de mesura
+  segura» / «per al fred cerca en l'aigua la cura?».
+- **Rimes finals:** B1 lluent/serpent + temut/mogut + estiu/viu + capdavall/brutal ·
+  B2 gelada/arremolinada + segura/cura + trobar/desvetllar + elefants/instants +
+  reptar/cridar + mort/fort + escàs/pas + espavent/firmament · B3 espant/instant +
+  tant/elefant · B4 và/està (parella 2/4, com l'anglès vain/strain) · B5 alegria/dia.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; cometes equilibrades
+  (6 « i 6 », 1 “ i 1 ”); `compta_sil.py --capitol 19` → **cap línia fora de
+  5-11 síl·labes**; `detecta_gaps_pancha.py` → capítol 19 amb 5 gaps i 40 línies a la
+  traducció, igual que abans (estructura intacta); `check_completesa.py` → capítol 19
+  amb ràtio 1,077, cap capítol desviat, sense omissions; `pre_supervisio --no-llm` →
+  cobertura 103,7 %, acció SUPERVISAR (cap error crític).
+- **Pendent:** 20 «El duel entre l'elefant i el pardal» (10 gaps a l'original i 36
+  línies, 8 i 33 a la traducció) i la resta (21-34). **No re-executis
+  `traduir_pipeline.py` sense desar abans `traduccio.md`**: la caché
+  `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 21a tongada)
 
