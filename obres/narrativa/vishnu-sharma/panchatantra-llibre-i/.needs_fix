@@ -50,7 +50,8 @@ JSON parsejable; cal llegir-la amb prudència.
    (12 blocs, 48 versos: 24a tongada)**; **capítol 23 ACABAT (2 blocs, 8 versos:
    25a tongada)**; **capítol 24 ACABAT (3 blocs, 12 versos: 26a tongada)**;
    **capítol 25 ACABAT (6 blocs, 35 versos rimats: 27a tongada)**;
-   queden els capítols 26-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 26 ACABAT (9 blocs, 38 versos: 28a tongada)**;
+   queden els capítols 27-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -81,6 +82,38 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 28a tongada)
+
+**Fet: capítol 26 — «Previsor, Enginy-àgil i Fatalista» (Forethought, Readywit, and
+Fatalist) ACABAT — 9 blocs, 38 versos.**
+
+- **Estructura:** la traducció ja quadrava 1:1 amb els 9 blocs reals de Ryder
+  (4·2·4·4·4·4·8·4·4 = 38 línies). El desè gap del detector a l'original és el títol
+  del capítol següent («THE DUEL BETWEEN ELEPHANT AND SPARROW») més el separador
+  (5474/5476). Cap arranjament estructural previ.
+- **Eina:** `arion_passada_vers_gap.py --capitol 26 --gaps 1-9 --model opus` (9 crides,
+  subscripció, cost €0).
+- **Retocs manuals (6):** G5 l1/l2 feien 12 síl·labes → «Els babaus que lluiten
+  alegrement / sense calcular-ne bé el fonament» (rima ment/ment, com
+  *fight/right*); G7 l7/l8 feien 12 → «el sol, per desfer l'ennuvolada, / a la
+  Balança cal fer la pujada»; G3 «els pals» → **«els bastons»** (mot genuí, no calc);
+  G4 «urpes enlaire» → **«potes enlaire»** (el corriol no té urpes).
+- **Rimes:** G1 escurçons/maquinacions · G2 bé/manté · G5 alegrement/fonament ·
+  G6 serrat/edat · G7 eixugant/davant + assolir/tenir + ennuvolada/pujada ·
+  G8 realitat/lligat · G9 costat/tombat. G3 i G4 queden en vers blanc: l'anglès només
+  hi rima *man/plan* i no s'ha volgut forçar la rima a costa del sentit.
+- **Comprovat:** 0 `[ERROR:`; 0 restes d'anglès al capítol; cometes equilibrades
+  (5 « i 5 »); `compta_sil.py --capitol 26` → **cap línia fora de 5-11 síl·labes**;
+  `pancha_gaps_cap.py 26` → 9 gaps i 38 línies a la traducció (estructura intacta);
+  `check_completesa.py` → capítol «Forethought, Readywit, and F…» 772 → 822
+  (ràtio 1,065), cap capítol desviat, sense omissions; `pre_supervisio --no-llm` →
+  cobertura 103,8 %, acció SUPERVISAR, 0 errors reals.
+- **Pendent:** capítol 27 — «L'amic ximple» (The Foolish Friend): 16 gaps/103 línies a
+  l'original contra 20/99 a la traducció, **desalineat** → cal mapa explícit o tongada
+  pròpia com els capítols 9-12. Després, 28-34. **No re-executis `traduir_pipeline.py`
+  sense desar abans `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la
+  passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 27a tongada)
 

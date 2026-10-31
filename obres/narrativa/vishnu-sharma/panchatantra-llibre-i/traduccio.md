@@ -3339,10 +3339,10 @@ Però el pobre Fatalista, ja condemnat, va dir:
 
 —Hi ha llacs ben grossos per altres bandes. Qui sap si vindran aquí o no? No es deixa el llac on s'ha nascut només per quatre rumors. I el refrany ho diu:
 
-Brètol, cuca i escurçó
-fan plans que no van enlloc;
-per això el món, viu i bo,
-va rodant, poc a poc.
+Com que brètols, sorneguers i escurçons
+emprenen tan sovint maquinacions
+que no arriben a reeixir,
+el món, ben viu, segueix fent camí.
 
 Així que he decidit no moure'm.
 
@@ -3352,24 +3352,24 @@ L'endemà, quan ja se n'havia anat, els pescadors, amb els seus nois, van encerc
 
 —I per això dic:
 
-Previsor i Enginy-àgil, a viure;
-Fatalista, no sap sobreviure.
+Previsor i Enginy-àgil viuen bé;
+Fatalista en vida no es manté.
 
 —Estimada —va dir el corriol—, per què em prens per un Fatalista?
 
-Cavalls, elefants, ferro,
-aigua, dona, home,
-fustes, pedres, draps:
-tot és fet de manera diferent.
+Cavalls, elefants i ferro,
+i l'aigua, l'home i la dona,
+els bastons, les pedres, la roba:
+cadascun té una altra forma.
 
 No tinguis cap neguit. Qui et podrà humiliar mentre els meus braços et protegeixin?
 
 Així, Constància va pondre els ous. Però l'oceà, que havia sentit tota la conversa anterior, va pensar: «Vaja, vaja! Té raó qui diu:
 
-Tots els éssers van sobrats
-de vanitat: el corriol dorm
-panxa enlaire, potes amunt,
-per sostenir el cel que cau.
+Tota criatura va ben proveïda
+d'una bona dosi de vanitat:
+jeu el corriol, potes enlaire,
+per apuntalar el cel que s'abat.
 
 Vull posar a prova aquest poder seu.»
 
@@ -3377,42 +3377,42 @@ L'endemà, quan els dos corriols van sortir a cercar menjar, l'oceà va allargar
 
 —Estimada —va dir el corriol—, espera a veure la meva força, a veure com eixugo amb el bec aquest oceà bergant. —Però ella va respondre—: Marit meu, com pots lluitar contra l'oceà? A més,
 
-els babaus despreocupats que lluiten
-sense mesurar bé
+Els babaus que lluiten alegrement
+sense calcular-ne bé el fonament
 la força de l'enemic i la pròpia
-ho paguen com les arnes al foc.
+ho paguen com les arnes a la flama.
 
 —Estimada —va dir el corriol—, no hauries de parlar així.
 
-Els primers raigs del sol
-cauen sobre les muntanyes:
-on la glòria és cosa de família,
-l'edat no hi compta gens.
+Els raigs del sol que just neix
+cauen damunt el serrat:
+on la glòria és de nissaga,
+no hi compta gens l'edat.
 
 Amb aquest bec eixugaré l'aigua fins a l'última gota i convertiré el mar en terra eixuta. —Estimat meu —va dir la seva dona—, amb un bec que només en pot contenir una gota, com vols eixugar l'oceà, on desemboquen sense parar el Ganges i l'Indus, que porten l'aigua de nou vegades nou-cents afluents? Per què dius bestieses? —Però el corriol va respondre:
 
 L'èxit arrela en la voluntat,
-i jo tinc un bec fort com el ferro;
-llargs dies i llargues nits m'esperen:
-per què no s'hauria d'eixugar el mar?
-Per assolir la glòria més alta
-calen empenta i braó:
-el sol ha de pujar primer a la Balança
-abans de dissipar el temps ennuvolat.
+i el meu bec és fort com ferro forjat;
+llargs dies i nits tinc encara al davant:
+per què el mar no s'ha d'anar eixugant?
+Qui la glòria més alta vol assolir,
+empenta i braó d'home ha de tenir:
+el sol, per desfer l'ennuvolada,
+a la Balança cal fer la pujada.
 
 —Bé —va dir la dona—, si creus que has de fer la guerra a l'oceà, almenys crida altres ocells perquè t'ajudin abans de començar. Perquè diu el proverbi:
 
-Una host on cadascú és feble
-acaba portant la victòria:
-l'elefant queda lligat
-amb cordes d'herba trenada.
+Host on cadascú és feble
+fa el triomf realitat:
+amb cordes d'herba trenada
+queda l'elefant lligat.
 
 I també:
 
-Picot i pardal,
-granota i mosquit,
-atacant tots plegats,
-van abatre l'elefant.
+El picot amb el pardal,
+granota i mosquit al costat,
+atacant tots en massa,
+deixaren l'elefant tombat.
 
 —I això, com va anar? —va preguntar Estirat. I Constància va explicar la història de
 
