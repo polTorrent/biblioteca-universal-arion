@@ -2044,24 +2044,24 @@ Caminant caminant, Devot va veure un teixidor que anava amb la seva dona a la ci
 
 —Ei, bon home! Arribo a la vostra porta com a hoste, portat pel sol de la tarda. No conec ànima viva en aquest poble. Doneu-me l'acolliment que es deu a un hoste. Perquè ho diu el proverbi:
 
-L'estranger que truca a casa
-en caure la tarda no es pot rebutjar;
-honora'l, i et veuràs
-convertit en déu.
+Cap estranger no has de rebutjar
+que truqui a ta porta en vesprejar;
+ans honora'l, i seràs mudat
+tu mateix en deïtat.
 
 I encara:
 
-Palla, un racó on jeure, aigua,
-i una paraula amable:
-aquestes quatre coses no falten mai
-allà on viu gent de bé.
+Palla, un jaç i aigua fresca,
+i un mot amable a la vora:
+aquestes quatre no hi falten
+on la gent de bé hi mora.
 
 I encara més:
 
-El foc sagrat s'aviva amb paraula amable,
-Indra, amb la cadira que li ofereixen,
-Krixna, amb l'aigua per als peus,
-el Senyor de Tot, amb el menjar.
+El foc sagrat, amb mots amables s'aviva;
+Indra, amb el seient que se li ofereix;
+Krixna, amb aigua per als peus rentar;
+el Senyor de Tot, amb coses de menjar.
 
 En sentir això, el teixidor va dir a la seva dona:
 
@@ -2071,31 +2071,31 @@ I se'n va anar més lluny.
 
 Així, la dona se'n va anar cap a casa amb Devot, amb cara de riure, perquè era una bagassa i tenia el seu galant al cap. I és que té raó el vers:
 
-Quan la nit és negra
-i negre és el dia,
-quan els carrers són fang enganxós,
+Quan la nit és negra i espessa,
+i el dia no és més clar,
+quan el fang dels carrers
+fa el camí mal de passar,
 quan el marit s'entreté
-ben lluny de casa,
-la coqueta es posa
-contentíssima.
+lluny de casa, sense pressa,
+la coqueta s'engresca.
 
-A la bagassa tant se li'n dóna
-el llit cobert,
-el petó del marit,
-el jaç còmode;
-en lloc d'això
-sempre va a cercar
-una dolçor robada.
+A la bagassa no li importa un rave
+perdre el jaç encortinat,
+ni el petó del marit,
+ni la delícia del llit;
+però en lloc de tot això
+ella sempre va a l'encalç
+d'un plaer que sigui robat.
 
 I encara:
 
 Per uns homes forasters
-la mala dona veurà
-la ruïna de la casa,
-la vergonya davant el món,
-la clau del carceller;
-i s'arrisca a una mort
-que no pot esquivar.
+la impúdica veurà
+la ruïna del seu casal,
+el retret que el món li fa
+i la clau del carceller,
+i a una mort s'exposarà
+que defugir no podrà.
 
 Va arribar a casa, va oferir a Devot un catre desllorigat i li va dir:
 
@@ -2114,16 +2114,16 @@ I ella va respondre:
 —No he sortit des que et vaig deixar. Quines bestieses de borratxo són aquestes? Té raó el proverbi:
 
 Després del vi i de la febre
-venen els mateixos mals:
-tremolar, caure a terra,
-deliris de boig.
+cada símptoma és el mateix:
+tremolar, caure per terra,
+deliri de qui enfolleix.
 
 I encara:
 
-El sol que es pon i l'home begut
-són tots dos vermells com la brasa;
-s'enfonsen tots dos nus i desvalguts;
-la dignitat se'ls ha perdut.
+El sol que es pon i l'home begut,
+un roig de flames, els dos perduts,
+s'enfonsen nus i sense ajuda:
+la dignitat, morta i vençuda.
 
 Després d'empassar-se la bronca i d'adonar-se que ella s'havia canviat de roba, va dir: «Puta! Fa temps que sento xafarderies sobre tu. Avui n'he vist la prova. Ara et donaré el que et mereixes.» I la va estomacar amb un garrot fins a deixar-la feta un nyap, la va lligar ben fort a un pal i va caure en un son profund d'embriac.
 
@@ -2131,24 +2131,24 @@ Llavors la seva amiga, la dona del barber, quan va saber que el teixidor dormia,
 
 «Bonica», va dir la dona del barber, «no parlis així. Una dona amb coratge no es comporta d'aquesta manera. Com diu la dita:
 
-Qui vol que el diguin afortunat
-té la perseverança d'un camell
-quan cull el fruit del plaer:
-no compta ni feina ni camí.
+Els qui es guanyen el nom de benaurats
+tenen, com el camell, una constància
+que, quan cullen el fruit del plaer,
+no compta ni fatiga ni distància.
 
 I encara:
 
-Si l'altre món és incert
-i la murmuració no encerta mai,
-quan t'has fet amb l'amant d'una altra,
-gaudeix del fruit de la joventut.
+Com que l'altre món és dubtós,
+i el “què diran” és mentida,
+quan l'amant d'altri hagis pres,
+val més que gaudeixis la vida.
 
 I una vegada més:
 
-Potser el destí el priva de virilitat,
-potser és formós o potser és lleig,
-però la dona, costi el que costi,
-sap tenir l'amant ben a gust.»
+Que el destí li prengui la virilitat,
+que sigui ben lleig o ben formós,
+la dona, per molt que li costi,
+sap tenir l'amant a la vora, joiós.»
 
 «Molt ben dit», va respondre la dona del teixidor. «Però digues-me com hi puc anar, lligada com estic. I aquí el tinc, el meu marit, el bestiot!» «Amiga», va dir la dona del barber, «va tan begut que no es despertarà fins que li toquin els raigs del sol. Jo et deslligaré i em posaré al teu lloc. Però, quan hagis acabat amb el teu galant, torna de pressa.»
 
@@ -2160,8 +2160,8 @@ Aleshores la descarada va deslligar la dona del barber, va tornar a ocupar el se
 
 La terra, el cel, la mort, la ment que sent,
 el sol, la lluna, l'aigua, el foc, el vent,
-tots dos crepuscles, la justícia, el dia i la nit
-veuen què fa l'home, si és ben fet o mal fet.
+els dos crepuscles, justícia, nit i dia
+destrien si l'home obra bé o es desvia.
 
 Així, si sóc una esposa fidel, que aquests déus em facin tornar a créixer el nas tal com era abans. I encara més: si he tingut ni que sigui un desig amagat per un altre home, que em redueixin a cendres.»
 
@@ -2170,59 +2170,59 @@ Després d'aquell esclat, ella li va dir sense embuts: «Mira, malvat! Gràcies 
 Devot ho havia vist tot. Atònit, va dir:
 
 «Aprèn la ciència amb els déus de dalt
-o amb els follets del fons de la terra:
-l'enginy de les dones hi rivalitza.
-Com tenir-les al seu lloc, doncs?
+o amb els follets del fons abismal:
+l'enginy de les dones hi rivalitza;
+com tenir-les, doncs, dins del corral?
 
-Mira els defectes que la dona porta de naixença:
-impuresa i menyspreu sense entranyes,
-mentida i follia, ardor temerari,
-avidesa sense mesura i engany.
+Mira els defectes que amb la dona han nascut:
+impuresa, menyspreu de cor eixut,
+mentida i follia, ardor sense fre,
+cobdícia sense mida i mala fe.
 
-No et deixis esclavitzar pels encants de les dones,
-ni vulguis que creixi el seu poder de fer mal:
-els qui els són esclaus, despullats de tota virilitat,
-són corbs domèstics amb les ales retallades.
+No et facis esclau del seu encís,
+ni els vulguis més poder per fer mal:
+els seus esclaus, de cor d'home despullats,
+són corbs mansois, amb els alerons tallats.
 
-Mel a les paraules de la dona,
-verí dins del pit:
-per això, encara que li tastis els llavis,
-apallissa-li el pit.
+Mel en els mots plens de dolçor,
+verí dins del seu cor:
+per això, si el llavi li tastes,
+estova-li el pit sense temor.
 
-Palau ple de vicis, camp on granen les sospites,
-remolí de dubtes,
-ciutat de la temeritat, suma de tots els pecats,
-casa on cent trampes t'esperen amagades,
-cove d'endevinalles, de mentides i de gracietes
-on ensopeguen els millors i els més valents:
-aquesta dona, aquest artefacte, aquest nèctar emmetzinat,
-qui l'ha posada aquí per fer vana la religió?
+Palau de vicis, camp on la sospita
+grana; gorg de dubtes que s'agita,
+vila de temeritat, suma de pecats,
+casa on cent fraus són a l'aguait, amagats,
+cove de farsa enigmàtica i d'acudits
+on, endevinant, ensopeguen bons i ardits:
+aquesta dona, giny, nèctar i verí,
+per fer vana la fe, qui l'ha dut aquí?
 
-Lloen un pit dur, un front baix,
-una mirada inconstant, un parlar murmurat i lent,
-malucs amples, un cor que no deixa de tremolar,
-uns cabells arrissats de naixença i un amor ple de revolts.
-Les seves virtuts són un feix de vicis. Que les adorin
-les bèsties, aquestes criatures d'ulls de cérvola, i no pas els homes.
+Hom lloa el front baix, la duresa del pit,
+l'ull voluble, el parlar lent i engolit,
+malucs gruixuts, un cor sempre tremolós,
+rínxols de mena, i l'amor tortuós.
+Llurs virtuts: un feix de vicis. Que les bèsties,
+no l'home, adorin les d'ulls de cérvol.
 
-Riuen o ploren amb bones raons;
-no es refien de tu, però es queden la teva confiança.
-Aquestes urnes de cementiri, ai, no les rondis!
-Guarda sense taca la família i la conducta.
+Si riuen o ploren, prou raó en tenen;
+de tu no es fien, però ta fe retenen.
+No rondis, ai, aquestes urnes de fossar;
+guarda nets de taca llinatge i obrar.
 
-El lleó, a la cara esfereïdora del qual
-cau fera la crinera despentinada,
-l'elefant, a les galtes del qual
-raja la pluja lluent del rut,
+El lleó, a qui sobre la faç espantosa
+cau, ferotge, la crinera esbullada,
+l'elefant, a qui per les galtes
+raja, lluent, de l'icor la ruixada,
 els homes d'enginy o de coratge
-que brillen als llibres o a la batalla:
+que en llibres o batalles resplendeixen,
 davant de les seves femelles, tots
-es tornen covards de mena.
+en grau suprem s'acovardeixen.
 
 I encara:
 
-Aquest fruit de gunja (on tenia el cap Déu?)
-és verinós per dins i dolç per fora.»
+El fruit de gunja (Déu, què hi has pensat?)
+és dolç per fora i dins enverinat.»
 
 Entre aquestes reflexions, la nit se li va fer llarga i trista al sant home. Mentrestant, l'alcavota va tornar a casa amb el nas tallat i va rumiar: «Ara, què faig? Com amago una mutilació tan gran?»
 
@@ -2232,46 +2232,45 @@ Aleshores a la dona sense nas se li va acudir una idea. Es va quedar dins de cas
 
 Van arribar els guàrdies, van deixar el barber ben estovat, el van lligar ben fort i el van dur al tribunal, amb la dona, que ja no tenia nas. Els jutges li van preguntar: «Per què has fet aquesta atrocitat a la teva dona?» Però ell tenia el cap tan trasbalsat per l'estupor que no va saber què respondre, i els jurats van citar la llei:
 
-«El culpable s'esgarrifa
-per la mala consciència del crim. L'orgull
-el deixa, la parla li falla,
-
-Els ulls no se li estan quiets i té la cara pàl·lida.
+«El culpable, pel crim, viu esglaiat;
+l'orgull ja l'ha abandonat,
+la paraula li falla, la mirada
+li vaga, i té la cara esblaimada.
 
 I encara:
 
-Li perla el front la suor,
-va ensopegant, sense nord;
-la cara, blanca, i el parlar
-tot torbat: no para de quequejar.
+La suor li xopa el front,
+va ensopegant, i no sap com;
+té el rostre pàl·lid, i el seu parlar
+és tot torçat, de tant quequejar.
 
 El culpable, sempre el veuràs
-tremolar i mirar a terra;
-fixa't bé en aquests senyals
-i amb seny trobaràs qui erra.
+tremolar i mirar fit a terra;
+observa els senyals com millor sabràs
+i, astut, destria aquell qui erra.
 
 En canvi:
 
-L'innocent s'aguanta ferm,
-parla clar, amb la mirada alta;
-té el rostre serè i franc,
-i la seva ira és tota la defensa.
+L'innocent en si mateix confia;
+parla clar i mira amb gosadia;
+té el rostre en calma i desembarassat;
+la indignació és el seu al·legat.
 
 És evident que el pres és culpable. La llei castiga amb la mort qui ataca una dona. Que sigui empalat!
 
 Però Devot, en veure'l conduir al lloc de l'execució, es va adreçar als oficials de justícia i els va dir: «Senyors, us equivoqueu en matar aquest pobre barber. La seva conducta ha estat correcta. Feu-me cas, us ho demano:
 
-El xacal a la baralla dels moltons,
-nosaltres, enganyats pel Juny,
-l'amic ficat on no el cridaven:
-tots van acabar fent-se mal ells mateixos.»
+El xacal a la lluita dels moltons,
+nosaltres, quan Juny ens va enredar,
+l'amic que es fica on no el criden:
+tonada en contra nostra vam tocar.»
 
 Els oficials van dir: «Com és això, venerable senyor?» Llavors Devot els va explicar les tres històries, amb tots els detalls. Tots ho van escoltar astorats. Van deixar anar el barber i van dir:
 
-«No matis mai dona, brahman ni infant,
-ni malalt, ni ermità pacient;
-si la culpa és greu, ja n'hi ha prou
-de desfigurar-los com a càstig.
+«No matis dona, brahman ni nen,
+ni malalt ni ermità clement;
+si la culpa és de molta gravetat,
+el càstig és restar desfigurat.
 
 Ara bé, ella ha perdut el nas pels seus propis actes. Com a càstig addicional del rei, que li tallin les orelles.» Un cop fet això, Devot, reconfortat per aquests dos exemples, va tornar al seu monestir.
 
@@ -2285,19 +2284,19 @@ i la resta.»
 
 I Víctor va respondre: «Fins i tot així, se m'acudirà alguna idea que m'ensenyi com separar Vivaç del rei. A més, el nostre senyor Rovell ha caigut en un vici greu. Perquè:
 
-La follia punxa fort
-fins als reis més grans,
-quan s'abandonen a un vici;
-però els servidors prudents
-els poden aturar
-amb saviesa i bons arguments.»
+La follia té fibló
+que punxa els reis més excellents,
+que llavors es lliuren al vici;
+però el zel dels seus servents
+els ha de frenar allí
+per mitjà d'un saber fi.»
 
 «En quin vici ha caigut el nostre senyor Rovell?», va preguntar Descarat.
 
 I Víctor va respondre: «Al món hi ha set vicis, que són:
 
-Vi, dones, caça, paraules dures, daus,
-avarícia, crueltat: set vicis, ni més ni menys.
+Vi, dones, caça, daus i el retret,
+cobdícia, crueltat: són vici els set.
 
 Tanmateix, tots ells formen en realitat un sol vici, anomenat “passió”, amb set subdivisions.»
 
@@ -2324,10 +2323,10 @@ i la resta. Aquí hi ha un grup del desig (beure, dones, caça, daus) i un grup 
 
 —Amic meu —va dir Víctor—, hi ha un vers que ve com l'anell al dit:
 
-Allà on la força no pot passar,
-l'astúcia ho sap arreglar:
-amb una cadena d'or la cornella
-va matar la serp cruel i fella.
+Allà on la força bruta acaba fallant,
+l'ardit astut encara surt guanyant:
+una cadena d'or usà la cornella,
+i la serp terrible morí per ella.
 
 —I com va ser això? —va preguntar Descarat. I Víctor li va explicar
 

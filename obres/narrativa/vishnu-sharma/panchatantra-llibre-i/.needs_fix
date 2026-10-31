@@ -41,7 +41,8 @@ JSON parsejable; cal llegir-la amb prudència.
    sencer (7/7 estrofes, 34 versos)**; **capítol 8 FET sencer (11/11 gaps,
    40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
    **capítol 10 FET sencer (35/35 gaps, 48 blocs, 254 versos; 17a tongada = gaps 33-35:
-   7 blocs, 49 versos)**; queden els capítols 11-34 (vegeu «Progrés» avall).
+   7 blocs, 49 versos)**; capítol 11 FET sencer (21 gaps de vers, 141 línies: 18a tongada);
+   queden els capítols 12-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -71,6 +72,46 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 18a tongada)
+
+**Fet: capítol 11 — «La dona del teixidor» ACABAT — 21 gaps de vers (T1-T20 i T22), 141 línies.**
+
+- **Eina nova:** `/home/jo/scripts/pancha_cap11_vers.py`, amb RANGS de línies REALS
+  d'`original.md` (com els capítols 7-10). El detector dona 25 gaps a l'original i 22 a la
+  traducció: la diferència són línies que llegeix com a vers però són prosa («While, on the
+  other hand:», «Learn science with the gods above», «Slay not a woman, Brahman, child,»…)
+  i, sobretot, **T21**, que és l'apartat de prosa dels cinc vicis (mancança, corrupció,
+  passió, devastació, mala política): **no s'ha versificat** i queda fora de mapa.
+- **Mapa** (gap de traducció → línies d'`original.md`): T1 3346-3352 · T2 3358-3364 ·
+  T3 3370-3376 · T4 3385-3399 + 3402-3416 · T5 3422-3436 · T6 3451-3458 · T7 3464-3470 ·
+  T8 3482-3488 · T9 3494-3501 · T10 3507-3513 · T11 3528-3534 · T12 3546-3553 · 3556-3562 ·
+  3565-3571 · 3574-3580 · 3583-3597 · 3600-3610 · 3613-3619 · 3622-3636 · T13 3642-3644 ·
+  T14 3659-3665 · T15 3671-3677 + 3680-3686 · T16 3692-3698 · T17 3707-3713 ·
+  T18 3719-3725 · T19 3743-3753 · T20 3759-3761 · T22 3797-3803.
+- **Arranjament estructural previ:** el quart vers del quartet «El culpable s'esgarrifa»
+  anava solt, separat per una línia en blanc («Els ulls no se li estan quiets i té la cara
+  pàl·lida.»). Tornat a enganxar al bloc (`pancha_cap11_fix_orfena.py`): ara T14 té 4 línies
+  com l'original.
+- **Retocs manuals (9)** a `pancha_retocs_18a.py`, `18b.py` i `18c.py`: set blocs que el
+  model va tornar sense cap rima (T2, T4 b1, T7, T9, T10, T12 b1 i T12 b4) i tres
+  arranjaments més: 13 síl·labes a T12 b3, «excel·lents» → «excellents» i «fins els» →
+  «fins als» a T19, i la línia trencada «La follia, boja, fibla».
+  Rimes principals: T2 vora/mora · T4 b1 espessa/pressa + clar/passar · T4 b2 marit/llit ·
+  T6 mateix/enfolleix · T7 begut/perduts + ajuda/vençuda · T8 constància/distància ·
+  T9 mentida/vida · T10 formós/joiós · T11 sent/vent + dia/desvia · T12 b1 abismal/corral ·
+  T12 b2 nascut/eixut + fre/fe · T12 b5 sospita/agita, pecats/amagats, acudits/ardits,
+  verí/aquí · T12 b4 dolçor/cor/temor · T13 pensat/enverinat · T14 esglaiat/abandonat +
+  mirada/esblaimada · T15 terra/erra · T16 confia/gosadia · T17 enredar/tocar ·
+  T18 gravetat/desfigurat · T19 excellents/servents · T20 retret/set ·
+  T22 fallant/guanyant + cornella/ella.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; 27 « i 27 » (equilibrat);
+  `detecta_gaps_pancha.py` → 22 gaps a la traducció amb l'estructura intacta (141 línies);
+  `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR (cap error crític);
+  `check_completesa.py` → capítol 11 amb ràtio 1,08, cap capítol desviat, sense omissions.
+
+**Següent tongada: capítol 12 — «The Ungrateful Man»** (11 gaps a l'original i només 3 a la
+traducció: la traducció ha condensat molt, cal llegir els parells i muntar els rangs a mà).
 
 ## Progrés de la passada de vers (2026-10-31, 17a tongada)
 
