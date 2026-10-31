@@ -52,7 +52,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 25 ACABAT (6 blocs, 35 versos rimats: 27a tongada)**;
    **capítol 26 ACABAT (9 blocs, 38 versos: 28a tongada)**;
    **capítol 27 ACABAT (20 gaps, 98 versos: 29a tongada)**;
-   queden els capítols 28-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 28 ACABAT (9 gaps, 86 versos: 30a tongada)**;
+   queden els capítols 29-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -83,6 +84,38 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 30a tongada)
+
+**Fet: capítol 28 — «El xacal blau» (The Blue Jackal) ACABAT — 9 gaps, 86 versos.**
+
+- **Arranjaments estructurals previs** (`/home/jo/scripts/pancha_cap28_fix_prosa.py`):
+  la prosa «Però, ben mirat, la culpa és meva…» (Ryder 6037-6038) anava enganxada com a
+  cinquena línia del bloc de la noblesa, i el detector el llegia com a bloc de 10 línies;
+  i la quarta línia del quartet «Les dones sovint les enganyen els bergants…»
+  («La pluja cau sobre els monts i sobre la mar.», Ryder 5954) se n'havia separat i
+  quedava com a prosa d'una línia. Després dels dos arranjaments: 9 gaps i 86 línies.
+- **Eina nova:** `/home/jo/scripts/pancha_cap28_vers.py`, amb mapa explícit gap → rangs de
+  línia REALS d'`original.md`: G1 5804-5810 · G2 5838-5844 · G3 (8 blocs) 5850-5856,
+  5859-5865, 5868-5874, 5877-5883, 5886-5892, 5895-5901, 5904-5918, 5921-5927 ·
+  G4 5933-5939 · G5 5948-5954 · G6 5960-5966 · G7 (3 blocs) 5972-5978, 5981-5987,
+  5990-6001 · G8 (3 blocs) 6010-6016, 6019-6025, 6028-6034 · G9 6041-6047.
+- **Retocs manuals (13)** a `/home/jo/scripts/pancha_retocs_30a.py`: quatre blocs que el
+  model va tornar sense cap rima (G5 *agree/sea* → anar/mar; G6 *complain/pain* →
+  enemistat/inesperat; G7 b2 *drips/lips* → raó/perdó; G9 *sleeping/slain* → res/estès),
+  G7 b1 reescrit (calma/alma) i vuit línies de 12-13 síl·labes retallades.
+- **Comprovat:** `compta_sil.py --capitol 28` → **cap línia fora de 5-11 síl·labes**;
+  0 `[ERROR:`; 0 restes d'anglès al capítol; cometes equilibrades (19 « i 19 »);
+  `pancha_gaps_cap.py 28` → 9 gaps i 86 línies a la traducció (estructura intacta);
+  `check_completesa.py` → capítol «The Blue Jackal» 1273 → 1406 (ràtio 1,104), cap
+  capítol desviat, sense omissions; `pre_supervisio --no-llm` → cobertura 103,9 %,
+  acció SUPERVISAR (cap error crític).
+- **Pendent:** capítols 29-34. El 29 «The Heron That Liked Crab-Meat» té 6 gaps/37 línies
+  a l'original contra 7/25 a la traducció (la traducció condensa i el detector divergeix)
+  → cal mapa explícit com al 28; el 32 «A Remedy Worse than the Disease» també divergeix
+  molt (11 gaps/61 línies contra 2/46: la traducció deixa els versos en prosa).
+  **No re-executis `traduir_pipeline.py` sense desar abans `traduccio.md`**: la caché
+  `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 29a tongada)
 

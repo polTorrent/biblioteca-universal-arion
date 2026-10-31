@@ -3609,10 +3609,10 @@ Hi havia una vegada un xacal anomenat Udol Fer, que vivia en una cova als afores
 
 Al cap d'una estona el xacal, a qui encara li tocava seguir vivint, va aconseguir arrossegar-se fora de la tina i va fugir cap al bosc. Tots els animals que s'apinyaven pels voltants li van veure el cos tenyit amb el suc d'anyil. Van exclamar: «Quina bèstia és aquesta, amb un color que no havíem vist mai?». I van fugir amb els ulls dansant de terror, mentre escampaven la nova: «Ai, ai! Ha caigut d'on sap Déu una criatura estranya. Ningú no sap quin pot ser el seu tarannà, ni la seva força. Fotem el camp. Perquè diu el proverbi:
 
-On no coneixeu
-conducta, llinatge i coratge,
-no és prudent refiar-se'n,
-si voleu bona sort.»
+Quan d'algú no coneixeu
+llinatge, coratge ni port,
+no és de seny refiar-se'n
+si voleu tenir bona sort.»
 
 Udol Fer es va adonar del seu desconcert i els va cridar: «Veniu, veniu, bèsties salvatges! Per què fugiu esverades només de veure'm? Indra, veient que les criatures del bosc no teníeu cap monarca, m'ha ungit rei vostre, a mi, que em dic Udol Fer. Reposeu segurs dins la gàbia que formen les meves urpes invencibles.»
 
@@ -3630,124 +3630,124 @@ Aleshores Rovell va preguntar: «Com puc saber que és un traïdor? I com lluita
 
 Acabat això, Víctor es va alçar i va anar a veure Vivaç. També davant d'ell es va mostrar defallit, com qui s'ha deixat vèncer pel desànim. Per això Vivaç li va dir: «Amic meu, com estàs d'ànim?» Víctor va respondre: «Com pot estar d'ànim un dependent? Perquè ja saps que
 
-Qui serveix el rei veu els seus béns
-en mans d'altri,
-fins tem per la pròpia vida:
-un cant de dol és el seu.
+Veu els seus béns en poder d'altri
+qui del rei és servidor;
+fins tem de perdre la vida
+i canta un cant de dolor.
 
 I encara:
 
-Amb el naixement comencen les penes
-que després no ens deixen mai:
-una renglera de dolors sense fi
-per a qui serveix un rei.
+Amb el néixer comencen les penes
+que ens tenallen sense remei:
+la corrua de mals que no s'acaba
+de qui viu al servei d'un rei.
 
-Cinc morts en vida assenyala Vyasa
-en els seus versos tan coneguts:
-el pobre, el malalt, l'exiliat, el beneit
-i el servidor d'un rei.
+Cinc morts en vida compta Vyasa
+amb l'èpic compàs que coneix la grei:
+el pobre, el malalt, el desterrat,
+el neci i el qui serveix un rei.
 
 El menjar li fa fàstic; no gosa dir
-res que sigui seu;
-sense dormir, tampoc no vetlla
-el qui penja d'un rei.
+res que sigui de collita seva;
+i, per bé que no pugui dormir,
+no està despert qui depèn d'un rei.
 
-Diuen «vida de gos» i la frase
-té molta força de convenciment:
-però els gossos fan el que volen;
-l'esclau obeeix el rei.
+Tothom diu «vida de gos», i la dita
+té un ressò ben persuasiu:
+però els gossos fan el que els plau;
+l'esclau, el que el rei li diu.
 
 Ha de ser cast, dormir dur, aprimar-se
-i menjar poc a l'hora de sopar:
+i fer un sopar escàs i migrat:
 el servent viu com viu el sant,
-però no és sant, sinó pecador.
+però no és sant, sinó ple de pecat.
 
-No pot fer el que voldria;
-serveix el pensament d'un altre;
-ven el seu cos. Com podria
-un desgraciat així trobar pau?
+No pot fer allò que voldria;
+serveix d'un altre el pensament;
+ven el seu cos: un tal malaurat,
+com podrà trobar contentament?
 
-Quant més a prop, més insisteix
-el servent a vigilar
-el capritx del seu amo
-i a tremolar només de veure'l:
-perquè foc i rei són dos noms
-per a una sola cosa,
-una cosa que crema, i que els homes
-suporten de lluny, però no de prop.
+Com més curta és la distància,
+més hi posa el servent de constància
+a l'aguait del capritx del senyor,
+i a tremolar, en veure'l, de por:
+perquè el foc i el rei, en el fons,
+són una cosa sola amb dos noms,
+que crema, i que els homes suporten
+de lluny, però no de prop.
 
-Quin gust pot tenir una llepolia,
-per bona que sigui,
-tova, fina, desfeta a la boca,
-si s'ha comprat amb servitud?
+Quin gust pot tenir un bocí, encara
+que sigui del bo el millor,
+tou, delicat, que es fon a la boca,
+si s'ha comprat servint un senyor?
 
 En resum:
 
-Quin és el meu lloc? El meu temps? Els meus amics?
-Les despeses o els guanys?
-I qui sóc jo? Quin poder tinc?
-Així cal pensar-hi hora rere hora.»
+On sóc? Quin temps? Quins amics tinc?
+Què hi gasto i quin profit n'obtinc?
+I qui sóc jo? Quin és el meu poder?
+Hora rere hora cal pensar-hi bé.»
 
 Després d'escoltar-lo, Vivaç va veure que Víctor amagava un propòsit i li va dir: «Digues, amic meu, què vols donar a entendre?» Víctor va respondre: «Doncs bé, ets el meu amic. No puc callar el que et convé saber. Vet aquí el que passa. El senyor, Rovell, està ple d'ira contra tu. Avui ha dit: ‘Mataré Vivaç i oferiré un banquet a tots els qui mengen carn.’ És clar que em vaig enfonsar en un abatiment profund quan ho vaig sentir. Ara has de fer el que la situació exigeix.»
 
 Per a Vivaç aquell avís va ser com la caiguda d'un llamp, i es va enfonsar en l'abatiment. Però com que les paraules de Víctor sempre semblaven versemblants, cada cop es va torbar més, el pànic se'n va apoderar i va dir: «Sí, el proverbi té raó:
 
-Les dones sovint les enganyen els bergants;
-els reis sovint s'avenen amb els canalles;
-cap als garrepes el diner s'encamina.
-
-La pluja cau sobre els monts i sobre la mar.
+Sovint els bergants enganyen les dones;
+els reis amb els canalles solen anar;
+cap als garrepes el diner s'escola,
+i plou al mont i sobre el mar.
 
 Ai, pobre de mi! Ai, pobre de mi! Què és, això que m'ha caigut al damunt?
 
-Serveixes el rei amb tota cura.
+Serveixes el teu rei amb gran cura.
 Ben cert. Qui s'hi podria queixar?
-Però rebre odi per tota paga
-és un dolor que ningú no espera.
+Però tenir per paga l'enemistat
+és un dolor ben inesperat.
 
 I encara:
 
-Si algú s'enutja amb motiu,
-treu-li el motiu i l'ira cedirà;
-però com aplacarà un home
-l'ànim que cova un odi sense causa?
+Si algú s'enfada i en té raó,
+treu el motiu i el furor es calma;
+però, com es pot amansir el cor
+on l'odi sense causa ha pres l'alma?
 
-Qui no tem l'art del canalla,
-l'odi sense causa, el cor de pedra?
-El verí, sempre a punt, regalima
-irresistible dels seus llavis de serp.
+Qui no tem l'art del malvat i el seu cor
+de pedra, i l'odi que no té raó?
+Sempre a punt, el verí regalima
+dels llavis de serp, sense perdó.
 
-De nit, el cigne neci picoteja
-la llum dels estels sobre l'aigua clara,
-convençut que és un lotus blanc;
-de dia, amb el sol alt, té por dels estels
-i defuig el lotus. Així, qui té por d'una trampa
-defuig fins i tot el bé.
+De nit, el cigne rei, beneit,
+pica l'estel a l'aigua reflectit,
+creient que és un lotus blanc;
+de dia, al sol, tem estels a l'estany
+i fuig del lotus. Qui tem un parany
+fuig dels béns com si fossin un dany.
 
 Ai, quin mal he fet al nostre senyor Rovell?»
 
 «Company», va dir Víctor, «als reis els agrada fer mal sense motiu, i busquen el punt feble de l'adversari.» «Cert, massa cert», va dir Vivaç. «Hi ha seny en aquest vers:
 
 La serp embruta els arbres de sàndal;
-als estanys de lotus s'hi amaguen cocodrils;
-el calumniador fa vana la virtut:
-cap bé no va sense la seva pena.
+als estanys de lotus hi ha cocodrils;
+fa vana el maldient tota virtut:
+mai sense pena cap bé no ha vingut.
 
-Al cim de la muntanya no hi floreix cap lotus;
-dels canalles no en surt res de bo;
-els sants no canvien de cor;
+Al cim del mont cap lotus no fa flor;
+dels canalles mai no en surt res de bo;
+els sants no saben què és mudar de cor;
 de l'ordi sembrat mai no neix arròs.
 
-Els sants de bon cor
-senten el pes de la noblesa:
-guarden present el bé que han fet
-i obliden tota l'altra mena.
+Els sants plens de gentilesa
+senten el fre de la noblesa:
+el bé el guarden present,
+l'altre, el posen en oblit.
+
 Però, ben mirat, la culpa és meva, perquè vaig fer el primer pas envers un fals amic. Com diu el conte:
 
-Paraules dures, actes a deshora,
-falsos amics: pitjor que inútils.
+Paraules dures, fets a deshora,
+falsos amics: pitjor que no res.
 El cigne que dormia entre els lliris
-va morir d'una fletxa.»
+i mort d'una fletxa va quedar estès.»
 
 «Com va ser, això?», va preguntar Víctor. I Vivaç li va explicar el conte de
 
