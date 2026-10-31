@@ -55,7 +55,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 28 ACABAT (9 gaps, 86 versos: 30a tongada)**;
    **capítol 29 ACABAT (7 blocs, 27 versos rimats: 31a tongada)**;
    **capítol 30 ACABAT (4 blocs, 18 versos rimats: 32a tongada)**;
-   queden els capítols 31-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 31 ACABAT (2 blocs, 8 versos rimats: 33a tongada)**;
+   queden els capítols 32-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -86,6 +87,41 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 33a tongada)
+
+**Fet: capítol 31 — «L'enemic assenyat» (The Sensible Enemy) ACABAT — 2 blocs, 8 versos rimats.**
+
+- **Arranjament estructural previ** (`/home/jo/scripts/pancha_cap31_fix_prosa.py`): el
+  segon proverbi (Ryder 6345-6351, 4 versos 8/6/8/6) era a la traducció en **cinc**
+  línies → fusionat en quatre conservant tot el sentit («que ningú, per astut que
+  sigui, / no pot defugir» → «que cap astut no pot defugir»).
+- **Fals positiu del detector:** el primer «gap» de la traducció és el paràgraf de
+  prosa «Hi havia una vegada un príncep…», que va en dues línies dins el mateix
+  paràgraf i el detector llegeix com a vers. Els blocs reals són 2 (no 3). El tercer
+  gap de l'original (6367-6375) és el fragment final amb el títol del capítol
+  següent («THE FOOLISH FRIEND»): no s'ha de versificar.
+- **Eina nova:** `/home/jo/scripts/pancha_cap31_vers.py`, amb mapa explícit
+  G2 → 6306-6312 i G3 → 6345-6351 de l'`original.md`.
+- **Retocs manuals (2)** a `/home/jo/scripts/pancha_retocs_33a.py` i `…_33b.py`:
+  G2 «descobreix qui és i què pot fer… i entén bé» (el «bé» era farciment i la línia
+  no rimava) → «coneix qui és i què pot fer, / què mereix, què gosa i què entén»;
+  i **cometes**: el proverbi va DINS del pensament citat del lladre, que es tanca a
+  «…no l'hagi cercada.»», així que el vers no ha de portar el » final (el capítol
+  queda amb balanç 0).
+- **Rimes:** G2 veres/estrangeres · G3 esquivarà/serà (com el *miss/bliss* de Ryder;
+  la 1a i la 3a no rimen a l'original i no s'hi ha forçat rima).
+- **Comprovat:** `compta_sil.py --capitol 31` → cap línia de vers fora de 5-11
+  síl·labes (9-11); 0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol; cometes
+  equilibrades; `pancha_gaps_cap.py 31` → 3 gaps i 10 línies (estructura intacta);
+  `check_completesa.py` → capítol «The Sensible Enemy» 1103 → 1147 (ràtio 1,04), cap
+  capítol desviat, sense omissions; `pre_supervisio --no-llm` → cobertura 103,9 %,
+  acció SUPERVISAR (cap error crític nou).
+- **Pendent:** capítols 32-34. El 32 «A Remedy Worse than the Disease» divergeix molt
+  (11 gaps/61 línies a l'original contra 2/46 a la traducció: els versos hi són en
+  prosa); el 33 i el 34 són llargs (16 i 18 blocs). **No re-executis
+  `traduir_pipeline.py` sense desar abans `traduccio.md`**: la caché
+  `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 32a tongada)
 

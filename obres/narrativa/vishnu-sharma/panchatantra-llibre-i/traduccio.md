@@ -3914,10 +3914,10 @@ Els amics van respondre: «A nosaltres també els pares no paren de dir-nos best
 
 Aleshores el príncep va dir: «No seria digne d'homes quedar-nos aquí després d'haver estat ultratjats. Marxem junts, tots afligits amb la mateixa aflicció, i anem-nos-en a un altre lloc. Perquè
 
-L'home que de debò es respecta
-descobreix qui és i què pot,
+L'home que es respecta de veres
+coneix qui és i què pot fer,
 què mereix, què gosa i què entén,
-viatjant per terres foranes.»
+viatjant per terres estrangeres.»
 
 Decidit això, van discutir on convenia anar. I el fill del mercader va dir: «Ja ho sabeu: sense diners no s'aconsegueix cap desig enlloc. Anem, doncs, al Mont Pujador, on podrem trobar pedres precioses i satisfer tots els anhels del cor.» Tots van trobar que tenia raó i es van posar en camí cap al Mont Pujador.
 
@@ -3939,11 +3939,10 @@ Però el cap va replicar: «Si l'ocell ho repeteix una vegada i una altra, les g
 
 Llavors el lladre captiu va pensar: «Demà al matí, quan els obrin la panxa i el cap vegi unes gemmes tan esplèndides, aquell malvat cobdiciós segur que també m'esventrarà a mi. Així que la mort me la tinc assegurada, passi el que passi. Què puc fer? Bé, diu el proverbi:
 
-Quan arriba l'hora darrera,
-que ningú, per astut que sigui,
-no pot defugir,
-l'ànima noble serveix els seus,
-i la mort mateixa és un goig.»
+Quan arribi l'hora darrera,
+que ni el més astut no esquivarà,
+l'ànima noble servirà els seus,
+i la mort mateixa goig serà.
 
 Així doncs, el millor és oferir primer el meu ventre al ganivet i salvar aquells mateixos homes que pensava matar. Perquè, quan m'obrin el ventre abans que ningú i aquell malvat no hi trobi res per més que hi remeni, deixarà de sospitar que hi ha gemmes. I per cruel que sigui, tindrà prou compassió per renunciar a obrir el ventre dels altres. Així, en donar-los la vida i la riquesa, guanyaré en aquest món la glòria d'un acte generós i, en l'altre, un renaixement pur. Aquesta és, per dir-ho així, una mort de savi, encara que no l'hagi cercada.» I així va passar la nit.
 
