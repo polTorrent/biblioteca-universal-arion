@@ -2873,45 +2873,46 @@ Llavors la femella es va posar a plorar, desfeta de dolor per la mort dels seus 
 
 —Estimada amiga, per què et planys en va? Ja ho diu l'Escriptura:
 
-Els savis no ploren
-el que s'ha perdut, el que ha mort, el que ja ha passat;
-entre els savis i els ximples
-només hi ha aquesta diferència.
+Pel perdut, el mort i el passat
+els savis no tenen laments:
+i entre el savi i l'insensat
+no hi ha cap més diferència.
 
 I encara:
 
-Cap vida no mereix plors;
-els ximples es carreguen de penes,
-afegeixen tristesa a la tristesa
-i així la fan doble.
+Cap vida no és digna de plany;
+el neci es busca maldecaps,
+afegeix tristor a qui és trist
+i així li duplica el dany.
 
 I també:
 
-Les llàgrimes enganxoses dels parents
-afeixuguen els qui ja han marxat.
-Enterreu-los com cal,
-sense plors, de tot cor.
+Com que els plors enganxosos dels parents
+entrebanquen els qui han traspassat,
+enterreu-los, doncs, decorosament,
+sense llàgrimes, de cor i de grat.
 
 —Això és una bona doctrina —va dir la femella del pardal—, però de què serveix? Aquest elefant, maleïda sigui la seva febre, m'ha matat els fills. Per això, si ets amic meu, empesca algun pla per matar aquest elefant tan gros. Si això es fes, el dolor per la mort dels meus fills em pesaria menys. Ja saps la dita:
 
-Un et consola en la desgràcia,
-un altre se'n riu del teu dolor;
-qui paga a cadascun el que mereix
-reneix de nou.
+Un et conforta en la dissort,
+l'altre fa befa del teu mal;
+qui paga a cadascú el que mereix,
+aquell home de nou neix.
 
 —Senyora —va dir el picot—, tens tota la raó. Com diu el proverbi:
 
-Amic en l'hora de la necessitat, amic de debò,
-encara que sigui d'una altra casta;
-el món sencer és amic teu, de bon grat,
-mentre duri la riquesa.
+L'amic en el destret és amic ben cert,
+per bé que de casta desigual;
+tot el món t'és amic delerós
+tant de temps com et duri el cabal.
 
 I encara:
 
-Amic en l'hora de la necessitat, amic de debò;
-pares de debò són els qui alimenten;
-companys i esposes de debò són aquells
-que donen confiança i dolç contentament.
+L'amic de debò és el del mal moment;
+pare de debò: qui dóna l'aliment;
+companys i esposes de debò, la gent
+d'on neix confiança i dolç contentament.
+
 Mira què se m'acut. Has de saber que jo també tinc una amiga, un mosquit que es diu Brunzilaüt. Hi tornaré amb ella, perquè es pugui matar aquest elefant malvat.
 
 I se'n va anar amb la femella del pardal, va trobar el mosquit i li va dir:
@@ -2920,10 +2921,10 @@ I se'n va anar amb la femella del pardal, va trobar el mosquit i li va dir:
 
 —Bon amic —va dir el mosquit—, només hi ha una resposta possible. Però jo també tinc un amic molt íntim, una granota que es diu Núvol-Missatger. Fem les coses com cal i demanem-li consell. Com diu la dita:
 
-Trieu un company assenyat,
-sagaç, instruït, just i bo;
-els plans que ell dissenyi
-no els desfarà ningú.
+Cerca un company que sigui assenyat,
+sagaç, docte, just i ple de bondat;
+car els plans que per ell són traçats
+mai per ningú no seran soscavats.
 
 Així, els tres van anar plegats a trobar Núvol-Missatger i li van explicar tota la història. I la granota va dir:
 
@@ -2954,7 +2955,7 @@ Llavors un altre ocell va dir:
 Fes cas dels vells (vells són
 els qui tenen experiència):
 l'estol d'ànsers captius
-es va salvar pel seny d'un vell.
+l'alliberà un vell amb prudència.
 
 —Com va anar, això? —van preguntar els ocells. I el que havia parlat els va explicar la història de
 

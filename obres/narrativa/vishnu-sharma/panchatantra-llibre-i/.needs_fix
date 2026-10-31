@@ -46,7 +46,7 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 14 ACABAT (21 blocs, 100 versos: 20a tongada)**; **capítols 16, 17 i 18
    ACABATS (21a tongada: 16 = 1 apariat, 17 = 1 quarteta, 18 = 5 quartetes)**;
    **capítol 19 ACABAT (5 blocs, 40 versos: 22a tongada)**;
-   queden els capítols 20-34 (el 15 i el 22 no tenen vers a l'original: són
+   queden els capítols 21-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -77,6 +77,43 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 23a tongada)
+
+**Fet: capítol 20 — «El duel entre l'elefant i el pardal» ACABAT — 8 blocs, 32 versos.**
+
+- **Arranjament estructural previ:** la prosa «Mira què se m'acut. Has de saber que jo
+  també tinc una amiga, un mosquit que es diu Brunzilaüt…» anava enganxada com a cinquena
+  línia del bloc de O6 (a Ryder és un paràgraf a part, línia 4761). Separada amb
+  `pancha_cap20_fix_prosa.py`: ara el capítol dona 8 gaps/32 línies a la traducció.
+- **Eina nova:** `/home/jo/scripts/pancha_cap20_vers.py`, amb rangs de línia REALS
+  d'`original.md`. Mapa: B1 4692-4698 · B2 4704-4710 · B3 4716-4722 · B4 4728-4734 ·
+  B5 4740-4746 · B6 4752-4758 · B7 4770-4776 · B8 4804-4810. Fora de mapa: 4701, 4713
+  i 4749 (prosa «And again:» / «And yet again:»), 4788+4791 (fragment d'el·lipsi
+  «Woodpecker and sparrow, . . . . / and the rest of it.») i 4816+4818 (títol del
+  capítol següent «THE SHREWD OLD GANDER» + «---»). Això explica els 10 gaps de
+  l'original contra els 8 de la traducció.
+- **Retocs manuals (5)** a `pancha_retocs_23a.py` i un de posterior: B1 l3 era el
+  farciment «ni més ni menys» (no és a Ryder) i deixava l4 amb 12 síl·labes → «i entre
+  el savi i l'insensat / no hi ha cap més diferència»; B6 l2 tenia 12 síl·labes →
+  «pare de debò: qui dóna l'aliment»; B7 «designis» → «els plans que per ell són
+  traçats»; B8 l1 tenia 11 síl·labes amb un parèntesi que trencava el ritme i l4
+  deixava el subjecte el·líptic → «Fes cas dels vells (vells són / els qui tenen
+  experiència): / l'estol d'ànsers captius / l'alliberà un vell amb prudència».
+- **Rimes finals:** B1 passat/insensat · B2 plany/dany · B3 traspassat/grat ·
+  B4 dissort/mal + mereix/neix (ABAB) · B5 desigual/cabal · B6 moment/aliment/gent/
+  contentament (monorima en -ent, com l'*indeed/feed/indeed/proceed* de Ryder) ·
+  B7 assenyat/bondat + traçats/soscavats · B8 experiència/prudència.
+- **Comprovat:** 0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol; cometes
+  equilibrades (1 « i 1 », 19 «—»); `compta_sil.py --capitol 20` → **cap línia fora de
+  5-11 síl·labes**; `detecta_gaps_pancha.py` → capítol 20 amb 8 gaps i 32 línies
+  (estructura intacta); `check_completesa.py` → capítol 20 amb ràtio 1,048, cap capítol
+  desviat, sense omissions; `pre_supervisio --no-llm` → cobertura 103,7 %, acció
+  SUPERVISAR (cap error crític).
+- **Pendent:** 21 «L'abús de la confiança de Lleig» (14 gaps/56 línies a l'original,
+  12/47 a la traducció) i la resta (22-34). **No re-executis `traduir_pipeline.py`
+  sense desar abans `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la
+  passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 22a tongada)
 
