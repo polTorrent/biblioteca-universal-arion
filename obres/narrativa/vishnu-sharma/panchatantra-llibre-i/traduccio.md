@@ -2350,10 +2350,10 @@ Aleshores el tigre va pensar: «Ve un home», i va cridar:
 
 Però el tigre va insistir:
 
-A qui ha matat un brahman, a l'impotent,
-a l'embriac, al traïdor, al mentider,
-els savis els ofereixen l'expiació;
-només l'ingrat no té remei ni perdó.
+A qui ha mort un brahman, a l'impotent,
+a l'embriac, al traïdor, al qui ment,
+els sants concedeixen expiació;
+sols la ingratitud no té redempció.
 
 I va afegir:
 
@@ -2390,95 +2390,68 @@ Quan el rei la va veure tornada a la vida, va omplir d'honors el brahman, i desp
 «I per això dic:
 
 Allò que van aconsellar el tigre, el mico i la serp…
-
 i la resta.» I Víctor va continuar:
 
 «Amic o parent, mestre o rei,
-
-cal impedir que es descarriïn:
-
-si s'encaparren en el mal,
-
-us doblegaran al seu caprici.
+no els deixis mai trencar la llei:
+si s'obstinen en la maldat,
+et doblegaran al seu grat.
 
 Senyor, és evident que és un traïdor. Tanmateix,
 
-Incansablement benvolent,
-
-cal salvar l'amic que s'encamina al mal:
-
-aquest és el cant perfecte dels sants;
-
-tota altra cosa és un error.
+Incansable en la bondat,
+salva l'amic esgarriat:
+aquest és el cant sagrat;
+qualsevol altre, errat.
 
 I encara:
 
-Bondadós de debò és qui us estalvia el vici;
-
-esposa de debò, la que comparteix el vostre pensar;
-
-actes de debò, els que no tenen cap culpa;
-
-alegria de debò, la que ignora la vergonya de l'avarícia;
-
-saviesa de debò, la que els sants lloen;
-
-amics de debò, els que no us imposen cap lligam;
-
-glòria de debò, la que no coneix la supèrbia;
-
-homes de debò, els que són alegres en la desgràcia.
+Bo de veres, qui del vici t'ha guardat;
+esposa vera, qui pensa al teu costat;
+obra vera, la que no es pot blasmar;
+goig ver, sense la vergonya de l'avar;
+saber ver, el que lloen els sants;
+amics de debò no et lliguen les mans;
+glòria vera, la que no és orgullosa;
+l'home ver, alegre en l'hora angoixosa.
 
 I encara:
 
-Poseu el cap, ben adormit, enmig del foc,
-
-feu-ne coixí de serps,
-
-però no somrigueu als bons amics
-
-que s'obstinen en l'error.
+Poseu al foc el cap que dorm,
+feu-ne coixí de serps:
+no somrigueu als bons amics
+que no esmenen els seus vics.
 
 Ara el meu senyor i rei es fa amb Vivaç, i comet un error vil que el porta a descuidar les tres coses que donen sentit a la vida: la virtut, la riquesa i l'amor. I per molt que li he exposat les meves raons des de tots els angles, el meu senyor i rei se'n va pel seu camí capriciós, sense fer-me cas. Per això, el dia que vingui l'ensulsiada, no culpeu el vostre servent. Ja coneixeu el proverbi:
 
-Ni pensament de guany ni de justícia
-
-aturen els monarques obstinats
-
-que, com elefants embogits,
-
-corren pel seu camí temerari;
-
-i quan, inflats d'orgull, cauen en desgràcia
-
-en la bardissa de les penes,
-
-culpen els servents, i obliden
-
-la seva pròpia malifeta.»
+Ni el guany ni el dret no aturen mai
+un rei de testa obstinada:
+com elefant mascle embogit,
+corre a la seva volada;
+i quan, inflat d'orgull, cau en la pena,
+dins la bardissa del destret,
+culpa els servents i s'oblida
+del seu propi malifet.»
 
 «Si és així, amic meu», va dir el lleó, «l'hauria d'advertir?» «Com! Advertir-lo?», va dir Víctor. «Quina mena de política seria aquesta? Perquè
 
-Quan ha sentit l'advertència,
-
-pica o colpeja, espantat i de pressa:
-
-és prudent advertir un enemic
-
-amb fets, no amb paraules.»
+Pica o mossega, esverat,
+tan bon punt l'han avisat:
+val més mostrar-ho a l'enemic
+amb fets, i no amb un crit.»
 
 «Al capdavall —va dir Rovell—, és un rosegaherba. Jo sóc carnívor. Com em pot fer mal?»
 «Justament —va dir Víctor—. Ell és un rosegaherba. El meu senyor i rei és carnívor. Ell és menjar, i el meu senyor i rei es cruspeix el menjar. Tot i això, si el tipus no pot fer mal pels seus propis mitjans, n'engrescarà un altre perquè ho faci. Com diu la dita:
 
-El beneit de mala fe
-s'ajuda d'una eina més fina:
+El beneit, dèbil i roí,
+sap amb quina eina ferir:
 la pedra esmola l'espasa,
-però ella no talla mai.»
+però no talla ni un fil.»
 
 «I com pot ser, això? —va dir el lleó.» I Víctor va respondre: «Doncs perquè has lluitat sense parar contra elefants mascles, bous salvatges, búfals, senglars, tigres i lleopards sense nombre, fins que t'has quedat amb el cos ple de cicatrius d'urpades i d'ullalades. Ara bé, aquest Vivaç, que viu al teu costat, va escampant els seus excrements per tot arreu. Hi criaran cucs. I els cucs, en trobar el teu cos tan a mà, s'esmunyiran per les esquerdes ja fetes i hi faran forat ben endins. I així, ja pots donar-te per mort. Com diu el proverbi:
 
-Cap estrany a casa no deixis entrar:
-Saltiró, la puça, el pioc Rampí va matar.»
+No obris la casa a qui no és d'aquí:
+Saltiró, la puça, matà el poll Rampí.»
 
 «I com va anar? —va preguntar Rovell.» I Víctor va explicar el conte de
 

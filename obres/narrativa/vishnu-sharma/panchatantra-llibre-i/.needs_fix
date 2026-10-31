@@ -42,7 +42,8 @@ JSON parsejable; cal llegir-la amb prudència.
    40 versos rimats)**; **capítol 9 FET sencer (22/22 gaps, 124 versos rimats)**;
    **capítol 10 FET sencer (35/35 gaps, 48 blocs, 254 versos; 17a tongada = gaps 33-35:
    7 blocs, 49 versos)**; capítol 11 FET sencer (21 gaps de vers, 141 línies: 18a tongada);
-   queden els capítols 12-34 (vegeu «Progrés» avall).
+   **capítol 12 ACABAT (9 blocs, 42 versos rimats: 19a tongada)**;
+   queden els capítols 13-34 (vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -72,6 +73,41 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 19a tongada)
+
+**Fet: capítol 12 — «L'home ingrat» ACABAT — 9 blocs, 42 versos rimats.**
+
+- **Defecte estructural propi d'aquest capítol:** gairebé tots els versos estaven
+  separats per una línia en blanc, de manera que cada vers era un paràgraf solt i el
+  detector només veia **3 gaps** (T1, T2, T3). S'han tornat a enganxar els versos de
+  cada bloc en un sol paràgraf (6 blocs reunits: O4, O5a, O5b, O6, O7, O8) i també el
+  fragment del proverbi esmentat («Allò que van aconsellar el tigre…» + «i la resta.»).
+  Ara el detector dona **8 gaps i 46 línies** a la traducció contra 11 i 48 a
+  l'original; la diferència són O2 (prosa que el detector llegeix com a vers) i O11
+  (el títol «LEAP AND CREEP» + separador).
+- **Eina nova:** `/home/jo/scripts/pancha_cap12_vers.py` (BLOCS amb rangs de línia
+  REALS d'`original.md` i les línies exactes de `traduccio.md`; fa la reunió amb
+  `--unir` i la passada de vers amb opus). Complement: `pancha_retocs_19a.py`.
+- **Mapa:** B1=O1 · B2=O4 · B3=O5a · B4=O5b · B5=O6 · B6=O7 · B7=O8 · B8=O9 · B9=O10.
+- **Retocs manuals (6)** a `pancha_retocs_19a.py`: el model va tornar **sis blocs
+  sense cap rima** (B3, B5, B6, B7, B8, B9) — el validador només mira estructura.
+  Rimes finals: B1 impotent/ment + expiació/redempció · B2 rei/llei + maldat/grat ·
+  B3 bondat/esgarriat/sagrat/errat · B4 guardat/costat, blasmar/avar, sants/mans,
+  orgullosa/angoixosa · B5 amics/vics (1-2 sense rima, com a Ryder: fire/snakes) ·
+  B6 obstinada/volada + destret/malifet · B7 esverat/avisat · B8 roí/ferir ·
+  B9 aquí/Rampí.
+- Es manté **«beneit»** per a *fool* (forma fixa del llibre) i **«Vivaç»**, **«Rovell»**,
+  **«Saltiró»** (puça) i **«Rampí»** (poll) segons `glossari.yml`.
+- Comprovat: 0 `[ERROR:`; 0 restes d'anglès al capítol; 45 « i 45 » (equilibrat);
+  cap línia de vers fora de 5-11 síl·labes (només són llargues les dues línies de
+  prosa del T7 i el fragment d'el·lipsi del proverbi); `pre_supervisio --no-llm` →
+  cobertura 103,7 %, acció SUPERVISAR (cap error crític); `check_completesa.py` → cap
+  capítol amb desviació sospitosa, sense omissions.
+
+**Següent tongada: capítol 13 — «The Results of Education»** (3 gaps i 10 línies a
+l'original, 2 i 6 a la traducció: cal separar els versos que ara van en un sol
+paràgraf i versificar-los).
 
 ## Progrés de la passada de vers (2026-10-31, 18a tongada)
 
