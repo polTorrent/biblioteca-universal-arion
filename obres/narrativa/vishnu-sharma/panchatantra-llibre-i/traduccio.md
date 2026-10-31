@@ -1968,71 +1968,69 @@ Jo li vaig donar abans un salconduit, perquè es va presentar com a suplicant. C
 
 Però Víctor replicà:
 
-«El bergant no cerca motius per a la ira,
-ni el sant per a la bondat:
-és cosa de natura que la dolçor
-sigui del sucre i l'amargor, de la flor del nim.
+«El bergant no cerca raó a la ira,
+ni el sant per anar pel camí del bé:
+natura ho vol: al sucre hi viu la dolçor,
+i a la flor del nim hi viu l'amargor.
 I encara:
 
-Per més que l'afalaguis, el bergant
-era bergant i ho serà sempre:
-ni ungüents ni suades no aconsegueixen
-d'estirar la cua rinxolada del gos.
+Per més que afalaguis el bergant,
+era bergant i ho és com abans:
+ni ungüents ni suades el fan manyós
+ni li estiren la cua del gos.
 I una altra vegada:
 
-Un petit favor fet a les ànimes nobles
-creix de manera sorprenent:
-la llum de la lluna és més blanca
-als cims de l'Himàlaia.
+Un petit favor a les ànimes altes
+s'eixampla de manera sorprenent:
+la llum de la lluna als cims de l'Himàlaia
+es torna més blanca i més resplendent.
 En canvi:
 
 El favor fet a les ànimes roïnes
-minva de manera sorprenent:
-la claror de la lluna s'hi perd
-als cims de la Muntanya de Sutge.
-Cent favors es perden
-si es malgasten amb el roí;
-cent proverbis, dits a destemps;
-cent consells, a qui viu sense cap regla ferma;
-cent arguments convincents
-es perden amb un ximple.
-Es perd tot do
-que va on no escau;
-es perd el servei prodigat
-a un esperit i un enteniment mandrosos;
+s'encongeix de manera sorprenent:
+els cims de la Muntanya de Sutge
+es beuen la claror de la lluna lluent.
+Cent favors es perden amb el roí;
+cent dites que ningú no sap llegir;
+cent consells, a qui no vol guardar
+cap regla estricta en la seva vida;
+cent arguments ben convincents
+es perden amb el beneit.
+Es perd tot do que se'n va
+on no li pertoca estar;
+es perd el servei generós
+a la ment i al seny mandrós;
 es perd amb la ingratitud
-el pla més generós;
+el pla més ple de mercè;
 es perd la cortesia amb qui
-no és home de bé.
+no és pas un home de bé.
 O dit d'una altra manera:
 
-Perfum ofert a un cadàver,
-lotus plantats en terra eixuta,
-plors enmig del bosc, pluja llarga
-sobre terra alcalina,
-voler estirar la cua rinxolada del gos,
-parla pausada a l'orella sorda,
-adorns a la cara dels cecs.
-
-Seny que els beneits no escolten.
+Perfum ofert a un mort, plantar
+lotus en terra eixuta, plorar al bosc,
+pluja llarga damunt d'un erm salobre,
+voler redreçar la cua del gos,
+parlar a poc a poc al sord,
+guarnir la cara dels cecs,
+i dir paraules de seny als necis.
 
 O si no, així:
 
-Munyeix un brau i pensa
-que és vaca de mamella plena;
-cec a les noies belles,
-abraça eunucs, sense més;
-busca en trossets de quars
-lapislàtzuli de debò:
-no serveixis un babau
+Munyeix un brau i el creu
+vaca de braguer feixuc;
+cec davant donzelles belles,
+abraça qualsevol eunuc;
+busca en bocins de quars lluents
+pedres de lapislàtzuli:
+no serveixis cap babau
 que al seny diu adéu-siau.
 
 —Per tant, l'amo no ha de deixar de fer cas del meu bon consell. I encara una cosa:
 
-No vaig fer cas del tigre,
-del mico ni de la serp,
-i aquell home, ingrat fins a l'espant,
-m'ha deixat ben baix, ben abatut.
+Del tigre, el mico i la serp
+vaig desoir l'advertiment;
+i aquell home, ingrat terrible,
+m'ha dut a l'abatiment.
 
 —I això com va ser? —va preguntar Rovell. I Víctor li va explicar la història de
 
