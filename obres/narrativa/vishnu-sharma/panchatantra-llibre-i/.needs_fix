@@ -58,8 +58,13 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 31 ACABAT (2 blocs, 8 versos rimats: 33a tongada)**;
    **capítol 32 ACABAT (10 gaps, 58 versos: 34a tongada)**;
    **capítol 33 ACABAT (10 gaps, 56 versos rimats: 35a tongada)**;
-   queda el capítol 34 (el 15 i el 22 no tenen vers a l'original: són
-   artefactes del detector; vegeu «Progrés» avall).
+   **capítol 34 ACABAT (9 gaps, 17 blocs, 118 versos rimats: 36a tongada; és
+   l'ÚLTIM capítol amb vers del llibre)**.
+   → **PASSADA DE VERS COMPLETA (2026-10-31): 32 capítols amb vers, tots rimats.**
+   El 15 i el 22 no tenen vers a l'original (són artefactes del detector) i el
+   13 ja tenia les dues rimes fetes de bon començament (comprovat a la 20a
+   tongada). Vegeu «Progrés» avall per al detall i per als punts 2-6 d'aquesta
+   llista, que encara bloquegen la validació.
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
@@ -89,6 +94,55 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 36a tongada) — ÚLTIMA: passada COMPLETA
+
+**Fet: capítol 34 — «Passion and the Owl» («Passió i el mussol») ACABAT — 9 gaps,
+17 blocs, 118 línies de vers rimat. És l'últim capítol amb vers del llibre: la
+passada de vers queda TANCADA.**
+
+- **Arranjaments estructurals previs** (`/home/jo/scripts/pancha_cap34_fix_prosa.py`):
+  (a) la prosa «Sí, he comprovat per experiència…» (Ryder 6848-6849) anava enganxada
+  com a 5a línia del bloc «Davant teu t'omple d'afalacs» → separada en paràgraf
+  propi; (b) la prosa «Ai, pobre de mi!…» (Ryder 6901) anava enganxada al bloc
+  «S'inclinen servils» → separada; amb això la traducció té 9 gaps i les mateixes
+  fronteres de prosa que Ryder (abans en tenia 7); (c) els dos quatrains «L'home de
+  virtut sol ser…» i «L'antic cant…» estaven partits per una línia en blanc i a Ryder
+  són UNA estrofa de 8 versos (7004-7018) → units; (d) el bloc final «Els qui viuen
+  del seu enginy…» passava de 5 a 6 línies, com Ryder (7058-7068).
+- **Eina nova:** `/home/jo/scripts/pancha_cap34_vers.py`, amb el mapa gap de
+  traducció → rangs de línia REALS d'`original.md`: T1 6775-6781 + 6784-6790 ·
+  T2 6796-6802 · T3 6839-6845 · T4 6852-6866 + 6869-6883 · T5 6888-6898 ·
+  T6 6904-6910 · T7 6916-6930 + 6933-6947 + 6950-6964 · T8 6970-6984 + 6987-7001 +
+  7004-7018 + 7021-7035 + 7038-7052 · T9 7058-7068. Fora del mapa: la prosa trencada
+  6808, el vers citat en una sola línia 6830+6833, la línia 6967 («Yet, after all…
+  For», prosa presa per vers) i el títol del conte següent (7071+7074).
+- **Retocs manuals (11 blocs)** a `/home/jo/scripts/pancha_retocs_36a.py` (els noms
+  34a/34b ja eren de la tongada del capítol 32): l'esborrany d'opus sortia llarg
+  (12-14 síl·labes) en 29 línies i amb rimes fluixes. `compta_sil.py --capitol 34`
+  → **0 línies fora de 5-11 síl·labes**. Rimes finals verificades bloc a bloc:
+  B1 errant/gran + virtut/vingut · B2 segur/pur · B3 puresa/noblesa · B4 fi/verí ·
+  B5 mira/cadira + delerós/repòs + fins/endins + estranys/farsants ·
+  B6 deshonor/honor + maleïda/picada · B7 acollir-te/seduir-te + tu/ningú ·
+  B8 igual/casal · B9 flamejant/furgant + parany/guany + ocàs/pas ·
+  B10 flor/dolçor/olor · B11 provada/mullada (+ assonància terra/espera, com el
+  ground/found de Ryder) · B12 inclina/camina + ramal/fatal · B13 safir/perseguir +
+  estel/capell · B14 espigat/esforçat (+ assonància rei/llei) · B15 ràbia/gàbia +
+  captiu/viu + admira/tria · B16 natura/procura · B17 figures/criatures.
+- **Cometes:** s'ha tancat la citació de Vivaç al darrer vers («…i altres
+  criatures.»»), com Ryder tanca a *creatures.*» — el capítol queda 10 « / 10 ».
+- **Comprovat:** estructura 9 gaps / 17 blocs = [4,4 · 4 · 4 · 8,8 · 6 · 4 · 8,8,8 ·
+  8,8,8,8,8 · 6]; 0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol;
+  `check_completesa.py` → capítol «Passion and the Owl» 1151 → 1241 (ràtio 1,078),
+  cap capítol desviat, sense omissions; `pre_supervisio --no-llm` → cobertura
+  103,8 %, acció SUPERVISAR (cap error crític nou; els avisos de `metadata.yml`
+  són fals positiu: les claus són niuades sota `obra:`).
+- **Pendent (bloqueja la validació, no la lectura):** els punts 2-6 de la llista de
+  dalt (unificació dels guions de diàleg; decisió de registre d'en Pol; calcs;
+  `notes.md` que falta pel bug de la fase d'anotació; bug del glossarista amb
+  `llengua_original='sànscrit'`). **No re-executis `traduir_pipeline.py` sense
+  desar abans `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada
+  de vers de cap capítol.
 
 ## Progrés de la passada de vers (2026-10-31, 35a tongada)
 

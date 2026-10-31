@@ -4228,22 +4228,22 @@ ELS FRUITS DE L'EDUCACIÓ
 
 En un bosc hi havia un llac immens. Hi vivia un rei dels cignes anomenat Passió, que passava els dies en tota mena de passatemps. Un dia el va visitar la mort, la mort fatídica, en la figura d'un mussol. El cigne li va dir: «Aquest bosc és solitari. D'on véns?» El mussol va respondre: «He vingut perquè he sentit parlar de les teves virtuts. I a més:
 
-Cercant la virtut vaig errant
-pel món ample i llarg;
-com que cap no n'hi ha de més gran,
-a tu m'he acostat.
+Pel món ample he anat errant
+a la recerca de virtut;
+no trobant-ne cap de més gran,
+per això a tu he vingut.
 
-Que m'he d'aferrar a la teva amistat
-és cosa segura:
-l'impur, quan arriba al Ganges,
-esdevé pur.
+Que a tu m'he d'aferrar en amistat
+és un fet del tot segur:
+l'impur que arriba fins al Ganges
+esdevé, en tocar-lo, pur.
 
 I encara:
 
-La conxa era os, i la mà de Vishnu
-la va purificar:
-perquè el contacte amb els justos
-dona un noble orgull.»
+La conxa era un os que la mà
+de Vishnu prengué puresa:
+car el tracte amb els justos infon
+un orgull ple de noblesa.»
 
 Després d'aquestes paraules, el cigne va assentir i li va dir: «Estimat amic, queda't amb mi tant com vulguis, vora aquest llac immens, en aquest bosc tan agradable.» I així van passar el temps entre jocs i converses d'amics.
 
@@ -4265,129 +4265,131 @@ i la resta.»
 
 I Vivaç va continuar: «Mireu el nostre senyor Rovell: al principi era tot mel, però al final el seu propòsit es torna verí. Ai, sí!
 
-Et lloa a la cara,
-però en secret no para de calumniar-te:
-evita un amic així, que és
-una gerra de verí amb una capa de nata al damunt.
+Davant teu t'omple d'afalacs,
+darrere et calumnia sense fi:
+fuig d'un amic així: ell és
+gerra amb nata al cim i verí.
+
 Sí, he comprovat per experiència la veritat d'aquell vers tan conegut:
 
-Alça les mans en veure't arribar,
-els ulls se li humitegen, et cedeix mitja cadira,
-t'estreny contra el pit amb escalf i ànsia,
-amb converses afables i preguntes no et deixa respirar;
-té una traça meravellosa per a l'engany:
-mel per fora, i per dins el verí que s'hi clava.
-Quina comèdia és aquesta, quins girs més estranys,
-que cada canalla aprèn, com un actor?
+Alça les mans quan et mira,
+amb ulls humits, mitja cadira;
+t'estreny fort contra el pit delerós,
+pregunta i parla sense repòs;
+té traça admirable en enganys fins:
+per fora mel, i el verí endins.
+Quin joc és aquest, quins girs estranys,
+que tot malvat aprèn com els farsants?
 
-Al principi l'amistat dels brètols llueix
-amb favors, afalacs i bons modals;
-després, a mig camí, hi broten
-flors de paraula, alegres, que no donen fruit;
-el final és la traïció, la vergonya,
-el fàstic i les calúmnies que difamen.
-Ai, qui va fer aquesta cosa maleïda?
-No té cap més propòsit que picar.
+L'amistat del bergant resplendeix
+d'afalacs, de plaer i d'atent servei;
+després, a mig camí, brosta florit,
+un ram de mots gais que no lliga fruit;
+la seva meta és traïció, deshonor,
+fàstic i calúmnia contra l'honor.
+Ai, qui va fer la cosa maleïda,
+que té per fi tan sols la picada?
 
 I encara:
 
-S'inclinen servils, salten a rebre't
-amb paraules dolces i seductores,
-et persegueixen i t'abracen cada dia,
-fan gala d'una devoció profunda:
-tots lloen la teva virtut, però ni un sol
-troba temps de fer allò que cal.
+S'inclinen, servils, a acollir-te
+amb mots melosos fets per seduir-te;
+cada dia t'empaiten i t'abracen
+i fan gala d'una fe arrelada:
+tots lloen la virtut que hi ha en tu;
+per fer el que cal, temps no té ningú.
+
 Ai, pobre de mi! Com puc jo, criatura herbívora, fer companyia a aquest lleó que devora la carn crua? Hi ha molta saviesa en aquell dit:
 
 On la riquesa és gairebé igual
-i semblant la fama del llinatge,
-el casament o l'amistat és ferm;
-no pas entre el ric i el pobre.
+i semblant la fama del casal,
+el casament o l'amistat perdura;
+però no entre el ric i el pobre.
 
 I hi ha també un refrany:
 
-El sol, a punt de pondre's, mostra
-la seva última força flamejant,
-i l'abella, assedegada de mel,
-encara explora la flor del lotus
-i oblida que serà una trampa
-que es tanca quan el sol se'n va:
-l'ambició, assedegada de recompensa,
-no veu els perills que corre.
+El sol, que ja s'acosta a la posta,
+mostra el darrer poder flamejant,
+i encara l'abella, amb set de mel,
+dins la flor del lotus va furgant,
+i oblida que serà un parany
+que es clou quan el sol és a l'ocàs:
+l'ambició, assedegada de guany,
+és cega als perills del seu pas.
 
-Deixant la flor del lotus
-i tota la seva dolça abundor,
-el perfum natural del gessamí
-i el luxe de la seva fragància,
-les abelles cerquen una menja treballosa,
-decidides a xuclar la saba de les temples de l'elefant:
-així els homes deixen el bé que tenen a mà,
-massa confiats en els bergants.
+Deixant del lotus la flor
+amb tota la seva dolçor,
+del gessamí la natural olor
+i el luxe del seu aroma,
+l'abella d'aigua cerca un menjar dur,
+delerosa de saba d'elefants:
+així l'home rebutja el bé fàcil,
+massa refiat dels bergants.
 
-Les abelles que, massa agosarades,
-cerquen una mel nova
-en la saba primaveral que lluu
-a la galta de l'elefant rei,
-quan el vent de les orelles que s'agiten
-les llança i cauen a terra,
-recorden llavors quina diversió tan plàcida
-es troba dins les copes del lotus.
+Les abelles, massa agosarades,
+cerquen una mel nova, gens provada
+en la saba que la primavera lluu
+a la galta de l'elefant, mullada,
+quan el vent de les orelles que baten
+les llança i les fa caure per terra,
+recorden llavors quin joc tan plàcid
+dins les copes del lotus les espera.
 
 Tanmateix, cada virtut té el seu revers. Perquè
 
-la branca de l'arbre fruiter
-s'abaixa pel pes de tants fruits;
+De tanta fruita que l'atapeix,
+la branca del fruiter s'inclina;
 l'orgull de plomes del paó
-l'obliga a caminar lent i feixuc;
-el cavall de raça que guanya la cursa
-s'ha de menar com una vaca:
-els bons, per la seva bondat mateixa,
-sovint hi troben un enemic que els fa por.
+el fa lent i feixuc quan camina;
+el cavall de raça que venç la cursa
+s'ha de menar, com vaca, pel ramal:
+els bons, en la seva bondat mateixa,
+troben sovint un enemic fatal.
 
-Allà on les aigües de la Yamuna rodolen blaves
+On la Yamuna rodola blava
 sobre sorres de color safir,
-hi tenen el cau les serps negres;
-i qui hi aniria a caçar-les,
-si no fos que una joia, estel lluminós,
-els brilla de lluny al capell de cadascuna?
-Tots s'enlairen per la virtut;
-per aquesta mateixa virtut tots cauen.
+les serps negres hi fan el cau;
+i qui les hi aniria a perseguir,
+si no fos que una joia, clar estel,
+brilla de lluny a cada capell?
+Qui per virtut s'eleva,
+per la virtut mateixa cau.
 
-L'home virtuós sol ser
-odiat pel rei,
-mentre que la riquesa sempre acaba
-als braços dels bergants i dels beneits:
+L'home de virtut sol ser
+odiós als ulls del rei,
+i al bergant i al neci els diners
+sempre s'hi arrapen com per llei:
+l'antic cant «Per virtut és gran
+l'home» ja s'ha espigat;
+el món poc i rarament para esment
+a cap gesta d'un cor esforçat.
 
-L'antic cant «Per gran virtut
-és gran l'home» s'ha marcit;
-el món amb prou feines s'adona
-de cap acte de coratge.
+Trist, avergonyit, el lleó perd la ràbia,
+l'esperit domat per la gàbia;
+front i orgull de l'elefant captiu,
+l'agulló del cornac els nafra en viu;
+l'encís doma la cobra, i el dol
+ajeu el savi i abat el soldat:
+car el Temps, saltimbanqui, s'admira
+jugant amb les joguines que tria.
 
-Lleons tristos, avergonyits, ja no saben rugir:
-la gàbia els ha domat l'esperit.
-Als elefants captius, el front i l'orgull
-els fereix l'agulló del cornac.
-Els encanteris ensopeixen les cobres;
-el dol sense esperança abat savis i soldats.
-Perquè el Temps, aquest saltimbanqui, gaudeix
-fent jocs de mans amb les joguines que tria.
-
-L'abella golafre de mel —pobra beneita!—
-abandona l'estany de lotus florit,
-on no hi ha perill, per xuclar
-el licor primaveral que regalima
-de les temples dels elefants en zel; i no tem
-el batec d'aquella orella enorme.
-Així l'home, golafre per naturalesa,
-oblida on va a parar el seu pla.
+L'abella golafre —ai, beneita!—,
+deixa l'estany on el lotus floreix,
+on no hi ha perill, per xuclar l'icor
+que a la primavera regalima
+del front dels elefants; i no té por
+del vent d'aquella orella gegant:
+així l'home, golafre per natura,
+oblida el fi del pla que procura.
 
 —Sí, per haver caigut sota el poder d'un home groller, he perdut la vida, sens dubte. Com diu el proverbi:
 
-Els qui viuen de l'enginy,
-i molts de savis també, són mesquins:
+Els qui viuen del seu enginy,
+i molts savis, són mesquins també:
 fan el mal tan de pressa com el bé.
-Ho mostra el conte ben conegut
-del camell, la cornella i altres bèsties.
+Ho mostra el conte tan conegut
+on surten com a figures
+camell, cornella i altres criatures.»
 
 —I això, com va ser? —va preguntar Víctor. I Vivaç va explicar el conte de
 
