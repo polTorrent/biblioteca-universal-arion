@@ -57,7 +57,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 30 ACABAT (4 blocs, 18 versos rimats: 32a tongada)**;
    **capítol 31 ACABAT (2 blocs, 8 versos rimats: 33a tongada)**;
    **capítol 32 ACABAT (10 gaps, 58 versos: 34a tongada)**;
-   queden els capítols 33-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 33 ACABAT (10 gaps, 56 versos rimats: 35a tongada)**;
+   queda el capítol 34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -88,6 +89,43 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 35a tongada)
+
+**Fet: capítol 33 — «Els ratolins que es menjaven el ferro» (The Mice That Ate Iron) ACABAT — 10 gaps, 56 versos rimats.**
+
+- **Arranjaments estructurals previs** (`/home/jo/scripts/pancha_cap33_fix_prosa.py`):
+  (a) la prosa «De fet, hi ha molta saviesa en la vella història:» (Ryder 6741)
+  anava enganxada com a darrera línia del bloc de les brises → separada en paràgraf
+  propi; (b) el bloc «Val més tirar-se al mar o al foc…» passava de 3 a 4 línies
+  (Ryder 6719-6725 en té 4); (c) el bloc de les brises passava de 5 a 6 línies
+  (Ryder 6728-6738 en té 6). Amb això traducció i original coincideixen: 10 gaps,
+  blocs 4/4/3/3/4/8/4/4 + (4+4+6) + 8.
+- **Eina nova:** `/home/jo/scripts/pancha_cap33_vers.py` (metodologia del 31: gap de
+  la traducció → rangs de línia REALS d'`original.md`), amb mapa
+  1=6582-6589 · 2=6595-6601 · 3=6615-6619 · 4=6625-6629 · 5=6644-6650 ·
+  6=6665-6679 · 7=6685-6692 · 8=6698-6704 · 9=(6710-6716, 6719-6725, 6728-6738) ·
+  10=6744-6759. Fora del mapa: el gap 6 de l'original (6659, cita en prosa) i l'11
+  (títol del capítol següent, «THE RESULTS OF EDUCATION»).
+- **Retocs manuals (8)** a `/home/jo/scripts/pancha_retocs_34a.py`: cap rima a G2,
+  G6 (1-2, 3-4 i 5-6, més un «al cap» sense sentit a la línia 7), G8, G9b2 i G9b3;
+  «plet» sense rima a G9b1 → «qüestió» (rima amb «nació»); G10 3-4. Rimes finals:
+  G1 or/senyor · G2 blasmen/difamen + solia/alegria · G3 puresa/avidesa ·
+  G4 atenció/guardó/aprensió · G5 pes/res · G6 valent/naixement + honrat/afortunat +
+  imperant/ignorant · G7 insensat/afortunat + immoral/venal · G8 natura/cura +
+  ordena/pena · G9 horror/valor, virtut/desconeguts, pudentes/inquietes ·
+  G10 pare/mare + ermitans/mans + parla/escoltar-la + mala/assenyala.
+- **Mètrica (5 retocs més)** a `/home/jo/scripts/pancha_retocs_34b.py`:
+  `compta_sil.py --capitol 33` marcava 5 línies fora de 5-11 síl·labes (G3, G4,
+  G9b1 i G10 ×2); totes escurçades → **0 línies fora de rang**.
+- **Comprovat:** estructura intacta (10 gaps, mateixos blocs i línies); 0 `[ERROR:`;
+  0 restes d'anglès al capítol; cometes equilibrades (1 « / 1 »: la citació de
+  Descarat); `check_completesa.py` → capítol «The Mice That Ate Iron» 872 → 972
+  (ràtio 1,115), cap capítol desviat, sense omissions; `pre_supervisio --no-llm` →
+  cobertura 103,9 %, acció SUPERVISAR (cap error crític nou).
+- **Pendent:** capítol 34 «Passion and the Owl» (18 blocs), l'últim del llibre.
+  **No re-executis `traduir_pipeline.py` sense desar abans `traduccio.md`**: la
+  caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 34a tongada)
 

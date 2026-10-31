@@ -4076,17 +4076,17 @@ ELS RATOLINS QUE ES MENJAVEN EL FERRO
 
 En una ciutat vivia un mercader anomenat Naduk, que havia perdut els diners i va decidir anar-se'n a l'estranger. Perquè
 
-El més miserable dels homes
-és qui, havent perdut els diners,
-viu en terres o ciutats on abans
-els gastava com un senyor.
+El més mesquí de tots els homes
+és qui, perdut tot el seu or,
+pot viure en terres o ciutats
+on el gastà com un senyor.
 
 I també:
 
-Els veïns xafarders li retreuen
-la pobresa com una vergonya,
-a ell que tant de temps va jugar
-entre ells, orgullós i alegre.
+Els veïns xafarders blasmen
+sa pobresa, i el difamen:
+a ell, que un temps hi solia
+jugar, ufà, amb alegria.
 
 A casa seva hi havia una biga de balança de ferro, herència dels avantpassats, que pesava mil lliures. Abans de marxar a terres llunyanes, la va deixar en penyora al mercader Lakshman.
 
@@ -4108,15 +4108,15 @@ Lakshman, amb mala consciència pel robatori, va dir al seu fill Déu-Diner:
 
 Ah, quanta raó que té el refrany:
 
-Cap acte d'amor no és ben pur:
-sempre hi ha un bri de por o d'avarícia,
-o un servei que algú voldrà cobrar.
+No hi ha obra d'amor amb puresa
+sens un pessic de por o avidesa,
+o el servei d'algun interès propi.
 
 I encara:
 
-Si hi ha afecte i atenció
-que no demanen cap paga a canvi,
-no hi serà, amagada, la por?
+Allà on hi ha tendra atenció
+que no espera paga ni guardó,
+no hi havia por ni aprensió?
 
 Així que el fill de Lakshman va agafar les coses del bany i se'n va anar al riu amb Naduk, tot content. Quan Naduk es va haver banyat, va ficar Déu-Diner, el fill de Lakshman, en una cova de la muntanya, va tapar l'entrada amb una roca enorme i se'n va tornar a casa de Lakshman. I quan Lakshman li va preguntar:
 
@@ -4148,10 +4148,10 @@ Aleshores Naduk va esclatar a riure i va dir:
 
 —Senyors, escolteu què us dic.
 
-Si els ratolins mengen bigues de ferro
-de mil lliures de pes,
-un falcó s'endú un elefant
-i un noi és un feix de no res.
+On els ratolins es mengen balances
+de ferro de mil lliures de pes,
+un falcó pot robar un elefant;
+un noi gairebé no pesa res.
 
 —Com és això? —van preguntar. I Naduk els va explicar la història de la biga de la balança. Ells es van posar a riure i van fer que la biga i el noi tornessin als seus propietaris.
 
@@ -4165,55 +4165,58 @@ I Descarat va continuar:
 
 —Cap de suro! Ho has fet perquè no podies veure amb bons ulls que el favor de Rovell anés a parar a Vivaç. Sí, sí, el refrany té tota la raó:
 
-Els covards retreuen al valent;
-els de baixa estirp, al de bon llinatge;
-l'avar, a qui dóna tot el que pot;
-l'amant desassortit, al faldiller;
-el bergant, al just; el coix, al dret;
-el desafortunat, a qui té sort;
-i el savi —trista regla!— ha d'aguantar
-els retrets de l'ignorant.
+El covard censura el valent,
+el malnat el de noble naixement:
+l'avar, a qui dóna tot el que té;
+l'amant maldestre, el bon faldiller;
+el coix blasma el dret; el bergant, l'honrat;
+el dissortat, el qui és afortunat;
+i el savi, per la llei més imperant,
+escolta els retrets de l'ignorant.
 
 I també:
 
-Els ignorants odien el savi,
-els pobres, el ric,
-els viciosos, el virtuós,
-les dones de mala vida, l'esposa.
+Al savi l'odia l'insensat;
+al ric, el qui és menys afortunat;
+al virtuós, l'home immoral;
+a l'esposa, la dona venal.
 
 Però, al capdavall:
 
-Fins i tot el savi fa
-allò que el seu natural li mana;
-la natura sempre guia:
-de què serveix el càstig?
+Fins el savi, si natura
+el crida, en pren la cura:
+la natura és qui ordena;
+quin càstig hi val la pena?
 
 «L'ensenyament només serveix a qui entén el que se li ha dit un cop. Però tu ets com una pedra: sense cervell, immòbil. Per què he de perdre el temps ensenyant-te? I encara hi ha més, babau: és un error fins i tot viure al teu costat. Un dia o altre una desgràcia podria caure'm al damunt només per haver-te tractat. Com diu el proverbi:
 
-Viure amb un talòs al costat,
-sigui a casa, al poble o al regne,
-és un mal sense remei, encara
-que et salvis de tot judici.
+Viure al costat d'un ximplet,
+a casa, a vila o a nació,
+és un mal pur i simple, encara
+que t'estalviïs tota qüestió.
 
-Val més tirar-se al mar o al foc,
-a l'infern o al pou més profund,
-que fer companyia a un cap buit.
+Val més llançar-se al mar o al foc,
+a l'infern o al pou de més horror,
+que aplegar-se amb aquell que no
+té gens de seny ni de valor.
 
 Amb bons o amb dolents que et tractis,
-s'hi encomana el vici o la virtut;
-com quan les brises, en llargs vagareigs,
-porten olors fètides o suaus
-en les seves ales inquietes.
+s'hi apega el vici o la virtut;
+així com les brises, que passen
+per països desconeguts,
+hi duen olors dolces o pudentes
+damunt de llurs ales inquietes.
+
 De fet, hi ha molta saviesa en la vella història:
 
-Dos ocells érem, ell i jo,
-fills del mateix pare i la mateixa mare.
-A mi em van educar els ermitans;
-l'altre, uns menjadors de carn de vaca, amb mala escola.
-Ell va sentir, rei, la parla dels menjadors de carn de vaca;
-jo vaig escoltar la paraula dels ermitans.
-L'educació, la bona i la dolenta,
-va donar uns fruits ben evidents.»
+Dos ocells érem, ell i jo: un pare
+teníem, i una sola mare.
+A mi em van ensenyar els ermitans,
+i a ell, els menjabous, amb ses vils mans.
+Ell, oh rei, va sentir la llur parla;
+la dels ermitans, jo vaig escoltar-la.
+La nostra escola, bona o mala,
+donà els fruits que tothom assenyala.»
 
 —Com és això? —va preguntar Víctor. I Descarat va explicar la història de
 
