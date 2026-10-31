@@ -56,7 +56,8 @@ JSON parsejable; cal llegir-la amb prudència.
    **capítol 29 ACABAT (7 blocs, 27 versos rimats: 31a tongada)**;
    **capítol 30 ACABAT (4 blocs, 18 versos rimats: 32a tongada)**;
    **capítol 31 ACABAT (2 blocs, 8 versos rimats: 33a tongada)**;
-   queden els capítols 32-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 32 ACABAT (10 gaps, 58 versos: 34a tongada)**;
+   queden els capítols 33-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -87,6 +88,42 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 34a tongada)
+
+**Fet: capítol 32 — «Un remei pitjor que el mal» (A Remedy Worse than the Disease) ACABAT — 10 gaps, 58 versos.**
+
+- **Estructura arreglada:** aquí la traducció anava condensada (els primers quatre
+  proverbis, els versos dels quals estaven separats per línies en blanc i el detector
+  els llegia com a prosa; i dos blocs de 4 línies on Ryder en té 8 i 4 on en té 4).
+  S'han fusionat en blocs reals i desdoblat el bloc dels rius (4 → 8 línies) i el
+  segon quartet del traïdor (3 → 4 línies). El detector ara veu: 4 · 2 · 4 · 2 · 20 ·
+  31 · 12 · 8 · 4 línies de vers (les xifres inclouen la prosa que va enganxada al
+  bloc, com a la resta del llibre).
+- **Eines:** `/home/jo/scripts/pancha_cap32_vers.py` (esborrany amb opus, subscripció,
+  €0, estructura presa de Ryder, no de la traducció) i
+  `/home/jo/scripts/pancha_cap32_aplica.py` (15 substitucions literals amb assert
+  d'ocurrència única).
+- **Retocs manuals:** més de la meitat de línies reescrites a mà sobre l'esborrany
+  d'opus, que sortia llarg (12-14 síl·labes) i amb calcs («dins de la salada mar»,
+  «les dones comencen a discordar»). Rimes finals: acció/facció · sent/vent +
+  dia/desvia · acabat/malvat · mercè/més · tarannà/mà · perfumat/nat ·
+  proclama/fama · cant/diamant · seus/greus · singular/vigilar · pes/res.
+- **Noms:** s'han unificat dins el capítol a **Bonaseny / Malasenya** (la línia 3989
+  deia «Mala Ment» / «Bona Ment»). **Decisió de producte pendent per a en Pol:** el
+  llibre fa servir tres jocs de noms per a Right-Mind / Wrong-Mind — «Bon Seny i Mal
+  Seny» (títol del capítol 6), «Benpensat / Malpensat» (cos del capítol 6) i
+  «Bonaseny / Malasenya» (capítol 32). Cal triar-ne un i passar-lo a tot el llibre;
+  el glossari encara no en té entrada.
+- **Comprovat:** `compta_sil.py --capitol 32` → cap línia de vers fora de 5-11
+  síl·labes (les cinc marcades són prosa enganxada al bloc); 0 `[ERROR:`; 0 restes
+  d'anglès; cometes equilibrades (13 « / 13 »); `check_completesa.py` → capítol
+  «A Remedy Worse than the Disease» 906 → 968 (ràtio 1,068), cap capítol desviat,
+  sense omissions; `pre_supervisio --no-llm` → cobertura 103,9 %, acció SUPERVISAR
+  (cap error crític nou).
+- **Pendent:** capítols 33 «The Mice That Ate Iron» (16 blocs) i 34 «Passion and the
+  Owl» (18 blocs). **No re-executis `traduir_pipeline.py` sense desar abans
+  `traduccio.md`**: la caché `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 33a tongada)
 

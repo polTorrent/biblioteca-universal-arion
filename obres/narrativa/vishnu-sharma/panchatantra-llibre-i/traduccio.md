@@ -3968,13 +3968,10 @@ Finalment, un dels bernats, desesperat de veure com la serp es menjava les cries
 
 En sentir-ho, el cranc va pensar: «Al capdavall, aquest és un enemic natural de la meva gent. Li donaré un consell, una mena de mentida verídica, que faci morir també els altres bernats. Perquè diu el proverbi:
 
-Sigui la teva paraula mantega,
-
-el cor, d'acer, sense pietat:
-
-empeny l'enemic a una acció
-
-que el perdi a ell i als seus alhora.»
+Que el teu parlar sigui mantega,
+i el cor, d'acer, sense pietat:
+empeny l'enemic a l'acció
+que el perdi amb la seva facció.»
 
 I va dir en veu alta: «Oncle, ja que les coses són com són, escampa trossets de peix des del cau de la mangosta fins al forat de la serp. La mangosta seguirà aquest rastre i acabarà amb la malvada serp.»
 
@@ -3983,18 +3980,14 @@ Un cop fet això, la mangosta va seguir els trossets de peix i va matar la malva
 «I per això dic:
 
 El bé i el mal dels plans proposats, . . . .
+i tota la resta.»
 
-i la resta.»
-
-Però Mala Ment va menysprear l'advertència del pare i, durant la nit, el va amagar dins el forat de l'arbre. Quan es va fer de dia, el brivall es va rentar, es va posar roba neta i va seguir Bona Ment i els magistrats fins a la mimosa. Allà va cridar amb veu penetrant:
+Però Malasenya va menysprear l'advertència del pare i, durant la nit, el va amagar dins el forat de l'arbre. Quan es va fer de dia, el brivall es va rentar, es va posar roba neta i va seguir Bonaseny i els magistrats fins a la mimosa. Allà va cridar amb veu penetrant:
 
 «Terra, cel i mort, la ment que sent,
-
 sol, lluna, aigua, foc i vent,
-
-els dos crepuscles, la justícia, el dia i la nit
-
-saben si l'home obra bé o mal.
+els crepuscles, justícia, nit i dia
+saben si obra bé o es desvia.
 
 Oh, deessa beneïda del bosc, qui de nosaltres dos és el lladre? Parla.»
 
@@ -4006,67 +3999,71 @@ Mentrestant, Bonaseny va amuntegar matèria inflamable al voltant del forat de l
 
 «I per això dic:
 
-Bonaseny era un, i Malasenya dos, . . . .
-
-i la resta.»
+Bonaseny fou un, Malasenya dos, . . . .
+i tota la resta.»
 
 En acabar el conte, Descarat va continuar: «Pobre ximple! Amb la teva astúcia massa refinada has cremat la teva pròpia família. Sí, el refrany ho diu ben bé:
 
-Els rius acaben a la mar salada;
-la pau de casa, quan les dones es renyen;
-els secrets, si no eviten els traïdors;
-la nissaga, amb un fill de mala mena.
+Els rius troben la fi
+a la mar salada;
+es trenca la pau de casa
+quan les dones es barallen;
+el secret se'n va
+si no defuig el traïdor;
+el llinatge queda acabat
+amb un fill malvat.
 A més, qui es pot refiar d'una criatura, home o bèstia, que té dues llengües en una sola boca? Com diu el proverbi:
 
-Boca de serp, boca de bergant,
-duen el mateix senyal de fera;
-dures i cruels, sense treva,
-només serveixen per fer mal.
+Boca de serp i de bergant,
+duen el senyal de la fera;
+aspres i cruels, sense mercè,
+només serveixen per al mal, res més.
 On la llengua és doble,
-espera-hi només embolics.
+el mal no es fa esperar.
 Per tant, la teva conducta em fa témer per la meva pell. Perquè
 
 No em fiaria d'un bergant:
-ja sé de quin peu coixeja.
+conec prou el seu tarannà.
 La serp que mimes i atipes
-mossega la mà que la nodreix.
+et mossegarà la mà.
 
 I encara:
 
-El foc crema, encara que l'encenguin
-amb sàndal perfumat;
-un bergant és un bergant,
-per bon bressol que hagi tingut.
+El foc crema, encès
+en sàndal perfumat:
+un bergant és bergant,
+per bé que sigui nat.
 Al capdavall, això és el que és un bergant. Com diu el proverbi:
 
-Al traïdor que s'alaba a si mateix,
-hàbil a escampar calúmnies,
+Al traïdor que es lloa i es proclama,
+hàbil calumniador de mala fama,
 el destí el condemna a la ruïna,
-i amb ell tots els qui cauen a les seves urpes.
+i amb ell els qui cauen a ses urpes.
 
-Llengua d'home que s'afanya en la calúmnia
-i no es romp en cent bocins,
-és de diamant, de segur.
+Oh, tota llengua en boca d'home
+que es deixa anar pel cant,
+i no es parteix en cent trossos,
+és feta de diamant.
 
 Que cap mal no caigui mai
-sobre el lleó entre els homes que estima els seus
-i que guarda vot de silenci
-quan té al cap les faltes dels altres.
+sobre l'home-lleó que estima els seus,
+que fa vot de silenci
+quan les faltes dels altres li semblen greus.
 Ai, cal anar amb molta cura a l'hora de fer amistats. Com diu el proverbi:
 
-Amb l'home llest i just
-cerca una amistat poc comuna;
-amb el llest i fals
-tingues cura i recel;
-del just, però babau
-compadeix-te de cor;
-del babau i fals
-fuig des del primer dia.
+Amb l'home sagaç i recte
+cerca una amistat singular;
+amb el sagaç però fals,
+no et cansis de vigilar.
+Del recte, però neci,
+tingues pietat al cor;
+i si és neci i fals,
+fuig-ne, que és el millor.
 Sí, els teus esforços no només han menat a la ruïna de la teva família, sinó, al capdavall, a la del senyor mateix. Si has deixat el teu amo així, els altres no són per a tu més que palla eixuta. Com diu la dita:
 
-On els ratolins es mengen bigues de balança de ferro
-de mil lliures de pes,
-un esparver pot endur-se un elefant;
+On els ratolins es mengen les bigues
+de ferro, de mil lliures de pes,
+un esparver s'endú un elefant;
 un nen és càrrega de no res.»
 
 «Com és això?», va preguntar Víctor. I Descarat va explicar la història de
