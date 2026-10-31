@@ -51,7 +51,8 @@ JSON parsejable; cal llegir-la amb prudència.
    25a tongada)**; **capítol 24 ACABAT (3 blocs, 12 versos: 26a tongada)**;
    **capítol 25 ACABAT (6 blocs, 35 versos rimats: 27a tongada)**;
    **capítol 26 ACABAT (9 blocs, 38 versos: 28a tongada)**;
-   queden els capítols 27-34 (el 15 i el 22 no tenen vers a l'original: són
+   **capítol 27 ACABAT (20 gaps, 98 versos: 29a tongada)**;
+   queden els capítols 28-34 (el 15 i el 22 no tenen vers a l'original: són
    artefactes del detector; vegeu «Progrés» avall).
 2. **Estil de diàleg inconsistent:** alterna l'atribució dins les cometes
    («I com anar? —va dir X.») amb el guió llarg. Cal unificar-ho.
@@ -82,6 +83,49 @@ JSON parsejable; cal llegir-la amb prudència.
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
 1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
 i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+
+## Progrés de la passada de vers (2026-10-31, 29a tongada)
+
+**Fet: capítol 27 — «L'amic ximple» (The Foolish Friend) ACABAT — 20 gaps, 98 versos.**
+
+- **Per què calia mapa propi:** el detector dona 16 gaps/103 línies a l'original i 20/98 a
+  la traducció. Ryder talla els blocs amb línies de prosa («And again:», «Likewise:»,
+  «Therefore», «To sum it all up:») que el detector no reconeix, i el vers català
+  condensa dos blocs en un. Mapa verificat llegint els parells, gap de traducció → versos
+  de Ryder: 1=5509-5515 · 2=5521-5527 · 3=5533-5540 · 4=5546-5552 · 5=5558-5564 ·
+  6=5570-5576 · 7=5585-5592 · 8=5598-5604 · **9=5610-5624 + 5627-5641** (dos blocs de 8) ·
+  10=5647-5654 · 11=5660-5674 · 12=5680-5690 · 13=5696-5707 · 14=5713-5723 · 15=5729-5731 ·
+  16=5737-5743 · 17=5749-5751 · 18=5757-5759 · 19=5765-5775 · 20=5784-5790.
+- **Arranjament estructural previ:** al bloc de G19, la prosa «Finalment, que cap amo deixi
+  que els consells dels altres li facin canviar d'idea…» (que tradueix el paràgraf 5778 de
+  Ryder) anava enganxada com a 7a línia del paràgraf de vers. Separada amb
+  `pancha_cap27_fix_prosa.py` → el bloc queda de 6 línies, 1:1 amb 5765-5775.
+- **Eina nova:** `/home/jo/scripts/pancha_cap27_vers.py` (20 gaps, mapa explícit de rangs
+  de línia reals) i `/home/jo/scripts/pancha_retocs_29a.py` (15 retocs manuals).
+- **Retocs manuals (15):** G1 sintaxi trencada («Abans que a l'amic insensat,» sense
+  principal) i bloc reescrit; G2 «entaula» forçat i «parar parany» no català; G3 i G4
+  línies de 12; G5 rima bé/carrer → **ver/carrer**; G7 rima entenen/reprenen; G9 (1r bloc)
+  **fer/carrer** i (2n bloc) **donar/pecar** com el win/sin de Ryder; G10 «no s'hi arrapi»
+  i línia de 12; G15 «l'adulació és enemistat» (l'original no rima: be/enmity); G17
+  «però» a final de vers i 12-13 síl·labes; G18 línia de 14 → «vés alert» (es va perdre la
+  cometa de tancament de la citació i s'ha restituït); G19 línies de 12 i 13.
+- **Rimes finals:** G2 paraula/enemistat + parany/dany · G3 destret/mal fet + deshonra/honra ·
+  G4 honor/blancor · G5 ver/carrer · G6 alè/alè (com breath/breath de Ryder) · G7
+  entenen/reprenen · G8 vida/perfídia + fill/perill · G9 clement/negligent,
+  obstinada/inclinada, afartat/emmurriat, fer/carrer, endavant/infant, donar/pecar ·
+  G10 (sense rima, com l'original) · G11 vida/mida + cruel/fidel · G12 lliurar/manar ·
+  G13 insipient/prudent + prudent/violent · G14 pur/conjur · G15 sia/enemistat (sense rima,
+  com l'original) · G16 plau/cau · G17 (sense rima, com l'original) · G18 cert/alert ·
+  G19 assenyat/mirat + riquesa/disbarat · G20 lligats/enemistats + creixent/talent.
+- **Comprovat:** `compta_sil.py --capitol 27` → **cap línia fora de 5-11 síl·labes**;
+  0 `[ERROR:` al fitxer; 0 restes d'anglès al capítol; `pancha_gaps_cap.py 27` → 20 gaps i
+  98 línies a la traducció (estructura intacta); `check_completesa.py` → capítol «The
+  Foolish Friend» 1466 → 1640 (ràtio 1,119), cap capítol desviat, sense omissions;
+  `pre_supervisio --no-llm` → cobertura 103,8 %, acció SUPERVISAR, 0 errors reals.
+- **Pendent:** capítols 28-34. El 28 «The Blue Jackal» té 10 gaps/92 línies a l'original
+  contra 8/86 a la traducció (la traducció fusiona blocs): cal mapa explícit com el 27.
+  **No re-executis `traduir_pipeline.py` sense desar abans `traduccio.md`**: la caché
+  `.chunks_traduïts.json` no conté la passada de vers.
 
 ## Progrés de la passada de vers (2026-10-31, 28a tongada)
 

@@ -3440,165 +3440,166 @@ Llavors el mico va explicar què havia passat, i tothom, d'un sol parer, el va r
 
 «Amb raó es diu que no s'ha de fer amistat amb un neci: el mico va matar el rei. Per això mateix dic:
 
-Val més tractar amb enemics de seny
-que amb amics de poc trellat:
-el lladre va morir per les víctimes,
+Val més aferrar-se a l'enemic
+de seny que a l'amic insensat:
+el lladre morí per ses víctimes,
 el mico va matar el rei.»
 
 I Descarat va continuar:
 
-«On mana gent com tu, que enemista els amics
-i té per saviesa el parany,
-tota empresa, a la fi,
-acaba en pena i dany.
+«On gent com tu té l'última paraula
+i sembra entre amics enemistat,
+i tot el seu seny és parany,
+tot esforç acaba en mal i dany.
 
 I encara:
 
-Per gran que sigui la necessitat,
-el sant defuig tota maldat;
-només fa allò que no desdiu
-d'un bon nom ni de la fama que viu.
+El sant, per fort que l'estrenyi el destret,
+defuig la culpa de tot mal fet;
+i sempre fa el que no du deshonra
+al bon nom ni a la fama d'honra.
 
 Encara una altra:
 
-El savi, per gran que sigui el seu destret,
-només fa allò que no taca l'honor:
-la petxina que un paó va empassar i deixar
-roman blanca de perla, amb tota blancor.
+El savi, fins i tot en el destret,
+fa l'obra que manté lluent l'honor:
+la petxina que el paó s'empassà
+conserva de la perla la blancor.
 
 I diu el proverbi:
 
-Mal és mal, i el savi mai
-no el pren per bé:
-per molta set que tingui,
-ningú beu aigua del carrer.
+El mal és mal: el savi mai
+no el tindrà pas per ver:
+per molta set que passi,
+no beu l'aigua del carrer.
 
 I, en resum:
 
 Fes el bé, el bé, el bé,
-fins que et falti l'alè;
-fuig del mal, tot i que el bé
-et costi l'últim alè.»
+fins que la mort et prengui l'alè;
+fuig del mal, encara que el bé
+et porti a perdre l'alè.»
 
 Llavors Víctor, que tenia un pensament tortuós i per a qui un sermó sobre uns principis morals com aquells era pur verí, es va esmunyir sense dir res.
 
 En aquell moment, Rovell i Vivaç, amb la ment encegada per la ira, van reprendre el combat. Però quan Rovell va haver matat Vivaç, la còlera li va minvar i es va convertir en llàstima en recordar l'afecte d'altres temps. Es va eixugar els ulls plorosos amb una pota tacada de sang i va dir, penedit: «Ai, pobre de mi! Això ha estat molt mal fet. Vivaç era gairebé la meva segona vida. En matar-lo, només m'he fet mal a mi mateix. Perquè diu el proverbi:
 
-Si es perd un tros de terra del rei
-o els servidors fidels que el comprenen,
-la pèrdua dels servidors fa un mal mortal;
-les terres perdudes, aviat es reprenen."
+Si el rei perd un tros del seu regne
+o servents fidels que bé l'entenen,
+perdre el servent és dolor mortal;
+les terres, aviat es reprenen."
 
 Però Víctor, el descarat, en veure que Rovell s'havia deixat vèncer per la indecisió, s'hi va acostar a poc a poc i li va dir: "Senyor, quina manera de fer és aquesta? Mostrar-te indecís després d'haver mort un rival! Perquè diu la dita:
 
-Qui vol prosperar no deixa viu
-ni el pare, ni el germà, ni el fill,
-ni l'amic del cor,
-si el veu amenaçar-lo amb traïdoria.
+Qui vol prosperar no deixa en vida
+ni pare, ni germà, ni fill,
+ni amic del cor que, amb perfídia,
+l'amenaci i el posi en perill.
 
 I també:
 
-Un rei compassiu,
-un magistrat descuidat,
-una esposa capritxosa, un amic
-de pensaments traïdors,
-un brahman golafre
-o un servidor malcarat,
-i tots els qui no coneixen
-el seu ofici: que se'n vagin.
+Un rei compassiu i clement,
+un magistrat negligent,
+una muller obstinada,
+un amic de ment a trair inclinada,
+un brahman sempre afartat,
+un servent sempre emmurriat,
+i tothom que no sap el que ha de fer:
+que se'n vagin tots al carrer.
 
-Vés tan lluny com calgui a cercar
-la joia honesta;
-aprèn de qui sàpiga,
-encara que sigui un nen;
+Per trobar un goig honest,
+vés tan lluny com calgui a cercar;
+aprèn de tothom qui sigui savi,
+encara que sigui un infant;
 dona la vida per guanyar
-la benaurança de l'altruista;
-talla't el braç mateix
-si peca.
+la joia de saber donar;
+talla't el teu propi braç
+si el veus pecar.
 
 "A més, la moral dels reis no té res a veure amb la dels homes corrents. Com diu la dita:
 
-Que als reis no els toqui res
-de la naturalesa comuna;
-el que en els altres homes és vici,
-en un rei és virtut.
+Que als reis que regnen no s'hi arrapi
+cap rastre comú de la grei;
+car el que en altres homes és vici
+és, en canvi, virtut en un rei.
 
 I una altra vegada:
 
-La política dels reis és voluble
-com una dona pública:
-ara arreplega els diners,
-ara els llença sense mirar;
-és aspra i afalagadora a tombs,
-bondadosa i alhora cruel;
-exigeix molt i dona molt,
-falsa i veritable, tot d'una."
+La política dels reis és mudable
+com una dona de la vida:
+ara acapara els diners,
+ara els llença sense mida;
+ara és aspra, ara afalaga;
+és benigna i és cruel;
+exigeix molt i molt dona,
+i és alhora falsa i fidel."
 
 Aleshores Descarat, com que Víctor no tornava, es va acostar al lleó, es va asseure al seu costat i va dir a Víctor: "Senyor, no entens res dels afers de govern, perquè atiar la discòrdia vol dir destruir els qui havien gaudit d'una amistat compartida. Els consellers de debò no aconsellen mai al seu senyor de lluitar contra un servidor seu i posar-se així en perill de mort, quan allò que s'ambiciona es pot aconseguir mitjançant la concòrdia, el suborn o la intriga. Com diu la dita:
 
-El déu de la riquesa, el de la guerra,
-el de l'aigua i el del foc
-van planejar vèncer, i van perdre
-els combats que havien planejat;
-perquè la victòria no és cosa
-que ni homes ni déus comandin.
+El déu de l'or i el de la guerra,
+el de l'aigua i el del foc van tramar
+el triomf, i després van perdre
+les lluites que havien volgut lliurar;
+car la victòria no és cosa
+que ni homes ni déus puguin manar.
 
 I encara:
 
-No hi ha seny a lluitar, perquè
-només els ximples lluiten;
-els savis troben als llibres de saviesa
-el camí que és prudent i just,
-i els llibres de saviesa es complauen
-en el camí que no és violent.
+No hi ha saviesa en la lluita,
+que sols lluita l'insipient;
+els savis troben en llibres savis
+quin és el camí just i prudent,
+i els llibres savis es delecten
+en el camí no violent.
 
 "Per tant, un conseller no ha d'aconsellar mai el seu senyor que lluiti. I encara hi ha una altra dita ben sàvia:
 
-On el palau acull servidors
-bondadosos, modestos, nets,
-implacables amb els enemics,
-insensibles a la temptació de la cobdícia,
-els adversaris poden bregar, però l'honor
-del rei resta ben segur.
+On el palau acull servents
+bons, modestos i de cor pur,
+mort per als enemics, i sords
+de la cobdícia al conjur,
+els rivals poden lluitar: l'honor
+del rei està ben segur.
 
 Per això
 
-Digues la veritat, per dura que sigui:
-l'adulació és enemistat de debò.
+Digues el ver, per dur que sia:
+l'adulació és enemistat.
 
 I una altra vegada:
 
-On els servidors del rei, els ho demanin o no,
-es delecten en mentides agradables
-que extravien la ment del rei,
-la glòria del rei es mor.
+On els servents del rei, cridats o no,
+s'abandonen al mentir que plau
+i fan esgarriar el seny del sobirà,
+la glòria reial s'apaga i cau.
 
 "A més, el senyor ha de consultar els consellers un per un, i després decidir ell mateix sobre el consell de cadascun, segons que tendeixi a la pèrdua o al profit del rei. Perquè de vegades fins un fet ben establert sembla una altra cosa a un judici desorientat. Com diu la dita:
 
-La lluerna sembla foc, el cel sembla pla;
-però ni el cel ni la lluerna són això ni allò.
+La lluerna sembla foc, i el cel, ben pla;
+i cap dels dos no és això ni allò.
 
 I una altra vegada:
 
-El que és cert sovint sembla fals, i el fals, cert;
-les aparences enganyen: pensa-hi a fons."
+El cert sovint sembla fals, i el fals, cert;
+l'aparença enganya: vés alert."
 
 «Per tant, un amo no s'ha de refiar a cegues del consell d'un servidor que no té seny per als afers de govern. Els servidors bandarres, pel seu propi profit, presenten les coses a l'amo sota una llum falsa i amb una eloqüència que l'enlluerna. Per això, l'amo només ha d'emprendre un afer quan hi ha pensat a fons. Com diu el proverbi:
 
-Que s'escolti primer, i més d'un cop,
-el consell amistós i sensat;
-que es pesi després el pla proposat,
-del primer mot fins al darrer;
-que s'actuï, i vindran fama i riquesa,
-sense caure en cap disbarat.
+Escolta primer, i no un sol cop,
+el consell amic i assenyat;
+després sospesa el pla proposat,
+de cap a cap, mot per mot, ben mirat;
+obra: colliràs fama i riquesa,
+fugint de tot disbarat.
+
 Finalment, que cap amo deixi que els consells dels altres li facin canviar d'idea. Que tingui sempre present com són de diferents els homes. Que consideri a fons el desenllaç últim, favorable o no, de cada consell, de cada resposta i de cada moment d'actuar. Que sigui l'amo, un amo savi, que sempre sap veure com d'entortolligats són els deures.»
 
 Aquí acaba el Llibre I, anomenat «La pèrdua dels amics». El primer vers diu:
 
-El lleó del bosc i el brau
-vivien amics, en pau;
-un xacal, per cobdícia i maldat,
-els va deixar enemistats.
+El lleó del bosc i el brau, lligats
+per una amistat plena i creixent,
+un xacal els va deixar enemistats
+per cobdícia i per mal talent.
 
 ---
 
