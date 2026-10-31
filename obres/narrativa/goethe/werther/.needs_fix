@@ -1,0 +1,94 @@
+# Werther — correcció pendent
+
+**estat:** ALTRA (el text és complet i llegible; queden defectes de fidelitat i d'estil)
+**data:** 2026-10-31
+**avaluació:** 7.43/10 global — fidelitat 8.0 · veu de l'autor 7.0 · fluïdesa 7.5
+**eina:** `sistema/scripts/avalua_obra_sencera.py` (opus, subscripció, cost €0)
+
+## Fet en aquesta sessió (2026-10-31)
+
+- **Còpia de seguretat:** `/tmp/traduccio.<epoch>.bak` abans de tocar res (939 línies).
+- **Cobertura verificada:** el llibre primer i el segon estan sencers i proporcionats
+  (ràtios 1,042 i 1,043 respecte de l'original alemany; 37 i 48 cartes). ⚠️
+  `check_completesa.py` dona un fals positiu al «Zweites Buch» (ràtio 0,52) perquè
+  parteix la traducció en un offset equivocat: el desequilibri és del detector, no del text.
+- **89 correccions aplicades** en tres tongades, totes verificades amb recompte previ
+  (1 ocurrència cadascuna) i amb asserts de estructura intacta (mateix nombre de línies
+  i mateixes cometes: 306 « / 340 » — el desequilibri és tipogràfic, del cant d'Ossian
+  que reprèn la citació amb » a cada paràgraf, i ja hi era abans).
+  Eines: `/home/jo/.hermes/cache/scratch/werther_fix_normatiu.py` (62 parells) i
+  `werther_fix_normatiu2.py` (21 parells + diacrítics).
+- **Lèxic i morfologia:** estremordit→estremit, s'esmueixen→s'esmunyen, atragnien→atreien,
+  bitiets→bitllets, Apretto→Estrenyo, descroixar→despenjar, malacarismes→males cares,
+  disgussat→disgustat, triumfaria→triomfaria, esporonàreu→esperonàreu, trapàssat→traspassat,
+  trontolejo→trontollo, jau/jauen→jeu/jeuen, colleixo→cullo, seguo→sec, Aquí segut→assegut,
+  millorassin→milloressin, s'hi arrelan→arrelen, s'hi pon→es pon, gocem→gosem, robéssin→robessin,
+  t'entristeixeixes→t'entristeixes, aquella rectoria «feien d'íntima»→«feia d'íntima»,
+  «esprem»→«espremen», «destinats»→«destinades», «les composo»→«les componc»,
+  «li regalaven»→«li regalimaven», «se m'ha mort».
+- **Concordances i deixa anar:** un cançó→una cançó, una aire tèbia→un aire tebi,
+  un espurna→una espurna, els seus estrebades→les seves, un mica→una mica,
+  el vaste món→el vast món, la sol inconstant→el sol inconstant, El seu cançó→La seva cançó,
+  em salten→em salta, descontent→descontenta, tota la cançó «era dolç»→«era dolça».
+- **Sintaxi:** «L'intent va de salvar el desgraciat que Werther havia fet» → «El seu intent
+  de salvar el desgraciat»; «si un parell d'arbres així s'haguessin al meu pati» → «si hi
+  hagués un parell d'arbres així»; «no hauria de haver» → «no hi hauria d'haver»;
+  «que ja l'estaven avesats» → «que ja hi estaven avesats»; «dels quals en té nou» → «dels
+  quals té nou»; «no l'hi cal» → «no li cal»; «a qui li l'hagués concedit» → «a qui
+  l'hagués concedit»; «No em sabràs greu» → «No et sabrà greu»; «darrera de» → «darrere de»;
+  «clavar-se un ganivet» → «clavar-me un ganivet»; «quan despert de somnis» → «quan em
+  desperto de somnis».
+- **Calcs de l'alemany:** xino-xano→«Allò era grec per a aquell cervell»; «una cara molt
+  afortunada»→«una fesomia molt agraciada»; «va fer saludar el vell»→«va enviar records al
+  vell»; «en la petita cosa»→«en aquelles criatures»; «l'ànima reposava sobre la seva
+  figura»→«estava pendent de»; «Tot el meu cor era ple»→«Tenia el cor ple»; «bosc goteig»→
+  «bosc regalimant»; «em pasturava»→«m'embadalia»; «nasset burleta»→«ganyota burleta».
+- **Dialectalismes:** Mirau-lo/mirau→Mireu-lo/mireu, vares→vas, m'enyor→m'enyoro.
+- **Norma de 2016/2017:** 28 «sóc»→«soc», 7 «Sóc»→«Soc», 4 «vénen»→«venen»,
+  10 «dóna»→«dona» (diacrític suprimit).
+
+## Pendent (motiu pel qual NO es valida)
+
+L'avaluador dona 7,22 / 7,83 / 7,43 en tres passades seguides del mateix text: el jutge
+té una variància d'unes 4 dècimes, així que **no persegueixis el 8,0 amb micro-passades**;
+cal atacar els defectes grossos d'una vegada.
+
+1. **Fidelitat (8.0):**
+   - 26 de maig: «A uns tres quarts d'hora» → «A una hora, aproximadament» (*eine Stunde*).
+   - 1 de juliol: «el seu nét més petit» → «el seu fill més petit» (*Buben*).
+   - 16 de juny: «vaig perdre l'ull» (*kam ich ganz außer mich*) → «vaig quedar fora de mi».
+   - 16 de juny: «atribuït sempre a la frescor del temps» → «que jo sempre havia fet passar
+     per simples llampecs de calor».
+   - 16 de juny: «es plega les butxaques de les mànigues i s'estira un riçol» → «es plega els
+     punys i s'estira la gorgera» (*Manschetten* / *Kräusel*).
+   - Escena final: «Per la sang a la vànova de la butaca» → «al respatller de la butaca»
+     (*Lehne*), i «el projectil li havia travessat el crani» → restaurar «el cervell li havia
+     sortit» (*das Gehirn war herausgetrieben*).
+   - Carta final: «A Ell me'n quedaré» (*Dem will ich's klagen*) → «A Ell m'hi queixaré».
+   - 22 de maig: «tots els mestres d'escola» → «tots els doctíssims mestres d'escola i
+     preceptors» (*Schul- und Hofmeister*).
+   - Falta l'encapçalament «Zur Nachricht» («Per a notícia») abans de la carta del 19 d'abril.
+   - «Edler!» → «Noble!» (ara diu «Noble poeta!», que explicita Klopstock).
+   - Terminologia: *Amtmann* apareix com «administrador del príncep», «administrador S.» i
+     «batlle» → unificar en un sol terme; *Schulze* (15 de setembre) ha de ser diferent.
+   - 9 de maig: el passatge completat a partir de l'edició canònica hauria de portar una nota
+     editorial.
+2. **Veu de l'autor (7.0):** el tractament de Lotte a Werther oscil·la entre «vós» (llibre I)
+   i «vostè» (10 de setembre i tota l'escena del 20 de desembre, *Sie* sempre) → unificar en
+   «vós». Perdre els gal·licismes d'idiòlecte de Werther (*radotieren*, *inkommodieren*,
+   *Deraisonnement*, *Prätension*) neutralitza una capa del personatge → conservar-ne uns
+   quants. Restituir la repetició «martell» de *Gefällt!* (10 de juliol) i el joc
+   *gebildet/verbildet* («els formats — deformats fins al no-res»). «Was man ein Kind ist!»
+   → «Quin infant que és un!» (ara «Que n'és, d'infant!»).
+3. **Fluïdesa (7.5):** queden perfets simples barrejats amb perifràstics dins el mateix
+   paràgraf («m'esperonà», «s'enfonsà», «s'abandonà») → passar-ho a perifràstic. I el
+   lèxic encara rep rèplica cada passada (5.0): val la pena una lectura de dalt a baix amb
+   LanguageTool abans de tornar a avaluar.
+
+## ⚠️ Fals positiu important del detector de calcs
+
+La penalització «SEVERA per calcs» d'`AvaluadorFluidesa` marca com a ablatiu absolut
+**participis de perfet legítims amb objecte directe**: «he vist el desig», «havia acabat el
+llibre», «haguessis vist la teva apoteosi», «n'he fet la silueta», «ha dit la nit abans»,
+«havia fet el que no havia de fer», «haver sentit el seu silenci», «havien vist la tomba».
+**No els reformulis**: són català correcte i la reformulació proposada trencaria el sentit.
