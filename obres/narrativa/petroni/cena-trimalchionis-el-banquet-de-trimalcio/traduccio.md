@@ -51,8 +51,6 @@ Ell s'eixugà la suor amb les mans i digué: «Si sabessis el que m'ha passat a 
 
 ## IX.
 
-## IX.
-
 Com si fos a través d'una boira vaig veure Gitó dret a la vora del camí, i em vaig llançar cap al mateix lloc. En preguntar-li si el nostre germà ens havia preparat alguna cosa per dinar, el noi s'assegué al llit i s'eixugà les llàgrimes que li regalimaven amb el polze. Pertorbat jo per l'actitud del meu germà, li vaig preguntar què havia passat. I ell, lentament i de mala gana, però després que a les pregàries hi afegí també la còlera: «El teu germà o company», digué, «fa una estona ha acudit corrents a la cambra llogada i ha volgut arrabassar-me el pudor. Com que jo cridava, va desembeinar l'espasa i va dir: "Si ets una Lucrècia, has trobat el teu Tarquini."» En sentir això, vaig alçar les mans cap als ulls d'Ascilt i vaig dir: «Què dius, prostitut de paciència femenina, que ni tan sols l'alè te'l tens net?» Ascilt fingí horroritzar-se, i tot seguit, aixecant les mans amb més energia, cridà amb un esforç molt més gran: «No calles, gladiador obscè, que l'arena va acomiadar de la seva ruïna? No calles, assassí nocturn, que ni tan sols aleshores, quan feies el valent, vas lluitar amb una dona honesta, i que de la mateixa manera que ara ets el noi en un hostal, jo vaig ser el germà en un jardí?» —«Tu», vaig dir, «t'has escapat de la conversa del mestre.»
 
 —I jo, home estupidíssim, què havia de fer, quan em moria de gana? ¿Potser escoltar dissertacions, és a dir, vidres trencats i interpretacions de somnis? Ets molt més indigne que jo, per Hèrcules, tu que, per sopar fora de casa, has lloat un poeta.» Així doncs, dissolts en riure des de la baralla més vergonyosa, ens retiràrem amb més calma a tractar la resta dels assumptes. <. . .>
@@ -70,8 +68,6 @@ Aquesta divisió tan precipitada era obra del desig; feia estona que volia desfe
 Després d'haver recorregut amb els ulls tota la ciutat, vaig tornar a la cambreta, i havent-li arrabassat a la fi uns petons de debò, estreny el noi entre els meus braços i gaudeixo d'uns plaers tan feliços que fan enveja. Però encara no havia acabat tot, quan Ascilt s'acostà furtivament a la porta, i havent-ne forçat el forrellat amb tota la seva força, em trobà jugant amb el meu germà. Omplí la cambreta de riures i aplaudiments, em descobrí de sota la capa i digué: «Què feies, germà santíssim? Què? Fas vida de caserna?» I no es limità a les paraules, sinó que desllorigà la corretja del sarró i es posà a fuetejar-me sense contemplacions, afegint-hi encara dites insolents: «Així no s'ha de repartir amb el germà.»
 
 ---
-
-## XII.
 
 ## XII.
 
@@ -105,8 +101,6 @@ Però tan bon punt ens haguérem sadollat amb el sopar que ens havia preparat la
 
 ## XVII.
 
-## XVII.
-
 Mentre nosaltres callàvem encara, sense inclinar-nos ni a l'una ni a l'altra banda, ella mateixa va entrar, acompanyada d'una sola donzella, i asseguda al meu llit va plorar llargament. Ni tan sols aleshores no vam afegir cap paraula, sinó que, atònits, vam esperar que s'esgotessin aquelles llàgrimes preparades per a l'ostentació del dolor. Quan, doncs, aquella pluja tan afectada va cessar, es va descobrir el cap altiu que duia tapat amb el mantell, i amb les mans estretes l'una contra l'altra fins al cruixit dels nusos, digué: «Quina gosadia és aquesta, o on heu après els lladronicis que fins i tot superen les faules? Per la meva fe, em feu llàstima; car ningú no mira impunement allò que no li és lícit de veure. La nostra contrada, en tot cas, és tan plena de divinitats presents, que més fàcilment pots trobar un déu que no pas un home. I no penseu que hagi vingut aquí per venjar-me; em commou més la vostra joventut que no pas el greuge que m'heu fet. Perquè vosaltres, com encara crec, heu comès un crim inexpiable per imprudència. Aquella mateixa nit, turmentada per la pertorbació, vaig agafar un fred tan perillós que temo fins i tot l'embat de la febre terciana. Per això he cercat remei en el somni, i se m'ha manat que us busqués i que alleugerís l'atac de la malaltia amb la subtilesa que m'ha estat indicada. Però no em preocupa tant el remei; car un dolor més gran bull al fons del pit, que m'aboca fins a la necessitat de la mort: que vosaltres, empesos per la llicència juvenil, no divulgueu el que heu vist al santuari de Priap, i no traieu a la llum del poble els designis dels déus. Estenc, doncs, les mans obertes vers els vostres genolls, i us demano i us suplico que no feu befa ni riota dels ritus nocturns, i que no vulgueu trair els secrets de tants anys, que amb prou feines coneixen mil persones.»
 
 ## XVIII.
@@ -129,8 +123,6 @@ Tot havia ressonat amb un riure de farsa, mentre nosaltres ignoràvem quin canvi
 «Us ho prego, senyora», vaig dir, «si teniu preparat alguna cosa de més greu, acabeu-ho d'una vegada: perquè no hem comès cap crim tan gran que mereixem morir entre turments.» L'esclava, que s'anomenava Psique, estengué amb cura una manta al terra. Estimulà les meves parts, ja glaçades per mil morts. Ascilte s'havia cobert el cap amb el mantell, advertit, és clar, que és perillós immiscir-se en els secrets dels altres. L'esclava tragué del pit dues cintes i amb l'una ens lligà els peus, amb l'altra les mans. <. . .>
 
 Ascilte, ja exhaurit el fil de les seves facècies: «I jo, digué, no sóc digne de beure?» L'esclava, delatada pel meu riure, picà de mans i digué: «T'ho he servit, sí: però tu sol, noi, t'has begut tanta medicina.» — «Ah, és així?», digué Quartil·la, «Encòlpius s'ha begut tot el que hi havia de sajolida?» I es commogué de costat amb un riure no gens indecent. Ni tan sols Gitó no pogué reprimir el riure al final, sobretot quan la noieta li envaí el coll i donà al noi, que no es resistia, una infinitat de petons.
-
-## XXI.
 
 ## XXI.
 
@@ -192,8 +184,6 @@ Mentre admiràvem, doncs, aquells luxes, s'acostà corrents Menelau: «Aquí és
 
 ## XXVIII.
 
-## XXVIII.
-
 Seria llarg de recollir-ho tot un per un. Així, doncs, entràrem als banys i, escalfats per la suor, en un tres i no res passàrem a la piscina freda. Trimalció, mentrestant, cobert d'ungüent, s'eixugava no pas amb tovalles de lli, sinó amb mantes fetes de la llana més suau. Tres massatgistes, davant seu, bevien Falern, i com que en barallar-se'n abocaven força, Trimalció deia que era ell qui els en brindava. D'allí, embolcallat en una capa de llana peluda de color escarlata, fou pujat a una llitera precedida per quatre portadors amb guarniments de gala i per un carruatge de mà on anava el seu preferit: un noi vell, llaganyós, més lleig que el seu amo Trimalció. Mentre, doncs, se l'emportaven, un músic s'acostà al seu cap amb unes flautes molt petites i, com si li digués alguna cosa a cau d'orella en secret, li anà cantant durant tot el trajecte.
 
 El seguírem nosaltres, ja farts de meravelles, i amb Agamèmnon arribàrem a la porta, al muntant de la qual hi havia enganxat un cartell amb aquesta inscripció:
@@ -201,8 +191,6 @@ El seguírem nosaltres, ja farts de meravelles, i amb Agamèmnon arribàrem a la
 TOT ESCLAU QUE SURTI FORA SENSE ORDRE DE L'AMO REBRÀ CENT ASSOTS.
 
 A l'entrada mateixa hi havia el porter, vestit de verd, cenyit amb un cinturó color cirera, que pelava pèsols en una safata de plata. Per damunt del llindar penjava una gàbia daurada on una garsa de colors saludava els qui entraven.
-
-## XXIX.
 
 ## XXIX.
 
@@ -228,15 +216,11 @@ Tanmateix, van portar els entrants, ben sumptuosos; car ja s'havien reclinat tot
 
 ## XXXII.
 
-## XXXII.
-
 Enmig d'aquests refinaments ens trobàvem quan Trimalció fou portat en processó al so d'una simfonia i, dipositant-se entre coixinets minúsculs, arrencà el riure als desprevenits. Duia, en efecte, el cap afaitat cobert per un mantell de color escarlata, i al voltant del coll, carregat de roba, havia deixat caure una tovallola de franja ampla amb borles penjant d'un costat i de l'altre. Duia també al dit petit de la mà esquerra un anell gran dauradís, i a l'última falange del dit següent, un altre de més petit que, al meu parer, era d'or pur, però tot ell sembrat d'estreletes de ferro soldades. I per no limitar-se a exhibir tan sols aquestes riqueses, descobrí el braç dret, adornat amb una polsera d'or i un cercle d'ivori unit per una làmina resplendent.
 
 Mentre s'escurava les dents amb un escuradents de plata, digué: «Amics, encara no em venia de gust venir al triclini, però per no fer-vos esperar més amb la meva absència, m'he privat de tot plaer. Permeteu-me, però, que acabi la partida.» El seguia un noi amb un tauler de fusta de terebint i fitxes de cristall, i vaig reparar en el detall més refinat de tots: en lloc de peces blanques i negres, feia servir denaris d'or i de plata.
 
 Mentrestant, mentre ell consumia entre jugada i jugada tots els acudits dels teixidors del món, ens portaren als que encara érem als entrants una safata de servei amb un cistell, dins del qual hi havia una gallina de fusta amb les ales esteses en cercle, tal com solen estar les que coven els ous. S'hi acostaren de seguida dos esclaus i, enmig de l'estrèpit de la música, es posaren a remenar la palla; tot seguit n'extreien ous de paó i els repartien entre els comensals. Trimalció girà la mirada cap a aquesta escena i digué: «Amics, he manat que posessin ous de paó sota la gallina. I, per Hèrcules, temo que ja estiguin fecundats. Provem, però, si encara es poden xuclar.» Agafàrem unes culleres que pesaven no menys de mig lliure, i trencàrem uns ous fets de pasta de farina gruixuda. Jo gairebé vaig llençar la meva part, perquè em semblava que ja s'havia format un pollet. Però en sentir un comensal veterà dir: «Aquí hi ha d'haver alguna cosa bona», vaig continuar escorcollant la closca amb la mà i hi vaig trobar una becada molt grassa envoltada d'un rovell amanit amb pebre.
-
-## XXXIV.
 
 ## XXXIV.
 
@@ -252,8 +236,6 @@ Visquem, doncs, mentre ens és donat de viure bé.
 
 ## XXXV.
 
-## XXXV.
-
 A l'elogi seguí un plat que, a dir veritat, no era tan gran com s'esperava, però la novetat girà els ulls de tothom. Era una safata de servei rodona amb dotze signes del zodíac disposats en cercle, i damunt de cadascun el cuiner havia col·locat un menjar propi i adient a la matèria: damunt l'Àries, cigrons de moltó; damunt el Taure, un tall de vedella; damunt els Bessons, testicles i ronyons; damunt el Cranc, una corona; damunt el Lleó, una figa africana; damunt la Verge, una matriu estèril; damunt la Balança, una balança de la qual penjaven, d'un costat, un pastís de formatge, i de l'altre, un de mel; damunt l'Escorpí, un peixet de mar; damunt el Sagitari, un ocell de dos ulls; damunt el Capricorn, una llagosta de mar; damunt l'Aquari, un oca; damunt els Peixos, dos molls. Al mig, un tros de gespa amb herbes retallades sostenia un rusc de mel. Un noi egipci feia la volta amb pa en un forn de plata. &lt;...&gt; I ell mateix, amb una veu horripilant, arrencà un cantarellat de la mímica del Làser. Com que ens acostàrem als menjars tan vulgars amb una certa tristesa, Trimalció digué: «Us aconsello que sopem; això és el que mana el sopar.»
 
 Dit això, quatre servents van córrer ballant al so de la música i van retirar la part superior de la safata de servei. Fet això, vam veure a sota aviram i peus de porc i una llebre al mig, guarnida amb ales de manera que semblava Pègasi. Vam notar també, als angles de la safata de servei, quatre Marsies, de les botes dels quals rajava salsa de peix (garum) amb pebre sobre uns peixos que nedaven com en un canal. Tots aplaudim, amb el servei que havia donat el primer, i ens hi acostem rient davant d'aquelles coses tan exquisides. Trimalció, no menys content amb aquell procediment, digué: «Trinxa!» Va avançar de seguida el trinxador i, gesticulant al so de la música, va tallar el menjar de tal manera que hauries dit que era un gladiador de carro lluitant al so d'un orgue hidràulic. Trimalció, tanmateix, no parava de repetir amb veu molt pausada: «Trinxa! Trinxa!» Jo, sospitant que aquella paraula tan repetida amagava algun joc d'enginy, no em vaig avergonyir de preguntar-ho al qui jeia al meu costat. I ell, que havia presenciat aquella mena de jocs més d'una vegada, em digué: «Veus aquell que trinxa el menjar? Es diu Carpi. Així, cada vegada que diu "trinxa", amb la mateixa paraula el crida i li mana.»
@@ -261,8 +243,6 @@ Dit això, quatre servents van córrer ballant al so de la música i van retirar
 No hi ha text llatí per traduir en el fragment marcat com `## XXXVII.` —el bloc de codi és buit. Proporciona el text llatí del capítol XXXVII i el traduiré de seguida.
 
 No vaig poder tastar res més, però em vaig girar cap a ell per treure'n tota la informació possible, i vaig començar a buscar conversa de lluny, preguntant-li qui era aquella dona que anava d'un cantó a l'altre. «La dona de Trimalció», va dir, «s'anomena Fortunata, i mesura els diners a modis. I fa no res, qui era? Perdona'm el teu geni, no hauries volgut acceptar pa de la seva mà. Ara, sense saber com ni per què, ha pujat al cel i és el tot-i-res de Trimalció. En resum, si a plena migdia ella li diu que és fosc, ell s'ho creurà. Ell mateix no sap el que té, de tan ric que és; però aquesta lloba ho preveu tot, i on menys t'ho penses. És austera, sobria, de bon consell: ja veus quant d'or porta a sobre. Ara bé, té mala llengua, és una garsa de coixí. A qui estima, l'estima; a qui no estima, no l'estima. El mateix Trimalció té finques fins on volen els milans, diners a caramulls. A la cambra del seu porter hi ha més plata acumulada que la que qualsevol altre té en tota la seva fortuna. I la servitud — ai, ai! — per Hèrcules que no crec que ni la desena part conegui el seu amo. En resum, a qualsevol d'aquests babaus el posarà en un full de ruda.»
-
-## XXXVIII.
 
 ## XXXVIII.
 
@@ -296,8 +276,6 @@ Dama, doncs, va ser el primer a demanar una copa gran i digué: «El dia no és 
 
 ## XLII.
 
-## XLII.
-
 Seleucos va agafar el fil de la conversa i digué: «Jo no em banyo cada dia; el bany és com un bataner: l'aigua té dents, i el cor se'ns va fonent dia a dia. Però quan m'he cobert l'estómac amb una tassa de vi dolç, li dic a la freda que se'n vagi a fer punyetes. A dir veritat, avui no he pogut banyar-me; és que he anat a un enterrament. Un home excel·lent, el bon Crisant ha exhalit l'ànima. Fa quatre dies, quatre dies, em va cridar. Em sembla que encara hi estic parlant, amb ell. Ai, ai! Anem per aquí com bótes inflades. Valeu menys que les mosques. Elles, almenys, tenen alguna virtut; nosaltres no valem més que bombolles. I si no hagués estat tan abstinent! Cinc dies sense posar-se ni una gota d'aigua a la boca, ni una engruna de pa. I tot i així se n'ha anat a fer companyia als morts. Els metges l'han perdut, o millor dit, el destí advers; perquè el metge no és altra cosa que un consol per a l'ànima. Però el van enterrar com cal, en un bon llit de mort, amb bones estovalles. El plany va ser magnífic —va alliberar uns quants esclaus— tot i que la dona el va plorar de mala gana. I si no l'hagués tractada tan bé! Però la dona que és dona, és de la raça dels milans. No cal fer cap bé a ningú; és com si ho tiressis a un pou. Però un amor antic és com un càncer.»
 
 El text original del capítol XLIII és buit —només conté l'encapçalament sense cos de text. No hi ha res a traduir.
@@ -315,8 +293,6 @@ El text original del capítol XLV no ha estat inclòs en el missatge —només a
 Podries enganxar el text llatí del capítol XLV que vols que tradueixi?
 
 — [1] Et demano, digué Equió el drapaire, parla millor. [2] «Ara bé, ara malament», diu el pagès que havia perdut el porc variat. El que avui no és, demà serà: així s'empeny la vida. [3] Per Hèrcules, no es pot dir que hi hagi pàtria millor, si tingués gent. Però passa per moments difícils, i no és l'única. No hem de ser tan delicats; a tot arreu el cel és a mig camí. [4] Si haguessis estat en un altre lloc, diuries que aquí els porcs caminen ja cuinats. I mira que tindrem un espectacle excel·lent d'aquí a tres dies, en dia de festa; no una companyia de gladiadors de llençar, sinó molts lliberts. [5] I el nostre Tit té un gran cor, i és un cap calent. O una cosa o l'altra, sigui com sigui. [6] Perquè jo li sóc amic de casa, i no és home de mitges tintes. Donarà ferro de primera, sense fugida, la carnisseria al mig, perquè l'amfiteatre ho vegi. I té amb què. Li han deixat trenta milions de sestercis: el seu pare va morir en bona hora. Si en gasta quatre-cents mil, no ho notarà al patrimoni, i serà recordat per sempre. [7] Ja té uns quants Manis i una dona lluitadora de carro i l'administrador de Glicó, que va ser sorprès mentre s'entretenia amb la seva mestressa. [8] Veuràs la baralla del públic entre els gelosos i els enamoradissos. Però Glicó, home de quatre quartos, va llançar l'administrador a les feres. Això és trair-se a si mateix. Quin pecat havia comès l'esclau, si va fer el que va ser forçat a fer? Més mereixia ella que el toro la llancés pels aires. Però qui no pot amb l'ase, pega a la bast. [9] I què pensava Glicó, que la filla d'Hermògenes acabaria mai bé? Aquell era capaç de retallar les ungles a un milà en ple vol; la serp no para corda. Glicó, Glicó s'ha buscat el que li toca; i mentre visqui, portarà la marca, i no l'esborrarà ningú tret de l'Orco. Però cadascú peca per ell mateix. [10] Però m'ensuma que la Mamea ens donarà un àpat, dos denaris per a mi i els meus. Si ho fa, li arrabasarà a Norbà tot el favor. [11] Has de saber que aquest guanyarà a veles desplegades. I a dir veritat, què ens ha fet de bo aquell? Va donar gladiadors de quatre rals, ja decrèpits, que si els haguessis bufat haurien caigut; ja n'he vist de millors entre els lluitadors de feres. Va matar genets de llum de llàntia; hauries dit que eren galls de corral: un era un garanyó, l'altre coixejava, el tercer era mort per mort, amb els tendons tallats. [12] Un sol hi havia de certa vàlua, el traci, i aquell mateix va lluitar a la veu de comandament. Al cap i a la fi, tots van ser esquarterats després; tant és, de la gran multitud havien rebut el «Que els portin»: pura fugida, tot plegat. [13] «Tanmateix, diu, t'he donat un espectacle — i jo t'aplaudeixo.» Fes comptes, i et dono més del que he rebut. Una mà renta l'altra.
-
-## XLVI.
 
 ## XLVI.
 
@@ -357,8 +333,6 @@ I ell mateix, amb les mans alçades per damunt del front, imitava l'histrió Sir
 I ben bé va interrompre les ganes de ballar l'actuari, que va llegir com si fossin les actes de la Ciutat: «Set dies abans de les calendes de sextil: a la finca de Cumes, propietat de Trimalció, han nascut trenta nens i quaranta nenes; s'han traslladat al graner cinc-cents mil modis de blat procedents de l'era; cinc-cents bous han estat domats. El mateix dia: l'esclau Mitridates ha estat crucificat per haver maleït el geni del nostre Gai. El mateix dia: s'han retornat a la caixa cent milions de sestercis que no havien pogut ser invertits. El mateix dia: s'ha declarat un incendi als jardins de Pompeia, originat a la casa del majordom Nasta.» —I bé —digué Trimalció—, quan em van vendre els jardins de Pompeia? —L'any passat —respongué l'actuari—, i per això encara no han entrat en els comptes. Trimalció s'encengué de còlera i exclamà: «Qualsevol finca que em sigui venuda, si no en tinc notícia abans de sis mesos, prohibeixo que s'inscrigui en els meus comptes.» Ja es llegien també els edictes dels edils i els testaments dels guardes forestals, en els quals Trimalció era desheretat amb tot un elogi; ja els noms dels majordoms, i el d'una lliberta repudiada sorpresa en el llit d'un banyista per l'inspector; ja l'administrador del vestíbul relegat a Baies; ja l'administrador posat en judici, i una causa instruïda entre els cambrers.
 
 Finalment van arribar els acròbates. Un pallasso sense gràcia es va plantar amb una escala i va manar a un noi que ballés per els graons i al capdamunt fes números, que travessés cercles de foc i sostingués una àmfora amb les dents. Trimalció era l'únic que s'admirava d'aquelles coses, i deia que era un art ingrat; que, per la seva banda, dues eren les coses en la vida humana que veia amb més gust: els acròbates i els tocadors de corn; la resta, animals, músics, bajanades pures. «Perquè fins i tot comediants havia comprat», digué, «però vaig preferir que fessin atel·lana, i al meu flautista li vaig manar que cantés en llatí.»
-
-## LIV.
 
 ## LIV.
 
@@ -408,8 +382,6 @@ Després d'aquestes paraules, Gitó, que estava dret als seus peus, deixà anar 
 «Qui de nosaltres? Vinc de lluny, vinc d'ample: desfés-me.»
 
 Et diré jo qui de nosaltres corre i no es mou del lloc; qui de nosaltres creix i es fa més petit. Corres, t'esblaimaes, t'afanyes, com un ratolí en un orinal. Doncs o calla o no molestis algú millor que tu, que no et considera nat, tret que creguis que m'importin els anells de boix que has robat a la teva amiga. Que Ocupe em sigui propici! Anem al fòrum i demanem diners a crèdit: ja veuràs que aquest ferro té paraula. Vah, bona cosa és la guineu mullada! Tant de bo em vagi bé i tant de bo mori feliç com el poble jura per la meva mort, si no t'he perseguit arreu amb la toga girada del revés. Bona cosa és també aquell que t'ensenya tot això: un babau, no pas un mestre. Nosaltres ho vam aprendre d'una altra manera. Perquè el mestre deia: «Teniu les vostres coses a bon recapte? Dret a casa. Compte de mirar enrere, compte de maleir el qui és més gran.» Però ara tot és un garbuix: ningú no val dos duros. Jo, que em veus així, dono gràcies als déus pel meu ofici.»
-
-## LIX.
 
 ## LIX.
 
@@ -533,8 +505,6 @@ Després d'aquest llamp, Habines va començar a demanar-li que deixés d'estar e
 
 ## LXXVI.
 
-## LXXVI.
-
 «Per altra banda, com volen els déus, vaig fer-me l'amo de la casa, i vet aquí que vaig captivar el cervell de l'amo mateix. Què us he de dir? Em va fer cohereu del Cèsar, i vaig rebre un patrimoni de rang senatorial. Però a ningú no li basta mai res. Em va entrar la dèria dels negocis. Per no entretenir-vos gaire, vaig fer construir cinc vaixells, els vaig carregar de vi —que aleshores valia com l'or— i els vaig enviar a Roma. Hauríeu dit que ho havia ordenat jo expressament: tots els vaixells van naufragar. Fet real, no cap faula. En un sol dia, Neptú em va engolir trenta milions de sestercis. Creieu que em vaig enfonsar? Per Hèrcules, aquella pèrdua no em va saber ni a res, com si no hagués passat. En vaig fer construir d'altres, més grans, millors i amb més sort, de manera que tothom em digués home de coratge. Ja se sap: vaixell gran, gran valentia. Els vaig tornar a carregar de vi, llard, faves, perfums i esclaus. Aquí Fortunata va fer una cosa ben noble: va vendre tot l'or que tenia, tota la roba, i em va posar a la mà cent monedes d'or. Aquell va ser el llevat de la meva fortuna. De pressa s'acompleix allò que volen els déus. En un sol viatge vaig arrodonir deu milions de sestercis. De seguida vaig rescatar totes les finques que havien estat del meu patró. Vaig construir una casa, vaig comprar esclaus per vendre, animals de càrrega; tot allò que tocava creixia com un bresc de mel. Quan vaig començar a tenir més del que té tot el meu país, vaig aixecar la mà del taulell: em vaig retirar dels negocis i vaig començar a prestar diners als lliberts. I a dir veritat, quan ja no volia continuar amb els negocis, em va encoratjar un astròleg que havia vingut per casualitat a la nostra colònia, un grecàs de nom Serapa, conseller dels déus. Em va dir fins i tot coses que jo havia oblidat; me les va desgranar totes fil per randa; coneixia les meves entranyes; gairebé l'únic que no em va dir era què havia sopat el dia abans. Hauríeu pensat que havia viscut sempre amb mi.»
 
 Ella, encantada, va riure amb una dolçor tal que em va semblar veure la lluna plena traient el rostre per damunt dels núvols. Tot seguit, modulant la veu amb els dits: «Si no et fa fàstic, va dir, una dona ben endreçada que enguany ha conegut home per primera vegada, et presento, oh jove, una germana. Tens un germà, és cert —car no em va saber greu d'informar-me'n—, però, qui t'impedeix d'adoptar també una germana? Vinc pel mateix camí. Tan sols digna't de reconèixer el meu petó quan et plagui.» «Al contrari, vaig dir jo, et prego per la teva bellesa que no et faci fàstic d'admetre un foraster entre els teus adoradors. Trobaràs en mi un devot, si et deixes adorar. I perquè no em jutgis d'arribar de franc a aquest temple d'Amor, et regalo el meu germà.» «Com? va dir ella. Em regales aquell sense qui no pots viure, dels petons del qual depens, que tu estimes de la mateixa manera que jo et vull a tu?» Mentre deia aquestes mateixes paraules, amb tanta gràcia conciliava la veu de qui parlava, un so tan dolç acaronava l'aire que havia penetrat, que hauries cregut sentir cantar entre les brises la concòrdia de les Sirenes. Així doncs, mentre jo romania meravellat, i una llum no sé quina resplendia per a mi més clara que tot el cel, em va plaure preguntar el nom de la deessa. «Doncs bé, va dir, no et va dir la meva serventa que em dic Circe? No soc pas filla del Sol, ni la meva mare, quan li va plaure, va aturar el curs del món que s'escolava. Tanmateix, tindré de què agrair al cel, si els destins ens uneixen. Més encara: ja no sé quin déu actua en els meus pensaments silenciosos. I no és sense motiu que Circe estima Polieni: entre aquests noms sempre s'alça una gran flama. Pren, doncs, el meu abraç, si et plau. I no hi ha cap motiu per témer algun curiós: el germà és lluny d'aquest lloc.» Digué això Circe, i, estrenyent-me entre uns braços més tous que les plomes, em va conduir a terra, coberta d'herba variada.
@@ -571,8 +541,6 @@ La Crisís va entrar a la meva cambra i em lliurà les tauletes de la seva mestr
 
 ## CXXX.
 
-## CXXX.
-
 «POLIENOS A CIRCE, SALUT. Confesso, senyora, que he pecat moltes vegades; car sóc home i encara jove. Però mai fins avui no havia delinquit fins a la mort. Tens davant teu un reu que s'admet culpable: qualsevol cosa que ordenis, m'ho he merescut. He comès traïció, he mort un home, he profanat un temple: per aquests crims, busca el càstig. Si et plau matar-me, vinc amb la meva espasa; si et satisfan els assots, corro nu davant la meva senyora. Recorda tan sols una cosa: no he pecat jo, sinó els instruments. Soldat preparat, no tenia armes. Qui ho hagi pertorbat, no ho sé. Potser l'ànim s'avançà a la lentitud del cos; potser, mentre ho desitjava tot alhora, vaig consumir el plaer en el temps. No trobo allò que vaig fer. Em manes, però, que em guardi de la paràlisi: com si pogués fer-se encara més gran la que ja m'ha pres allò amb què fins i tot a tu podia posseir. El resum de la meva disculpa és aquest: et satisfaré, si em permets esmenar la culpa.»
 
 Acomiadada Crísida amb semblant promesa, em vaig ocupar amb tota diligència d'aquell cos tan perjudicial: vaig renunciar al bany i em vaig untar amb una mica d'oli; tot seguit em vaig alimentar amb viandes més consistents —és a dir, bulbs i caragols sense brou— i vaig beure el vi amb parsimònia. Després, abans de dormir, em vaig serenar amb un passeig molt lleuger i vaig entrar a la cambra sense Gitó. Tan gran era la meva preocupació per refer-me, que temia que el meu germà em sacsegés el costat.
@@ -593,8 +561,6 @@ i la Procne urbana, que, escampades per les herbes
 i les violes tendres, conreaven els seus camps amb el cant.
 
 <. . .> Ella hi jeia, relaxada, amb el coll de marbre sobre el llit daurat, i colpejava l'aire tranquil amb una branca de murta florida. Així que em va veure, es va ruboritzar una mica, recordant sens dubte l'ofensa del dia anterior; després, quan tothom es va retirar i em vaig asseure al seu costat seguint el seu gest d'invitació, va posar una branca davant dels meus ulls i, com si hi hagués una paret entremig, va agafar més atreviment: «Què passa, paralític? Avui has vingut sencer del tot?» — «Pregunta'm», vaig dir jo, «en lloc de posar-ho a prova.» I, llançant-me amb tot el cos a la seva abraçada, m'aboco als seus petons sense encanteris fins a la sacietat. <. . .>
-
-## CXXXII.
 
 ## CXXXII.
 
@@ -629,8 +595,6 @@ No hi ha res més fals que la nècia persuasió dels homes, ni res més inepte q
 Acabada aquesta declamació, vaig cridar Gitó i li vaig dir: «Explica'm, germà, però amb la teva paraula: aquella nit que Ascilt te'm va sostreure, va vetllar fins a cometre una injúria, o es va acontentar amb una nit casta i sense res?» El noi es va tocar els ulls i va jurar amb les paraules més solemnes que Ascilt no li havia fet cap violència.
 
 <. . .> i posant el genoll al llindar, vaig suplicar així la divinitat que m'era adversa:
-
-## CXXXIII.
 
 Companya de les nimfes i de Bacus, a qui la bella Dione atorgà el seu poder en els boscos opulents, a qui obeeix la cèlebre Lesbos i la verdejant Tasos, a qui adora el Lidus de set corrents i li erigeix temple a les seves Hipepis: vine aquí, tutora de Bacus i delit de les Dríades, i acull les meves pregàries tímides. No vinc banyat en sang funesta, no he estès la mà impietosa contra els temples com un enemic sacríleg, sinó que, pobre i esgotat per la misèria, vaig cometre la falta sense posar-hi tot el cos. Qui peca en la indigença, menys culpable és. Amb aquesta súplica, t'ho demano, alleugereix la meva ànima i perdona la falta menor, i quan algun dia l'hora de la fortuna em somrigui, no deixaré que la teva glòria resti sense honor. Anirà als teus altars, oh Sagrada, el boc, pare del ramat; anirà als teus altars el cornúpeta i la cria de la truja queixosa, i la víctima de llet. L'humor d'enguany escumarà a les pàteres, i la joventut embriagada farà tres vegades el tomb exultant al voltant del santuari."
 
@@ -729,8 +693,6 @@ Prou paraules: demana el que vulguis amb els diners a la mà,
 
 ## CXXXVIII.
 
-## CXXXVIII.
-
 Enòtea treu un fal·lus de cuir que, un cop untat d'oli, pebre mòlt i llavor d'ortiga triturada, comença a introduir-me a poc a poc per l'anus. Aquella vella crudelíssima m'esquitxa tot seguit les parts amb suc de dona. Barreja suc de morritort amb abrònec i, havent-me ruixat els engonals, agafa un manat d'ortiga verda i es posa a colpejar-me tot el que hi ha per sota del melic amb mà pausada. <. . .>
 
 Malgrat que les velletes estaven dissoltes pel vi pur i la luxúria, intenten el mateix camí i, havent-me perseguit fugitiu uns quants carrers, criden: «Atureu el lladre!» Me'n vaig escapar, però amb tots els dits ensagnats en la precipitada fugida. <. . .>
@@ -757,8 +719,6 @@ Vaig començar a preguntar al meu Gitó si algú m'havia buscat. «Ningú, avui�
 Encara no havia acabat el meu lament quan va irrompre Crisi i es va llançar sobre mi amb una abraçada efusivíssima: «Et tinc», va dir, «tal com esperava: tu ets el meu anhel, tu el meu plaer; mai no apagaran aquest foc, si no l'extingiu amb sang.» <. . .>
 
 Un dels esclaus més novells d'Eumolp va arribar de cop i va assegurar-me que el seu amo estava furiós amb mi perquè ja feia dos dies que faltava al meu deure. Faria bé, doncs, de preparar alguna excusa adequada: difícilment podia ser que la ràbia d'un home irat s'assossegués sense cops. <. . .>
-
-## CXL.
 
 ## CXL.
 
