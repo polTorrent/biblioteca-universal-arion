@@ -70,7 +70,18 @@ JSON parsejable; cal llegir-la amb prudència.
    *(Revisat 30/10: 142 línies amb guió, 60 «—va dir» dins les cometes i ~45
    «», va dir X,» d'acotació exterior. Les acotacions exteriors són català
    correcte quan la citació s'ha acabat; el que cal unificar és el guió intern
-   quan la parla continua. No s'ha tocat encara.)*
+   quan la parla continua.)*
+   → **FET (2026-11-03):** 21 parlaments que anaven entre cometes amb
+   l'atribució a dins («I com anar? —va dir X.») passats a guió llarg
+   (`—I com anar? —va dir X.`), amb coma o punt segons que la parla continuï o
+   no, i amb el » de tancament suprimit quan la parla era la mateixa. Capítols
+   afectats: 2, 9, 13, 26-29, 34. S'han deixat en «» només les parles
+   introduïdes per dos punts dins d'una frase de narració (`… va dir a X: «…»`),
+   que és català correcte. Comprovat: 4.400 línies (igual), 154 línies de
+   diàleg amb guió (abans 141), 0 `[ERROR:`, cap resta d'atribució dins de
+   cometes tret de les dues parles encadenades després dels dos punts;
+   `pre_supervisio --no-llm` → SUPERVISAR, cobertura 103,7 %, cap error.
+   Còpia de seguretat a `/tmp/pancha.traduccio.*.bak`.
 3. **Registre:** «Fotem el camp», «merder», «Puta» conviuen amb prosa culta.
    L'original té col·loquialismes deliberats (*vamoose*, *mumpsimus*), però cal
    decidir si es mantenen o es modulen, i fer-ho de manera uniforme.

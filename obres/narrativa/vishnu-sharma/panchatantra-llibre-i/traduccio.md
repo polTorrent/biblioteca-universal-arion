@@ -658,7 +658,7 @@ i de tota la resta, ja se sap bé.
 
 «Per això dic que no ens hem de torbar per un simple soroll.»
 
-«Però —va dir Rovell— els meus seguidors estan espantats i volen fugir. Com puc, doncs, reforçar la meva determinació?»
+—Però —va dir Rovell—, els meus seguidors estan espantats i volen fugir. Com puc, doncs, reforçar la meva determinació?
 
 I Víctor va respondre: «Senyor, ells no en tenen la culpa. Els servents s'assemblen al senyor. Ja coneixeu el proverbi:
 
@@ -669,7 +669,7 @@ la virtut que hi posa qui se'n serveix.
 
 Armeu-vos, doncs, de coratge i espereu en aquest lloc fins que jo torni, quan hagi esbrinat quina mena de criatura és. Aleshores feu allò que us sembli convenient.»
 
-«Com! —va dir Rovell—. Tens prou coratge per anar-hi?»
+—Com! —va dir Rovell—. Tens prou coratge per anar-hi?
 
 I Víctor va respondre: «Quan el senyor mana, el bon servent no fa cap diferència entre “possible” i “impossible”. Com diu el proverbi:
 
@@ -1336,11 +1336,11 @@ tot es pot fer i tot matar,
 si els mortals tenen prou enginy;
 i jo, el meu, l'empro amb seny.»
 
-Després d'aquestes reflexions, va dir a Orella-de-Punxa: «Amic Orella-de-Punxa, l'amo no té res de bo per menjar i es mor de gana. Si l'amo se'n va, la nostra mort també és segura. Tinc, doncs, una proposta que et convé a tu i a l'amo. Escolta-m'ho amb atenció.» «Amic —va dir Orella-de-Punxa—, afanya't a dir-me-la, i faré sense dubtar el que em diguis. A més, qui serveix el seu amo es guanya el mèrit de cent bones obres.»
+Després d'aquestes reflexions, va dir a Orella-de-Punxa: «Amic Orella-de-Punxa, l'amo no té res de bo per menjar i es mor de gana. Si l'amo se'n va, la nostra mort també és segura. Tinc, doncs, una proposta que et convé a tu i a l'amo. Escolta-m'ho amb atenció.» —Amic —va dir Orella-de-Punxa—, afanya't a dir-me-la, i faré sense dubtar el que em diguis. A més, qui serveix el seu amo es guanya el mèrit de cent bones obres.
 
 I Astut va dir: «Amic, ofereix el teu cos a un interès del cent per cent, de manera que en rebis un de doble i l'amo pugui allargar la seva vida.» En sentir aquesta proposta, Orella-de-Punxa va dir: «Si és possible, amic meu, el meu cos s'hi dedicarà. Digues a l'amo que cal fer-ho així. Només hi poso una condició: que es demani al Déu de la Mort que es faci garant del tracte.»
 
-Una vegada decidit, tots tres van anar a trobar el lleó, i Astut va dir: «Senyor, avui no hem trobat res, i el sol sagrat ja gairebé es pon.» En sentir-ho, el lleó va caure en un profund abatiment. Astut va continuar: «Senyor, el nostre amic Orella-de-Punxa fa aquesta proposta: “Si invoqueu el Déu de la Mort perquè es faci garant del tracte, i me'l torneu amb un interès del cent per cent, jo us donaré el meu cos.”» «Amic —va respondre el lleó—, és un acte bellíssim. Que sigui com dius.» Un cop tancat el tracte, el lleó va abatre Orella-de-Punxa d'un cop de pota, el llop i el xacal li van esquinçar el cos, i el camell va morir.
+Una vegada decidit, tots tres van anar a trobar el lleó, i Astut va dir: «Senyor, avui no hem trobat res, i el sol sagrat ja gairebé es pon.» En sentir-ho, el lleó va caure en un profund abatiment. Astut va continuar: «Senyor, el nostre amic Orella-de-Punxa fa aquesta proposta: “Si invoqueu el Déu de la Mort perquè es faci garant del tracte, i me'l torneu amb un interès del cent per cent, jo us donaré el meu cos.”» —Amic —va respondre el lleó—, és un acte bellíssim. Que sigui com dius. Un cop tancat el tracte, el lleó va abatre Orella-de-Punxa d'un cop de pota, el llop i el xacal li van esquinçar el cos, i el camell va morir.
 
 Aleshores Astut va pensar: «Com me les enginyaré per menjar-me'l tot sol?» Amb aquest pensament, va veure que el lleó tenia el cos tacat de sang i va dir: «Senyor, heu d'anar al riu a rentar-vos i a retre culte als déus, mentre jo em quedo aquí amb Cara-de-Carn per vigilar les provisions.» En sentir-ho, el lleó se'n va anar al riu.
 
@@ -2280,7 +2280,7 @@ El xacal a la baralla dels moltons, . . . .
 
 i la resta.»
 
-«Doncs bé —va dir Descarat—, les coses són així; què hem de fer, tu i jo?»
+—Doncs bé —va dir Descarat—, les coses són així; què hem de fer, tu i jo?
 
 I Víctor va respondre: «Fins i tot així, se m'acudirà alguna idea que m'ensenyi com separar Vivaç del rei. A més, el nostre senyor Rovell ha caigut en un vici greu. Perquè:
 
@@ -2440,20 +2440,20 @@ tan bon punt l'han avisat:
 val més mostrar-ho a l'enemic
 amb fets, i no amb un crit.»
 
-«Al capdavall —va dir Rovell—, és un rosegaherba. Jo sóc carnívor. Com em pot fer mal?»
-«Justament —va dir Víctor—. Ell és un rosegaherba. El meu senyor i rei és carnívor. Ell és menjar, i el meu senyor i rei es cruspeix el menjar. Tot i això, si el tipus no pot fer mal pels seus propis mitjans, n'engrescarà un altre perquè ho faci. Com diu la dita:
+—Al capdavall —va dir Rovell—, és un rosegaherba. Jo sóc carnívor. Com em pot fer mal?
+—Justament —va dir Víctor—. Ell és un rosegaherba. El meu senyor i rei és carnívor. Ell és menjar, i el meu senyor i rei es cruspeix el menjar. Tot i això, si el tipus no pot fer mal pels seus propis mitjans, n'engrescarà un altre perquè ho faci. Com diu la dita:
 
 El beneit, dèbil i roí,
 sap amb quina eina ferir:
 la pedra esmola l'espasa,
-però no talla ni un fil.»
+però no talla ni un fil.
 
-«I com pot ser, això? —va dir el lleó.» I Víctor va respondre: «Doncs perquè has lluitat sense parar contra elefants mascles, bous salvatges, búfals, senglars, tigres i lleopards sense nombre, fins que t'has quedat amb el cos ple de cicatrius d'urpades i d'ullalades. Ara bé, aquest Vivaç, que viu al teu costat, va escampant els seus excrements per tot arreu. Hi criaran cucs. I els cucs, en trobar el teu cos tan a mà, s'esmunyiran per les esquerdes ja fetes i hi faran forat ben endins. I així, ja pots donar-te per mort. Com diu el proverbi:
+—I com pot ser, això? —va dir el lleó. I Víctor va respondre: «Doncs perquè has lluitat sense parar contra elefants mascles, bous salvatges, búfals, senglars, tigres i lleopards sense nombre, fins que t'has quedat amb el cos ple de cicatrius d'urpades i d'ullalades. Ara bé, aquest Vivaç, que viu al teu costat, va escampant els seus excrements per tot arreu. Hi criaran cucs. I els cucs, en trobar el teu cos tan a mà, s'esmunyiran per les esquerdes ja fetes i hi faran forat ben endins. I així, ja pots donar-te per mort. Com diu el proverbi:
 
 No obris la casa a qui no és d'aquí:
 Saltiró, la puça, matà el poll Rampí.»
 
-«I com va anar? —va preguntar Rovell.» I Víctor va explicar el conte de
+—I com va anar? —va preguntar Rovell. I Víctor va explicar el conte de
 
 SALTIRÓ I RAMPÍ
 
@@ -2481,7 +2481,7 @@ que amic beneit i despistat:
 el lladre va morir per les seves víctimes,
 i el mico va matar el rei.»
 
-«I com va anar? —va preguntar Víctor.» I Descarat va explicar dos contes, que es diuen
+—I com va anar? —va preguntar Víctor. I Descarat va explicar dos contes, que es diuen
 
 L'ENEMIC ASSENYAT
 
@@ -2573,7 +2573,7 @@ Mentre ell hi rumiava, el conill s'hi va anar acostant a poc a poc, es va inclin
 
 Aleshores el conill es va inclinar de nou i va dir, ple de deferència: «Senyor, la culpa no és meva, ni dels altres animals. Digneu-vos d'escoltar-ne el motiu.» I el lleó va respondre: «Au, digues-lo de pressa, abans que et tingui entre les dents.»
 
-«Senyor —va dir el conill—, avui tots els animals han reconegut que tocava el torn als conills, i com que jo sóc ben petit, m'han enviat amb cinc conills més. Però a mig camí, d'un gran forat a terra ha sortit un lleó que ens ha dit: "On aneu? Encomaneu-vos al vostre déu predilecte." Jo li he dit: "Anem a ser el sopar del lleó Babau, el nostre senyor, tal com s'ha acordat." "Ah, sí?", ha dit ell. "Aquest bosc és meu. Per tant, tots els animals, sense excepció, han de tractar amb mi, i segons l'acord. Aquest Babau no és més que un lladregot. Crida'l i porta'l aquí ara mateix. I el qui dels dos es mostri més fort serà rei i es menjarà tots aquests animals." Per ordre seva, senyor, he vingut a trobar-vos. Aquesta és la causa del meu retard. Per la resta, el meu senyor n'és l'únic jutge.»
+—Senyor —va dir el conill—, avui tots els animals han reconegut que tocava el torn als conills, i com que jo sóc ben petit, m'han enviat amb cinc conills més. Però a mig camí, d'un gran forat a terra ha sortit un lleó que ens ha dit: "On aneu? Encomaneu-vos al vostre déu predilecte." Jo li he dit: "Anem a ser el sopar del lleó Babau, el nostre senyor, tal com s'ha acordat." "Ah, sí?", ha dit ell. "Aquest bosc és meu. Per tant, tots els animals, sense excepció, han de tractar amb mi, i segons l'acord. Aquest Babau no és més que un lladregot. Crida'l i porta'l aquí ara mateix. I el qui dels dos es mostri més fort serà rei i es menjarà tots aquests animals." Per ordre seva, senyor, he vingut a trobar-vos. Aquesta és la causa del meu retard. Per la resta, el meu senyor n'és l'únic jutge.»
 
 En sentir-ho, Babau va dir: «Au, bon amic, ensenya'm aquest lladregot de lleó, i de pressa! No tindré repòs fins que no hagi descarregat damunt seu la ira que covo contra els animals. Ell hauria de recordar la sentència:
 
@@ -2586,7 +2586,7 @@ on quasi de segur perdràs,
 no moguis mai brega, i tindràs
 per més assenyat aguantar.»
 
-«Així és, senyor —va dir el conill—. Els guerrers lluiten per la pàtria quan els han ofès. Però aquest individu s'amaga dins una fortalesa. Ja sabeu que en va sortir d'una quan ens va aturar. I un enemic encastellat costa de combatre. Com diu la dita:
+—Així és, senyor —va dir el conill—. Els guerrers lluiten per la pàtria quan els han ofès. Però aquest individu s'amaga dins una fortalesa. Ja sabeu que en va sortir d'una quan ens va aturar. I un enemic encastellat costa de combatre. Com diu la dita:
 
 Un sol castell més força dóna
 a l'exèrcit de la corona
@@ -2603,7 +2603,7 @@ una fortalesa alçà.
 I decretà que tot rei
 que un castell ferm fes bastir
 venceria els enemics: per això
-n'hi ha, de fortaleses, a desdir.»
+n'hi ha, de fortaleses, a desdir.
 
 En sentir-ho, Babau va dir: «Bon amic, ensenya'm aquest lladre. Encara que s'amagui en una fortalesa, el mataré. Perquè el proverbi diu:
 
@@ -2619,7 +2619,7 @@ i d'orgull i vigor no va mal,
 tot sol pot abatre els enemics
 com féu Rama-de-la-Destral.»
 
-«Ben cert —va dir el conill—. Però, al capdavall, el lleó que vaig veure era poderós. Per això el senyor no hauria de sortir sense haver calculat la capacitat de l'enemic. Com diu la dita:
+—Ben cert —va dir el conill—. Però, al capdavall, el lleó que vaig veure era poderós. Per això el senyor no hauria de sortir sense haver calculat la capacitat de l'enemic. Com diu la dita:
 
 El guerrer que no compara
 dues hosts i, foll de ganes
@@ -2631,9 +2631,9 @@ I també:
 Els febles que repten els forts
 a sostenir amb ells combat,
 com elefants d'ullals trencats
-tornen amb l'orgull abaixat.»
+tornen amb l'orgull abaixat.
 
-Però Babau va dir: «I a tu què t'importa? Ensenya'm-el, ni que sigui dins la seva fortalesa.» «Molt bé —va dir el conill—. Seguiu-me, senyor.» I el va guiar fins a un pou, i allà li va dir al lleó: «Senyor, qui podria suportar la vostra majestat? Tan bon punt us ha vist, aquest lladre s'ha arrossegat fins al fons del cau. Veniu, que us el mostraré.» «Afanya't, bon amic», va dir Babau.
+Però Babau va dir: «I a tu què t'importa? Ensenya'm-el, ni que sigui dins la seva fortalesa.» —Molt bé —va dir el conill—. Seguiu-me, senyor. I el va guiar fins a un pou, i allà li va dir al lleó: «Senyor, qui podria suportar la vostra majestat? Tan bon punt us ha vist, aquest lladre s'ha arrossegat fins al fons del cau. Veniu, que us el mostraré.» «Afanya't, bon amic», va dir Babau.
 
 I així el conill li va ensenyar el pou. I el lleó, que era un ruc de mena, va veure el seu propi reflex a l'aigua i va deixar anar un gran rugit. Llavors del pou en va sortir un altre, el doble de fort, a causa de l'eco. El lleó el va sentir, va concloure que el rival era molt poderós, es va llançar al pou i hi va trobar la mort. I el conill, tot content, va portar la bona nova a tots els animals, va rebre'n les felicitacions i va viure tranquil·la en aquell bosc.
 
@@ -2643,7 +2643,7 @@ L'enginy és poder, . . . .
 
 i la resta.»
 
-«Però —va dir Descarat— això és com un coco que cau al cap d'un corb: un cas ben excepcional. Encara que el conill se'n sortís, un home de poques forces no ha d'enganyar els poderosos.» I Víctor va replicar: «Feble o fort, cal decidir-se a actuar amb empenta. Ja coneixeu el refrany:
+—Però —va dir Descarat—, això és com un coco que cau al cap d'un corb: un cas ben excepcional. Encara que el conill se'n sortís, un home de poques forces no ha d'enganyar els poderosos. I Víctor va replicar: «Feble o fort, cal decidir-se a actuar amb empenta. Ja coneixeu el refrany:
 
 L'esforç sense treva porta l'èxit;
 que plorin els covards: «Tot és la sort!»;
@@ -2776,7 +2776,7 @@ A més, amb algun ardit fi faré caure la mort damunt d'aquest enemic poderós i
 
 Després d'aquest discurs ple d'indignació, se'n va anar de seguida a un altre arbre, sota el qual vivia un bon amic seu, un xacal. El va cridar amb cortesia, li va explicar tota la seva pena i després li va dir: «Amic meu, què creus que convé fer en un cas com aquest? Que ens matin els fills és la mort per a la meva dona i per a mi.»
 
-«Amic meu —va dir el xacal—, m'ho he pensat bé. No t'amoïnis. Aquesta serp negra i malvada té la fi a tocar per culpa de la seva crueltat sense entranyes. Perquè
+—Amic meu —va dir el xacal—, m'ho he pensat bé. No t'amoïnis. Aquesta serp negra i malvada té la fi a tocar per culpa de la seva crueltat sense entranyes. Perquè
 
 Per ferir un enemic brutal
 no cal rumiar-hi gens:
@@ -2788,7 +2788,7 @@ I hi ha un conte:
 Menjava l'agró els peixos que podia:
 el mal, el mig i el bo s'ho engolia;
 mai la cobdícia el deixà sadollat,
-fins que morí, per un cranc escanyat.»
+fins que morí, per un cranc escanyat.
 
 «Com va ser, això?» va preguntar el corb. I el xacal va explicar el conte de
 
@@ -2800,7 +2800,7 @@ L'AGRÓ AFICIONAT A LA CARN DE CRANC
 
 Una vegada, un corriol i la seva dona vivien a la vora de la mar, la mar poderosa que bull de peixos, cocodrils, tortugues, taurons, marsopes, ostres perlíferes, marisc i tota mena de vida abundosa. El corriol es deia Espatarrat, i la seva dona, Constança.
 
-Al cap d'un temps, ella es va quedar prenyada i ja era a punt de pondre els ous. Va dir al seu marit: «Si et plau, busca'm un lloc on pugui pondre.» «Escolta —va dir ell—, aquesta casa nostra, que ve dels nostres avantpassats, promet prosperitat. Posa els ous aquí.» «Ai, no —va dir ella—, no em parlis d'aquest lloc horrible. L'oceà és a tocar. Un dia la seva marea podria estirar-se molt lluny i endur-se'm els fillets d'una llepada.»
+Al cap d'un temps, ella es va quedar prenyada i ja era a punt de pondre els ous. Va dir al seu marit: «Si et plau, busca'm un lloc on pugui pondre.» —Escolta —va dir ell—, aquesta casa nostra, que ve dels nostres avantpassats, promet prosperitat. Posa els ous aquí. —Ai, no —va dir ella—, no em parlis d'aquest lloc horrible. L'oceà és a tocar. Un dia la seva marea podria estirar-se molt lluny i endur-se'm els fillets d'una llepada.
 
 Però el corriol va respondre: «Estimada, ell em coneix, coneix Espatarrat. El gran oceà no em pot ser tan hostil. No has sentit mai això?
 
@@ -3203,7 +3203,7 @@ El déu Indra tenia un lloro que es deia Flor. Tenia una bellesa extraordinària
 
 Un dia reposava al palmell de la gran
 
-… La mà d'Indra, amb el cos estremit de delit per aquell contacte, i recitava tot un ventall de fórmules d'autoritat, quan va veure Yama, el senyor de la mort, que havia vingut a retre-li homenatge a l'hora fixada. En veure el déu, el lloro es va apartar. I els immortals, que s'hi arremolinaven, li van preguntar: «Per què t'has apartat, bon senyor, en veure aquest personatge?» «És que —va dir el lloro— fa mal a totes les criatures vives. Com no m'hauria d'apartar d'ell?»
+… La mà d'Indra, amb el cos estremit de delit per aquell contacte, i recitava tot un ventall de fórmules d'autoritat, quan va veure Yama, el senyor de la mort, que havia vingut a retre-li homenatge a l'hora fixada. En veure el déu, el lloro es va apartar. I els immortals, que s'hi arremolinaven, li van preguntar: «Per què t'has apartat, bon senyor, en veure aquest personatge?» —És que —va dir el lloro— fa mal a totes les criatures vives. Com no m'hauria d'apartar d'ell?
 
 En sentir-ho, tots van voler treure-li la por i van dir a Yama: «Fes-nos aquest favor: no mataràs pas aquest lloro.» I Yama va respondre: «Jo no en sé res. Qui decideix aquestes coses és el Temps.»
 
@@ -3216,7 +3216,7 @@ Tot allò que el destí ha disposat, . . . .
 
 i la resta. A més, no vull que s'acusi el meu pare de fer doble joc per culpa de la seva filla.» Dit això, amb el permís de les seves companyes, es va casar amb la serp i de seguida es va posar a servir-la amb devoció: li oferia llet per beure i li feia tota mena d'atencions.
 
-Una nit, la serp va sortir de l'ampli cofre que li havien posat a la cambra d'ella i va pujar al seu llit. «Qui és aquest? —va exclamar ella—. Té forma d'home.» I, creient que era un desconegut, es va incorporar tremolant de cap a peus, va desembarrar la porta i ja anava a fugir corrents quan el va sentir dir: «Queda't, estimada esposa. Sóc el teu marit.» Aleshores, per convèncer-la, ell va tornar a entrar al cos que havia deixat al cofre, en va sortir de nou i es va acostar a ella.
+Una nit, la serp va sortir de l'ampli cofre que li havien posat a la cambra d'ella i va pujar al seu llit. —Qui és aquest? —va exclamar ella—. Té forma d'home. I, creient que era un desconegut, es va incorporar tremolant de cap a peus, va desembarrar la porta i ja anava a fugir corrents quan el va sentir dir: «Queda't, estimada esposa. Sóc el teu marit.» Aleshores, per convèncer-la, ell va tornar a entrar al cos que havia deixat al cofre, en va sortir de nou i es va acostar a ella.
 
 Quan el va veure resplendir amb una diadema altíssima, arracades, pulseres, braçalets i anells, ella es va llançar als seus peus, i tot seguit es van fondre en una abraçada joiosa.
 
@@ -3882,7 +3882,7 @@ refusa l'enemic que l'ha implorat,
 en Xiva, Vixnú i Brahma ha menyspreat
 tota la santa Trinitat.
 
-Recordant-ho, hi va consentir, però va afegir: «Això sí, no vinguis a sopar en un lloc o en un moment inadequats.» «Quins són el lloc i el moment adequats? —va preguntar ell—. Com que sóc nouvingut, no estic al corrent de res.» I ella va respondre: «Quan el cos del rei estigui vençut pel vi, pel cansament o pel son, llavors el pots mossegar als peus, sense fer soroll. Aquest és el lloc i el moment adequats.» Ell va acceptar aquestes condicions.
+Recordant-ho, hi va consentir, però va afegir: «Això sí, no vinguis a sopar en un lloc o en un moment inadequats.» —Quins són el lloc i el moment adequats? —va preguntar ell—. Com que sóc nouvingut, no estic al corrent de res. I ella va respondre: «Quan el cos del rei estigui vençut pel vi, pel cansament o pel son, llavors el pots mossegar als peus, sense fer soroll. Aquest és el lloc i el moment adequats.» Ell va acceptar aquestes condicions.
 
 Malgrat l'acord, el matusser, afamat, va mossegar el rei a l'esquena just quan aquest acabava d'adormir-se, a primera hora del vespre. I el pobre rei, com si l'hagués cremat un tió, com si l'hagués picat un escorpí, com si l'hagués tocat una torxa, es va posar dret d'un salt, es va gratar l'esquena i va cridar un criat: «Bergant! Algú m'ha mossegat. Has de regirar aquest llit fins que trobis el bitxo.»
 
