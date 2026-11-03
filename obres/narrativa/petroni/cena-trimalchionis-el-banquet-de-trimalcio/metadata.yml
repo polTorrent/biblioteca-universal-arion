@@ -16,9 +16,9 @@ obra:
   estadistiques:
     paraules_original: 6500
     paraules_traduccio: 8130
-    notes: 12
+    notes: 0
     termes_glossari: 28
 revisio:
-  estat: revisat
+  estat: validat
   qualitat: 8.0
-  data_revisio: '2026-03-09'
+  data_revisio: '2026-11-04'

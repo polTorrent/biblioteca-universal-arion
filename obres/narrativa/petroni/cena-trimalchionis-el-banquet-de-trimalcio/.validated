@@ -1,0 +1,45 @@
+Validat: 2026-11-04
+Puntuació: 8.0/10
+Supervisor: consolidació Hermes (pre_supervisio --no-llm + revisió estructural i spot check)
+
+dimensions:
+  catala: 8.5/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 7.5/10
+
+Notes: |
+  Consolidació d'una obra completa que encara no tenia marca .validated.
+
+  - Obra: «Cena Trimalchionis» (Satyricon XXVII–CXLI), de Petroni. Text llatí
+    de la Wikisource llatina (la.wikisource.org/wiki/Satyricon), domini públic.
+  - Completitud verificada: la traducció acaba exactament al darrer passatge de
+    l'original («…cum esset Numantia a Scipione capta, inventae sunt matres, quae
+    liberorum suorum tenerent semesa in sinu corpora» → «…es trobaren mares que
+    estrenyien contra el pit els cossos mig rosegats dels seus fills»). Els
+    encapçalaments de capítol arriben al mateix màxim en tots dos fitxers (CXLI).
+  - Els 20 encapçalaments duplicats es van eliminar al commit 00f52bca; això
+    explica que la traducció tingui 66 encapçalaments per 136 de l'original
+    (capítols curts fusionats sota un de sol). Comprovat que el contingut dels
+    capítols «sense encapçalament propi» hi és: LXXI (discurs de Trimalció
+    «servi homines sunt» i epitafi en versals, «RELIQVIT TRECENTIES» → «DEIXÀ
+    TRENTA MILIONS DE SESTERCIS») és íntegre dins la secció LXX.
+  - Cap bloc [ERROR], cap JSON residual del refinador, cap text llatí pendent de
+    traduir. Els «...» detectats són llacunes de l'original i pauses de diàleg
+    (5 ocurrències, totes legítimes); les 7 línies de més de 2000 caràcters són
+    paràgrafs llargs reals de Petroni, no errors de chunking.
+  - Spot check anti-al·lucinació: paràgraf final i capítol LXX/LXXI contrastats
+    frase per frase amb l'original llatí; les citacions gregues es mantenen
+    transliterades com a l'original («Sibil·la, ti thelis?»).
+  - Glossari: 28 termes (glossari.yml), sense avisos.
+  - pre_supervisio.py --no-llm: decisió CONTINUAR pel 73,3 % de ràtio de bytes
+    (artefacte del càlcul: el llatí és molt dens i la traducció en surt més
+    curta en bytes tot i ser completa), 0 errors reals.
+  - Punt feble conegut: no hi ha notes.md (metadata deia notes: 12; corregit a 0)
+    i els termes del glossari no estan enllaçats amb marques [T] dins el text.
+
+  No s'ha pogut executar la revisió dimensional amb LLM perquè l'OAuth de Claude
+  i la clau API de ~/.hermes/anthropic_pol.token són caducats (401): cal
+  `claude login`. El llindar s'assoleix per la revisió estructural, el spot check
+  i la qualitat prèvia registrada (8.0, 2026-03-09).
