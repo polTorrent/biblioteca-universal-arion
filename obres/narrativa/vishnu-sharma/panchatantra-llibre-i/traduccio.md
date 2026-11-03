@@ -46,7 +46,7 @@ Aviat va arribar a un bosc encisador, ple de grislees, acàcies, dhaks i sals, i
 
 Allà el brau Vivaç va quedar vençut, en part pel pes excessiu del carro, en part perquè un peu se li va enfonsar, sense remei, en un indret enfangat per l'aigua escampada per les cascades. En aquell indret el brau, no se sap com, va trencar el jou i es va desplomar. Quan el carreter el va veure a terra, va saltar tot neguitós del carro, va córrer cap al mercader, que no era lluny, i, fent una reverència humil, va dir: «Ai, senyor meu! Vivaç s'ha cansat pel camí i s'ha enfonsat al fang.»
 
-En sentir això, el mercader Creixença va quedar molt abatut. Es va aturar cinc nits, però com que el pobre brau no es refeia, hi va deixar uns vigilants amb provisió de farratge i els digué: «Més endavant m'heu de venir a trobar, portant Vivaç si viu; i si mor, després d'haver-li fet els tristos ritus fúnebres.» Donades aquestes ordres, va emprendre el camí cap a la seva destinació.
+El mercader Creixença va quedar molt abatut en sentir això. Es va aturar cinc nits, però com que el pobre brau no es refeia, hi va deixar uns vigilants amb provisió de farratge i els digué: «Més endavant m'heu de venir a trobar, portant Vivaç si viu; i si mor, després d'haver-li fet els tristos ritus fúnebres.» Donades aquestes ordres, va emprendre el camí cap a la seva destinació.
 
 L'endemà, els homes, que temien els molts perills del bosc, es van posar també en marxa i van donar al seu amo un informe fals. «El pobre Vivaç ha mort —van dir—, i li hem fet els ritus fúnebres amb foc i tota la resta.» I el mercader, afligit només un instant, va fer per gratitud una cerimònia que incloïa els ritus pels difunts, i després va viatjar sense destorbs fins a Mathura.
 
@@ -1126,7 +1126,7 @@ ni al testimoni més humil i tosc;
 i molt menys, és clar, si pots tenir
 la paraula d'una deessa del bosc.
 
-A nosaltres també ens interessa molt aquest afer. Demà al matí heu de venir tots dos amb nosaltres a aquell indret del bosc.» Dit això, van acceptar una fiança de cadascun i els van enviar a casa.
+A nosaltres també ens interessa molt aquest afer. Demà al matí heu de venir tots dos amb nosaltres a aquell indret del bosc.» I així dit, van acceptar una fiança de cadascun i els van enviar a casa.
 
 Llavors Malpensat se'n va anar a casa i va demanar ajuda al seu pare. «Pare estimat», li va dir, «els dinars ja els tinc a la mà. Només em cal una parauleta vostra. Aquesta mateixa nit us amagaré en un forat de la mimosa que creix prop d'on vaig desenterrar el tresor. Al matí, davant dels magistrats, heu de ser el meu testimoni.»
 
@@ -1151,7 +1151,7 @@ Un dia el lleó rondava pel bosc tot sol i es va topar amb el fuster. Aquest, en
 
 «Bon home», va dir el lleó, «jo sóc carnívor i no visc d'arròs. Però, tot i així, ho tastaré, que m'has caigut en gràcia. Quines llepolies duus?»
 
-Dit això pel lleó, el fuster el va atipar de tota mena de llepolies: panets, magdalenes, pastissets i altres coses, totes amanides amb sucre, mantega, suc de raïm i espècies. I el lleó, en mostra d'agraïment, li va garantir la seguretat i li va concedir pas lliure pel bosc. Llavors el fuster va dir: «Company, has de venir cada dia, però fes-me el favor de venir sol. No portis ningú més a visitar-me.» I així van passar els dies, units per l'amistat. I el lleó, que cada dia rebia una acollida tan generosa i tanta varietat de delicadeses, va deixar de caçar.
+Tot seguit, el fuster el va atipar de tota mena de llepolies: panets, magdalenes, pastissets i altres coses, totes amanides amb sucre, mantega, suc de raïm i espècies. I el lleó, en mostra d'agraïment, li va garantir la seguretat i li va concedir pas lliure pel bosc. Llavors el fuster va dir: «Company, has de venir cada dia, però fes-me el favor de venir sol. No portis ningú més a visitar-me.» I així van passar els dies, units per l'amistat. I el lleó, que cada dia rebia una acollida tan generosa i tanta varietat de delicadeses, va deixar de caçar.
 
 El xacal i el corb, que vivien de la sort dels altres, es van quedar amb la panxa buida i van suplicar al lleó. «Senyor», li van dir, «on aneu cada dia? I digueu-nos per què torneu tan content.» «No vaig enlloc», va respondre ell. Però quan li van insistir amb gran reverència, el lleó va dir: «Un amic meu ve cada dia a aquest bosc. La seva dona cuina les coses més delicioses, i jo me les menjo cada dia, en senyal d'amistat.»
 
@@ -1237,7 +1237,7 @@ que ningú de menjar d'amagat,
 
 i tota la resta.»
 
-Mentre parlaven així, el missatger de Vishnu va tornar i va dir: «Garuda, el senyor Vishnu t'ordena que vagis de seguida a la ciutat celestial.» En sentir-ho, Garuda li va respondre ple d'orgull: «Missatger, i què en farà, el nostre amo, d'un servidor tan humil com jo?»
+Mentre parlaven així, el missatger de Vishnu va tornar i va dir: «Garuda, el senyor Vishnu t'ordena que vagis de seguida a la ciutat celestial.» Quan ho va sentir, Garuda li va respondre ple d'orgull: «Missatger, i què en farà, el nostre amo, d'un servidor tan humil com jo?»
 
 «Garuda», va dir el missatger, «potser el Benaurat t'ha parlat amb duresa. Però per què has de mostrar orgull davant del Benaurat?» I Garuda va respondre: «L'oceà, el lloc de repòs del Benaurat, ha robat els ous del corriol, que és servidor meu. Si no el castigo, no sóc servidor del Benaurat. Porta aquest missatge a l'amo.»
 
@@ -1271,7 +1271,7 @@ la gent cruel i de molt mala llei.
 
 Vine, doncs: recuperarem els ous de l'oceà, acontentarem el corriol i després partirem cap a la ciutat celestial, a ocupar-nos dels afers dels déus.» Garuda hi va consentir. El Benaurat va renyar l'oceà, va posar la sageta de foc a l'arc i va dir: «Malvat, torna els ous al corriol. Si no, et convertiré en terra eixuta.»
 
-En sentir-ho, l'oceà, mentre tot el seu seguici tremolava d'espant, va agafar els ous tot tremolós i els va tornar al corriol, tal com el Benaurat havia manat.
+Quan ho va sentir, l'oceà, mentre tot el seu seguici tremolava d'espant, va agafar els ous tot tremolós i els va tornar al corriol, tal com el Benaurat havia manat.
 
 «I per això dic:
 
@@ -1338,11 +1338,11 @@ i jo, el meu, l'empro amb seny.»
 
 Després d'aquestes reflexions, va dir a Orella-de-Punxa: «Amic Orella-de-Punxa, l'amo no té res de bo per menjar i es mor de gana. Si l'amo se'n va, la nostra mort també és segura. Tinc, doncs, una proposta que et convé a tu i a l'amo. Escolta-m'ho amb atenció.» —Amic —va dir Orella-de-Punxa—, afanya't a dir-me-la, i faré sense dubtar el que em diguis. A més, qui serveix el seu amo es guanya el mèrit de cent bones obres.
 
-I Astut va dir: «Amic, ofereix el teu cos a un interès del cent per cent, de manera que en rebis un de doble i l'amo pugui allargar la seva vida.» En sentir aquesta proposta, Orella-de-Punxa va dir: «Si és possible, amic meu, el meu cos s'hi dedicarà. Digues a l'amo que cal fer-ho així. Només hi poso una condició: que es demani al Déu de la Mort que es faci garant del tracte.»
+I Astut va dir: «Amic, ofereix el teu cos a un interès del cent per cent, de manera que en rebis un de doble i l'amo pugui allargar la seva vida.» A aquesta proposta, Orella-de-Punxa va dir: «Si és possible, amic meu, el meu cos s'hi dedicarà. Digues a l'amo que cal fer-ho així. Només hi poso una condició: que es demani al Déu de la Mort que es faci garant del tracte.»
 
-Una vegada decidit, tots tres van anar a trobar el lleó, i Astut va dir: «Senyor, avui no hem trobat res, i el sol sagrat ja gairebé es pon.» En sentir-ho, el lleó va caure en un profund abatiment. Astut va continuar: «Senyor, el nostre amic Orella-de-Punxa fa aquesta proposta: “Si invoqueu el Déu de la Mort perquè es faci garant del tracte, i me'l torneu amb un interès del cent per cent, jo us donaré el meu cos.”» —Amic —va respondre el lleó—, és un acte bellíssim. Que sigui com dius. Un cop tancat el tracte, el lleó va abatre Orella-de-Punxa d'un cop de pota, el llop i el xacal li van esquinçar el cos, i el camell va morir.
+Una vegada decidit, tots tres van anar a trobar el lleó, i Astut va dir: «Senyor, avui no hem trobat res, i el sol sagrat ja gairebé es pon.» Això va abatre el lleó profundament. Astut va continuar: «Senyor, el nostre amic Orella-de-Punxa fa aquesta proposta: “Si invoqueu el Déu de la Mort perquè es faci garant del tracte, i me'l torneu amb un interès del cent per cent, jo us donaré el meu cos.”» —Amic —va respondre el lleó—, és un acte bellíssim. Que sigui com dius. Un cop tancat el tracte, el lleó va abatre Orella-de-Punxa d'un cop de pota, el llop i el xacal li van esquinçar el cos, i el camell va morir.
 
-Aleshores Astut va pensar: «Com me les enginyaré per menjar-me'l tot sol?» Amb aquest pensament, va veure que el lleó tenia el cos tacat de sang i va dir: «Senyor, heu d'anar al riu a rentar-vos i a retre culte als déus, mentre jo em quedo aquí amb Cara-de-Carn per vigilar les provisions.» En sentir-ho, el lleó se'n va anar al riu.
+Aleshores Astut va pensar: «Com me les enginyaré per menjar-me'l tot sol?» Tot pensant això, va veure que el lleó tenia el cos tacat de sang i va dir: «Senyor, heu d'anar al riu a rentar-vos i a retre culte als déus, mentre jo em quedo aquí amb Cara-de-Carn per vigilar les provisions.» El lleó se'n va anar al riu tot seguit.
 
 Quan el lleó ja era lluny, Astut va dir a Cara-de-Carn: «Amic Cara-de-Carn, passes gana. Podries menjar una mica d'aquest camell abans no torni l'amo. Ja presentaré jo les teves excuses.» Cara-de-Carn va entendre la indirecta, però només n'havia tastat un mos quan Astut va cridar: «Deixa-ho, Cara-de-Carn. Ve l'amo.»
 
@@ -1354,7 +1354,7 @@ Espavilat, en rebre l'encàrrec, es va endinsar una mica pel bosc, va tornar a c
 
 «Company», va dir el lleó, «per què m'espantes així? Digues què passa.» I Espavilat va cridar: «Senyor, ve Yama, el Déu de la Mort, i ve rabiós contra vós, perquè heu portat una mort prematura al seu camell i, a sobre, li heu fet de fiador del tracte. Vol que li pagueu mil vegades el preu del camell. Té un orgull immens dels seus camells. I també es proposa d'esbrinar qui eren el pare i els avis d'aquell individu. Ja ve. És a tocar!»
 
-En sentir això, el lleó també va abandonar el camell mort i es va escapolir per salvar la pell. I Espavilat es va anar menjant el camell a poc a poc, de manera que la carn li va durar molt de temps.
+El lleó també va abandonar el camell mort en oir-ho i es va escapolir per salvar la pell. I Espavilat es va anar menjant el camell a poc a poc, de manera que la carn li va durar molt de temps.
 
 «I per això dic:
 
@@ -1372,7 +1372,7 @@ al pecador incaut fan pagar.
 
 El millor que puc fer és atansar-me al lleó. Potser em tindrà per un suplicant i fins i tot em perdonarà la vida.»
 
-Un cop decidit, es va posar en marxa molt a poc a poc, amb l'esperit torbat. Quan va veure el lleó en la postura que Víctor havia anunciat, es va ajupir a una certa distància, pensant: «Ai, el caràcter insondable dels reis! Perquè diu el proverbi:
+Amb la decisió presa, es va posar en marxa molt a poc a poc, amb l'esperit torbat. Quan va veure el lleó en la postura que Víctor havia anunciat, es va ajupir a una certa distància, pensant: «Ai, el caràcter insondable dels reis! Perquè diu el proverbi:
 
 Casa on les serps van reptant,
 bosc on les feres fan espant,
@@ -1743,7 +1743,7 @@ I el rei va respondre:
 
 — Podeu estar ben tranquils. Ja he trobat la manera de matar aquest enemic. El que penso fer amb el seu exèrcit, també ho sabreu demà al matí.
 
-Dit això, els va manar que posessin una bona defensa a les muralles i a les portes.
+Tot seguit, els va manar que posessin una bona defensa a les muralles i a les portes.
 
 Després va fer cridar Bonica i, amb paraules afalagadores i respectuoses, li va dir:
 
@@ -2063,7 +2063,7 @@ Indra, amb el seient que se li ofereix;
 Krixna, amb aigua per als peus rentar;
 el Senyor de Tot, amb coses de menjar.
 
-En sentir això, el teixidor va dir a la seva dona:
+Quan ho va sentir, el teixidor va dir a la seva dona:
 
 —Vés, estimada. Porta aquest hoste a casa. Tracta'l com cal: aigua per als peus, menjar, un llit, el que calgui. I tu, queda't a casa. Jo ja et portaré vi i carn en abundància.
 
@@ -2272,7 +2272,7 @@ ni malalt ni ermità clement;
 si la culpa és de molta gravetat,
 el càstig és restar desfigurat.
 
-Ara bé, ella ha perdut el nas pels seus propis actes. Com a càstig addicional del rei, que li tallin les orelles.» Un cop fet això, Devot, reconfortat per aquests dos exemples, va tornar al seu monestir.
+Ara bé, ella ha perdut el nas pels seus propis actes. Com a càstig addicional del rei, que li tallin les orelles.» Fet això, Devot, reconfortat per aquests dos exemples, va tornar al seu monestir.
 
 «I per això dic:
 
@@ -2363,7 +2363,7 @@ Aleshores el brahman ho va rumiar bé i va arribar a aquesta conclusió: «Si sa
 
 Després el mico va dir: «Venerable senyor, treu-me a mi també.» I el brahman el va treure. Llavors la serp va dir: «Brahman, treu-me a mi també.» Però el brahman va respondre: «Només de sentir el teu nom ja s'esgarrifa tothom; imagina't si et toco!» «Però nosaltres no som lliures de fer el que volem», va dir la serp. «Només mosseguem per ordre d'algú. Et prometo amb un triple jurament que no has de tenir cap por de mi.» Quan el brahman ho va sentir, també la va treure. Els animals van dir: «L'home que hi ha allà baix és un santuari de tots els pecats. Vigila. No el treguis. No te'n fiïs.»
 
-I el tigre va afegir: «Veus aquesta muntanya de molts cims? La meva cova és en un barranc ple de bosc, a el vessant nord. Un dia has de fer-me el favor de visitar-me, perquè pugui correspondre a la teva bondat. No voldria arrossegar aquest deute fins a la vida següent.» Dit això, va tirar cap a la cova.
+I el tigre va afegir: «Veus aquesta muntanya de molts cims? La meva cova és en un barranc ple de bosc, al vessant nord. Un dia has de fer-me el favor de visitar-me, perquè pugui correspondre a la teva bondat. No voldria arrossegar aquest deute fins a la vida següent.» Així dit, va tirar cap a la cova.
 
 El mico va dir: «La meva llar és ben a prop de la cova, vora la cascada. Vine a visitar-me, si et plau.» I va marxar.
 
@@ -2377,7 +2377,7 @@ El tigre el va reconèixer i, per correspondre a la seva bondat, li va donar un 
 
 El brahman ho va agafar. Més tard es va recordar de l'orfebre i el va anar a veure, pensant: «Em farà el favor de vendre-ho.» L'orfebre el va rebre amb una hospitalitat plena de respecte: li va oferir aigua per als peus, un present d'honor, un seient, menjar sòlid i tou, begudes i altres atencions. Després va dir: «Digueu, senyor. En què us puc servir?» I el brahman va dir: «T'he portat or. Ven-lo, si et plau.» «Ensenyeu-me'l», va dir l'orfebre, i l'altre li'l va mostrar.
 
-Quan l'orfebre el va veure, va pensar: «Aquest or el vaig treballar jo per al príncep.» I, després d'assegurar-se'n, va dir: «Quedeu-vos aquí mateix, si us plau, mentre ho ensenyo a algú.» Dit això, va anar a la cort i ho va mostrar al rei. En veure-ho, el rei va preguntar: «On ho has trobat?» I l'orfebre va respondre: «A casa meva hi ha un brahman. L'ha portat ell.»
+Quan l'orfebre el va veure, va pensar: «Aquest or el vaig treballar jo per al príncep.» I, després d'assegurar-se'n, va dir: «Quedeu-vos aquí mateix, si us plau, mentre ho ensenyo a algú.» Tot seguit, va anar a la cort i ho va mostrar al rei. En veure-ho, el rei va preguntar: «On ho has trobat?» I l'orfebre va respondre: «A casa meva hi ha un brahman. L'ha portat ell.»
 
 Llavors el rei va rumiar: «Sens dubte, aquest canalla va matar el meu fill. Ja li faré veure què costa.» I va donar ordres als guàrdies: «Engrilloneu aquesta escòria de brahman i empaleu-lo demà al matí.»
 
@@ -2467,7 +2467,7 @@ Així anaven passant els dies, quan un rei va perdre la seva guàrdia, perquè e
 
 Quan va arribar a un altre bosc, molt lluny d'allà, va veure l'ermita d'uns ascetes, i dins, un lloro que des d'una gàbia li va dir: «Entreu, oh rei, i reposeu. Tasteu la nostra aigua fresca i la nostra fruita dolça. Vinga, ermitans! Feu-li honors. Doneu-li aigua per rentar-se els peus a l'ombra fresca d'aquest arbre.»
 
-En sentir-ho, al rei se li van obrir els ulls com flors, i es va quedar sorprès, pensant què podia voler dir allò. I va dir al lloro: «En una altra part del bosc he trobat un lloro que s'assemblava a tu, però d'un natural cruel. “Lligueu-lo, lligueu-lo!”, cridava; “mateu-lo, mateu-lo!”» I el lloro va respondre al rei explicant-li punt per punt la història de la seva vida.
+En oir-ho, al rei se li van obrir els ulls com flors, i es va quedar sorprès, pensant què podia voler dir allò. I va dir al lloro: «En una altra part del bosc he trobat un lloro que s'assemblava a tu, però d'un natural cruel. “Lligueu-lo, lligueu-lo!”, cridava; “mateu-lo, mateu-lo!”» I el lloro va respondre al rei explicant-li punt per punt la història de la seva vida.
 
 «I per això dic:
 
@@ -2575,7 +2575,7 @@ Aleshores el conill es va inclinar de nou i va dir, ple de deferència: «Senyor
 
 —Senyor —va dir el conill—, avui tots els animals han reconegut que tocava el torn als conills, i com que jo sóc ben petit, m'han enviat amb cinc conills més. Però a mig camí, d'un gran forat a terra ha sortit un lleó que ens ha dit: "On aneu? Encomaneu-vos al vostre déu predilecte." Jo li he dit: "Anem a ser el sopar del lleó Babau, el nostre senyor, tal com s'ha acordat." "Ah, sí?", ha dit ell. "Aquest bosc és meu. Per tant, tots els animals, sense excepció, han de tractar amb mi, i segons l'acord. Aquest Babau no és més que un lladregot. Crida'l i porta'l aquí ara mateix. I el qui dels dos es mostri més fort serà rei i es menjarà tots aquests animals." Per ordre seva, senyor, he vingut a trobar-vos. Aquesta és la causa del meu retard. Per la resta, el meu senyor n'és l'únic jutge.»
 
-En sentir-ho, Babau va dir: «Au, bon amic, ensenya'm aquest lladregot de lleó, i de pressa! No tindré repòs fins que no hagi descarregat damunt seu la ira que covo contra els animals. Ell hauria de recordar la sentència:
+Quan ho va sentir, Babau va dir: «Au, bon amic, ensenya'm aquest lladregot de lleó, i de pressa! No tindré repòs fins que no hagi descarregat damunt seu la ira que covo contra els animals. Ell hauria de recordar la sentència:
 
 Terra, amics i or, com a molt,
 es guanyen quan cessa la batalla;
@@ -2605,7 +2605,7 @@ que un castell ferm fes bastir
 venceria els enemics: per això
 n'hi ha, de fortaleses, a desdir.
 
-En sentir-ho, Babau va dir: «Bon amic, ensenya'm aquest lladre. Encara que s'amagui en una fortalesa, el mataré. Perquè el proverbi diu:
+Babau va dir tot seguit: «Bon amic, ensenya'm aquest lladre. Encara que s'amagui en una fortalesa, el mataré. Perquè el proverbi diu:
 
 L'home més fort, si no esclafa
 el mal o l'enemic en néixer,
@@ -3005,7 +3005,7 @@ Els quatre van sortir a rondar pel bosc. Com que no trobaven cap presa, el corb 
 
 —Ben cert —va dir el xacal—. Aniré a parlar amb el senyor i faré que li passi pel cap de matar Lleig. Espera't aquí fins que jo torni de casa amb la resposta del senyor.
 
-Dit això, se'n va anar de pressa a veure el senyor.
+Després d'això, se'n va anar de pressa a veure el senyor.
 
 Quan va trobar el lleó, li va dir:
 
@@ -3055,7 +3055,7 @@ ha lliurat el seu darrer alè,
 adorna un alt seient celestial,
 a recer de la vellesa i la mort.
 
-En sentir-ho, el xacal va dir:
+En oir-ho, el xacal va dir:
 
 —El teu cos és petit. Si el senyor se't mengés, a penes allargaria la vida. A més, hi ha un impediment moral. Perquè ho diu el vers:
 
@@ -3075,7 +3075,7 @@ penyora del jornal que li és pagat:
 per això l'amo, quan se l'emporta,
 no comet cap pecat.
 
-En sentir-ho, el lleopard va dir: «Molt lloable, amic meu, de debò. Però el teu cos també és massa petit. A més, el senyor no s'ha de menjar algú de la seva mateixa nissaga unguipugnaç, com tu. Ja saps el proverbi:
+Quan ho va sentir, el lleopard va dir: «Molt lloable, amic meu, de debò. Però el teu cos també és massa petit. A més, el senyor no s'ha de menjar algú de la seva mateixa nissaga unguipugnaç, com tu. Ja saps el proverbi:
 
 El prudent, amb la vida en joc,
 defuig el menjar vedat
@@ -3149,13 +3149,13 @@ Finalment, de boca en boca, el rei va sentir parlar del personatge i, picat per 
 
 Un dia no es presentà a l'hora de costum, però l'endemà, en entrar al palau, anuncià: «Rei, us duc la millor de les noves. Avui, a l'alba, he llençat aquest cos dins la meva cel·la i m'he revestit d'un cos digne del món dels déus. Inspirat pel coneixement que tots els immortals em recordaven amb enyorança, me n'he anat al cel i ara mateix acabo de tornar. Allà, els déus m'han demanat que us preguntés en nom seu com us va la vida.»
 
-En sentir-ho, el rei, que d'extrema curiositat havia passat a l'astorament, va dir: «Com, professor! Aneu al cel?». «Poderós rei», respongué l'home, «cada dia vaig al cel.» El rei s'ho va creure, pobre babau, i va descuidar tots els afers de govern i tots els deures envers les dones, amb l'atenció posada només en el monjo.
+En oir-ho, el rei, que d'extrema curiositat havia passat a l'astorament, va dir: «Com, professor! Aneu al cel?». «Poderós rei», respongué l'home, «cada dia vaig al cel.» El rei s'ho va creure, pobre babau, i va descuidar tots els afers de govern i tots els deures envers les dones, amb l'atenció posada només en el monjo.
 
 Les coses estaven així quan Fort es presentà davant el rei, després d'haver posat ordre en tots els aldarulls de la regió boscosa. Va trobar el seu senyor ben indiferent a tots els consellers, retirat en conversa privada amb aquell monjo nu. Discutien, sembla, d'algun fet miraculós, i el rei tenia la cara de lotus tota florida. Quan s'assabentà de com anaven les coses, Fort féu una gran reverència i digué: «Victòria, rei! Que els déus us donin seny!»
 
 Aleshores el rei li preguntà per la salut i li digué: «Senyor, coneixeu aquest professor?». El conseller respongué: «Com podria ignorar algú que és senyor i creador d'una escola sencera de professors? A més, he sentit que aquest professor va al cel. És cert?». «Tot el que heu sentit», contestà el rei, «és fora de tot dubte.»
 
-Llavors el monjo digué: «Si aquest conseller sent cap curiositat, ho pot comprovar ell mateix». Dit això, entrà a la cel·la, va tancar la porta per dins amb el forrellat i es quedà esperant. Passat un moment, el conseller preguntà: «Rei, quant trigarà a tornar?». I el rei respongué: «Per què tanta impaciència? Heu de saber que deixa el cos sense vida dins la cel·la i que torna amb un altre cos, un cos celestial.»
+Llavors el monjo digué: «Si aquest conseller sent cap curiositat, ho pot comprovar ell mateix». Així dit, entrà a la cel·la, va tancar la porta per dins amb el forrellat i es quedà esperant. Passat un moment, el conseller preguntà: «Rei, quant trigarà a tornar?». I el rei respongué: «Per què tanta impaciència? Heu de saber que deixa el cos sense vida dins la cel·la i que torna amb un altre cos, un cos celestial.»
 
 «Si realment és així», digué Fort, «feu portar molta llenya, que calaré foc a aquesta cel·la.» «Per què?», preguntà el rei. El conseller va continuar: «Perquè, un cop cremat aquest cos sense vida, el senyor es pugui presentar davant del rei amb l'altre cos, el que visita el cel. A propòsit d'això us explicaré la història de
 
@@ -3167,7 +3167,7 @@ LA NOIA QUE ES VA CASAR AMB UNA SERP
 
 A la Ciutat del Palau vivia un brahman que es deia Devot. La seva dona no tenia fills, i plorava amargament cada cop que veia les criatures dels veïns. Però un dia el brahman li va dir: «Deixa de patir, estimada. Mira! Quan oferia el sacrifici perquè ens naixessin fills, un ésser invisible em va parlar amb paraules ben clares: "Brahman, tindràs un fill que superarà tots els homes en bellesa, en caràcter i en encant."»
 
-En sentir-ho, a la dona el cor se li va omplir d'una alegria immensa. «Tant de bo es compleixi el que t'han promès», va dir. Poc després va quedar embarassada, i quan va ser l'hora va parir una serp. Quan la va veure, no va fer cas de les amigues, que li aconsellaven tots a una que se'n desfés. Al contrari, la va agafar, la va rentar, la va posar amb tendresa de mare en una caixa gran i neta, i la va cuidar amb llet, mantega fresca i altres bones menges. Així, abans que passessin gaires dies, la serp es va fer gran.
+En oir-ho, a la dona el cor se li va omplir d'una alegria immensa. «Tant de bo es compleixi el que t'han promès», va dir. Poc després va quedar embarassada, i quan va ser l'hora va parir una serp. Quan la va veure, no va fer cas de les amigues, que li aconsellaven tots a una que se'n desfés. Al contrari, la va agafar, la va rentar, la va posar amb tendresa de mare en una caixa gran i neta, i la va cuidar amb llet, mantega fresca i altres bones menges. Així, abans que passessin gaires dies, la serp es va fer gran.
 
 Un dia, la dona del brahman mirava la festa del casament del fill d'un veí. Se li escorrien les llàgrimes per la cara quan va dir al seu marit: «Ja sé que em menyspreues, perquè no mous un dit per fer la festa de noces del meu fill.» «Bona dona», va respondre ell, «què vols, que baixi al fons de l'inframón i supliqui a Vàsuki, el rei de les serps? Qui més, dona ximple, donaria la seva pròpia filla a aquesta serp?»
 
@@ -3177,7 +3177,7 @@ A trenc d'alba, quan va saludar respectuosament el seu amfitrió brahman i es di
 
 Ell va respondre: «He vingut a buscar una esposa digna per al meu fill.» «Si és així», va dir l'amfitrió, «tinc una filla molt bonica, i jo mateix sóc a les teves ordres. Accepta-la per al teu fill.» Així, el brahman va agafar la noia amb les seves acompanyants i va tornar a casa.
 
-Però quan la gent del país va veure la seva bellesa sense igual, la seva formosor suprema i les seves gràcies sobrehumanes, es van quedar bocabadats de plaer i van dir a les acompanyants: «Com poden persones assenyades donar una perla de noia com aquesta a una serp?» En sentir-ho, tots els parents grans de la noia, sense excepció, es van entristir de cor i van dir: «Que se l'enduguin lluny d'aquesta criatura endimoniada.» Però la noia va dir: «Prou de burles! Recordeu el que diu el text:
+Però quan la gent del país va veure la seva bellesa sense igual, la seva formosor suprema i les seves gràcies sobrehumanes, es van quedar bocabadats de plaer i van dir a les acompanyants: «Com poden persones assenyades donar una perla de noia com aquesta a una serp?» En sentir aquestes paraules, tots els parents grans de la noia, sense excepció, es van entristir de cor i van dir: «Que se l'enduguin lluny d'aquesta criatura endimoniada.» Però la noia va dir: «Prou de burles! Recordeu el que diu el text:
 
 Tres coses es fan un sol cop, i prou:
 la paraula del rei, dita, no es mou;
@@ -3205,7 +3205,7 @@ Un dia reposava al palmell de la gran
 
 … La mà d'Indra, amb el cos estremit de delit per aquell contacte, i recitava tot un ventall de fórmules d'autoritat, quan va veure Yama, el senyor de la mort, que havia vingut a retre-li homenatge a l'hora fixada. En veure el déu, el lloro es va apartar. I els immortals, que s'hi arremolinaven, li van preguntar: «Per què t'has apartat, bon senyor, en veure aquest personatge?» —És que —va dir el lloro— fa mal a totes les criatures vives. Com no m'hauria d'apartar d'ell?
 
-En sentir-ho, tots van voler treure-li la por i van dir a Yama: «Fes-nos aquest favor: no mataràs pas aquest lloro.» I Yama va respondre: «Jo no en sé res. Qui decideix aquestes coses és el Temps.»
+En oir-ho, tots van voler treure-li la por i van dir a Yama: «Fes-nos aquest favor: no mataràs pas aquest lloro.» I Yama va respondre: «Jo no en sé res. Qui decideix aquestes coses és el Temps.»
 
 Van endur-se, doncs, Floreta, van anar a visitar el Temps i li van fer la mateixa petició. I el Temps va contestar: «Els afers d'aquesta mena els té encomanats la Mort. Parleu-hi, si us plau.»
 
@@ -3214,7 +3214,7 @@ I per això dic:
 
 Tot allò que el destí ha disposat, . . . .
 
-i la resta. A més, no vull que s'acusi el meu pare de fer doble joc per culpa de la seva filla.» Dit això, amb el permís de les seves companyes, es va casar amb la serp i de seguida es va posar a servir-la amb devoció: li oferia llet per beure i li feia tota mena d'atencions.
+i la resta. A més, no vull que s'acusi el meu pare de fer doble joc per culpa de la seva filla.» Després d'això, amb el permís de les seves companyes, es va casar amb la serp i de seguida es va posar a servir-la amb devoció: li oferia llet per beure i li feia tota mena d'atencions.
 
 Una nit, la serp va sortir de l'ampli cofre que li havien posat a la cambra d'ella i va pujar al seu llit. —Qui és aquest? —va exclamar ella—. Té forma d'home. I, creient que era un desconegut, es va incorporar tremolant de cap a peus, va desembarrar la porta i ja anava a fugir corrents quan el va sentir dir: «Queda't, estimada esposa. Sóc el teu marit.» Aleshores, per convèncer-la, ell va tornar a entrar al cos que havia deixat al cofre, en va sortir de nou i es va acostar a ella.
 
@@ -3270,9 +3270,9 @@ el pinxo el fa només l'enamorat;
 ningú no és sant al seient de jutjar,
 ni enganya qui clar sap parlar.»
 
-Un cop decidit, es va acostar a Devot, va dir: «Homenatge a Xiva», es va estirar de cara a terra i li va parlar amb deferència: «Oh, venerable senyor! Tota vida és vanitat. La joventut s'esmuny com un torrent de muntanya. Els dies de la nostra vida són com un foc de palla. Els plaers de la carn són com l'ombra d'un núvol. La unió amb el fill, l'amic, el servent o l'esposa no és sinó un somni. Tot això ho veig molt clar. Què haig de fer per creuar sense perill el mar de moltes vides?»
+Decidit ja, es va acostar a Devot, va dir: «Homenatge a Xiva», es va estirar de cara a terra i li va parlar amb deferència: «Oh, venerable senyor! Tota vida és vanitat. La joventut s'esmuny com un torrent de muntanya. Els dies de la nostra vida són com un foc de palla. Els plaers de la carn són com l'ombra d'un núvol. La unió amb el fill, l'amic, el servent o l'esposa no és sinó un somni. Tot això ho veig molt clar. Què haig de fer per creuar sense perill el mar de moltes vides?»
 
-En sentir-lo, Devot li va dir amb respecte: «Fill meu, benaurat ets, que ja de ben jove et mostres tan indiferent al món. Què diu la dita?
+Devot, en sentir-lo, li va dir amb respecte: «Fill meu, benaurat ets, que ja de ben jove et mostres tan indiferent al món. Què diu la dita?
 
 Sols és sant de veritat
 qui ho és en la verda edat:
@@ -3329,7 +3329,7 @@ En el viatge, van arribar a un riu. En veure'l, Devot es va treure el tresor de 
 
 En un gran llac vivien tres peixos ja grandarros, que es deien Previsor, Enginy-àgil i Fatalista. Un dia, el peix anomenat Previsor va sentir que uns vianants de la riba i uns pescadors deien: «En aquest estany hi ha peix a balquena. Demà vindrem a pescar.»
 
-En sentir-ho, Previsor va pensar: «Això fa mala espina. Demà o demà passat, segur que vindran. Agafaré Enginy-àgil i Fatalista i me n'aniré a un altre llac, on l'aigua no estigui tan remenada.» Així que els va cridar i els ho va plantejar.
+Quan ho va sentir, Previsor va pensar: «Això fa mala espina. Demà o demà passat, segur que vindran. Agafaré Enginy-àgil i Fatalista i me n'aniré a un altre llac, on l'aigua no estigui tan remenada.» Així que els va cridar i els ho va plantejar.
 
 Llavors Enginy-àgil va dir:
 
@@ -3618,7 +3618,7 @@ Udol Fer es va adonar del seu desconcert i els va cridar: «Veniu, veniu, bèsti
 
 Quan ho van sentir, els lleons, els tigres, els lleopards, els micos, els conills, les gaseles, els xacals i la resta de fauna salvatge es van inclinar humilment i van dir: «Senyor, digues-nos què hem de fer». Aleshores ell va nomenar el lleó primer ministre i el tigre senyor de l'alcova. El lleopard va ser fet guardià del bètel del rei, l'elefant porter i el mico portador del para-sol reial. Però a tots els xacals, que eren de la seva mateixa nissaga, els va etzibar una bufetada i els va foragitar. Així gaudia de la glòria de regnar, mentre els lleons i els altres mataven les preses i les hi deixaven al davant. Ell les repartia entre tots, tal com fan els reis.
 
-Mentre el temps passava d'aquesta manera, un dia que seia a la cort va sentir l'udol d'una colla de xacals que ressonava a prop. Se li va estremir el cos, els ulls se li van omplir de llàgrimes d'alegria, va saltar dempeus i es va posar a udolar amb un crit esmolat. Quan els lleons i els altres ho van sentir, van comprendre que era un xacal, i durant un moment van quedar-se amb el cap cot, avergonyits. Després van dir: «Mireu! Aquest xacal ens ha enganyat. Que el matin.» En sentir-ho, ell va intentar fugir, però un tigre el va esquinçar a trossos i va morir.
+Mentre el temps passava d'aquesta manera, un dia que seia a la cort va sentir l'udol d'una colla de xacals que ressonava a prop. Se li va estremir el cos, els ulls se li van omplir de llàgrimes d'alegria, va saltar dempeus i es va posar a udolar amb un crit esmolat. Quan els lleons i els altres ho van sentir, van comprendre que era un xacal, i durant un moment van quedar-se amb el cap cot, avergonyits. Després van dir: «Mireu! Aquest xacal ens ha enganyat. Que el matin.» Llavors ell va intentar fugir, però un tigre el va esquinçar a trossos i va morir.
 
 «I per això dic:
 
@@ -3923,7 +3923,7 @@ Decidit això, van discutir on convenia anar. I el fill del mercader va dir: «J
 
 Allà, tal com havia decretat el destí, cadascun d'ells va trobar una gemma magnífica, d'un valor incalculable, i es van posar a discutir: «Com guardarem aquestes gemmes quan deixem aquest indret per un camí de bosc ple de perills?» Llavors el fill de l'erudit va dir: «Ja sabeu que sóc fill d'un conseller, i per això he pensat un pla adequat: ens empassarem les gemmes i les portarem a l'estómac. Així no despertarem l'interès dels mercaders, dels bandolers ni de gent d'aquesta mena.»
 
-Quan van tenir el pla decidit, cadascú va amagar la seva gemma en un bocí de menjar a l'hora de sopar i se la va empassar. Però mentre ho feien, un home que descansava sense que ningú se n'adonés a el vessant de la muntanya els va observar i va pensar: «Mira per on! Jo també fa molts dies que bato la Muntanya de l'Ascens a la recerca de gemmes. Però no he tingut sort. No he trobat res. Així que viatjaré amb ells, i quan es cansin i s'adormin, els obriré l'estómac i m'enduré les tres gemmes.»
+Quan van tenir el pla decidit, cadascú va amagar la seva gemma en un bocí de menjar a l'hora de sopar i se la va empassar. Però mentre ho feien, un home que descansava sense que ningú se n'adonés al vessant de la muntanya els va observar i va pensar: «Mira per on! Jo també fa molts dies que bato la Muntanya de l'Ascens a la recerca de gemmes. Però no he tingut sort. No he trobat res. Així que viatjaré amb ells, i quan es cansin i s'adormin, els obriré l'estómac i m'enduré les tres gemmes.»
 
 Amb això al cap, va baixar per el vessant, els va atrapar i els va dir: «Bons senyors, jo sol no puc travessar aquest bosc esfereïdor i arribar a casa. Deixeu-me unir-me a la vostra caravana i fer el camí amb vosaltres.» Ells hi van consentir, perquè volien fer créixer l'amistat, i els quatre van continuar el viatge.
 
@@ -3966,7 +3966,7 @@ En una part d'un bosc, una bandada de bernats pescaires tenia els nius en una fi
 
 Finalment, un dels bernats, desesperat de veure com la serp es menjava les cries, se'n va anar a la riba de l'estany, va vessar un torrent de llàgrimes i es va quedar allà amb el cap cot. Un cranc que el va veure en aquella actitud li va dir: «Oncle, per què plores tant, avui?» «Bon amic», va respondre el bernat, «què hi puc fer? El destí m'és advers. Una serp que viu en un forat de la figuera s'ha menjat els meus fillets i els petits dels meus parents. Afligit per la seva aflicció, ploro. Digues-me, hi ha algun mitjà per matar-la?»
 
-En sentir-ho, el cranc va pensar: «Al capdavall, aquest és un enemic natural de la meva gent. Li donaré un consell, una mena de mentida verídica, que faci morir també els altres bernats. Perquè diu el proverbi:
+En oir-ho, el cranc va pensar: «Al capdavall, aquest és un enemic natural de la meva gent. Li donaré un consell, una mena de mentida verídica, que faci morir també els altres bernats. Perquè diu el proverbi:
 
 Que el teu parlar sigui mantega,
 i el cor, d'acer, sense pietat:
@@ -3975,7 +3975,7 @@ que el perdi amb la seva facció.»
 
 I va dir en veu alta: «Oncle, ja que les coses són com són, escampa trossets de peix des del cau de la mangosta fins al forat de la serp. La mangosta seguirà aquest rastre i acabarà amb la malvada serp.»
 
-Un cop fet això, la mangosta va seguir els trossets de peix i va matar la malvada serp. Però després es va menjar també, tranquil·lament, tots els bernats que feien niu en aquell arbre.
+Fet això, la mangosta va seguir els trossets de peix i va matar la malvada serp. Però després es va menjar també, tranquil·lament, tots els bernats que feien niu en aquell arbre.
 
 «I per això dic:
 

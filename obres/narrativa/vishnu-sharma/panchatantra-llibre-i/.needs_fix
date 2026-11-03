@@ -91,6 +91,18 @@ JSON parsejable; cal llegir-la amb prudència.
    el té, o modular-lo. No s'ha canviat res.)*
 4. **Calcs detectats:** 18 ablàtius absoluts («Dit això», «vist la prova»),
    6 calcs sintàctics, 4 gerundis anglesos, 3 participis pesats.
+   → **FET (2026-11-03):** 36 substitucions amb `/home/jo/.hermes/cache/scratch/pancha_calcs.py`
+   i `…_calcs2.py`, cadascuna amb assert d'ocurrència única. Els 21 «En sentir-ho» i els
+   8 «Dit això» (un dels quals, «Dit això pel lleó», era calc pur) s'han diversificat
+   («Quan ho va sentir», «En oir-ho», «Devot, en sentir-lo», «Tot seguit», «Així dit»,
+   «Després d'això», «I així dit»), amb el subjecte mirat en cada cas; «Amb aquest
+   pensament» → «Tot pensant això»; «Un cop fet això» (2) → «Fet això»; «Un cop decidit»
+   (2) → «Amb la decisió presa» / «Decidit ja»; i els dos «a el vessant» → «al vessant».
+   Comprovat: 4.400 línies (igual), cometes 482 « / 474 » (igual), 0 `[ERROR:`,
+   0 restes de «En sentir-ho»/«Dit això»/«a el», cap gerundi inicial, 0 calc de la
+   llista d'estrangerismes («a nivell de», «en base a», «fer referència»…);
+   `pre_supervisio --no-llm` → cobertura 103,7 %, acció SUPERVISAR, cap error nou.
+   Còpia de seguretat a `/tmp/pancha.traduccio.1793707363.bak`.
 5. **Falta `notes.md`:** l'anotació va morir amb un 429 el 30/10 a la 01:25 i,
    tot i així, la fase es va marcar completada — `pipeline_v2.py:1303-1306` crida
    `completar_fase("anotacio")` dins del `except`. Conseqüència: tornar a llançar
