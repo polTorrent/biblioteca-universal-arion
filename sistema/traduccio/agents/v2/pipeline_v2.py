@@ -1273,6 +1273,7 @@ class PipelineV2:
                     self.estat.iniciar_fase("anotacio")
 
                 temps_fase = time.time()
+                anotacio_ok = False
                 try:
                     notes_generades, text_anotat = self._generar_anotacions(
                         traduccio=traduccio_final,
@@ -1280,6 +1281,7 @@ class PipelineV2:
                         llengua_origen=llengua_origen,
                         genere=genere,
                     )
+                    anotacio_ok = True
                     temps_fases["anotacio"] = time.time() - temps_fase
 
                     if self.dashboard:
@@ -1300,10 +1302,16 @@ class PipelineV2:
                     if self.estat:
                         self.estat.registrar_warning(f"Error anotació: {e}")
 
-                # Marcar fase completada
+                # Marcar fase completada només si l'anotació ha anat bé; si ha petat
+                # (p. ex. 429), la fase queda pendent i una represa la reintenta.
                 if self.estat:
-                    self.estat.completar_fase("anotacio")
-                    self._guardar_estat_amb_memoria()
+                    if anotacio_ok:
+                        self.estat.completar_fase("anotacio")
+                        self._guardar_estat_amb_memoria()
+                    else:
+                        avisos.append(
+                            "Fase anotació NO marcada com a completada (error): es reintentarà"
+                        )
 
                 self._reportar_progres("Anotant", 1.0)
 

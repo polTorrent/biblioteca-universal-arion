@@ -12,7 +12,9 @@ if TYPE_CHECKING:
     from utils.logger import AgentLogger
 
 
-# Tipus de llengües suportades
+# Tipus de llengües suportades. És només documental: el camp accepta qualsevol
+# llengua (el catàleg en té moltes fora d'aquesta llista — sànscrit, àrab, persa,
+# tàmil, hebreu…, i amb el Literal el glossarista petava amb qualsevol d'elles).
 SupportedLanguage = Literal["llatí", "grec", "anglès", "alemany", "francès", "japonès", "xinès", "italià", "rus", "portuguès"]
 
 
@@ -45,7 +47,7 @@ class GlossaryRequest(BaseModel):
 
     text: str
     text_original: str | None = None
-    llengua_original: SupportedLanguage = "llatí"
+    llengua_original: str = "llatí"
     categories: list[str] = Field(default_factory=list)
     genre: str | None = None  # conte, poesia, filosofia, teatre
 
@@ -224,7 +226,7 @@ FORMAT DE RESPOSTA JSON:
         self,
         config: AgentConfig | None = None,
         logger: "AgentLogger | None" = None,
-        llengua: SupportedLanguage = "llatí",
+        llengua: str = "llatí",
     ) -> None:
         super().__init__(config, logger)
         self.llengua = llengua
