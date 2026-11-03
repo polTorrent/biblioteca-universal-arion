@@ -87,6 +87,32 @@
 - **Norma de 2016/2017:** 28 «sóc»→«soc», 7 «Sóc»→«Soc», 4 «vénen»→«venen»,
   10 «dóna»→«dona» (diacrític suprimit).
 
+## Fet en la 3a tongada (2026-11-03, matinada) — idiòlecte, jocs de paraules, perifràstics
+
+Còpia de seguretat: `traduccio.md` (941 línies) abans de tocar res; caché copiada a
+`/tmp/chunks.werther.bak.json`. 10 esmenes, totes amb ocurrència única verificada.
+
+- **Gal·licismes de Werther restituïts** (eren neutres): *inkommodieren* → «incomodar el
+  senyor» (30 de maig, abans «importunar»); *radotieren* → «No vull radotar-ne més»
+  (16 de juny, abans «divagar-hi»); *Deraisonnement* → «davant d'un altre deraisonnement
+  semblant» (abans «desgavell»); *Prätension* → «sabia que no hi podia tenir cap pretensió,
+  ni n'hi tenia cap» (abans «cap dret sobre ella»).
+- **Repetició «martell» de *Gefällt!* restituïda** (10 de juliol): «si m'agrada... Agrada!…
+  a qui Lotte agrada… Agrada! Agrada!… si m'agradava Ossian!» (abans «em sembla / em
+  semblava», que esvaïa el martelleig).
+- **Jocs de paraules restituïts:** *gebildet/verbildet* → «que anomenem sense-forma…
+  Nosaltres, els formats — deformats fins al no-res!»; «Was man ein Kind ist!» →
+  «Quin infant que és un!» (les dues ocurrències) i «O, was ich ein Kind bin!» →
+  «Oh, quin infant que soc!» (abans «Que n'és, d'infant!»).
+- **Perifràstics:** «m'esperonà» → «em va esperonar» (1 de juliol); «s'enfonsà» → «es va
+  enfonsar» (notícia de la mort del criat); «s'abandonà» → «es va abandonar» (Lotte sola).
+- **Caché sincronitzada** (`.chunks_traduïts.json`, mateixes dues substitucions) perquè una
+  represa no reintrodueixi les formes antigues.
+- **Comprovat:** 941 línies (igual), cometes 306 « / 340 » (igual, desequilibri tipogràfic
+  d'Ossian ja existent), 0 `[ERROR:`, 0 restes de «Que n'és, d'infant»; `pre_supervisio.py
+  --no-llm` → CONTINUAR, `real_errors: 0`; LanguageTool → 9,6/10, 163 avisos (cap de nou
+  sobre les 10 cadenes tocades).
+
 ## Pendent després de la 2a tongada (motiu pel qual encara NO es valida)
 
 L'avaluador dona 7,22 / 7,83 / 7,43 en tres passades seguides del mateix text: el jutge
@@ -98,15 +124,14 @@ els de fidelitat i el tractament, que eren els grossos. Queda això:
    - **Nota editorial del 9 de maig:** cal identificar exactament quin passatge es va completar
      a partir de l'edició canònica abans d'escriure la nota; no s'ha pogut determinar llegint
      `original.md` (ve de Gutenberg 2407) contra la traducció, i no s'inventa.
-2. **Veu de l'autor — tractament resolt** (tot en «vós»); queden tres detalls d'idiòlecte:
-   - Conservar uns quants gal·licismes de Werther (*radotieren*, *inkommodieren*,
-     *Deraisonnement*, *Prätension*), que ara queden neutres.
-   - Restituir la repetició «martell» de *Gefällt!* (10 de juliol).
-   - El joc *gebildet/verbildet* («els formats — deformats fins al no-res») i
-     «Was man ein Kind ist!» → «Quin infant que és un!» (ara «Que n'és, d'infant!»).
-3. **Fluïdesa (7.5):** queden perfets simples barrejats amb perifràstics dins el mateix
-   paràgraf («m'esperonà», «s'enfonsà», «s'abandonà») → passar-ho a perifràstic. El lèxic,
-   però, ja ha millorat molt: LanguageTool dona **10 errors i 9,6/10** (abans 5,0).
+2. **Veu de l'autor — tractament resolt** (tot en «vós»); els tres detalls d'idiòlecte,
+   resolts a la 3a tongada (vegeu més avall):
+   - ~~Gal·licismes neutres~~ → restituïts.
+   - ~~Repetició «martell» de *Gefällt!*~~ → restituïda.
+   - ~~Joc *gebildet/verbildet* i «Was man ein Kind ist!»~~ → restituïts.
+3. **Fluïdesa (7.5):** els tres perfets simples barrejats amb perifràstics («m'esperonà»,
+   «s'enfonsà», «s'abandonà») passats a perifràstic a la 3a tongada. El lèxic ja havia
+   millorat molt abans: LanguageTool dona **9,6/10** i 163 avisos (abans 5,0).
 4. **Re-avaluació pendent:** la passada de `avalua_obra_sencera.py` del 31/10 a la vesprada va
    morir amb 429 de la subscripció (límit setmanal, reinici el 4/11 a les 7:00). Tornar-la a
    llançar quan hi hagi quota; si surt ≥ 7 sense crítics, crear `.validated`.
