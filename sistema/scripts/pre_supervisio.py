@@ -98,10 +98,21 @@ def check_existing_translation(obra_dir: Path) -> dict:
     result["words"] = len(text.split())
 
     # Calcular % completat vs original
+    # Ratí de PARAULES, no de bytes: en originals no latins (grec, japonès, xinès)
+    # cada caràcter ocupa 2-3 bytes a UTF-8 i el ratí de bytes infravalora
+    # sistemàticament la traducció (una obra grega completa queia al 62 %).
+    # En escriptures sense espais (japonès, xinès) no hi ha paraules: s'hi fa
+    # servir el ratí de caràcters amb un factor ~2 (un caràcter CJK equival a
+    # un parell de caràcters catalans).
     original = obra_dir / "original.md"
     if original.exists():
-        orig_size = original.stat().st_size
-        result["completion_pct"] = round(len(text.encode("utf-8")) / max(orig_size, 1) * 100, 1)
+        orig_text = original.read_text(encoding="utf-8", errors="replace")
+        orig_words = len(orig_text.split())
+        densitat = orig_words / max(len(orig_text), 1)
+        if orig_words >= 50 and densitat >= 0.05:
+            result["completion_pct"] = round(result["words"] / orig_words * 100, 1)
+        else:
+            result["completion_pct"] = round(len(text) / max(len(orig_text) * 2, 1) * 100, 1)
 
     # Detectar problemes de qualitat
     issues = []
