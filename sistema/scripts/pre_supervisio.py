@@ -24,6 +24,27 @@ PROJECT = Path.home() / "biblioteca-universal-arion"
 
 # ── Checks ──────────────────────────────────────────────────────────────────
 
+def _camp(meta, *noms: str) -> str:
+    """Primer valor no buit d'un camp, al bloc `obra:` i, si no hi és, a l'arrel.
+
+    El catàleg fa servir l'esquema niuat (`obra:` amb claus catalanes); hi ha
+    fitxers que porten alguna clau d'identitat a l'arrel o amb el nom anglès, i
+    tots dos casos s'accepten per no generar avisos falsos.
+    """
+    blocs = []
+    if isinstance(meta, dict):
+        niuat = meta.get("obra")
+        if isinstance(niuat, dict):
+            blocs.append(niuat)
+        blocs.append(meta)
+    for bloc in blocs:
+        for nom in noms:
+            valor = bloc.get(nom)
+            if valor:
+                return str(valor)
+    return ""
+
+
 def check_original(obra_dir: Path) -> dict:
     """Verifica integritat de l'original."""
     original = obra_dir / "original.md"
@@ -60,9 +81,10 @@ def check_original(obra_dir: Path) -> dict:
         try:
             import yaml
             meta = yaml.safe_load(metadata_path.read_text())
-            source_lang = meta.get("source_language", "").lower()
-            # Si és grec, verificar que hi ha caràcters grecs
-            if source_lang in ("grec", "greek", "gr"):
+            source_lang = _camp(meta, "llengua_original", "source_language").lower().strip()
+            # Si és grec, verificar que hi ha caràcters grecs.
+            # Prefix, no igualtat: al catàleg hi ha «grec antic», «llatí clàssic»…
+            if source_lang.startswith(("grec", "greek", "gr")):
                 has_greek = bool(re.search(r'[α-ωά-ώϊϋΐΰ]', text[:3000]))
                 if not has_greek:
                     result["warnings"].append(
@@ -70,7 +92,7 @@ def check_original(obra_dir: Path) -> dict:
                         f"caràcters grecs als primers 3000 chars — possible obra equivocada"
                     )
             # Si és llatí
-            elif source_lang in ("llatí", "llati", "latin"):
+            elif source_lang.startswith(("llatí", "llati", "latin", "lat")):
                 has_latin = bool(re.search(r'(?:quod|est|dicit|anim|corpus|anima)', text[:3000], re.I))
                 if not has_latin:
                     result["warnings"].append(
@@ -273,12 +295,19 @@ def check_metadata(obra_dir: Path) -> dict:
 
     try:
         import yaml
-        data = yaml.safe_load(meta.read_text())
-        required = ["title", "author", "source_language", "category"]
-        for f in required:
-            result["fields"][f] = bool(data.get(f))
-            if not data.get(f):
-                result["warnings"].append(f"metadata.yml falta camp: {f}")
+        data = _bloc_obra = None
+        meta_data = yaml.safe_load(meta.read_text())
+        required = [
+            ("title", "titol"),
+            ("author", "autor"),
+            ("source_language", "llengua_original"),
+            ("category", "categoria"),
+        ]
+        for camp, alia in required:
+            valor = _camp(meta_data, camp, alia)
+            result["fields"][camp] = bool(valor)
+            if not valor:
+                result["warnings"].append(f"metadata.yml falta camp: {camp}")
     except Exception as e:
         result["warnings"].append(f"Error llegint metadata.yml: {e}")
 
