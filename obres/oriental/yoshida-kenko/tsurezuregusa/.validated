@@ -1,0 +1,32 @@
+data: 2026-11-04
+puntuacio: 7.8/10
+supervisor: Hermes (consolidació) — jutge claude-opus-4-7 via Venice (el CLI de Claude era desautenticat, OAuth caducat) sobre 4 passatges contrastats amb l'original japonès
+obra: obres/oriental/yoshida-kenko/tsurezuregusa
+
+dimensions:
+  fidelitat: 7.5/10
+  veu_autor: 7.8/10
+  fluidesa: 9.0/10
+
+verificacions_automatiques:
+  fragments_originals: 50
+  fragments_traduits: 50
+  marques_error: 0
+  ratio_caracters_traduccio_original: 2.52
+  pre_supervisio_no_llm: SUPERVISAR (cap error real; el sol avís és un «...» retòric legítim)
+  pre_supervisio_llm: veredicte OK, cap problema
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (7,8), sense crítics.
+  - Verificació d'alineació fragment a fragment: cap fragment absent, cap de sobredimensionat ni curt de manera anòmala.
+
+correccions_aplicades:
+  - Restituït el final del Fragment 14 (referència al Ryōjin hishō i reflexió final sobre la paraula dels antics), que la traducció ometia; nota [56] afegida
+  - Fragment 243: «També un Buda anterior» → «També pels ensenyaments d'un Buda anterior» (omissió) i millorada la definició inicial de Buda
+  - Fragment 189: «es resol sense dificultat» / «ens causa un gran turment» → «passa sense cap destorb» / «ens resulta ben penós»
+  - Fragment 14: concordança temporal de la interrogativa final
+  - Peu de pàgina i metadata: selecció de 42 → 50 fragments
+
+pendents_menors:
+  - Fragment 189: «L'única certesa que no ens enganya és saber que res no és cert» reformula el matís de 心得ぬる en clau aforística; es manté perquè funciona en català.
+  - Fragment 1: «Vençut per l'avorriment» dramatitza つれづれ, que és més aviat tedi contemplatiu; candidat a revisió fina.

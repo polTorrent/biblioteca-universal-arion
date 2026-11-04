@@ -170,3 +170,6 @@ Peça de vestir formal masculina del Japó medieval, composta de jaqueta i panta
 ## [55] Miso
 Pasta fermentada de soja, ingredient fonamental de la cuina japonesa des de l'antiguitat. Fragment 215.
 
+## [56] Ryōjin hishō
+Recull de cançons populars (*imayō*) compilat al segle XII per l'emperador retirat Go-Shirakawa, d'ús corrent a l'època de Kenkō. El fragment 14 el posa com a model de paraula planera i, alhora, fonda.
+
