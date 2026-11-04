@@ -73,7 +73,7 @@ fins adormit somia amb carreres de cavalls!
 
 *(sempre dormint)*
 
-Quantes voltes corrran els de guerra?
+Quantes voltes corren els de guerra?
 
 **ESTREPSIADES**
 
@@ -896,7 +896,7 @@ No m'has sentit quan deia que les núvols, plenes d'aigua, topen les unes contra
 Au, per què he de creure això?
 
 **SÒCRATES**
-T'ho ensenyaré a partir de tu mateix. A les Panatènees, ¿no t'has atipat de brou i de cop te n'has resseguit l'estómac i ha fet soroll per tot arreu de sobte?
+T'ho ensenyaré a partir de tu mateix. A les Panatènees, no t'has atipat de brou i de cop te n'has resseguit l'estómac i ha fet soroll per tot arreu de sobte?
 
 **ESTREPSIADES**
 Per Apol·lo, sí que fa de les seves i se m'agita tot de seguida, i el brodissó petardeja com un tro i fa una remor terrible: primer suaument, pampam-pam, i llavors se li afegeix pampa-pampa-pam! I quan cago, trona de debò, pampa-pampa-pam, igual que elles!
@@ -1015,7 +1015,7 @@ No, però és costum d'entrar despullats.
 Però jo no entro pas a robar!
 
 **SÒCRATES**
-Treu-te'l. Per a que dius bajanades?
+Treu-te'l. Per a què dius bajanades?
 
 **ESTREPSIADES**
 Digues-me una cosa: si sóc aplicat i aprenc de ganes, en quin dels deixebles m'assemblaré?
@@ -2309,7 +2309,7 @@ I Peleu es va casar amb Tetis precisament gràcies a la seva moderació.
 
 **ARGUMENT INJUST**
 
-I ella l'hi va plantar perquè no era un brètol ni era gustós i plaent per a passar la nit entre els llençols. Una dona li agrada que la tractin amb energia. Però tu ets un Saturn. Fixa-t'hi, noi: en la moderació ho trobaràs tot, i de quants plaers t'estaràs a punt de privar! Nois, dones, còtabs, menjars exquisits, vins, bones rialles. Altrament, per a que val viure si te'n prives? Anem avançant d'aquí cap a les necessitats de la natura. Has relliscat, t'has enamarat, has comès adulteri i t'han agafat. Estàs perdut: no saps defensar-te. Però si tractes amb mi, deixa't anar per la teva natura, bota, riu, no consideris res vergonyós. Si per desgràcia ets sorprès com a adúlter, respondràs a l'ofès que no has fet res de mal, i llevaràs el cas a Zeus: ell mateix és esclau del desig i de les dones. I sent tu mortal, com podries resistir-hi més que un déu?
+I ella l'hi va plantar perquè no era un brètol ni era gustós i plaent per a passar la nit entre els llençols. Una dona li agrada que la tractin amb energia. Però tu ets un Saturn. Fixa-t'hi, noi: en la moderació ho trobaràs tot, i de quants plaers t'estaràs a punt de privar! Nois, dones, còtabs, menjars exquisits, vins, bones rialles. Altrament, per a què val viure si te'n prives? Anem avançant d'aquí cap a les necessitats de la natura. Has relliscat, t'has enamarat, has comès adulteri i t'han agafat. Estàs perdut: no saps defensar-te. Però si tractes amb mi, deixa't anar per la teva natura, bota, riu, no consideris res vergonyós. Si per desgràcia ets sorprès com a adúlter, respondràs a l'ofès que no has fet res de mal, i llevaràs el cas a Zeus: ell mateix és esclau del desig i de les dones. I sent tu mortal, com podries resistir-hi més que un déu?
 
 **ARGUMENT JUST**
 
@@ -2742,7 +2742,7 @@ algun dels esperits de Càrcin que ha parlat?
 
 **CREDITOR SEGON**
 
-Per que vols saber qui sóc?
+Per què vols saber qui sóc?
 Un home desafortunit.
 
 **ESTREPSIADES**
@@ -2782,11 +2782,11 @@ Conduint cavalls vaig caure, pels déus.
 
 **ESTREPSIADES**
 
-Doncs per que desvaries com si haguessis caigut d'un ase?
+Doncs per què desvaries com si haguessis caigut d'un ase?
 
 **CREDITOR SEGON**
 
-¿Que desvario si vull recuperar els meus diners?
+Que desvario si vull recuperar els meus diners?
 
 **ESTREPSIADES**
 
@@ -2794,7 +2794,7 @@ No pots estar bé del cap.
 
 **CREDITOR SEGON**
 
-Per que?
+Per què?
 
 **ESTREPSIADES**
 
@@ -3007,7 +3007,7 @@ i cantar mentre bevem, com una dona que moltura l'ordi.
 
 **FIDÍPIDES**
 
-¿No mereixes llavors d'entrada
+No mereixes llavors d'entrada
 ser estomacat i trepitjat,
 manant de cantar com si convidessis cigales?
 
@@ -3129,7 +3129,7 @@ de nosaltres, llevat que no redacten decrets?
 **ESTREPSIADES**
 
 Per tant, si en tot imites els galls,
-per que no menges les seves femtes i dorms en una perxa?
+per què no menges les seves femtes i dorms en una perxa?
 
 **FIDÍPIDES**
 
@@ -3207,7 +3207,7 @@ havent-te tornat vers les males causes.
 
 **ESTREPSIADES**
 
-Per que no m'ho diguéreu aleshores,
+Per què no m'ho diguéreu aleshores,
 sinó que vau excitar un home rústec i vell?
 
 **COR**
@@ -3331,7 +3331,7 @@ I jo, desgraciat, em cremaré!
 
 **ESTREPSIADES**
 
-Per que insultàveu els déus
+Per què insultàveu els déus
 i espionàveu les natges de la lluna?
 Perseguiu-los, colpegeu-los, llanceu-los, per moltes raons,
 però sobretot perquè sabia que ultrajaven els déus!

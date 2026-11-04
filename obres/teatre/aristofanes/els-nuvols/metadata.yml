@@ -21,6 +21,12 @@ estadistiques:
   notes: 0
   termes_glossari: 20
 revisio:
-  estat: "revisat"
+  estat: "validat"
   qualitat: 7.5
-  data_revisio: "2026-03-22"
+  data_revisio: "2026-11-04"
+  correccions_aplicades:
+    - "Accents diacrítics en «per què» / «per a què» (8 casos) i «corren»"
+    - "Eliminades obertures interrogatives castellanes (¿)"
+  millores_recomanades:
+    - "Afegir notes.md (0 notes): el text és ple de referències a Sòcrates, els sofistes i el deute atenès"
+

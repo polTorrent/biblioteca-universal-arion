@@ -1,0 +1,24 @@
+data: 2026-11-04
+puntuacio: 7.5/10
+supervisor: Hermes (revisió de consolidació, pre_supervisio --no-llm + lectura contrastada)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 7.5/10
+
+correccions_aplicades:
+  - Accents diacrítics en «per què» i «per a què» (8 casos) i «corrran» → «corren»
+  - Eliminades les obertures interrogatives castellanes (3 casos)
+
+observacions:
+  - Traducció completa: arriba a l'èxode (vers 1510), amb el mateix ordre d'escenes i un nombre de parlaments equivalent a l'original (633 vs 659)
+  - To oral i viu, adequat al teatre; el català no fa pudor de traducció
+  - Els avisos automàtics de pre_supervisio (compleció 62,7 %, «massa headers H2») són falsos positius — l'alineació és per línies i els H2 són els marcs d'escena que la traducció afegeix
+  - Manca notes.md (0 notes), malgrat la densitat de referències culturals i històriques
+
+millores_recomanades:
+  - Redactar notes.md amb les referències a Sòcrates, els sofistes i el deute atenès
+  - Revisar algun gir col·loquial massa modern («Per a què dius bajanades?», «quin brètol»)
