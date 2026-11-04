@@ -1,0 +1,28 @@
+# Sobre la quàdruple arrel del principi de raó suficient — traducció incompleta
+
+**estat:** CRÍTIC (la traducció és només un fragment; no es pot publicar)
+**data:** 2026-11-04
+**detector:** `pre_supervisio.py --json --no-llm` + lectura del començament i del final del fitxer
+
+## Evidència
+
+- Cobertura **14,5 %**: 7.889 paraules de traducció contra 54.436 de l'`original.md`;
+  166 línies de `traduccio.md` contra 6.756 de l'original.
+- El fitxer **comença a mitges**, amb un paràgraf orfe («la representació, és a dir, la
+  cosa en si, no pot ser ni causa ni efecte…») que és la conclusió de la Introducció,
+  col·locat abans de la portada, el Prefaci i el text.
+- El fitxer **acaba a mitges** dins del capítol primer: «…Kiesewetter en particular
+  dóna», just on comença la discussió de la primera classe d'objectes.
+- No hi ha `.pipeline_state.json` ni `.chunks_traduïts.json`: no hi ha res a reprendre,
+  i qualsevol re-execució del pipeline reescriuria el fitxer sencer.
+- `metadata.yml` diu `estat: revisat` i `qualitat: 8.0`, però la nota es refereix només
+  a aquest fragment.
+
+## Proposta
+
+1. Amb l'autenticació de Claude restablerta (`claude auth status` → `loggedIn: true`),
+   retraduir l'obra **sencera** amb opus (filosofia, subscripció, cost €0).
+   Còpia del fragment actual: `/tmp/vierfache-wurzel.traduccio.1793829788.bak`.
+2. Mantenir `glossari.yml`, `notes.md` i `introduccio.md` (no s'han de tocar).
+3. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm` i actualitzar
+   `metadata.yml` (estat, qualitat, estadístiques).

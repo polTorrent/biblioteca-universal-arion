@@ -21,10 +21,11 @@ obra:
 seccions: 11
 estadistiques:
   paraules_original: 4200  # selecció abreujada del Llibre Primer (original complet: ~127.000 paraules)
-  paraules_traduccio: 10132
+  paraules_traduccio: 39870
   notes: 18
   termes_glossari: 20
 revisio:
-  estat: "revisat"
+  estat: "incomplet"
   qualitat: 7.5
-  data_revisio: "2026-03-21"
+  data_revisio: "2026-11-04"
+  nota: "La selecció s'atura abans de l'oda final; abast per definir. Vegeu .needs_fix."

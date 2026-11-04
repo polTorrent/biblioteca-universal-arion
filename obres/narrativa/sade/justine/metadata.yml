@@ -17,14 +17,14 @@ obra:
 seccions: 3
 estadistiques:
   paraules_original: 113766
-  paraules_traduccio: 9592
+  paraules_traduccio: 11955
   notes: 10
   termes_glossari: 16
 revisio:
-  estat: revisat
-  data_revisio: '2026-03-20'
+  estat: incomplet
+  data_revisio: '2026-11-04'
   qualitat: 0.0
-  nota: Traducció parcial (~8%). Pipeline V2 en curs per completar la traducció.
+  nota: "Traducció parcial (~10,5 %); s'atura a l'inici de la narració. Vegeu .needs_fix."
 avaluacio_final:
   data: '2026-03-17T03:43:06.638786'
   puntuacions:

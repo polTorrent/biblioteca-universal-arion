@@ -1,0 +1,27 @@
+# Justine o els Infortunis de la Virtut — traducció incompleta
+
+**estat:** CRÍTIC (la traducció s'atura a l'inici de la narració; no es pot publicar)
+**data:** 2026-11-04
+**detector:** `pre_supervisio.py --json --no-llm` + lectura del final del fitxer
+
+## Evidència
+
+- Cobertura **10,5 %**: 11.955 paraules de traducció contra 113.766 de l'`original.md`;
+  551 línies de `traduccio.md`.
+- La traducció arriba fins a la presentació de Juliette i Justine i la marxa del
+  convent i **s'atura just on comença el relat de Justine** («…i les seves joies el
+  consolen dels falsos esclats de l'enginy.»). Tota la novel·la queda per traduir.
+- El detector marca a més un `Placeholder trobat: '...'`.
+- `metadata.yml` diu `estat: revisat`, `qualitat: 0.0`, i `paraules_traduccio: 9592`
+  (menys de les 11.955 reals: estadística esvaïda).
+- No hi ha `.pipeline_state.json`; la caché `.chunks_traduïts.json` només té 29 chunks
+  i sense estat una re-execució reescriu el fitxer sencer.
+
+## Proposta
+
+1. Amb l'autenticació de Claude restablerta (`claude auth status` → `loggedIn: true`),
+   retraduir l'obra **sencera** amb sonnet (narrativa, subscripció, cost €0).
+   Còpia del fragment actual: `/tmp/justine.traduccio.1793829788.bak`.
+2. Mantenir `glossari.yml`, `notes.md`, `bibliografia.md` i `introduccio.md`.
+3. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm`, eliminar el
+   placeholder i actualitzar `metadata.yml` (estat, qualitat, estadístiques).
