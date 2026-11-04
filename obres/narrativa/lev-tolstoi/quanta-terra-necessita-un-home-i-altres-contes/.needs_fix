@@ -1,75 +1,45 @@
 # Quanta terra necessita un home? i altres contes — correcció pendent
 
-**estat:** CRÍTIC (bloqueja la validació; el conte 3 és un resum, no una traducció)
-**data:** 2026-11-03
-**detector:** revisió de consolidació amb `pre_supervisio.py --no-llm` + mostreig manual
-contra `original.md` (Hermes; sense LLM perquè el CLI de Claude és desautenticat)
+**estat:** BAIXA (el defecte greu ja no hi és; queden la re-avaluació i les notes)
+**data:** 2026-11-04 (obert el 2026-11-03)
+**detector:** `pre_supervisio.py --no-llm` + `check_completesa.py` + mostreig manual contra `original.md`
 
-## Defecte principal: el conte 3 («Dos vells» / *Два старика*) està condensat a un terç
+## FET el 2026-11-04: el conte 3 («Dos vells») s'ha retraduït sencer
 
-La resta del volum és correcta; el desequilibri és d'un sol conte, cosa que el fa
-inequívoc (els altres quatre van entre 1,18 i 1,31 de ràtio, que és el normal
-rus→català):
+Abans, la traducció del conte 3 enganxava el capítol 1 i **resumia els capítols 2-11 en
+dues seccions** (ròtio 0,325). Ara els dotze capítols hi són complets i en ordre, amb la
+mateixa fidelitat que la resta del volum:
 
-| conte | original | traducció | ràtio | capítols orig → trad |
-|---|---|---|---|---|
-| 1. Quanta terra necessita un home? | 3.822 p / 9 cap | 4.995 p / 9 cap | 1,307 | 9 → 9 |
-| 2. Tres morts | 3.837 p / 4 cap | 4.903 p / 4 cap | 1,278 | 4 → 4 |
-| **3. Dos vells** | **5.633 p / 12 cap** | **1.832 p / 3 cap** | **0,325** | **12 → 3** |
-| 4. De què viuen els homes | 5.723 p / 12 cap | 6.768 p / 12 cap | 1,183 | 12 → 12 |
-| 5. La candela | 2.259 p | 2.675 p | 1,184 | — |
+- 5.633 paraules d'original → 7.329 de traducció, **ròtio 1,301** (els altres 36 capítols
+  del volum van entre 1,12 i 1,57, o sigui el mateix interval).
+- `check_completesa.py --no-llm`: 37 capítols, **cap desviació sospitosa**.
+- 0 marques `[ERROR:`; cap resta d'anglès ni de castellà; capítols I-XII seguits.
+- `estadistiques.paraules_traduccio` de `metadata.yml` actualitzada (21.192 → 27.237).
+- Còpia de seguretat prèvia: `/tmp/traduccio.1793750803.bak`.
 
-La traducció actual del conte 3 (`traduccio.md` línies 500-645) enganxa el primer
-capítol, després **resumeix** en dues seccions tot el que a l'original ocupen els
-capítols 2-11. Passatges sencers que hi falten (referències a `original.md`):
+Text afegit a `traduccio.md` entre «## II» i «## XII» (línies 556-755): el viatge a
+Ucraïna i la fam, la caseta de la família malalta, l'estada d'Elisseu, el somni de la
+porta, el retorn a casa i l'arribada d'Efim a Jerusalem (capítols VIII-XI). El capítol XII
+i el final del conte ja hi eren i no s'han tocat.
 
-- **Viatge sencer** (l. 693-706): Odessa, espera del vaixell, bitllet, la travessia
-  amb tempesta, Constantinoble, Esmirna, Alexandria, desembarcament a Jafa, els setanta
-  verstes a peu. A la traducció queden reduïts a «Van fer camí cap a Jerusalem sense
-  incidents.»
-- **El company de viatge i el portamonedes robat** (l. 693-700): el pelegrí de la
-  skufia, els 23 rubles, la sospita d'Efim i els retrets contra si mateix.
-- **Els sants llocs, un a un** (l. 707-722): el Sant Sepulcre, el Gòlgota, el lloc dels
-  claus, el sepulcre d'Adam, la columna de la flagel·lació, els 36 llums, el Sant
-  Enterrament, Betlem, Betània, el Jordà i el segell a la camisa per a l'enterrament.
-- **Les tres aparicions d'Elisseu** entre la gentada (l. 723-741), amb la vergonya
-  d'Efim i el propòsit d'abandonar el pelegrí.
-- **El retorn** (l. 743-758): el poble que s'ha refet, la mainada que el crida, i els
-  detalls de la trobada amb la família guarida, que és on el conte té el sentit.
+## Pendent (motiu pel qual NO es valida)
 
-El final del conte 3 (línies 625-645 de la traducció) sí que és fidel i ben escrit;
-no cal tocar-lo, però sí tot el que va entre l'inici i la tornada d'Efim.
+1. **Re-avaluació**: cal passar `sistema/scripts/avalua_obra_sencera.py` (subscripció) i
+   confirmar ≥ 7/10 abans de crear `.validated`.
+2. **`notes.md`**: el volum no en té cap (0 notes); cal decidir si se n'hi afegeixen.
+3. Revisió creuada del conjunt quan hi hagi model: la tongada del 4/11 l'ha feta l'agent
+   directament, sense LLM de traducció (el CLI és mort, vegeu més avall).
 
-## Defectes secundaris
-
-1. **`metadata.yml` desactualitzat:** `estadistiques.notes: 0` i
-   `termes_glossari: 0`, però `glossari.yml` té **20 termes** reals. Falten
-   `notes.md` i `introduccio.md` (el build els espera com a fitxers independents).
-2. **Numeració de capítols de l'original trencada:** les 12 capçaleres del conte 3 a
-   `original.md` diuen totes `## \1` (l'escape de `\1` no s'ha resolt a l'origen). La
-   traducció numera I, II, III. En retraduir, numerar 1-12 a l'original o bé no
-   numerar-ne cap.
-3. El conte 1 té 9 capítols a l'original i 9 a la traducció, però l'original duu els
-   mateixos `## \1` trencats; la traducció els numera I-IX correctament.
-
-## Acció proposada
-
-**No retraduir el volum sencer.** Substituir només el conte 3 (línies 500-645 de
-`traduccio.md`, des de la capçalera «# Dos vells» fins abans de «# De què viuen els
-homes») per una traducció íntegra dels 12 capítols d'`original.md` (l. 503-818),
-mantenint el final ja bo si encaixa. Model: `sonnet` (narrativa, `models.conf`),
-subscripció. Després: corregir les estadístiques de `metadata.yml`, generar
-`notes.md` i re-avaluar amb `avalua_obra_sencera.py` abans de validar.
-
-**Bloqueig actual:** el CLI de Claude és desautenticat (`claude auth status` →
-`loggedIn: false`, tokens OAuth buits a `~/.claude/.credentials.json`, caducats el
-2026-11-03). Cal tornar a fer `claude login` abans de reprendre.
+**Bloqueig actual:** el CLI de Claude és desautenticat (`claude auth status` → `loggedIn:
+false`; `accessToken` i `refreshToken` buits a `~/.claude/.credentials.json`, refresc
+caducat el 2026-11-03). La clau d'API de `~/.hermes/anthropic_pol.token` també retorna
+«Invalid API key». Cal `claude login` (o una clau nova) abans de reprendre qualsevol
+feina que demani un model.
 
 ## Comprovacions fetes (sense LLM)
 
 - 0 marques `[ERROR:` a `traduccio.md`; cap resta d'anglès ni de castellà.
-- Els cinc contes hi són i en l'ordre de l'original; el tancament del volum és
-  correcte.
-- `pre_supervisio.py --no-llm` → CONTINUAR, `real_errors: 0`; el senyal de
-  `completion_pct` (51,9 %) és poc fiable perquè parteix de l'estat de chunks, però
-  apunta al mateix forat.
+- Els cinc contes hi són i en l'ordre de l'original; el tancament del volum és correcte.
+- `pre_supervisio.py --no-llm` → `real_errors: 0`; el `completion_pct` (65,7 %) parteix
+  de l'estat de chunks i no és fiable, però ja apunta amunt.
+- Falta `introduccio.md` (el build el tolera, però és al contracte d'obra).

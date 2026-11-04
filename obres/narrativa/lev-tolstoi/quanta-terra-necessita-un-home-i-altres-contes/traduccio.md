@@ -553,45 +553,209 @@ Taràssitx també va somriure.
 
 ## II
 
-Elisseu va convèncer el seu compadre. Efim va reflexionar, va reflexionar, i l'endemà al matí es van preparar per al viatge.
+Elisseu va convèncer el seu company. Efim va rumiar i va rumiar, i l'endemà al matí es va presentar a casa d'Elisseu.
 
-Efim tenia els diners a casa. Va agafar-ne cent per a ell i en va deixar dos-cents a la dona. Elisseu va vendre al veí deu ruscs amb els eixams futurs i li va afegir la mel. Va reunir setanta rubles. La resta els va recollir de casa, arreplegant fins l'últim cèntim. La dona li va donar tot el que tenia amagat; la nora li va donar també els seus estalvis.
+—Bé, anem-hi —diu—. Tens raó. En la mort i en la vida, Déu hi fa el que vol. Mentre siguem vius i tinguem forces, cal anar-hi.
 
-Efim Taràssitx va donar instruccions al fill gran sobre totes les coses: on segar, on adobar, on posar la teulada nova de la isba. Va pensar en tot, va donar ordres de tot. Elisseu només va dir a la seva vella que repartís equitativament els eixams joves dels ruscs venuts i que no enganyés el veí. De la casa no en va dir res: ja s'apanyarien segons convingués.
+Al cap d'una setmaneta es van apariar els dos vells.
 
-Es van posar en camí els vells. Els van acompanyar els seus del poble fins a la sortida, es van acomiadar i van marxar.
+En Taràssitx tenia diners a casa. Se'n va emportar cent rubles per al camí i dos-cents els va deixar a la seva vella.
 
-Elisseu caminava content, i tan bon punt va sortir del poble es va oblidar de tots els afers. Només pensava en com fer el bé al company de viatge, com no dir cap paraula de més, com arribar en pau i amor al lloc sant i tornar-ne igual. Caminava i xiuxiuejava pregàries o recitava de memòria les vides dels sants que sabia. Si trobava algú pel camí o si paraven a alguna posada, mirava de ser amable i de dir una paraula de Déu.
+També es va apariar Elisseu: va vendre al veí deu ruscs de l'abellar, i la cria que sortís de deu ruscs també al veí. Per tot va prendre setanta rubles. Els trenta que faltaven els va arreplegar de tota la casa, escombrant fins a l'últim racó. La vella va donar els seus últims diners, que guardava per a la seva sepultura; la nora també va donar els seus.
 
-Van caminar i caminar. Van creuar la seva governació, van creuar una altra, van arribar a una tercera. A la quarta setmana havien aconseguit els seus passaports, van passar la frontera i van entrar a terra turca.
+Efim Taràssitx va manar al fill gran què calia fer de tot: on prendre i quants segais, on portar el fem, com refer i cobrir la isba. Cada cosa la va pensar i tot ho va manar. Elisseu, en canvi, només va manar a la vella que les cries dels ruscs venuts les posés a part i que ho donés tot al veí sense enganyar-lo; de les feines de casa no va dir res: la feina mateixa, deia, ja mostrarà què s'ha de fer i com. Vosaltres, els amos, ja sabreu fer-ho pel millor.
 
-Van fer camí cap a Jerusalem sense incidents. Però un dia, a la governació de Kursk, Elisseu ja s'havia fet amb un hostaler que era un pagès bona gent. Doncs aquí, a terra turca, caminaven un matí pels pobles; Elisseu va parar a una isba a demanar aigua. Va sortir i Efim l'esperava. Elisseu se li va acostar tot demudada.
+Es van apariar els vells. Van coure coques a casa, es van cosir sàrries, van tallar onugues noves, es van calçar sabates noves, van prendre esclops de recanvi i es van posar en marxa. Els de casa els van acompanyar fins a la sortida del poble, es van acomiadar i els vells van emprendre el camí.
 
-—Anem —diu Efim—, què t'entreté?
+Va sortir Elisseu amb l'ànim alegre i, només d'allunyar-se del poble, es va oblidar de tots els seus afers. Només hi pensa, a com avenir-se bé amb el company pel camí, a no dir a ningú cap paraula aspra, a arribar al lloc sant i tornar a casa en pau i en amor. Camina Elisseu i, tot sol, o xiuxiueja una pregària o recita de memòria les vides dels sants que sap. I si troba algú pel camí o arriba a un hostal per dormir, amb tothom mira d'endolcir-se i de dir una paraula de Déu. Camina i se n'alegra. Una cosa no la sabia fer, Elisseu. Volia deixar d'ensumar tabac i va deixar la tabaquera a casa, però va sentir que se li feia molt llarg. Pel camí, un home li'n va donar. I de tant en tant s'endarrereix del company, per no portar-lo al pecat, i ensuma un polsim.
 
-—He vist una cosa, allà dins... Una família sencera que es mor de fam i de pesta. El pare, la mare, uns nens petits... No he pogut passar-hi de llarg.
-
-Efim es va enfosquir.
-
-—De què viuen? No tenim temps, ens endarrerim.
-
-—Escolta, compadre, no puc marxar i deixar-los morir. Déu no ho vol. Tu vés tirant, a poc a poc, jo t'atraparé o et trobaré a Jerusalem.
-
-Efim va sacsejar el cap, però no s'hi va oposar, i va continuar sol.
-
-Elisseu va tornar a la isba. Va comprar farina, sèmola, mantega. Va trobar una dona sana al poble veí, la va contractar per cuinar i netejar. Es va quedar un dia, dos, tres. Va alimentar la família, va guarir els malalts, els va posar en ordre, els va donar diners per tirar endavant. I va gastar-s'hi gairebé tots els diners del viatge. Quan va marxar, ja no li quedava per arribar a Jerusalem.
-
-Va tornar a casa.
+També camina bé Efim Taràssitx, amb pas ferm; no fa res de dolent ni diu res de buit, però no té el cor lleuger. No se li treu del cap la preocupació de la casa. Va pensant sempre què es deu fer a casa. No s'ha oblidat de res del que calia manar al fill, i ho fa bé, el fill? Veu pel camí gent que planta patates o que porta fem i pensa: ho fa així, el fill, com jo li he manat? De bon grat, sembla que tornaria i els ho ensenyaria tot i ho faria ell mateix.
 
 ## III
 
-Efim va continuar sol el camí cap a Jerusalem. Va arribar-hi, va visitar els llocs sants, va resar al Sant Sepulcre, va encendre espelmes, va assistir als oficis. I un fet estrany: a tot arreu on anava, li semblava que entre la gent veia la figureta del seu compadre Elisseu, la seva calba lluent al sol. «Com pot ser —pensava—, si l'he deixat enrere?» Fregava els ulls, mirava millor, i la figura desapareixia entre la gentada.
+Van caminar cinc setmanes els vells. Van estellar els esclops de casa, ja n'havien hagut de comprar de nous, i van arribar a terres ucraïneses. Des de casa, pel jac i pel menjar, sempre havien pagat; però així que van arribar als ucraïnesos, la gent es disputava per convidar-los. Els deixaven entrar, els donaven de menjar i no prenien diners, i encara els omplien les sàrries de pa i de coques per al camí. Van passar així, a cor què vols, unes set-centes verstes, van passar encara una governació i van arribar a un lloc de mala collita. Deixar entrar, deixaven, i pel jac no prenien diners, però de menjar ja no en donaven. I pa no en donaven a tot arreu; d'altres vegades, ni amb diners no se'n treia. L'any passat, deia la gent, no havia granat res. Els qui eren rics s'havien arruïnat i ho havien venut tot; els qui vivien amb un terme mitjà havien quedat a la misèria; i els pobres, o se n'havien anat del tot, o anaven pel món captant, o s'aguantaven a casa com podien. A l'hivern menjaven porga i blet.
 
-Al Sant Sepulcre, va trobar un bon lloc a prop de l'altar, van celebrar vespres; Efim va mirar a l'esquerra: a primera fila, com si sempre hagués estat allà, ressa el vell calb. Efim s'hi vol acostar, però la gent el tapa, i quan torna a mirar, ja no hi és.
+Una nit es van allotjar els vells en un poblet. Van comprar unes quinze lliures de pa, van passar la nit i van sortir abans de l'alba, per avançar feina abans no vingués la calor. Van fer unes deu verstes i van arribar a un riuet, es van asseure, van omplir una escudella d'aigua, hi van remullar una mica de pa, van menjar i es van canviar el calçat. Van seure i van reposar. Elisseu va treure la banya de tabac. Efim Taràssitx va moure el cap.
 
-«No pot ser —pensa Efim—, Elisseu no va arribar a Jerusalem. Potser algú que s'hi assembla.»
+—Com pots no deixar aquesta porqueria!
 
-Exactament un any va trigar Efim. Cap a la primavera va tornar a casa.
+Elisseu va fer un gest amb la mà.
+
+—El pecat m'ha pogut —diu—; què hi vols fer!
+
+Es van aixecar i van seguir el camí. Van fer una altra desena de verstes. Van arribar a un poble gros i el van travessar tot. I ja va començar a fer calor. Elisseu es va cansar; li venien ganes de reposar i de beure, però en Taràssitx no s'aturava. En Taràssitx era més fort a caminar, i Elisseu ho passava malament per seguir-lo.
+
+—Beure, sí que voldria —diu.
+
+—Doncs beu. Jo no en vull.
+
+Elisseu es va aturar.
+
+—Tu —diu— no esperis, que només entraré en aquella caseta i beuré. De seguida et seré a la vora.
+
+—Bé —diu. I Efim Taràssitx va seguir sol el camí, i Elisseu va girar cap a la caseta.
+
+Elisseu es va acostar a la caseta. Era petita, de fang; el sòcol negre i el damunt blanc, però la terra ja s'esmicolava: feia temps que no la repassaven, i la teulada era descoberta d'un costat. S'hi entrava pel pati. Elisseu va entrar al pati i va veure un home ajagut arran del sòcol, sense barba, prim, amb la camisa per fora dels calçons, a la manera ucraïnesa. L'home, es veu, s'havia ajagut a l'ombra, però el sol li havia arribat de ple. I jeu sense dormir. Elisseu el va cridar i li va demanar aigua; l'home no va respondre. «O està malalt o no és gaire amable», va pensar Elisseu, i es va acostar a la porta. Sent que dins la casa plora una criatura. Elisseu va trucar amb l'anella. «Amos!» No responen. Va tornar a trucar amb el bastó a la porta. «Cristians!» No es mouen. «Servents de Déu!» No contesten. Elisseu ja se n'anava a girar cua, però sent que darrere la porta algú gemega. «Si no deu tenir la gent alguna desgràcia? Cal mirar-s'ho!» I Elisseu va entrar a la casa.
+
+## IV
+
+Elisseu va girar l'anella: no era tancat. Va apartar la porta i va passar pel rebedor. La porta de la casa era oberta. A l'esquerra, el forn; al davant, el racó principal; al racó, el prestatge de les imatges i la taula; darrere la taula, un banc; al banc hi ha una vella amb una camisa i els cabells escabellats, amb el cap repenjat a la taula, i al seu costat un nano prim com la cera, amb la panxa inflada, que estira la vella per la màniga i brama com un condemnat, demanant no se sap què. Elisseu va entrar a la casa. A dins hi havia una pudor espessa. Mira: darrere el forn, en un llit, hi ha una dona ajaguda. Jeu de bocaterrosa i no mira enlloc, només ronca i ara estira la cama, ara l'arronsa. I es regira d'un costat a l'altre, i d'ella ve la pudor forta; es veu que es fa sota seu i no hi ha qui la desempari. La vella va aixecar el cap i va veure l'home.
+
+—Què vols? —diu—. Què vols? No hi ha res, home, no hi ha res.
+
+Elisseu va entendre què deia i se li va acostar.
+
+—Sóc un servent de Déu —diu— i he entrat a beure aigua.
+
+—No hi ha, et dic, no hi ha. No hi ha res a prendre. Vés-te'n.
+
+Elisseu va començar a preguntar: «Que no hi ha ningú sa que desempari la dona?»
+
+—No hi ha ningú; l'home s'està morint al pati, i nosaltres aquí.
+
+El nano s'havia callat en veure un estrany, però així que la vella va parlar, va tornar a agafar-la per la màniga: «Pa, àvia! Pa!», i es va tornar a posar a plorar.
+
+Elisseu encara no havia tingut temps de preguntar res a la vella que va entrar un home a la casa, va anar resseguint la paret i va voler seure al banc, però no hi va arribar i va caure en un racó, vora el llindar. I no es va aixecar: es va posar a parlar. Les paraules les treia una a una; en deia una, respirava, i en deia una altra.
+
+—La malaltia ens ha caigut a sobre, i la gana. Mira, s'estan morint de gana! —va assenyalar el nano amb el cap i es va posar a plorar.
+
+Elisseu es va sacsejar la sàrria de l'espatlla, es va desfer dels braços, va deixar caure la sàrria a terra, després la va pujar al banc i la va començar a deslligar. La va deslligar, va treure el pa i el ganivet, va tallar una llesca i la va donar a l'home. L'home no la va prendre: va assenyalar el nano i la nena, com dient: dóna'ls-ho a ells. Elisseu la va donar al nano. El nano va ensumar el pa, s'hi va allargar, va agafar la llesca amb les dues manetes i hi va enfonsar el nas. De darrere el forn en va sortir una altra nena i es va quedar fitant el pa. Elisseu també li'n va donar. Va tallar un altre tros i el va donar a la vella. La vella també el va prendre i es va posar a mastegar.
+
+—Aigua —diu—, caldria portar-ne, que tinc els llavis ressecs. Jo —diu—, ahir o avui, ja no me'n recordo, en volia portar i vaig caure, no hi vaig arribar, i la galleda s'ha quedat allà, si algú no se l'ha endut.
+
+Elisseu va preguntar on tenien el pou. La vella li ho va explicar. Elisseu se'n va anar, va trobar la galleda, va portar aigua i va fer beure la gent. Els nanos van menjar més pa amb aigua, i la vella també va menjar, però l'home no va voler menjar. «No ho rep, diu, l'ànima.» La dona no s'aixecava de cap manera ni tornava en si: només es regirava al llit. Elisseu va anar al poble, a la botiga, i va comprar mill, sal, farina i saïm. Va trobar una destraleta, va tallar llenya i va encendre el forn. La nena el va ajudar. Elisseu va coure una sopa i unes farinetes i va donar de menjar a la gent.
+
+## V
+
+L'home va menjar una mica, i la vella també, i la nena amb el petit van llepar fins i tot l'escudella i es van gitar abraçats a dormir.
+
+L'home i la vella es van posar a explicar com els havia vingut tot allò.
+
+—Nosaltres —diuen— ja abans vivíem pobrament, i aquí no ha granat res; des de la tardor ens hem anat menjant el que teníem. Quan ho vam haver menjat tot, vam començar a demanar als veïns i a la bona gent. Primer donaven, després van començar a dir que no. Els qui ho farien de gust, no tenien què. I fins i tot fa vergonya demanar: deus a tothom, en diners, en farina i en pa. He buscat —diu l'home— feina per a mi, i no hi ha feina. Pertot arreu la gent s'ofereix a treballar per un tros de pa. Un dia treballes i dos vas així, buscant feina. La vella i la nena van començar a anar lluny, captant. El que donen és magre: ningú no té pa. Encara ens n'anàvem mantenint, pensàvem que ens en sortiríem així fins a la collita. Però amb la primavera van deixar de donar del tot, i a sobre ens va caure la malaltia. Es va posar molt malament. Un dia mengem i dos no. Vam començar a menjar herba. I de l'herba, o de què, a la dona li va caure la malaltia. La dona va quedar al llit, i jo —diu l'home— no tinc forces. I no hi ha amb què refer-se.
+
+—Jo sola —diu la vella— m'hi he bregat, i sense menjar m'he esllomat i m'he afeblit. La nena també s'ha afeblit i s'ha esporuguit. L'hem enviada als veïns i no hi volia anar. Es ficava en un racó i no es movia. Ahir passat va venir una veïna; va veure que érem morts de gana i malalts, va fer mitja volta i se'n va anar. Ella mateixa té el marit fora i no té amb què alimentar els seus nens petits. Així hem anat quedant, esperant la mort.
+
+Elisseu va escoltar el que deien, i aquell mateix dia va canviar de parer i no va anar a buscar el company; es va quedar a dormir allà. L'endemà al matí es va aixecar i es va posar a fer feina per la casa com si fos l'amo. Va pastar pa amb la vella i va encendre el forn. Va anar amb la nena pels veïns a buscar el que calia. De qualsevol cosa que anés a buscar, no n'hi havia: tot menjat; ni estris de casa ni roba. I Elisseu es va posar a apariar el que calia: el que podia fer ell mateix ho feia, i el que no, ho comprava. Així va passar un dia, i un altre, i un tercer. El petit es va refer, va començar a caminar pel banc i a fer-se manyac amb Elisseu. I la nena es va alegrar del tot i l'ajudava en totes les feines. Anava sempre darrere Elisseu: «Avi! Avi!» També es va aixecar la vella i va anar a cal veí. L'home també va començar a caminar resseguint la paret. Només quedava al llit la dona, i encara ella, al tercer dia, va tornar en si i va començar a demanar de menjar. «Bé —pensa Elisseu—, no me n'esperava, a perdre-hi tant de temps; ara me'n vaig.»
+
+## VI
+
+Al quart dia arribava el desjeuni de Pasqua, i pensa Elisseu: «Deixa'm que desjunyi amb aquesta gent, els compraré alguna cosa per a la festa, i al vespre me n'aniré.» Elisseu va tornar a anar al poble i va comprar llet, farina blanca i saïm. Van coure i van pastar, ell amb la vella, i l'endemà al matí Elisseu va anar a la missa, va tornar i va desjunar amb la gent. Aquell dia també es va aixecar la dona i va començar a caminar per la casa. I l'home es va afaitar, es va posar una camisa neta —la vella l'havia rentada— i va anar al poble, a cal pagès ric, a demanar-li clemència. Al pagès ric li tenia empenyorats el segaire i la terra de conreu, i va anar a demanar-li que els hi deixés fins a la collita. Al vespre l'amo va tornar capcot i es va posar a plorar. El pagès ric no va tenir pietat: va dir: «Porta els diners.»
+
+Elisseu es va tornar a capficar. «Com viuran ara? —pensa—. La gent anirà a segar i ells no tenen res: el segaire és empenyorat. Quan el sègol maduri, la gent es posarà a segar (i bé que ha nascut, pobra mare meva!), i ells no tenen res a esperar: la dessiatina se l'han venuda al pagès ric. Jo me n'aniré i es tornaran a esllomar igual.» I es va esquinçar de pensaments i no se'n va anar al vespre: ho va deixar per al matí. Va anar a dormir al pati. Va resar, es va gitar i no podia dormir: cal anar-hi —que ja hi havia esmerçat massa diners i massa temps— i fa llàstima la gent. «A tots, es veu, no els pots abrigar. Volies dur-los una mica d'aigua i donar-los una llesca de pa, i mira on ha anat a parar. Ara ja et cal comprar el segaire i el camp. I així que compris el camp, compra una vaca per als nens i un cavall perquè l'home porti els feixos. Es veu que t'has embullat, germà Elisseu Kuzmitx. T'has dispersat i no trobes el fil!» Es va aixecar Elisseu, va prendre el caftan de sota el cap, el va estendre, va treure la banya, va ensumar i va pensar que se li aclaririen les idees; i no: va pensar i va pensar i no en va treure res. Cal anar-hi, i fa llàstima la gent. I com fer-ho, no ho sap. Es va tornar a posar el caftan sota el cap i es va tornar a gitar. Va jeure i va jeure; ja havien cantat els galls i començava a adormir-se del tot. De sobte, com si algú el despertés. Veu que va tot vestit, amb la sàrria i el bastó, i que ha de passar la porta, i la porta és oberta just perquè hi càpiga un. I va cap a la porta i s'enganxa d'un costat amb la sàrria; vol desenganxar-se i s'enganxa de l'altre costat amb l'onuga, i l'onuga es deslliga. Es posa a deslligar-se i resulta que allò a què s'havia enganxat no és la tanca: és la nena, que el té agafat i crida: «Avi, avi, pa!» Mira la cama, i és el petit que li té agafada l'onuga; des de la finestra els miren la vella i l'home. Elisseu es va despertar i es va posar a parlar sol en veu alta. «Demà —diu— compraré el camp i el segaire, i compraré un cavall i farina fins a la collita, i compraré una vaca per als nens. Perquè, si no, te'n vas a buscar Crist per terres estranyes i te'l perds dins teu. Cal posar aquesta gent a punt!» I es va adormir fins al matí. Es va despertar d'hora. Va anar a cal pagès ric: va comprar el sègol, va pagar els diners i també el segaire. Va comprar una dalla —que també era venuda— i la va portar a casa. Va enviar l'home a segar i ell se'n va anar pels pagesos: va trobar a cal tavernaire un cavall amb carro que es venia. Va regatejar, el va comprar, i va comprar també un sac de farina, el va posar al carro i va anar a comprar la vaca. Va Elisseu pel camí i atrapa dues ucraïneses. Les dones van caminant i xerren entre elles. Elisseu sent que parlen a la seva manera i entén que parlen d'ell.
+
+—Mira, al principi no el van conèixer i pensaven: un home qualsevol. Va entrar, diuen, a beure aigua, i s'hi ha quedat a viure. Quantes coses no els ha comprades! Jo mateixa l'he vist avui comprar a cal tavernaire un cavall amb carro. No, si al món encara hi ha gent. Cal anar a veure-ho.
+
+Elisseu ho va sentir, va entendre que el lloaven i no va anar a comprar la vaca. Va tornar a cal tavernaire, va pagar els diners del cavall. Va enganxar el cavall i va portar la farina a la casa. Va arribar a la porta, es va aturar i va baixar del carro. Els amos van veure el cavall i es van quedar parats. I pensen que el cavall l'ha comprat per a ells, però no gosen dir-ho. Va sortir l'home i va obrir la porta.
+
+—D'on tens aquest cavall, avi? —diu.
+
+—L'he comprat —diu—. Em l'han deixat barat. Dóna-li una braçada d'herba per a la nit, a la menjadora. I treu el sac.
+
+L'home va desenganxar el cavall, es va endur el sac al graner, va dallar una braçada d'herba i la va posar a la menjadora. Es van gitar a dormir. Elisseu es va gitar al carrer i s'hi va endur la sàrria des del vespre. Es va adormir tota la gent. Elisseu es va aixecar, va lligar la sàrria, es va calçar, es va posar el caftan i es va posar en camí darrere Efim.
+
+## VII
+
+Elisseu es va allunyar unes cinc verstes. Va començar a clarejar. Es va asseure sota un arbre, va deslligar la sàrria i es va posar a comptar. Va comptar: li quedaven disset rubles i vint copecs. «Bé —pensa—, amb això no travessaràs el mar! I aplegar-ho en nom de Crist, potser encara serà més pecat. El compadre Efim ja hi arribarà tot sol i encendrà una espelma per mi. I a mi, es veu, em quedarà el deute fins a la mort. Gràcies, amo misericordiós: ho suportaràs.»
+
+Es va aixecar Elisseu, es va sacsejar la sàrria a l'esquena i va tornar enrere. Només va fer la volta al poble perquè la gent no el veiés. I aviat va ser a casa. D'anada li havia costat, i més d'una vegada s'havia forçat per seguir Efim; però de tornada Déu li va donar que anava sense conèixer la fatiga. Va camí de broma, brandant el bastonet, setanta verstes el dia.
+
+Elisseu va arribar a casa. Ja havien acabat la sega. Els de casa es van alegrar del seu vell i li van començar a preguntar com havia anat, per què s'havia separat del company, per què no havia arribat al lloc i havia tornat a casa. Elisseu no ho va voler explicar.
+
+—Déu no m'hi ha dut —diu—. He perdut els diners pel camí i m'he separat del company. Així no hi he anat. Perdoneu-me per Crist.
+
+I va donar a la vella els diners que li quedaven. Va preguntar per les feines de casa: tot era bé, tot ho havien enllestit, no hi havia res de descurat a l'hisenda, i tots vivien en pau i en concòrdia.
+
+Aquell mateix dia els d'Efim van sentir que havia tornat Elisseu i van venir a preguntar pel seu vell. Elisseu els va dir el mateix.
+
+—El vostre vell va marxar bé —diu—; ens vam separar —diu— tres dies abans de la festa de Sant Pere; el volia haver seguit, però se'm van presentar aquestes coses: vaig perdre els diners i no tenia amb què anar, i me'n vaig tornar.
+
+La gent es va estranyar: com pot ser que un home assenyat faci una cosa tan ximple, d'anar-se'n i no arribar, i només esmerçar-hi diners? Es van estranyar i ho van oblidar. I Elisseu també ho va oblidar. Es va posar a la feina de casa: va preparar llenya per a l'hivern amb el fill, va batre el gra amb les dones, va tapar els coberts, va arreplegar les abelles i va donar al veí deu bucs amb la cria. La vella li volia amagar quants eixams havien sortit dels bucs venuts, però Elisseu sabia bé quins eren eixorcs i quins havien eixamat, i al veí, en comptes de deu, li'n va donar disset. Quan ho va haver enllestit, va enviar el fill a guanyar-se el jornal i ell es va tancar a l'hivern a fer esclops i a buidar bucs.
+
+## VIII
+
+Tot aquell dia que Elisseu es va quedar a la casa dels malalts, Efim va esperar el company. Es va allunyar una mica i es va asseure. Va esperar, va esperar, va fer una becaina, es va despertar, va seure una estona més: el company no venia. Ja se li havien cansat els ulls de mirar. El sol ja s'havia amagat darrere un arbre, i Elisseu no arribava. «¿Si deu haver passat de llarg sense veure'm, o si algú l'haurà portat en carro i no m'ha vist mentre dormia? Però no pot ser que no em veiés: a l'estepa es veu molt lluny. Tornar enrere —pensa— i ell tirar endavant: ens perdrem i encara serà pitjor. Aniré endavant i ens trobarem al lloc on dormim.» Va arribar al poble i va pregar al desener que, si venia un vellet així, el dugués a aquella mateixa casa. Elisseu no va venir a dormir. Efim va seguir camí i va preguntar a tothom si havien vist un vellet calb. Ningú no l'havia vist. Efim es va estranyar i va seguir sol. «Ens trobarem —pensa— en algun lloc d'Odessa o al vaixell», i va deixar de pensar-hi.
+
+Pel camí es va trobar amb un pelegrí. El pelegrí duia una skufia i una sotana i els cabells llargs; havia estat a l'Athos i anava per segona vegada a Jerusalem. Es van trobar a l'hostal, van xerrar i van seguir junts.
+
+Van arribar bé a Odessa. Van esperar tres dies el vaixell. Molts peregrins hi esperaven, vinguts de tot arreu. Efim va tornar a preguntar per Elisseu: ningú no l'havia vist.
+
+En Efim va treure el passaport per a l'estranger: li va costar cinc rubles. Va pagar quaranta rubles de plata pel viatge d'anada i de tornada, va comprar pa i arengades per al camí. Van carregar el vaixell, hi van fer pujar els peregrins, i en Taràssitx també hi va pujar amb el pelegrí. Van aixecar les àncores, es van apartar de la riba i van navegar mar endins. Un dia van navegar bé; al vespre es va aixecar vent, va començar a ploure, el vaixell es va posar a balancejar-se i l'aigua hi entrava. La gent es va esvalotar; les dones es van posar a cridar i a gemegar, i els homes més fluixos corrien d'una banda a l'altra buscant un lloc. També va agafar por a Efim, però no ho va mostrar: es va asseure allà on era, a coberta, arran dels vells de Tambov, i s'hi va estar tota la nit i tot l'altre dia, i només s'aguantaven les sàrries i no deien res. Al tercer dia es va calmar. Al cinquè dia van atracar a Tsargrad. Els pelegrins que van baixar a terra van anar a veure la basílica de Santa Sofia, que ara tenen els turcs; en Taràssitx no va baixar, es va quedar assegut al vaixell. Només va comprar un pa blanc. Van estar-hi un dia i van tornar a navegar. Es van aturar encara a la ciutat d'Esmirna i a una altra ciutat, Alexandria, i van arribar sense contratemps a la ciutat de Jafa. A Jafa baixa tothom: setanta verstes a peu fins a Jerusalem. També en el desembarcament va agafar por la gent: el vaixell és alt, i baixen la gent a les barques llançant-la de dalt estant, i la barca es balanceja, i Déu-n'hi-do si un no cau dins la barca i cau a l'aigua; dos homes es van mullar, però tots van desembarcar sense mal. Van desembarcar i es van posar a caminar; al tercer dia, a l'hora de dinar, van arribar a Jerusalem. Es van quedar fora de la ciutat, a l'alberg rus, van fer anotar els passaports, van dinar i van anar amb el pelegrí pels llocs sants. Al Sant Sepulcre encara no hi havia entrada. Van anar al monestir del patriarca; hi van aplegar tots els pelegrins, els van seure separats, els homes i les dones. Els van manar treure's el calçat i seure en rodona. Va sortir un monjo amb una tovallola i va començar a rentar els peus a tothom; els rentava, els eixugava i els besava, i va passar per tots. A Efim li va eixugar els peus i li va fer un bes. Van assistir a vespres i a matines, van resar, van encendre espelmes i van donar recordatoris pels pares. Allà mateix els van donar de menjar i els van oferir vi. L'endemà al matí van anar a la cel·la de Maria Egipcíaca, on ella havia fet penitència. Van encendre espelmes i van fer dir un ofici. D'allà van anar al monestir d'Abraham. Van veure el jardí de Sabec, el lloc on Abraham havia volgut immolar el fill a Déu. Després van anar al lloc on Crist s'aparegué a Maria Magdalena i a l'església de Jaume, el germà del Senyor. Tots els llocs els ensenyava el pelegrí i, a cada lloc, deia quants diners calia donar. A l'hora de dinar van tornar a l'alberg i van menjar. I tot just es començaven a apariar per dormir que el pelegrí va sospirar i es va posar a remenar la roba, escorcollant.
+
+—M'han tret el portamonedes amb els diners —diu—. Vint-i-tres rubles que hi havia —diu—: dos bitllets de deu i tres monedes de calderilla.
+
+El pelegrí es va lamentar una estona; no hi havia res a fer: es van gitar a dormir.
+
+## IX
+
+Efim es va gitar a dormir i li va venir la temptació. «No li han tret els diners al pelegrí —pensa—; ell no en tenia. Enlloc no ha donat res. A mi em deia que donés i ell no donava, i encara em va prendre un ruble.»
+
+Així pensa Efim i després es comença a reprendre ell mateix: «Per què he de jutjar un home? Peco. No hi pensaré més.» Però tot just s'adorm, i ja torna a recordar com el pelegrí està atent als diners i com diu d'una manera tan estranya que li han tret el portamonedes. «I no en tenia, de diners —pensa—. Tot és un pretext.»
+
+L'endemà al matí es van aixecar i van anar a la missa de bon matí, al gran temple de la Resurrecció, al Sant Sepulcre. El pelegrí no s'aparta d'Efim: hi va amb ell mateix.
+
+Van arribar al temple. S'hi havia aplegat molta gent: pelegrins russos i de tota mena de pobles, grecs, armenis, turcs i sirians. Efim va entrar per la Porta Santa amb la gent. Un monjo els va guiar. Els va passar per davant de la guàrdia turca fins al lloc on el Salvador va ser davallat de la creu i ungit i on cremen nou grans canelobres. Tot ho ensenyava i ho explicava. Efim hi va encendre una espelma. Després els monjos es van endur Efim a la dreta, pujant graons fins al Gòlgota, al lloc on hi havia hagut la creu; allà Efim va resar. Després li van ensenyar l'esberlament per on la terra s'havia enfonsat fins a l'infern; després li van ensenyar el lloc on clavaven amb claus les mans i els peus de Crist a la creu; després li van ensenyar el sepulcre d'Adam, on la sang de Crist va caure damunt els seus ossos. Després van arribar a la pedra on va seure Crist quan li posaven la corona d'espines; després, a la columna a què lligaven Crist quan el flagel·laven.
+
+Després Efim va veure la pedra amb dos forats per als peus de Crist. Volien ensenyar-li encara més coses, però la gent s'afanyava: tots corrien cap a la cova mateixa del Sant Sepulcre. Allà ja s'havia acabat l'ofici dels altres i començava la missa ortodoxa. Efim va anar amb la gent cap a la cova.
+
+Volia desfer-se del pelegrí —sempre està pecant en pensament contra ell—, però el pelegrí no se separa i va amb ell mateix a la missa del Sant Sepulcre. Volien posar-se més a prop i no hi van arribar. La gent s'estrenyia de tal manera que no hi havia pas ni endavant ni endarrere. Efim està dret, mira endavant, resa, i de tant en tant palpa si té la bossa. Té el pensament doble: primer pensa que el pelegrí l'enganya; després pensa que, si no l'enganya i de debò li han tret els diners, potser a ell li passarà el mateix.
+
+## X
+
+Efim està així, resant i mirant endavant, cap a la capella on hi ha el sepulcre mateix i on cremen trenta-sis llànties damunt el sepulcre. Efim mira per damunt dels caps, i què és això! Sota les mateixes llànties, on crema el foc sagrat, davant de tothom veu un vellet amb un caftan de roba basta; li brilla una calba que li ocupa tot el cap, com la d'Elisseu Bòdrov. «S'hi assembla —pensa—, a Elisseu. Però no pot ser ell! No pot ser que hagi arribat abans que jo. El vaixell abans del nostre va sortir una setmana abans. No podia haver-me avançat. I al nostre vaixell no hi era. Jo he vist tots els pelegrins.»
+
+Tot just ho ha pensat, que el vellet es posa a resar i fa tres grans reverències: una davant de Déu i després al món ortodox, a banda i banda. I així que el vellet va girar el cap a la dreta, Efim el va reconèixer. És ell mateix, en Bòdrov: la barba negrosa i arrissada, i les canes a les galtes, i les celles, i els ulls, i el nas, i tota la seva fesomia. És ell mateix, Elisseu Bòdrov.
+
+Efim es va alegrar d'haver trobat el company i es va estranyar de com Elisseu havia pogut anar davant d'ell.
+
+—Vaja amb en Bòdrov! —pensa—. On ha arribat a colar-se! Es veu que s'ha trobat amb algú que l'ha fet passar. Deixa'm que el trobi a la sortida; al meu pelegrí de la skufia el deixo i me'n vaig amb ell, i potser ell també em farà passar endavant.
+
+I no parava de mirar Efim per no perdre Elisseu. Però es van acabar les misses, la gent es va moure, tots anaven a besar les imatges, es van estrènyer i van apartar Efim cap a un costat. Li va tornar la por, pensant si li traurien la bossa. Efim es va estrènyer la bossa amb la mà i es va obrir pas, només per sortir a l'aire lliure. Va sortir a l'aire lliure, va caminar amunt i avall, va buscar Elisseu per allí i per tot el temple. Allí mateix, pel temple, a les cel·les, va veure molta gent de tota mena: n'hi havia que menjaven, que bevien vi, que dormien i que llegien. I enlloc no hi havia Elisseu. Efim va tornar a l'alberg: no havia trobat el company. Aquell vespre el pelegrí no va venir. Havia desaparegut, i no li havia tornat el ruble. Efim es va quedar sol.
+
+L'endemà Efim va tornar al Sant Sepulcre amb el vell de Tambov, amb qui havia viatjat al vaixell. Volia obrir-se pas endavant, però el van tornar a apartar, i es va quedar dret vora una columna, resant. Va mirar endavant: altre cop sota les llànties, al lloc mateix del Sant Sepulcre, al davant de tot, hi ha Elisseu, amb els braços oberts com un capellà davant l'altar, i li brilla la calba que li ocupa tot el cap. «Bé —pensa Efim—, ara ja no el perdré.» Es va posar a obrir-se pas endavant. Va arribar: no hi havia Elisseu. Es veu que se n'havia anat. I el tercer dia, altre cop, mirant cap al Sant Sepulcre: al lloc més sant, a la vista de tothom, hi ha Elisseu, amb els braços oberts i mirant enlaire, com si veiés alguna cosa damunt seu. I la calba li resplendeix de cap a cap. «Bé —pensa Efim—, ara ja no el perdré; aniré a la sortida i m'hi estaré. Allà no ens perdrem pas.» Efim va sortir i va estar-se dret, va estar-se llargament, s'hi va estar mig dia: tota la gent va passar, i no hi havia Elisseu.
+
+Efim es va estar sis setmanes a Jerusalem i va anar pertot: a Betlem, a Betània i al Jordà; va fer posar el segell al Sant Sepulcre en una camisa nova, per ser-hi enterrat, i va prendre aigua del Jordà en una ampolleta, i terra, i espelmes del foc sagrat, i va fer anotar recordatoris en vuit llocs, i va esmerçar tots els diners que li quedaven, només per poder tornar a casa. I Efim va emprendre el camí de tornada. Va arribar a Jafa, va pujar al vaixell, va arribar a Odessa i va seguir a peu cap a casa.
+
+## XI
+
+Efim va fer el camí de tornada tot sol. A mesura que s'acostava a casa li va tornar la inquietud de com devien viure sense ell. «En un any —pensa— l'aigua corre molta. Una casa es fa en un segle i es destrueix en un moment. Com haurà portat el fill els afers sense mi, com haurà anat quan s'ha obert la primavera, com haurà passat l'hivern el bestiar, si hauran arreglat així la isba?» Efim va arribar al lloc on l'any passat s'havia separat d'Elisseu. La gent, ni se la reconeixeria. On l'any passat la gent passava misèria, ara tots viuen amb prou. El camp ha granat bé. La gent s'ha refet i ha oblidat el mal d'abans. Al vespre Efim s'acosta a aquell mateix poble on l'any passat Elisseu s'havia quedat. Tot just entra al poble, que surt de darrere una caseta una nena amb una camisa blanca.
+
+—Avi! Avi! Vine a casa nostra.
+
+Efim volia passar de llarg, però la nena no el deixa: l'agafa per la faldilla i l'arrossega cap a la casa, i se'n riu.
+
+Va sortir al porxo una dona amb un nen, i també el crida:
+
+—Entra, avi, que soparàs i et quedaràs a dormir.
+
+Efim va entrar. «Bona ocasió —pensa— per preguntar per Elisseu: sembla que fos en aquesta caseta on va entrar a beure aigua.» Efim va entrar; la dona li va treure la sàrria, li va donar aigua per rentar-se i el va fer seure a taula. Va portar llet, raviolis i farinetes i ho va posar a taula. En Taràssitx va donar les gràcies i va lloar aquella gent per acollir els pelegrins. La dona va moure el cap.
+
+—Nosaltres —diu— no podem deixar d'acollir els pelegrins. D'un pelegrí en vam aprendre a viure. Vivíem i ens havíem oblidat de Déu, i Déu ens va castigar de manera que tots esperàvem només la mort. L'any passat vam arribar a estar tots al llit: sense res per menjar i malalts. I ens hauríem mort, si Déu no ens hagués enviat un vellet com tu. Va entrar a migdia a beure aigua, ens va veure, ens va compadir i es va quedar amb nosaltres. Ens va donar de beure i de menjar, ens va posar drets, va comprar la terra i va comprar un cavall amb carro, i el va deixar aquí.
+
+Va entrar a la casa la vella i va tallar la paraula a la dona.
+
+—I nosaltres mateixos no sabem —diu— si era un home o un àngel de Déu. Estimava tothom, es compadia de tothom, i se'n va anar sense dir res, i no sabem per qui pregar a Déu. Encara ho veig com ara: era al llit esperant la mort i veig que entra un vellet, un home senzill, calbet, a beure aigua. Encara vaig pensar, pecadora: què hi deu buscar, aquest? I mira què va fer! Així que ens va veure, es va treure la sàrria i la va deixar aquí mateix i la va deslligar.
+
+La nena també s'hi va ficar.
+
+—No, àvia —diu—: primer la va deixar aquí, al mig de la casa, i després la va posar al banc.
+
+I es van posar a discutir i a recordar totes les seves paraules i tot el que havia fet: on s'havia assegut, on havia dormit, què havia fet i què havia dit a cadascú.
+
+Per a la nit va arribar l'home, l'amo, amb el cavall, i també es va posar a explicar com havia viscut Elisseu a casa seva.
+
+—Si no hagués vingut —diu—, ens hauríem mort tots en pecat. Ens moríem desesperats, rondinàvem de Déu i de la gent. I ell ens va posar drets, i gràcies a ell hem conegut Déu i hem cregut en la bona gent. Que Crist el salvi! Abans vivíem com bèsties; ell ens va fer homes.
+
+Aquella gent va donar de menjar i de beure a Efim, el van posar a dormir i es van gitar.
+
+Efim jeu i no dorm, i no se li treu del cap Elisseu, com l'havia vist tres vegades a Jerusalem, al davant de tot.
+
+«Doncs mira on era —pensa—: m'ha passat al davant! Si Déu ha acceptat els meus treballs o no, ja ho veurem; però el seu, el Senyor l'ha acceptat.»
+
+Al matí la gent es va acomiadar d'Efim, li van omplir les sàrries de coques per al camí i van anar a la feina, i Efim es va posar en camí.
+
+## XII
+
+Un any rodó va estar fora Efim. Cap a la primavera va tornar a casa.
 
 Va arribar a casa al capvespre. El fill no hi era: era a la taverna. Va arribar el fill begut; Efim li va fer preguntes. Per tot va veure que sense ell el noi s'havia descarrilat. Havia malgastat tots els diners, havia abandonat les feines. El pare el va renyar. El fill va contestar amb impertinència.
 
