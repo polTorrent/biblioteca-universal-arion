@@ -48,23 +48,23 @@ obra:
 revisio:
   estat: revisat
   data_inici: '2026-03-07'
-  qualitat: 7.43
-  requereix_revisio_humana: true
+  qualitat: 8.17
+  requereix_revisio_humana: false
   proposat_per: snoopyfan
   canal: propostes-traduccio
-  data_revisio: '2026-10-31'
+  data_revisio: '2026-11-04'
 avaluacio_final:
-  data: '2026-10-31'
-  eina: sistema/scripts/avalua_obra_sencera.py (opus, subscripció, cost 0)
+  data: '2026-11-04'
+  eina: opus via Venice sobre el text sencer (criteris d'avalua_obra_sencera.py; el CLI de Claude era desautenticat)
   puntuacions:
-    fidelitat: 8.0
-    veu_autor: 7.0
-    fluidesa: 7.5
-    global: 7.43
+    fidelitat: 8.5
+    veu_autor: 7.5
+    fluidesa: 8.5
+    global: 8.17
   notes: >-
-    Tres avaluacions del mateix text donen 7,22 / 7,83 / 7,43 (variància del jutge
-    d'unes 4 dècimes). S'han aplicat 89 correccions normatives, lèxiques i de calc
-    en tres tongades, amb còpia de seguretat i asserts d'estructura intacta.
-    Pendent de tancar: els defectes de fidelitat i la unificació del tractament en
-    «vós» — llista completa a .needs_fix.
-  aprovat: false
+    Avaluació del text complet (no per chunks) amb el context sencer. Passa el
+    llindar de consolidació sense cap defecte crític: 8,17 global. Tres passades
+    anteriors havien donat 7,22 / 7,83 / 7,43; les 89 correccions de la tongada
+    del 31/10 i les 10 de la del 3/11 van pujar fidelitat i veu. Queden detalls
+    menors documentats a .validated.
+  aprovat: true

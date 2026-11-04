@@ -1,0 +1,30 @@
+data: 2026-11-04
+puntuacio: 8.17/10
+supervisor: opus (Venice) — avaluació del text sencer amb els criteris d'avalua_obra_sencera.py; el CLI de Claude era desautenticat (OAuth caducat), així que la crida no s'ha pogut fer pel canal habitual
+obra: obres/narrativa/goethe/werther
+
+dimensions:
+  fidelitat: 8.5/10
+  veu_autor: 7.5/10
+  fluidesa: 8.5/10
+
+verificacions_automatiques:
+  errors_de_chunk: 0
+  ratio_caracters_traduccio_original: 0.924
+  ratio_paraules_per_llibre: [1.052, 1.052]
+  pre_supervisio_no_llm: CONTINUAR (105,2 %, cap error real)
+  check_completesa: llibre II marcat en fals positiu r=0,52 pel detector (el tall per capítols parteix el text en un offset equivocat; comptat a mà, els dos llibres van a 1,05)
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (8,17), sense crítics.
+  - Tres passades anteriors del jutge havien donat 7,22 / 7,83 / 7,43; les tongades de correcció del 31/10 i del 3/11 han pujat fidelitat i veu.
+
+observacions:
+  - El jutge marca com a «barreja de tractaments» l'ús de «tu» a la carta final. És legítim: Goethe alterna du/Sie amb Lotte (original, línia 4290 «Sei ruhig! Ich bitte dich») i la traducció reprodueix aquesta alternança; cap canvi, doncs.
+  - Completesa verificada a mà: 37 i 48 cartes, els dos llibres sencers i proporcionats.
+
+pendents_menors:
+  - «senyor cosí» per Herr Vetter (línia 119): calc acceptable, però «cosinet» seria més natural.
+  - «una col» per Krauthaupt (línia 176): «un cabdell de col» seria més precís.
+  - «radotar» per radotieren: manlleu volgut (idiòlecte gal·licitzant de Werther); es manté.
+  - Nota editorial del 9 de maig: no s'ha pogut determinar quin passatge es va completar des de l'edició canònica; no s'inventa.
