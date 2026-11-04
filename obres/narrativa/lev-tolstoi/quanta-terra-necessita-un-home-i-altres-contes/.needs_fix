@@ -26,7 +26,8 @@ i el final del conte ja hi eren i no s'han tocat.
 
 1. **Re-avaluació**: cal passar `sistema/scripts/avalua_obra_sencera.py` (subscripció) i
    confirmar ≥ 7/10 abans de crear `.validated`.
-2. **`notes.md`**: el volum no en té cap (0 notes); cal decidir si se n'hi afegeixen.
+2. **`notes.md`**: DECIDIT (2026-11-04) no posar-n'hi: els contes es defensen sols i
+   l'aparell de notes queda ajornat a una revisió posterior. Ho diu la introducció.
 3. Revisió creuada del conjunt quan hi hagi model: la tongada del 4/11 l'ha feta l'agent
    directament, sense LLM de traducció (el CLI és mort, vegeu més avall).
 
@@ -42,4 +43,5 @@ feina que demani un model.
 - Els cinc contes hi són i en l'ordre de l'original; el tancament del volum és correcte.
 - `pre_supervisio.py --no-llm` → `real_errors: 0`; el `completion_pct` (65,7 %) parteix
   de l'estat de chunks i no és fiable, però ja apunta amunt.
-- Falta `introduccio.md` (el build el tolera, però és al contracte d'obra).
+- 2026-11-04: escrit `introduccio.md` (context, censura de 1886, text base i criteri de
+  traducció), redactat per l'agent sense model i contrastat amb l'original i fonts externes.
