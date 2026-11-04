@@ -248,9 +248,15 @@
                 </button>
             </nav>
 
-            <!-- Botons per mostrar/amagar notes i glossari -->
-            {% if notes or glossari %}
+            <!-- Botons per mostrar/amagar introducció, notes i glossari -->
+            {% if introduccio or notes or glossari %}
             <div class="section-toggle-container">
+                {% if introduccio %}
+                <button class="section-toggle" id="introduccio-toggle" data-target="introduccio-section">
+                    <span>Introducció</span>
+                    <span class="toggle-icon">▼</span>
+                </button>
+                {% endif %}
                 {% if glossari %}
                 <button class="section-toggle" id="glossari-toggle" data-target="glossari-section">
                     <span>Glossari ({{ glossari|length }})</span>
@@ -266,6 +272,14 @@
             </div>
             {% endif %}
         </div>
+
+        <!-- Introducció (amagada per defecte) -->
+        {% if introduccio %}
+        <section class="introduction-section collapsible-section" id="introduccio-section">
+            <h2>Introducció</h2>
+            {{ introduccio|safe }}
+        </section>
+        {% endif %}
 
         <!-- Notes (amagat per defecte) -->
         {% if notes %}

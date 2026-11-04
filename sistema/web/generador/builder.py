@@ -248,6 +248,14 @@ class BuildSystem:
         # Bibliografia
         bibliografia = Markup(self.md.convert(loader.bibliografia)) if loader.bibliografia else None
 
+        # Introducció: front matter de l'edició, sense el títol propi (el posa el template)
+        introduccio = None
+        if loader.introduccio:
+            text_intro = loader.introduccio.lstrip('\n')
+            if text_intro.startswith('# '):
+                text_intro = text_intro.split('\n', 1)[1] if '\n' in text_intro else ''
+            introduccio = Markup(self.md.convert(text_intro)) if text_intro.strip() else None
+
         # Preparar dades de l'obra
         obra_data = loader.metadata.get('obra', {})
 
@@ -311,6 +319,7 @@ class BuildSystem:
             notes=loader.notes,
             glossari=loader.glossari,
             bibliografia=bibliografia,
+            introduccio=introduccio,
         )
 
         # Guardar

@@ -21,6 +21,7 @@ class ContentLoader:
         self.notes = []
         self.glossari = []
         self.bibliografia = ""
+        self.introduccio = ""
 
     def _strip_v2_header(self, text: str) -> str:
         """Elimina la capçalera de metadades V2 del text de traducció.
@@ -142,6 +143,11 @@ class ContentLoader:
         biblio_file = self.path / 'bibliografia.md'
         if biblio_file.exists():
             self.bibliografia = biblio_file.read_text(encoding='utf-8')
+
+        # Introducció (front matter de l'edició)
+        introduccio_file = self.path / 'introduccio.md'
+        if introduccio_file.exists():
+            self.introduccio = introduccio_file.read_text(encoding='utf-8')
 
         return True
 
