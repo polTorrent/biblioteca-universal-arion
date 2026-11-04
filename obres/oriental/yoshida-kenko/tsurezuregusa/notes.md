@@ -101,26 +101,72 @@ Huiyuan (334–416), monjo budista xinès que va fundar la comunitat del Lotus B
 ## [32] Joc de la pilota (kemari)
 Joc cortesà japonès, semblant al futbol, en què els jugadors es passen una pilota de pell sense deixar-la caure a terra. Fragment 109.
 
-## [33] Moxa
+## [33] Shūjīng
+«Llibre dels documents», recull canònic xinès. La sentència citada —«no tingueu per tresor les coses llunyanes, i la gent de lluny vindrà»— és del capítol sobre l'ofrena de l'astor. Fragment 120.
+
+## [34] Laozi
+*Daodejing*, III: «No feu cas de les mercaderies difícils d'obtenir, perquè el poble no es torni lladre.» Fragment 120.
+
+## [35] Qūlǐ
+Capítol del *Liji* («Memorial dels ritus»): «El pobre no té béns amb què fer cortesia; el vell no té força amb què fer cortesia.» Kenkō en canvia la formulació. Fragment 131.
+
+## [36] Mamakodate
+Joc de taula amb fitxes de *sugoroku*: se n'arrengleren deu, se'n compta una i es treu, i així successivament des del forat deixat; el joc és imatge de la mort, que acaba traient tothom sense remei. Fragment 137.
+
+## [37] Suō no Naishi
+Nakako, filla de Taira no Munenaka, dama del palau del retirat Shirakawa; prengué el nom del càrrec del pare, governador de Suō. Fragment 138.
+
+## [38] Makura no sōshi
+«El llibre del coixí», de Sei Shōnagon (c. 1000), un dels grans zuihitsu de la literatura japonesa. Fragment 138.
+
+## [39] Coses que fan enyorar el temps passat
+La llista d'imatges del passat que commouen és un dels passatges més celebrats del *Makura no sōshi*. Fragment 138.
+
+## [40] Kamo no Chōmei
+Poeta i monjo (1155-1216), autor del *Hōjōki*; el *Shiki monogatari* («Relats de les quatre estacions») és una obra miscel·lània seva. Fragment 138.
+
+## [41] Kusudama i shōbu
+Boles aromàtiques de medicina penjades al dosser nupcial i càlams d'iris de la festa del cinquè dia. El costum manava treure les boles el novè dia del novè mes, de manera que els càlams hi havien de restar fins al temps dels crisantems. Fragment 138.
+
+## [42] Menci
+*Mèngzǐ*: «El qui sap mantenir el cor constant sense mitjans constants de vida és només el lletrat; el poble, sense mitjans constants, perd la constància del cor.» Fragment 142.
+
+## [43] Moxa
 Moxibustió: tècnica de la medicina tradicional oriental que consisteix a cremar herba d'artemísia (*Artemisia vulgaris*) sobre punts específics del cos. Fragment 148.
 
-## [34] Sanri
+## [44] Sanri
 Punt d'acupuntura *Zusanli* (足三里), situat quatre travessos de dit per sota del genoll, a la part externa de la cama. Un dels punts més importants de l'acupuntura tradicional. Fragment 148.
 
-## [35] Ruan Ji
+## [45] Ruan Ji
 Ruan Ji (210–263), poeta i pensador xinès, un dels Set Savis del Bosc de Bambú. Era famós per mirar amb «ulls blaus» (favorablement) les persones que li eren simpàtiques, i amb «ulls blancs» (amb fredor) les que no. Fragment 170.
 
-## [36] Yan Hui
+## [46] Capità dels cent remeis
+Expressió del *Hanshu* («Llibre dels Han»), on el vi és anomenat «capità dels cent remeys». Fragment 175.
+
+## [47] Cinc-centes existències sense mans
+Precepte del *Sutra de Brahma* (*Fanwang jing*), que condemna especialment qui fa beure els altres. Fragment 175.
+
+## [48] Masuho no susuki
+*masuho* i *masoho* són variants del nom del *susuki* (miscant) d'espiga rogenca; la forma *masuho* era tinguda per designació secreta. Fragment 188.
+
+## [49] El sant de Watanobe
+Monjo llegendari de Watanobe (província de Setsu), tingut per transmissor d'aquest saber sobre les herbes. Fragment 188.
+
+## [50] Analectes
+*Lúnyǔ*: «Qui és diligent obté fruit.» Fragment 188.
+
+## [51] Yan Hui
 Yan Hui (521–481 aC), el deixeble predilecte de Confuci, cèlebre per la seva virtut i la seva pobresa. Va morir jove i Confuci en va plorar amargament. Fragment 211.
 
-## [37] Taira no Nobutoki
+## [52] Taira no Nobutoki
 Taira no Nobutoki (dates incertes), vassall del shogunat de Kamakura. Conegut també com Daibutsu Mutsu no Kami. Fragment 215.
 
-## [38] Hōjō Tokiyori
+## [53] Hōjō Tokiyori
 Hōjō Tokiyori (1227–1263), cinquè regent (*shikken*) del shogunat de Kamakura. Famós per la seva austeritat i el seu govern just. L'anècdota del vi i el miso il·lustra la senzillesa dels governants d'aquell temps. Fragment 215.
 
-## [39] Hitatare
+## [54] Hitatare
 Peça de vestir formal masculina del Japó medieval, composta de jaqueta i pantalons amples. Originalment roba de guerrers, va esdevenir vestimenta cerimonial. Fragment 215.
 
-## [40] Miso
+## [55] Miso
 Pasta fermentada de soja, ingredient fonamental de la cuina japonesa des de l'antiguitat. Fragment 215.
+

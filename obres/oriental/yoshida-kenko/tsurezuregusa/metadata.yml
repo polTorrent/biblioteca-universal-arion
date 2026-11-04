@@ -12,11 +12,11 @@ obra:
   font_original: "https://ja.wikisource.org/wiki/%E5%BE%92%E7%84%B6%E8%8D%89_(%E6%A0%A1%E8%A8%BB%E6%97%A5%E6%9C%AC%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB)"
   descripcio: Selecció de 42 fragments dels 243 originals. Reflexions sobre la impermanència,
     la bellesa, l'art de viure i la natura humana.
-  seccions: 42
+  seccions: 50
   estadistiques:
     paraules_original: 12500
-    paraules_traduccio: 8200
-    notes: 40
+    paraules_traduccio: 11217
+    notes: 55
     termes_glossari: 20
 revisio:
   estat: pendent_supervisio
