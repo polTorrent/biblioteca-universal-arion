@@ -110,6 +110,15 @@ JSON parsejable; cal llegir-la amb prudència.
    **CODI ARREGLAT (2026-11-03, commit `9983282`):** només es marca la fase si
    l'anotació va bé; si peta queda pendent i la represa la reintenta. Les notes
    encara no existeixen — es generaran quan hi hagi model.
+   → **FET (2026-11-05, sense model):** escrit `notes.md` amb **19 notes** (traducció
+   i tradició del text, topònims, deïtats, castes i dret matrimonial, ascetisme,
+   `tilaka` i mantra, `upanayana`, `dakṣiṇā`), i inserits els 19 marcadors `[^N]` a
+   `traduccio.md` amb assert d'ocurrència única. Verificat: 19 marcadors = 19 notes,
+   numeració 1-19 sense buits, 4.401 línies (una més, la capçalera de `notes.md` no hi
+   entra), `check_completesa.py` → 34 capítols, cap desviació, sense omissions;
+   `pre_supervisio --no-llm` → `real_errors: 0`, cobertura 107,7 %. També s'han
+   normalitzat les tres el·lipsis `...` → `…` (el detector les marcava com a
+   «Placeholder»). Còpia de seguretat: `/tmp/pancha.traduccio.*.bak`.
 6. ~~**Glossarista bloquejat per a obres índies:** `GlossaryRequest.llengua_original`
    és un `Literal` sense «sànscrit», així que el glossari no es regenera mai
    (`Error glossari: … Input should be 'llatí', 'grec', … input_value='sànscrit'`).~~
@@ -126,8 +135,8 @@ diàlegs ja estan fetes; queden les notes, la decisió de registre i la re-avalu
 **Bloqueig actual (2026-11-05):** el CLI de Claude és desautenticat (`claude auth
 status` → `loggedIn: false`; `accessToken` i `refreshToken` buits a
 `~/.claude/.credentials.json`, refresc caducat el 2026-11-03) i la clau de relleu de
-`~/.hermes/anthropic_pol.token` respon «invalid x-api-key». Sense model no es poden
-generar les notes ni passar l'avaluador: cal `claude login` (o una clau nova).
+`~/.hermes/anthropic_pol.token` respon «invalid x-api-key». Sense model encara no es
+pot passar l'avaluador (les notes ja hi són, del 5/11): cal `claude login` (o una clau nova).
 
 ## Progrés de la passada de vers (2026-10-31, 36a tongada) — ÚLTIMA: passada COMPLETA
 

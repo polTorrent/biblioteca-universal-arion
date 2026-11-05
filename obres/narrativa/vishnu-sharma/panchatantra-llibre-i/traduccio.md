@@ -8,7 +8,7 @@ per Biblioteca Arion
 
 ## La pèrdua dels amics
 
-Comença aquí el Llibre I, anomenat «La pèrdua dels amics». El primer vers diu:
+Comença aquí el Llibre I, anomenat «La pèrdua dels amics».[^1] El primer vers diu:[^2]
 
 El lleó del bosc i el brau, plegats,
 en amistat plena i creixent lligats:
@@ -17,7 +17,7 @@ per fins de cobdícia i de maldat.
 
 I va anar així.
 
-Al país del sud hi havia una ciutat anomenada Delit de Donzelles. Rivalitzava amb la ciutat del rei del cel, tan plena de totes les excel·lències d'una ciutat que semblava la joia central de la diadema de la Terra. El seu perfil recordava el cim del Kailasa. Portes i palaus eren plens de màquines, d'armes de llançament i de carros de tota mena. El portal central, massís com la muntanya Indrakila, tenia forrellat i barra, batents i arc, tot formidable, imponent i sòlid. Hi havia molts temples que s'alçaven, sòlids, vora places i cruïlles espaioses. Duia al voltant un cinyell de muralles amb fossat, que feien pensar en l'Himàlaia enlairat.
+Al país del sud hi havia una ciutat anomenada Delit de Donzelles.[^3] Rivalitzava amb la ciutat del rei del cel, tan plena de totes les excel·lències d'una ciutat que semblava la joia central de la diadema de la Terra. El seu perfil recordava el cim del Kailasa.[^4] Portes i palaus eren plens de màquines, d'armes de llançament i de carros de tota mena. El portal central, massís com la muntanya Indrakila, tenia forrellat i barra, batents i arc, tot formidable, imponent i sòlid. Hi havia molts temples que s'alçaven, sòlids, vora places i cruïlles espaioses. Duia al voltant un cinyell de muralles amb fossat, que feien pensar en l'Himàlaia enlairat.
 
 En aquesta ciutat vivia un mercader que es deia Creixença. Tenia un gran cúmul de virtuts i un gran cúmul de diners, fruit del mèrit acumulat en vides anteriors.
 
@@ -50,9 +50,9 @@ El mercader Creixença va quedar molt abatut en sentir això. Es va aturar cinc 
 
 L'endemà, els homes, que temien els molts perills del bosc, es van posar també en marxa i van donar al seu amo un informe fals. «El pobre Vivaç ha mort —van dir—, i li hem fet els ritus fúnebres amb foc i tota la resta.» I el mercader, afligit només un instant, va fer per gratitud una cerimònia que incloïa els ritus pels difunts, i després va viatjar sense destorbs fins a Mathura.
 
-Mentrestant, Vivaç, com que així ho volia el seu destí i tenia escrit de viure encara, es va arrossegar pas a pas fins a la riba del Yamuna, amb el cos revigoritzat per la boirina d'esquitxos de les cascades. Allà va pasturar les puntes esmeragdines de les fulles d'herba, i en pocs dies es va fer rodanxó com el brau de Xiva, amb el gep ben alt i ple d'energia. Cada dia esbocinava amb les banyes els cims dels formiguers, i saltava com un elefant.
+Mentrestant, Vivaç, com que així ho volia el seu destí i tenia escrit de viure encara, es va arrossegar pas a pas fins a la riba del Yamuna[^5], amb el cos revigoritzat per la boirina d'esquitxos de les cascades. Allà va pasturar les puntes esmeragdines de les fulles d'herba, i en pocs dies es va fer rodanxó com el brau de Xiva[^6], amb el gep ben alt i ple d'energia. Cada dia esbocinava amb les banyes els cims dels formiguers, i saltava com un elefant.
 
-Però un dia un lleó anomenat Rovell, amb un seguici d'animals de tota mena, va baixar a la riba del Yamuna per beure. Allà va sentir el bram prodigiós de Vivaç. Aquell so li va torbar enormement el cor, però va amagar el que sentia, i sota una figuera de Bengala d'ample brancatge va disposar la seva companyia en el que s'anomena el Cercle de Quatre.
+Però un dia un lleó anomenat Rovell, amb un seguici d'animals de tota mena, va baixar a la riba del Yamuna per beure. Allà va sentir el bram prodigiós de Vivaç. Aquell so li va torbar enormement el cor, però va amagar el que sentia, i sota una figuera de Bengala d'ample brancatge va disposar la seva companyia en el que s'anomena el Cercle de Quatre.[^7]
 
 Les divisions del Cercle de Quatre s'enuncien així: (1) el lleó, (2) la guàrdia del lleó, (3) els subalterns, (4) els servents. En totes les ciutats, capitals, viles, llogarrets, centres de mercat, assentaments, guarnicions de frontera, terres concedides, monestirs i comunitats, només hi ha un ocupant del lloc del lleó. Relativament pocs actuen com a guàrdia del lleó. Els subalterns són la munió indiscriminada. Els servents són apostats a la perifèria. Cadascuna de les tres classes es divideix en membres alts, mitjans i baixos.
 
@@ -68,7 +68,7 @@ Cap més epítet; no en vol.
 I encara:
 
 No cal al lleó, per ser nomenat,
-cerimònia ni ungiment sagrat:
+cerimònia ni ungiment sagrat:[^8]
 les gestes de valor li han donat
 fortuna, i la natura l'ha coronat.
 
@@ -409,7 +409,7 @@ l'ànim d'aquell, i el té captivat.
 Quan s'irrita, ajup-te i afalaga'l;
 ama el seu amic i odia l'enemic seu;
 proclama com escau els seus presents;
-no et fiïs de màgia: així el fas teu.
+no et fiïs de màgia[^9]: així el fas teu.
 
 I encara:
 
@@ -1237,7 +1237,7 @@ que ningú de menjar d'amagat,
 
 i tota la resta.»
 
-Mentre parlaven així, el missatger de Vishnu va tornar i va dir: «Garuda, el senyor Vishnu t'ordena que vagis de seguida a la ciutat celestial.» Quan ho va sentir, Garuda li va respondre ple d'orgull: «Missatger, i què en farà, el nostre amo, d'un servidor tan humil com jo?»
+Mentre parlaven així, el missatger de Vishnu va tornar i va dir: «Garuda[^10], el senyor Vishnu t'ordena que vagis de seguida a la ciutat celestial.» Quan ho va sentir, Garuda li va respondre ple d'orgull: «Missatger, i què en farà, el nostre amo, d'un servidor tan humil com jo?»
 
 «Garuda», va dir el missatger, «potser el Benaurat t'ha parlat amb duresa. Però per què has de mostrar orgull davant del Benaurat?» I Garuda va respondre: «L'oceà, el lloc de repòs del Benaurat, ha robat els ous del corriol, que és servidor meu. Si no el castigo, no sóc servidor del Benaurat. Porta aquest missatge a l'amo.»
 
@@ -1338,7 +1338,7 @@ i jo, el meu, l'empro amb seny.»
 
 Després d'aquestes reflexions, va dir a Orella-de-Punxa: «Amic Orella-de-Punxa, l'amo no té res de bo per menjar i es mor de gana. Si l'amo se'n va, la nostra mort també és segura. Tinc, doncs, una proposta que et convé a tu i a l'amo. Escolta-m'ho amb atenció.» —Amic —va dir Orella-de-Punxa—, afanya't a dir-me-la, i faré sense dubtar el que em diguis. A més, qui serveix el seu amo es guanya el mèrit de cent bones obres.
 
-I Astut va dir: «Amic, ofereix el teu cos a un interès del cent per cent, de manera que en rebis un de doble i l'amo pugui allargar la seva vida.» A aquesta proposta, Orella-de-Punxa va dir: «Si és possible, amic meu, el meu cos s'hi dedicarà. Digues a l'amo que cal fer-ho així. Només hi poso una condició: que es demani al Déu de la Mort que es faci garant del tracte.»
+I Astut va dir: «Amic, ofereix el teu cos a un interès del cent per cent, de manera que en rebis un de doble i l'amo pugui allargar la seva vida.» A aquesta proposta, Orella-de-Punxa va dir: «Si és possible, amic meu, el meu cos s'hi dedicarà. Digues a l'amo que cal fer-ho així. Només hi poso una condició: que es demani al Déu de la Mort[^11] que es faci garant del tracte.»
 
 Una vegada decidit, tots tres van anar a trobar el lleó, i Astut va dir: «Senyor, avui no hem trobat res, i el sol sagrat ja gairebé es pon.» Això va abatre el lleó profundament. Astut va continuar: «Senyor, el nostre amic Orella-de-Punxa fa aquesta proposta: “Si invoqueu el Déu de la Mort perquè es faci garant del tracte, i me'l torneu amb un interès del cent per cent, jo us donaré el meu cos.”» —Amic —va respondre el lleó—, és un acte bellíssim. Que sigui com dius. Un cop tancat el tracte, el lleó va abatre Orella-de-Punxa d'un cop de pota, el llop i el xacal li van esquinçar el cos, i el camell va morir.
 
@@ -1658,7 +1658,7 @@ si ho dius a l'amo de mirada clara,
 al servent virtuós, a l'amic cordial
 o a l'esposa amorosa fins al final.
 
-I llavors li va explicar tot el que li havia passat des del moment que va posar els ulls en la princesa. El fuster, després de rumiar-hi una estona, va dir: «El rei és de la casta dels guerrers, i tu ets mercader. Que no et fa cap respecte la llei sagrada?».
+I llavors li va explicar tot el que li havia passat des del moment que va posar els ulls en la princesa. El fuster, després de rumiar-hi una estona, va dir: «El rei és de la casta dels guerrers[^12], i tu ets mercader. Que no et fa cap respecte la llei sagrada?».
 
 Però el teixidor va respondre: «La llei sagrada permet tres esposes a un guerrer. Potser la noia és filla d'una dona de la meva casta, i això explicaria que l'estimi. Què diu el rei, a la comèdia?
 
@@ -1751,7 +1751,7 @@ Després va fer cridar Bonica i, amb paraules afalagadores i respectuoses, li va
 
 Preciosa, doncs, li va transmetre de nit el missatge del seu pare, sense deixar-ne ni un detall. Quan el va sentir, el teixidor es va posar a riure i va dir:
 
-—Estimada, quina bagatel·la d'afer, una simple guerra d'homes! Si en altres temps he exterminat, sense cap esforç, milers de dimonis poderosos, i armats de màgia, encara! Hiranyakashipu, Kansa, Madhu i Kaitabha, per no citar-ne més. Vés, doncs, i digues al rei: «Fora preocupacions. De bon matí Vishnu escamparà amb el disc l'host dels teus enemics.»
+—Estimada, quina bagatel·la d'afer, una simple guerra d'homes! Si en altres temps he exterminat, sense cap esforç, milers de dimonis poderosos, i armats de màgia, encara! Hiranyakashipu, Kansa, Madhu i Kaitabha[^13], per no citar-ne més. Vés, doncs, i digues al rei: «Fora preocupacions. De bon matí Vishnu escamparà amb el disc l'host dels teus enemics.»
 
 Ella va anar a trobar el rei i, tota orgullosa, li ho va explicar tot. El rei se'n va alegrar moltíssim i va manar al porter que fes pregonar per tota la ciutat, a toc de tambor: «Tot allò que algú pugui agafar demà, durant la batalla, al campament de Coratge, un cop l'hagin matat, ja siguin monedes, gra, or, elefants, cavalls, armes o qualsevol altra cosa, serà seu, i de ningú més.» Aquell ban va entusiasmar els ciutadans, que no parlaven d'altra cosa: «Quina grandesa d'ànim, la del nostre rei! Ni davant l'host enemic no s'immuta. Demà al matí liquidarà el seu rival, ben segur.»
 
@@ -2127,7 +2127,7 @@ la dignitat, morta i vençuda.
 
 Després d'empassar-se la bronca i d'adonar-se que ella s'havia canviat de roba, va dir: «Puta! Fa temps que sento xafarderies sobre tu. Avui n'he vist la prova. Ara et donaré el que et mereixes.» I la va estomacar amb un garrot fins a deixar-la feta un nyap, la va lligar ben fort a un pal i va caure en un son profund d'embriac.
 
-Llavors la seva amiga, la dona del barber, quan va saber que el teixidor dormia, va entrar i li va dir: «Maca, allà t'espera... ja saps qui. Vés-hi de seguida.» Però la dona del teixidor va respondre: «Mira en quin merder em trobo. Com hi puc anar? Has de tornar-hi i dir al meu enamorat que ara mateix no puc trobar-me amb ell, de cap manera.»
+Llavors la seva amiga, la dona del barber, quan va saber que el teixidor dormia, va entrar i li va dir: «Maca, allà t'espera… ja saps qui. Vés-hi de seguida.» Però la dona del teixidor va respondre: «Mira en quin merder em trobo. Com hi puc anar? Has de tornar-hi i dir al meu enamorat que ara mateix no puc trobar-me amb ell, de cap manera.»
 
 «Bonica», va dir la dona del barber, «no parlis així. Una dona amb coratge no es comporta d'aquesta manera. Com diu la dita:
 
@@ -2461,7 +2461,7 @@ SALTIRÓ I RAMPÍ
 
 ## Els fruits de l'educació
 
-En un indret de la muntanya, un lloro femella va covar dos pollets. Un caçador els va agafar quan la mare havia deixat el niu per anar a buscar menjar. Un dels dos —perquè així ho havia decretat el destí— va aconseguir escapar-se, mentre que l'altre va quedar tancat en una gàbia, i li van ensenyar a parlar. Mentrestant, el primer pollet va topar amb un asceta errant, que el va atrapar, se l'endugué a la seva ermita i el va cuidar amb molta bondat.
+En un indret de la muntanya, un lloro femella va covar dos pollets. Un caçador els va agafar quan la mare havia deixat el niu per anar a buscar menjar. Un dels dos —perquè així ho havia decretat el destí— va aconseguir escapar-se, mentre que l'altre va quedar tancat en una gàbia, i li van ensenyar a parlar. Mentrestant, el primer pollet va topar amb un asceta errant[^14], que el va atrapar, se l'endugué a la seva ermita i el va cuidar amb molta bondat.
 
 Així anaven passant els dies, quan un rei va perdre la seva guàrdia, perquè el cavall se li havia desbocat, i va arribar a la part del bosc on vivien els caçadors. Tot just veure que el rei s'acostava, el lloro va començar a riure des de la gàbia i a cridar: «Vinga, vinga, senyors! Aquí ve algú muntat a cavall. Lligueu-lo, lligueu-lo! Mateu-lo, mateu-lo!» I el rei, quan va sentir les paraules del lloro, va esperonar el cavall cap a una altra banda, sense perdre temps.
 
@@ -3165,7 +3165,7 @@ LA NOIA QUE ES VA CASAR AMB UNA SERP
 
 ## La noia que es va casar amb una serp
 
-A la Ciutat del Palau vivia un brahman que es deia Devot. La seva dona no tenia fills, i plorava amargament cada cop que veia les criatures dels veïns. Però un dia el brahman li va dir: «Deixa de patir, estimada. Mira! Quan oferia el sacrifici perquè ens naixessin fills, un ésser invisible em va parlar amb paraules ben clares: "Brahman, tindràs un fill que superarà tots els homes en bellesa, en caràcter i en encant."»
+A la Ciutat del Palau vivia un brahman que es deia Devot. La seva dona no tenia fills, i plorava amargament cada cop que veia les criatures dels veïns. Però un dia el brahman li va dir: «Deixa de patir, estimada. Mira! Quan oferia el sacrifici perquè ens naixessin fills[^15], un ésser invisible em va parlar amb paraules ben clares: "Brahman, tindràs un fill que superarà tots els homes en bellesa, en caràcter i en encant."»
 
 En oir-ho, a la dona el cor se li va omplir d'una alegria immensa. «Tant de bo es compleixi el que t'han promès», va dir. Poc després va quedar embarassada, i quan va ser l'hora va parir una serp. Quan la va veure, no va fer cas de les amigues, que li aconsellaven tots a una que se'n desfés. Al contrari, la va agafar, la va rentar, la va posar amb tendresa de mare en una caixa gran i neta, i la va cuidar amb llet, mantega fresca i altres bones menges. Així, abans que passessin gaires dies, la serp es va fer gran.
 
@@ -3294,7 +3294,7 @@ al sant Xiva, canvia de casta
 i és brahman pur quan tot s'acaba.
 Sis síl·labes, pregària breu;
 una flor sola que reposa
-sobre el signe de Xiva: cap turment
+sobre el signe de Xiva[^16]: cap turment
 a la terra, ni cap altre naixement.»
 
 Quan ho va haver sentit, Juny va abraçar els peus de l'asceta i li va dir amb deferència: «Si és així, venerable senyor, feu-me el favor d'imposar-me un vot.» «Fill meu», va respondre Devot, «estic disposat a complaure't. Però no pots entrar a la meva cel·la de nit. Perquè la renúncia és la norma dels ascetes, de tu i de mi igualment. Com diu la dita:
@@ -3319,7 +3319,7 @@ Així, arreglat el lloc de dormir, Devot va tenir la bondat de donar-li la inici
 
 Així va anar passant el temps, i Juny va rumiar: «Ai, pobre de mi! Per més que m'hi escarrassi, no es fia de mi. Potser el mato amb un ganivet en ple dia? O li dono metzina? O l'escanyo com una bèstia?»
 
-Mentre feia aquestes cabòries, va arribar del poble el fill d'un deixeble de Devot, amb una invitació. I va dir: «Venerable, vingueu a casa meva, si us plau, per a la cerimònia del cordó sagrat.» Quan Devot ho va sentir, es va posar en camí amb Juny.
+Mentre feia aquestes cabòries, va arribar del poble el fill d'un deixeble de Devot, amb una invitació. I va dir: «Venerable, vingueu a casa meva, si us plau, per a la cerimònia del cordó sagrat[^17].» Quan Devot ho va sentir, es va posar en camí amb Juny.
 
 En el viatge, van arribar a un riu. En veure'l, Devot es va treure el tresor de sota el braç, el va embolicar amb cura en el seu hàbit d'asceta ple de pedaços, va retre culte als déus escaients i va dir a Juny: «Juny, m'he d'apartar un moment. Vigila bé aquest hàbit i tot allò que cal, fins que torni.» I amb aquestes paraules es va allunyar. Tot just va perdre's de vista, Juny va engrapar el tresor i va fer cames.
 
@@ -3768,7 +3768,7 @@ Quan els habitants de l'aigua van sentir les paraules de l'engalipador, tots van
 Aleshores l'agró va dir: «Sóc un ocell, no puc enfrontar-me als homes. Però això sí que ho puc fer: puc traslladar-vos d'aquest estany a un altre, que no té fons.» Amb una parla tan astuta els va ensarronar de tal manera que van dir: «Oncle! Amic! Parent generós! Porteu-me primer a mi! A mi primer! No ho heu sentit mai dir?
 
 Els cors valents paguen joiosos
-el preu del sacrifici, pietosos;
+el preu del sacrifici[^18], pietosos;
 tenen la vida en no-res, si fina
 servint l'amic amb dolcesa benigna.»
 
@@ -3880,7 +3880,7 @@ Aleshores ell es va prosternar als seus peus i li va repetir la súplica. Ella h
 Qui, tot i que l'ira l'ha dominat,
 refusa l'enemic que l'ha implorat,
 en Xiva, Vixnú i Brahma ha menyspreat
-tota la santa Trinitat.
+tota la santa Trinitat.[^19]
 
 Recordant-ho, hi va consentir, però va afegir: «Això sí, no vinguis a sopar en un lloc o en un moment inadequats.» —Quins són el lloc i el moment adequats? —va preguntar ell—. Com que sóc nouvingut, no estic al corrent de res. I ella va respondre: «Quan el cos del rei estigui vençut pel vi, pel cansament o pel son, llavors el pots mossegar als peus, sense fer soroll. Aquest és el lloc i el moment adequats.» Ell va acceptar aquestes condicions.
 
@@ -4157,7 +4157,7 @@ un noi gairebé no pesa res.
 
 —I per això dic:
 
-Si els ratolins mengen bigues de ferro...
+Si els ratolins mengen bigues de ferro…
 
 i la resta.
 
@@ -4259,7 +4259,7 @@ Doncs bé, una gran caravana de mercaders havia acampat just a la vora d'aquell 
 
 «I per això dic:
 
-Paraules dures, acció a destemps...
+Paraules dures, acció a destemps…
 
 i la resta.»
 
