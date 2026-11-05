@@ -31,6 +31,12 @@ la resta de vers del volum (sagnat, entre cometes angulars, dos hemistiquis).
 **Roman pendent:** la re-avaluació externa (avaluador amb opus) i la decisió d'abast
 de l'apèndix biogràfic (seccions 90-160), que la selecció no recull.
 
+**Re-verificat el 2026-11-05 (sense model):** la traducció acaba bé, amb l'oda final
+completa (deu versos, contrastats un a un amb `original.md` 3826-3835);
+`check_completesa.py` → sense capítols amb desviació sospitosa ni omissions;
+`pre_supervisio.py --no-llm` → `real_errors: 0`, cap problema de qualitat, decisió
+CONTINUAR (el 31,5 % és contra el volum sencer, no contra la selecció).
+
 ## Proposta
 
 1. **Decidir l'abast** (producte): si la selecció acaba amb la mort de Rumi —que és com

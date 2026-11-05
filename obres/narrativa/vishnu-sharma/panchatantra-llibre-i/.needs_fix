@@ -103,20 +103,31 @@ JSON parsejable; cal llegir-la amb prudència.
    llista d'estrangerismes («a nivell de», «en base a», «fer referència»…);
    `pre_supervisio --no-llm` → cobertura 103,7 %, acció SUPERVISAR, cap error nou.
    Còpia de seguretat a `/tmp/pancha.traduccio.1793707363.bak`.
-5. **Falta `notes.md`:** l'anotació va morir amb un 429 el 30/10 a la 01:25 i,
+5. ~~**Falta `notes.md`:** l'anotació va morir amb un 429 el 30/10 a la 01:25 i,
    tot i així, la fase es va marcar completada — `pipeline_v2.py:1303-1306` crida
    `completar_fase("anotacio")` dins del `except`. Conseqüència: tornar a llançar
-   el pipeline **salta** l'anotació i mai no genera les notes.
-6. **Glossarista bloquejat per a obres índies:** `GlossaryRequest.llengua_original`
+   el pipeline **salta** l'anotació i mai no genera les notes.~~
+   **CODI ARREGLAT (2026-11-03, commit `9983282`):** només es marca la fase si
+   l'anotació va bé; si peta queda pendent i la represa la reintenta. Les notes
+   encara no existeixen — es generaran quan hi hagi model.
+6. ~~**Glossarista bloquejat per a obres índies:** `GlossaryRequest.llengua_original`
    és un `Literal` sense «sànscrit», així que el glossari no es regenera mai
-   (`Error glossari: … Input should be 'llatí', 'grec', … input_value='sànscrit'`).
+   (`Error glossari: … Input should be 'llatí', 'grec', … input_value='sànscrit'`).~~
+   **CODI ARREGLAT (2026-11-03, commit `9983282`):** el camp és `str` amb
+   `DEFAULT_CATEGORIES` de reserva; verificat amb sànscrit, àrab, persa i d'altres.
 
 ## Recomanació
 
-**No retraduir sencer.** La base és sòlida: 69/69 chunks, cobertura 103.4%,
+**No retraduir sencer.** La base és sòlida: 69/69 chunks, cobertura 103,4 %,
 cap truncament ni omissió (verificat amb `check_completesa.py`: mediana de ràtio
-1.064, cap capítol desviat). Cal una passada de vers + unificació de diàlegs,
-i opcionalment generar `notes.md` un cop arreglat el bug de la fase d'anotació.
+1,064, cap capítol desviat). La passada de vers (32 capítols) i la unificació de
+diàlegs ja estan fetes; queden les notes, la decisió de registre i la re-avaluació.
+
+**Bloqueig actual (2026-11-05):** el CLI de Claude és desautenticat (`claude auth
+status` → `loggedIn: false`; `accessToken` i `refreshToken` buits a
+`~/.claude/.credentials.json`, refresc caducat el 2026-11-03) i la clau de relleu de
+`~/.hermes/anthropic_pol.token` respon «invalid x-api-key». Sense model no es poden
+generar les notes ni passar l'avaluador: cal `claude login` (o una clau nova).
 
 ## Progrés de la passada de vers (2026-10-31, 36a tongada) — ÚLTIMA: passada COMPLETA
 
