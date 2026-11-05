@@ -123,6 +123,7 @@ def preparar_metadata_portadista(metadata: dict, obra_dir: Path) -> dict:
         "genere": determinar_genere(metadata, obra_dir),
         "temes": obra.get("temes", []),
         "descripcio": obra.get("descripcio", ""),
+        "simbol_portada": obra.get("simbol_portada", ""),
     }
 
 

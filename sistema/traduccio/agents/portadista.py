@@ -747,15 +747,16 @@ Respon NOMÉS amb l'objecte en anglès, sense explicacions."""
         descripcio = metadata.get("descripcio", "").lower()
         autor = metadata.get("autor", "").lower()
 
-        simbol = None
-        tema_trobat = None
+        simbol = metadata.get("simbol_portada") or None
+        tema_trobat = "metadata (simbol_portada)" if simbol else None
 
         # 1. PRIORITAT MÀXIMA: Buscar paraules clau al TÍTOL (més específic)
-        for clau, opcions in SIMBOLS_TEMATICS.items():
-            if clau in titol:
-                simbol = self._seleccionar_simbol(opcions, metadata)
-                tema_trobat = f"títol ({clau})"
-                break
+        if not simbol:
+            for clau, opcions in SIMBOLS_TEMATICS.items():
+                if clau in titol:
+                    simbol = self._seleccionar_simbol(opcions, metadata)
+                    tema_trobat = f"títol ({clau})"
+                    break
 
         # 2. Si no, buscar a la DESCRIPCIÓ (context de l'obra)
         if not simbol:
