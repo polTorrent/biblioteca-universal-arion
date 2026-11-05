@@ -1,0 +1,427 @@
+{
+  "traduccions": {
+    "μοιρα": {
+      "original": "Μοῖρα",
+      "traduccio": "Moira (el Destí)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ατη (doric ατα)": {
+      "original": "Ἄτη (dòric Ἄτα)",
+      "traduccio": "Ate (l'Ofuscació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δολομητις απατα θεου": {
+      "original": "δολόμητις ἀπάτα θεοῦ",
+      "traduccio": "l'engany astut del déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ισοθεος φως": {
+      "original": "ἰσόθεος φώς",
+      "traduccio": "home igual als déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ιερος": {
+      "original": "ἱερός",
+      "traduccio": "sagrat, sant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ειδωλον": {
+      "original": "εἴδωλον",
+      "traduccio": "espectre, ombra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "θυμος (κακομαντις)": {
+      "original": "θυμός (κακόμαντις)",
+      "traduccio": "cor (que pressagia desgràcies)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φρην μελαγχιτων": {
+      "original": "φρὴν μελαγχίτων",
+      "traduccio": "ànima vestida de dol",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πολυχρυσος": {
+      "original": "πολύχρυσος",
+      "traduccio": "rica en or",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αναξ": {
+      "original": "ἄναξ",
+      "traduccio": "sobirà, senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "βασιλευς / βασιλευς μεγας": {
+      "original": "βασιλεύς / βασιλεὺς μέγας",
+      "traduccio": "rei / Gran Rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τα πιστα": {
+      "original": "τὰ πιστά",
+      "traduccio": "els Fidels",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "κατα πρεσβειαν": {
+      "original": "κατὰ πρεσβείαν",
+      "traduccio": "per raó d'edat, per dret de dignitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "εφορευω / εφορος": {
+      "original": "ἐφορεύω / ἔφορος",
+      "traduccio": "vetllar, governar / cap, supervisor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ταγος / ορχαμος": {
+      "original": "ταγός / ὄρχαμος",
+      "traduccio": "capitost / cap",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "διοπος": {
+      "original": "δίοπος",
+      "traduccio": "comandant, supervisor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "υποχος": {
+      "original": "ὕποχος",
+      "traduccio": "vassall, súbdit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ζυγον δουλιον": {
+      "original": "ζυγὸν δούλιον",
+      "traduccio": "jou de l'esclavitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αστυ / πολις / πολισμα": {
+      "original": "ἄστυ / πόλις / πόλισμα",
+      "traduccio": "ciutat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "εθνος": {
+      "original": "ἔθνος",
+      "traduccio": "poble, nació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ποιμανοριον θειον": {
+      "original": "ποιμανόριον θεῖον",
+      "traduccio": "ramat diví",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αγγελος": {
+      "original": "ἄγγελος",
+      "traduccio": "missatger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "στρατια / στρατος / στρατευμα": {
+      "original": "στρατιά / στρατός / στράτευμα",
+      "traduccio": "exèrcit / host",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "στιφος": {
+      "original": "στῖφος",
+      "traduccio": "massa compacta, formació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ιππευς": {
+      "original": "ἱππεύς",
+      "traduccio": "genet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ιπποβατης / ιππηλατης / ιππων ελατηρ": {
+      "original": "ἱπποβάτης / ἱππηλάτης / ἵππων ἐλατήρ",
+      "traduccio": "genet / conductor de cavalls",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ιππιοχαρμης": {
+      "original": "ἱππιοχάρμης",
+      "traduccio": "que combat a cavall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τοξοδαμας / τοξοδαμνος / τοξουλκον λημα": {
+      "original": "τοξοδάμας / τοξόδαμνος / τοξουλκὸν λῆμα",
+      "traduccio": "domador de l'arc / que venç amb l'arc / coratge de tensar l'arc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πεζος / πεδοστιβης / πεζονομος": {
+      "original": "πεζός / πεδοστιβής / πεζονόμος",
+      "traduccio": "infant, soldat de peu / que trepitja la terra / que mena la infanteria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ακοντιστης": {
+      "original": "ἀκοντιστής",
+      "traduccio": "llançador de javelina",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "λογχη (λογχης ακμονες)": {
+      "original": "λόγχη (λόγχης ἄκμονες)",
+      "traduccio": "llança (enclusos de la llança)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μαχαιροφορον εθνος": {
+      "original": "μαχαιροφόρον ἔθνος",
+      "traduccio": "poble que porta espasa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ερετης (ναων ερεται)": {
+      "original": "ἐρέτης (ναῶν ἐρέται)",
+      "traduccio": "remer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αρμα / διρρυμα και τριρρυμα τελη / εποχοι": {
+      "original": "ἅρμα / δίρρυμα καὶ τρίρρυμα τέλη / ἐπόχοι",
+      "traduccio": "carro / esquadrons de carros de dos i de tres timons / els qui hi van muntats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "σχεδια λινοδεσμος / πολυγομφον οδισμα": {
+      "original": "σχεδία λινόδεσμος / πολύγομφον ὅδισμα",
+      "traduccio": "rai lligat amb cordes de lli / camí clavat amb molts claus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πυργοδαικτος": {
+      "original": "πυργοδάϊκτος",
+      "traduccio": "que enderroca torres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αβροδιαιτος": {
+      "original": "ἁβροδίαιτος",
+      "traduccio": "de vida refinada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "βυσσινος πεπλος": {
+      "original": "βύσσινος πέπλος",
+      "traduccio": "peple de lli fi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "λακις": {
+      "original": "λακίς",
+      "traduccio": "esquinçada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ευνατηρ / λεκτρα": {
+      "original": "εὐνατήρ / λέκτρα",
+      "traduccio": "espòs (company de llit) / llits nupcials",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αλοχος / τοκεες": {
+      "original": "ἄλοχος / τοκέες",
+      "traduccio": "esposa / pares",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μονοζυξ": {
+      "original": "μονόζυξ",
+      "traduccio": "sola sota el jou",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αβροπενθης": {
+      "original": "ἁβροπενθής",
+      "traduccio": "de dol delicat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ημερολεγδον": {
+      "original": "ἡμερολεγδόν",
+      "traduccio": "comptant els dies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "χορος (γεροντων)": {
+      "original": "χορός (γερόντων)",
+      "traduccio": "cor (d'ancians)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "στροφη / αντιστροφη": {
+      "original": "στροφή / ἀντιστροφή",
+      "traduccio": "estrofa / antistrofa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "οα": {
+      "original": "ὀᾶ",
+      "traduccio": "ai!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "νοστος": {
+      "original": "νόστος",
+      "traduccio": "retorn",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "σμηνος μελισσαν": {
+      "original": "σμῆνος μελισσᾶν",
+      "traduccio": "eixam d'abelles",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "compostos en -γενης (δαρειογενης, ασιατογενης, αιγυπτογενης, ηπειρογενης)": {
+      "original": "compostos en -γενής (Δαρειογενής, Ἀσιατογενής, Αἰγυπτογενής, ἠπειρογενής)",
+      "traduccio": "fill de Darios / nascut a l'Àsia / nascut a Egipte / nascut al continent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Èsquil (Αἰσχύλος, Aiskhýlos), fill d'Euforió (c. 525/524 a.C. - 456/455 a.C.), Eleusis (Àtica), Grècia; mort a Gela (Sicília). Primer dels tres grans tràgics atenesos, de família eupàtrida d'Eleusis. Va combatre a Marató (490 a.C.), on va morir el seu germà Cinegir, i segons la tradició també a Salamina (480 a.C.). Va obtenir la seva primera victòria dramàtica el 484 a.C. i en total unes tretze victòries a les Grans Dionísies; va viatjar a la cort de Hieró I de Siracusa i va morir a Gela, on el seu epitafi recordava només la seva participació a Marató.",
+    "context_historic": "Visqué la transició de la tirania dels Pisistràtides a la democràcia atenesa (reformes de Clístenes, 508/507 a.C.), les Guerres Mèdiques (490 i 480-479 a.C.) i l'inici de l'hegemonia atenesa amb la Lliga de Delos (478/477 a.C.). És l'època de consolidació de la tragèdia com a institució cívica en els festivals de Dionís, finançats per coregues, i del creixement del poder naval atenès impulsat per Temístocles.",
+    "context_obra": "Πέρσαι (Pérsai) (Representada a les Grans Dionísies d'Atenes el 472 a.C. (arcontat de Menó), on va obtenir el primer premi) - Tragèdia àtica (tragèdia de tema històric contemporani, l'única conservada d'aquest tipus). Va formar part d'una tetralogia no lligada temàticament: 'Fineu', 'Els perses', 'Glauc de Pòtnies' i el drama satíric 'Prometeu encenedor del foc' (Prometheus Pyrkaeus). El corego fou el jove Pèricles. Es va representar vuit anys després de la batalla de Salamina (480 a.C.), en un moment de rivalitat política (Temístocles, que fou ostracitzat poc després, c. 471/470 a.C.). El drama adopta el punt de vista persa, ambientat a Susa, i segueix el model de les 'Fenícies' de Frínic (476 a.C.), segons l'hipòtesi antiga atribuïda a Glauc. Una tradició (incerta) recull una reposició a Siracusa a petició de Hieró.",
+    "influencies": [
+      "Homer i la tradició èpica (Èsquil hauria definit les seves obres com a 'engrunes dels grans banquets d'Homer', segons Ateneu)",
+      "Hesíode (teodicea, justícia de Zeus)",
+      "Tradició lírica coral (Estesícor, Simònides, Píndar)",
+      "Frínic, tràgic predecessor, autor de 'La presa de Milet' i de les 'Fenícies' (476 a.C.), model directe dels 'Perses'",
+      "Tespis i els orígens del ditirамb i la tragèdia",
+      "Pensament religiós arcaic (hybris, ate, nemesis, dike)"
+    ],
+    "temes_principals": [
+      "Hybris i càstig diví: l'excés de Xerxes (pont sobre l'Hel·lespont, jou imposat al mar) i la nemesi dels déus",
+      "Contrast entre la llibertat grega (democràcia, ciutadans que no són esclaus de ningú) i el despotisme oriental",
+      "Lament i dol col·lectiu (treno) per la derrota d'un poble",
+      "Contraposició entre la saviesa del passat (Darios) i la imprudència juvenil del present (Xerxes)",
+      "Límits del poder humà: Pèrsia com a potència terrestre que no havia de dominar el mar"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Cor d'ancians persos (els 'Fidels', πιστά, consellers del regne)",
+    "[H] Personatge històric: Atossa: reina mare, filla de Cir el Gran, esposa de Darios i mare de Xerxes (el nom no apareix mai al text, només a la llista de personatges)",
+    "[H] Personatge històric: Missatger (Ἄγγελος)",
+    "[H] Personatge històric: Espectre de Darios (Εἴδωλον Δαρείου): Darios I el Gran (rei 522-486 a.C.)",
+    "[H] Personatge històric: Xerxes I (rei 486-465 a.C.), fill de Darios",
+    "[H] Personatge històric: Cir el Gran (fundador de l'Imperi aquemènida), esmentat per Darios",
+    "[H] Personatge històric: Cambises II, Medos i Màrdos/Esmerdis (llista de reis de Darios, vv. 765-786, amb divergències respecte a Heròdot)",
+    "[H] Personatge històric: Temístocles: al·ludit indirectament (l'home grec que enganya Xerxes, vv. 355 ss., sense esmentar el seu nom)",
+    "[H] Personatge històric: Arístides: al·ludit indirectament en l'episodi de Psital·lea",
+    "[H] Personatge històric: Comandants perses amb llargs catàlegs de noms (Amistres, Artafrenes, Megabates, Astaspes, Artembares, Masistes, Ariomards, Siennesis, etc.), alguns històrics i altres probablement inventats o deformats",
+    "[H] Personatge històric: Mardoni (comandant persa mort a Platea, profecia de Darios)",
+    "[H] Personatge històric: Zeus, Posidó, Hermes subterrani, Aidoneu (Hades), Gea, Hèlios, divinitats ctòniques invocades",
+    "[H] Personatge històric: Pan (associat a l'illa de Psital·lea)",
+    "[C] Referència cultural: Batalla de Salamina (setembre del 480 a.C.) i estratagema de Temístocles",
+    "[C] Referència cultural: Pont de vaixells sobre l'Hel·lespont i el seu simbolisme d'hybris (jou sobre el mar)",
+    "[C] Referència cultural: Batalla de Platea (479 a.C.), profetitzada per Darios",
+    "[C] Referència cultural: Batalla de Marató (490 a.C.), evocada per Atossa",
+    "[C] Referència cultural: Illa de Psital·lea i la massacre de la infanteria persa",
+    "[C] Referència cultural: Retirada persa per Beòcia, Fòcida, Tessàlia, Macedònia i el gel de l'Estrimó",
+    "[C] Referència cultural: Mines de plata de Làurion ('una font de plata', v. 238), que van finançar la flota atenesa",
+    "[C] Referència cultural: Susa, Ecbàtana i Kissia com a capitals i regions de l'imperi aquemènida",
+    "[C] Referència cultural: Proskynesis (prosternació davant el rei persa)",
+    "[C] Referència cultural: Ritus funeraris i necromàntics: libacions de llet, mel, aigua, vi i oli, evocació de morts",
+    "[C] Referència cultural: Lament funerari ritual (treno, kommós), gestos de dol: esquinçar vestits, arrencar-se els cabells",
+    "[C] Referència cultural: Concepte d'oposició Grècia-Àsia (Europa vs. Àsia) i construcció del 'bàrbar'",
+    "[C] Referència cultural: Atenes 'sense amo': els atenesos 'no són esclaus ni súbdits de cap home' (v. 242)",
+    "[C] Referència cultural: Peà grec abans de la batalla ('Endavant, fills dels grecs...', vv. 402-405)",
+    "[C] Referència cultural: Pèricles com a corego de l'obra",
+    "[C] Referència cultural: Les 'Fenícies' de Frínic com a precedent",
+    "[C] Referència cultural: Imperi aquemènida: sàtrapes, organització territorial, pobles subjectes (medes, egipcis, lidis, babilonis, misis, etc.)",
+    "[T] Terme tècnic: ὕβρις (hybris): desmesura, transgressió dels límits humans",
+    "[T] Terme tècnic: ἄτη (ate): obcecació enviada pels déus que porta a la ruïna",
+    "[T] Terme tècnic: νέμεσις (nemesis): retribució divina",
+    "[T] Terme tècnic: δαίμων (daimon): potència divina o destí personal",
+    "[T] Terme tècnic: φθόνος θεῶν (phthonos theon): enveja dels déus",
+    "[T] Terme tècnic: ὄλβος (olbos): prosperitat, riquesa (sovint en perill)",
+    "[T] Terme tècnic: πλοῦτος (ploutos): riquesa",
+    "[T] Terme tècnic: τιμή (time): honor",
+    "[T] Terme tècnic: βάρβαρος (barbaros): no grec, estranger",
+    "[T] Terme tècnic: δεσπότης / ἄναξ / βασιλεύς: termes per al poder reial",
+    "[T] Terme tècnic: θρῆνος (threnos) i κομμός (kommos): lament ritual",
+    "[T] Terme tècnic: πάροδος, ἐπεισόδιον, στάσιμον, ἔξοδος: parts de la tragèdia",
+    "[T] Terme tècnic: χορηγός (choregos): finançador del cor",
+    "[T] Terme tècnic: τετραλογία (tetralogia)",
+    "[T] Terme tècnic: τριήρης (trieres): nau de guerra",
+    "[T] Terme tècnic: εἴδωλον (eidolon): espectre, aparició",
+    "[T] Terme tècnic: Metres: trímetre iàmbic, tetràmetre trocaic, anapests, ritme iònic menor",
+    "[T] Terme tècnic: ζυγόν (zygon): jou, metàfora central de l'obra",
+    "[T] Terme tècnic: σωφροσύνη (sophrosyne): moderació, contraposada a la hybris"
+  ]
+}

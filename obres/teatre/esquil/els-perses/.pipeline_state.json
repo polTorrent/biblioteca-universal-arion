@@ -1,0 +1,60 @@
+{
+  "sessio_id": "èsquil-els-perses-2026-11-05",
+  "obra": {
+    "autor": "Èsquil",
+    "titol": "Els perses",
+    "llengua": "grec"
+  },
+  "timestamps": {
+    "inici": "2026-11-05T22:15:26.071468",
+    "ultima_activitat": "2026-11-05T22:55:34.898604"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 11,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10"
+    ],
+    "en_curs": "chunk_11",
+    "pendents": [],
+    "empremtes": [
+      "a668994e38b4",
+      "eb60f798401f",
+      "9081e2b7810b",
+      "007cfbfbc2d5",
+      "ee12056daaa5",
+      "ddf5b119c7ea",
+      "41bd245eb14d",
+      "5343c555353a",
+      "3d47eb58b130",
+      "dd21bb74584b",
+      "a0c1b1d9ee32"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.5,
+    "temps_total_min": 40.15
+  },
+  "errors": [
+    "[22:55:33] Error chunk 11: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"ebbf4757-762c-43a4-864d-2f9c346960a1\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 2:50am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":434,\"uuid\":\"9c9f3f3c-15fe-414a-8f70-c41bb8de1c13\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ],
+  "warnings": [
+    "[22:55:34] Error anotació: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"5ca2df8e-9494-490f-801c-ee58d8264b71\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 2:50am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":451,\"uuid\":\"08a67bd9-d442-4eea-a3f3-3ed88e3cb134\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ]
+}

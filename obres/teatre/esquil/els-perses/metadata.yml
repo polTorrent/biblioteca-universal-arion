@@ -1,0 +1,24 @@
+obra:
+  titol: Els perses
+  titol_original: Πέρσαι
+  autor: Èsquil
+  autor_original: Αἰσχύλος
+  traductor: Biblioteca Arion
+  any_original: 472 aC
+  any_traduccio: 2026
+  llengua_original: grec
+  categoria: teatre
+  genere: teatre
+  descripcio: 'Tragèdia grega, l''única conservada que tracta un fet històric contemporani:
+    la derrota dels perses a Salamina (480 aC), narrada des del costat dels vençuts.
+    El cor de vells perses i la reina Atossa esperen notícies de l''expedició de Xerxes;
+    el missatger anuncia el desastre i l''espectre de Darios dictamina la causa de
+    la caiguda: la hibris del rei. Obra sobre la guerra, el dol col·lectiu i la
+    fragilitat del poder.'
+  font_original: https://el.wikisource.org/wiki/%CE%A0%CE%AD%CF%81%CF%83%CE%B1%CE%B9
+  simbol_portada: an ancient persian column capital with two carved bull heads
+seccions: 1
+estadistiques:
+  paraules_original: 5698
+revisio:
+  estat: en_progres
