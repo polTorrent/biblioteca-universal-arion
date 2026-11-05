@@ -1,0 +1,25 @@
+data: 2026-11-05
+puntuacio: 7.04/10
+supervisor: Hermes (agent) — avaluació externa opus per subscripció
+
+dimensions:
+  fidelitat: 7.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.1/10
+
+correccions_aplicades:
+  - Noms unificats segons glossari (Bon Seny, Mal Seny, Astut, Valor, Encisera, Creixença)
+  - 24 substitucions de català (per el→pel, excellents→excel·lents, casi→quasi, dóna→dona, véns→vens, vénen→venen, fóra→fora, remendar→apedaçar, vell oc→vell ànsar, a la nínxol→al nínxol, espantamoscas→espantamosques)
+  - Vocatiu «Encisera» de la dona del barber restituït a «Estimada» (és un altre personatge, no la princesa)
+
+millores_recomanades:
+  - Decisió de producte d'en Pol sobre el registre (cru quan l'original el té, o modulat) — pendent des del 30/10
+  - Calcs residuals assenyalats per l'avaluador («Fet això», «vist la prova»)
+  - Guions llargs «---» dins dels versos a substituir per guió simple
+
+observacions:
+  - Dues avaluacions independents (opus, 22:01 i 22:26 del 5/11) donen 7.14 i 7.04: per sobre del llindar de 7,0 però sense marge
+  - L'avaluador marca prioritats veu_autor > fidelitat > fluidesa; la veu queda a 7,0
+  - La passada de vers (32 capítols rimats), la unificació de diàlegs, els calcs i les 19 notes ja eren fetes; no cal retraduir
+  - Cobertura 107,7 %; 0 marques [ERROR:; cap capítol desviat
+  - La nota queda a la vora del llindar: una revisió de veu posterior seria la millora natural

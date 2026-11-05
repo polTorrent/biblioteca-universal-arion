@@ -19,27 +19,28 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 40464
-  paraules_traduccio: 43567
+  paraules_traduccio: 43584
   notes: 19
   termes_glossari: 24
 revisio:
-  estat: revisat
-  qualitat: 7.62
-  data_revisio: '2026-10-30'
+  estat: validat
+  qualitat: 7.04
+  data_revisio: '2026-11-05'
 avaluacio_final:
-  data: '2026-10-30T09:20:00'
+  data: '2026-11-05T22:26:00'
   eina: sistema/scripts/avalua_obra_sencera.py (opus, subscripció, cost 0)
   puntuacions:
     fidelitat: 7.0
-    veu_autor: 6.0
-    fluidesa: 9.9
-    global: 7.62
-  notes: 'Fluidesa mesurada pel detector automàtic: el LLM no va retornar JSON
-    parsejable. Pendent: passada de vers (ritme i rima), unificació de l''estil
-    de diàleg i notes crítiques. Vegeu .needs_fix.'
-  aprovat: false
+    veu_autor: 7.0
+    fluidesa: 7.1
+    global: 7.04
+  notes: 'Segona avaluació del 5/11 sobre el text corregit (la primera, 7.14, va
+    servir per aplicar 25 correccions de noms i de català). Supera el llindar de
+    7,0 sense marge; pendent la decisió de producte sobre el registre i una
+    passada de veu. Vegeu .validated.'
+  aprovat: true
   requereix_revisio_humana: true
-  correccions_aplicades: 74
+  correccions_aplicades: 99
   correccions_pendents: 3
   vers: 'passada de vers en curs (opus, subscripció): fets els capítols 1-14, 16-21,
     23 i 24 — 1 (8 blocs), 2 (36/36 gaps), 3 (17/17), 4 (19/19), 5 (5/5), 6 (4/4), 7 (7/7), 8 (11/11),
