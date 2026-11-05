@@ -2307,3 +2307,14 @@ Jelālu-'d-Dīn va observar: «És tal com diuen els meus amics. Però, encara q
 El seu fill Sultan Veled no havia deixat de cuidar-lo ni un moment. Plorava i sanglotava. S’havia reduït a una ombra. Per això Jelālu-'d-Dīn li digué: «Bahā’u-'d-Dīn, fill meu, estic millor. Vés i estira’t una mica. Descansa’t i dorm una estona!».
 
 Quan se n’hagué anat, Jelālu-'d-Dīn va compondre la seva darrera oda; així:—
+
+    «Vés! Deixa el cap al coixí; sol i en pau deixa’m,
+    tirà estimat, plaga de nit, mentre tothom per tu es plany.
+    Aquella bellesa sens par (Déu) no ha de menester cap cura amable;
+    però vosaltres, amants groguencs, heu de conèixer encara la fe pacient.
+    La perplexitat ens toca de suportar; la duresa del cor és cosa seva;
+    que vessi la nostra sang; quin pecat? No pagarà el preu de l’homicidi.
+    Morir és dur, al capdavall; però remei no n’hi ha;
+    com, doncs, demanar remei? El mal ja és fet.
+    Anit, en somnis, un guardià, des de l’estatge del meu amor,
+    em féu senyal i em digué: “Per aquí! Segueix el meu rastre.”»

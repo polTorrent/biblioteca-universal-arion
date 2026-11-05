@@ -19,6 +19,18 @@
 - El pipeline no pot reprendre res; el glossarista, a més, encara té el bug de
   `llengua_original='sànscrit'` (vegeu el `.needs_fix` del Panchatantra).
 
+## Fet el 2026-11-05 — oda final traduïda (sense model)
+
+Amb el CLI de Claude encara desautenticat, l'agent ha traduït **a mà** el que faltava:
+l'oda final (deu versos, original anglès línies 3826-3835) ja és dins `traduccio.md`,
+després de «…va compondre la seva darrera oda; així:—», amb la mateixa disposició que
+la resta de vers del volum (sagnat, entre cometes angulars, dos hemistiquis).
+`pre_supervisio --no-llm` → `real_errors: 0`; `paraules_traduccio` actualitzat a
+`metadata.yml` (39.983). Còpia prèvia del fitxer: `/tmp/traduccio.1793851*.bak`.
+
+**Roman pendent:** la re-avaluació externa (avaluador amb opus) i la decisió d'abast
+de l'apèndix biogràfic (seccions 90-160), que la selecció no recull.
+
 ## Proposta
 
 1. **Decidir l'abast** (producte): si la selecció acaba amb la mort de Rumi —que és com
