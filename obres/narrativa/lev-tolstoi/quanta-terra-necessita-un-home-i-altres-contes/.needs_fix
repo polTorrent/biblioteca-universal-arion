@@ -66,15 +66,31 @@ fidelitat), verificades una a una contra l'`original.md`:
 - `metadata.yml`: `revisio.estat` → `en_revisio`, `qualitat` → 6.78, `data_revisio` 2026-11-05.
 - Comprovat després: 0 marques `[ERROR:`, 27.232 paraules (ròtio 1,279, dins l'interval).
 
+## FET el 2026-11-05 (18:00): paràgrafs i patronímic, sense model
+
+La subscripció continua morta i la clau API dona «Invalid API key», així que aquesta
+passada s'ha fet a mà sobre el text (cap cost), amb l'original rus al davant:
+
+- **Paràgrafs monolítics dividits** (eren de 2.800 i 3.046 caràcters): el del monòleg
+  d'Elisseu a «De què viuen els homes» ara són quatre paràgrafs (capficament, vetlla i
+  somni, decisió, compres) i el del viatge d'Efim a Jerusalem, tres (navegació i
+  tempesta, Jafa i desembarcament, arribada a Jerusalem). Ja no en queda cap de > 2.000.
+- **Patronímic unificat**: «Михеич» es translitera sempre «Mikheïtx» (abans alternava
+  «Mikheiev» i «Mikheivitx» i hi havia un «I en Mikheiev va dir» que traduïa un
+  patronímic com si fos el cognom). El cognom «Михеев» es manté «Mikheiev» on l'original
+  el fa servir, i el diminutiu «Vasska» es conserva només en boca de l'administrador,
+  com al rus.
+- `pre_supervisio.py --no-llm` → `real_errors: 0`; `check_completesa.py` → cap capítol
+  amb desviació i cap omissió confirmada.
+
 ## Pendent (motiu pel qual NO es valida)
 
 1. **Re-avaluació**: cal una avaluació amb model fort (opus/sonnet) que confirmi ≥ 7/10.
    La de 6,78 és de haiku: val com a senyal, no com a nota de validació.
-2. **Veu (6,0, prioritat màxima segons l'avaluador)**: pendents les sis indicacions de
+2. **Veu (6,0, prioritat màxima segons l'avaluador)**: pendents les indicacions de
    registre — diàlegs ucraïnesos de «Dos vells» i «De què viuen» amb registre popular i
-   ritme fragmentat, «Mikheiev/Mikheivitx» i «Vassili/Vasska», el passatge de la mort de
-   Pàkhom (pauses curtes), i dividir els dos paràgrafs de 2.800 i 3.100 caràcters
-   (línies 644 i 682).
+   ritme fragmentat, i el passatge de la mort de Pàkhom (pauses curtes). Els noms i els
+   dos paràgrafs monolítics ja estan resolts (vegeu més amunt).
 3. **Fidelitat**: decidir si els fragments en ucraïnès es marquen amb nota; revisió manual
    de les seccions finals de «De què viuen els homes» i «La candela».
 4. **`notes.md`**: DECIDIT (2026-11-04) no posar-n'hi: els contes es defensen sols i
