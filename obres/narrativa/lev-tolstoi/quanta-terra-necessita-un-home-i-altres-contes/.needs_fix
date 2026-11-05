@@ -22,20 +22,42 @@ Ucraïna i la fam, la caseta de la família malalta, l'estada d'Elisseu, el somn
 porta, el retorn a casa i l'arribada d'Efim a Jerusalem (capítols VIII-XI). El capítol XII
 i el final del conte ja hi eren i no s'han tocat.
 
+## FET el 2026-11-05: correccions puntuals aplicades sobre el text
+
+Aprofitant una avaluació sencera nova (opus, via Gondola), s'han aplicat 18 correccions
+concretes que la mateixa avaluació assenyalava, sense tocar-ne el sentit:
+
+- Fidelitat: «exactament tan llarga com el cos: sis pams» → «exactament tan llarga com
+  havia abastat de peus a cap: tres arxins» (mesura original i ironia del títol);
+  refrany «els beneficis i les pèrdues van de bracet» → «la pèrdua és el germà gran del
+  guany»; «Ha mort.» → «El senyor ha passat a millor vida.» (eufemisme popular de
+  «Приказал долго жить»); «skrebka» traduït sempre per «aixada» en lloc d'«eina» (5 llocs).
+- Català: «ensumania» → «ensumava» (2), «etzibjar-li» → «etzibar-li», «llaurado» →
+  «llaurat» (2), «encariñat» → «t'han agafat afecte», «els fills igual» → «iguals»,
+  «es van anar a dormir» → «se'n van anar a dormir», dues inversions inicials
+  reformulades (I i II), «dessiatina» unificat a «desiatina», corvea reformulada.
+- `grep`: 0 restes dels defectes; 0 marques `[ERROR:`.
+
+**Puntuació:** l'avaluació nova va quedar a mitges (402 de Gondola) i la vella donava
+7,32/10 (fidelitat 8,0 · veu 7,0 · fluïdesa 7,2) abans d'aquestes correccions, o sigui
+que el text ara és millor però **encara no té nota ≥ 7,5 posterior**.
+
 ## Pendent (motiu pel qual NO es valida)
 
-1. **Re-avaluació**: cal passar `sistema/scripts/avalua_obra_sencera.py` (subscripció) i
+1. **Re-avaluació**: cal passar `sistema/scripts/avalua_obra_sencera.py` amb model vàlid i
    confirmar ≥ 7/10 abans de crear `.validated`.
 2. **`notes.md`**: DECIDIT (2026-11-04) no posar-n'hi: els contes es defensen sols i
    l'aparell de notes queda ajornat a una revisió posterior. Ho diu la introducció.
 3. Revisió creuada del conjunt quan hi hagi model: la tongada del 4/11 l'ha feta l'agent
-   directament, sense LLM de traducció (el CLI és mort, vegeu més avall).
+   directament, sense LLM de traducció.
 
-**Bloqueig actual:** el CLI de Claude és desautenticat (`claude auth status` → `loggedIn:
-false`; `accessToken` i `refreshToken` buits a `~/.claude/.credentials.json`, refresc
-caducat el 2026-11-03). La clau d'API de `~/.hermes/anthropic_pol.token` també retorna
-«Invalid API key». Cal `claude login` (o una clau nova) abans de reprendre qualsevol
-feina que demani un model.
+**Bloqueig actual (2026-11-05 14:30):** el CLI de Claude continua desautenticat
+(`claude auth status` → `loggedIn: false`; `accessToken` i `refreshToken` buits a
+`~/.claude/.credentials.json`, refresc caducat el 2026-11-03; la clau de
+`~/.hermes/anthropic_pol.token` retorna «Invalid API key»). Mentre duri, la feina amb
+model s'ha fet amb **Gondola** (`ANTHROPIC_BASE_URL=https://api.gondola-ai.com`), que
+funciona però **s'ha quedat sense saldo**: $0,48 USDC i cada avaluació en demana ~$0,53.
+Cal `claude login` (o recarregar Gondola) abans de reprendre.
 
 ## Comprovacions fetes (sense LLM)
 
