@@ -74,6 +74,36 @@ def test_detector_tolerant_a_entrades_buides():
     assert detectar_truncament("   ", "   ") is None
 
 
+def test_no_detecta_tall_quan_loriginal_tanca_en_abreviatura():
+    """El punt d'una abreviatura no tanca la frase: el chunker hi pot tallar.
+
+    Cas real de vierfache-wurzel (chunk 120): l'original acaba «…vom Grunde
+    selbst, d.h.» i el chunk següent continua la mateixa frase («der
+    Zusammenhang, den er…»). La traducció també queda penjada i és correcta.
+    """
+    original = (
+        "Denn der Satz vom Grunde ist das Princip aller Erklärung: eine Sache "
+        "erklären heißt ihren gegebenen Bestand zurückführen auf irgend eine "
+        "Gestaltung des Satzes vom Grunde. Diesem gemäß ist der Satz vom Grunde "
+        "selbst, d.h."
+    )
+    traduccio = (
+        "Car el principi de raó és el principi de tota explicació: explicar una "
+        "cosa vol dir reduir el seu estat donat a alguna forma del principi de "
+        "raó. D'acord amb això, el principi de raó mateix, és a dir,"
+    )
+    assert detectar_truncament(original, traduccio) is None
+
+
+def test_abreviatura_no_amaga_un_tall_de_debo():
+    """Amb abreviatura final, una traducció que s'atura molt abans sí que es veu... sempre que no acabi en terminador: la guarda específica viu al VerificadorCompletesa."""
+    original = "Siehe oben, §7, z. B."
+    traduccio = "Vegeu més amunt, §7, per exemple,"
+    assert detectar_truncament(original, traduccio) is None
+    # I si l'original tanca de debò, el detector continua vigilant:
+    assert detectar_truncament("Siehe oben, §7.", "Vegeu més amunt, §7,") is not None
+
+
 # ── 2. GUARDES DE DESAR / CARREGAR ──────────────────────────────────────────
 
 class _EstatFals:

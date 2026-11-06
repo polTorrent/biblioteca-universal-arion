@@ -347,6 +347,21 @@ class ValidadorFinal:
             inventats = nums_trad - nums_orig
             falten = nums_orig - nums_trad
 
+            # La traducció reflueix els paràgrafs (les línies dures de l'original
+            # desapareixen), així que un número que a l'original obria línia pot
+            # quedar integrat dins d'una frase i no obrir-ne cap a la traducció.
+            # Abans de comptar-lo com a omès o inventat, comprova que el número
+            # existeixi com a paraula al text. (Cas real: vierfache-wurzel, el
+            # «192.» és un número de pàgina solt i «§ 70» una remissió interna.)
+            falten = {
+                n for n in falten
+                if not re.search(rf'(?<![\d,./]){re.escape(n)}(?![\d])', traduccio)
+            }
+            inventats = {
+                n for n in inventats
+                if not re.search(rf'(?<![\d,./]){re.escape(n)}(?![\d])', original)
+            }
+
             error_msg = None
             if inventats or falten:
                 parts = []

@@ -378,7 +378,18 @@ def te_marques_error(text: str) -> bool:
 _TERMINADOR_FORT = re.compile(r'[.!?»"]\s*$')
 
 # Qualsevol senyal de final (inclou dos punts, claudàtors de nota, cometes).
-_TERMINADOR = re.compile(r'[.!?…:»"\'\)\]]\s*$')
+_TERMINADOR = re.compile(r'[.!?…:»"\'\\)\]]\s*$')
+
+# Abreviatures que acaben amb punt sense tancar la frase. Si el chunker ha
+# tallat just darrere d'una d'aquestes, l'original acaba amb «.» però la frase
+# continua al chunk següent: la traducció ha d'acabar igual de penjada i NO és
+# cap tall. (Cas real: vierfache-wurzel, chunk 120 acaba a «…der Satz vom
+# Grunde selbst, d.h.» i el 121 continua amb «der Zusammenhang, den er…».) El
+# punt de l'abreviatura enganyava el guard i bloquejava publicar l'obra sencera.
+_ABREUJA_FINAL = re.compile(
+    r'(?:^|[\s(])(?:d\.\s?h|z\.\s?B|u\.\s?s\.\s?w|usw|bzw|vgl|s\.\s?o|s\.\s?u'
+    r'|d\.\s?i|cfr|ca|Abs|Kap|Nr|Bd|Aufl)\.\s*$'
+)
 
 
 def acaba_amb_terminador(text: str, fort: bool = False) -> bool:
@@ -407,6 +418,10 @@ def detectar_truncament(original: str, traduccio: str) -> str | None:
         return None
 
     if acaba_amb_terminador(o, fort=True) and not acaba_amb_terminador(t):
+        if _ABREUJA_FINAL.search(o):
+            # El punt és d'una abreviatura: la frase continua al chunk següent,
+            # així que una traducció que acaba penjada és correcta.
+            return None
         return (
             "chunk tallat: l'original tanca amb puntuació final i la traducció "
             f"acaba a mitja frase (…{t[-50:]!r})"
