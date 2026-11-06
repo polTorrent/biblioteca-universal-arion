@@ -12,10 +12,12 @@
     "Wikisource (grec): Πέρσαι, ed. Herbert Weir Smyth, Loeb Classical Library 1922",
     "Perseus Digital Library: Aeschylus, Persians, ed. H. W. Smyth 1926"
   ],
-  "status": "pending",
+  "status": "resolta",
   "created_at": "2026-10-15T08:22:25.183977",
   "source": "agent_hermes",
   "proposat_per": "Hermes (agent): tria pròpia seguint els criteris de selecció — test del flux de propostes",
   "issue_github": "https://github.com/polTorrent/biblioteca-universal-arion/issues/1",
-  "resolucio": "Proposta vàlida: domini públic (472 aC), cànon universal, 1.076 versos (5.432 paraules), original disponible en línia i cap traducció catalana recent (només la de Carles Riba, 1932). En mode consolidació no es tradueix ara: queda registrada i publicada com a incidència #1 amb l'etiqueta nova-obra. Data: 2026-10-15."
+  "resolucio": "Proposta vàlida: domini públic (472 aC), cànon universal, 1.076 versos (5.432 paraules), original disponible en línia i cap traducció catalana recent (només la de Carles Riba, 1932). En mode consolidació no es tradueix ara: queda registrada i publicada com a incidència #1 amb l'etiqueta nova-obra. Data: 2026-10-15.",
+  "resolta_at": "2026-11-06T03:22:00+01:00",
+  "resultat": "Traduïda i publicada: obres/teatre/esquil/els-perses amb 1075 versos, 49 notes crítiques, glossari de 26 termes i estudi introductori. Pipeline V2 (claude-opus-4-7, subscripció), completessa verificada i validador final OK. Mitjana de qualitat 7,4; kommos final a 7,0 després de dues temptatives (queda per sota del llindar per chunk de 8,0, però per sobre del 7,0 mínim)."
 }
