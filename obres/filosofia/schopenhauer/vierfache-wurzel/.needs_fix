@@ -1,28 +1,27 @@
-# Sobre la quàdruple arrel del principi de raó suficient — traducció incompleta
+# Sobre la quàdruple arrel del principi de raó suficient — retraducció interrompuda
 
-**estat:** CRÍTIC (la traducció és només un fragment; no es pot publicar)
-**data:** 2026-11-04
-**detector:** `pre_supervisio.py --json --no-llm` + lectura del començament i del final del fitxer
+**estat:** CRÍTIC (la traducció és només un terç; no es pot publicar)
+**data:** 2026-11-06
+**detector:** `pre_supervisio.py --json --no-llm` + `check_completesa.py` + estat del pipeline
 
 ## Evidència
 
-- Cobertura **14,5 %**: 7.889 paraules de traducció contra 54.436 de l'`original.md`;
-  166 línies de `traduccio.md` contra 6.756 de l'original.
-- El fitxer **comença a mitges**, amb un paràgraf orfe («la representació, és a dir, la
-  cosa en si, no pot ser ni causa ni efecte…») que és la conclusió de la Introducció,
-  col·locat abans de la portada, el Prefaci i el text.
-- El fitxer **acaba a mitges** dins del capítol primer: «…Kiesewetter en particular
-  dóna», just on comença la discussió de la primera classe d'objectes.
-- No hi ha `.pipeline_state.json` ni `.chunks_traduïts.json`: no hi ha res a reprendre,
-  i qualsevol re-execució del pipeline reescriuria el fitxer sencer.
-- `metadata.yml` diu `estat: revisat` i `qualitat: 8.0`, però la nota es refereix només
-  a aquest fragment.
+- S'ha començat la retraducció sencera demanada al `.needs_fix` del 2026-11-04
+  (el fragment anterior cobria només el 14,5 %). Progrés actual: **38,6 %**
+  (20.991 paraules contra 54.436 de l'`original.md`).
+- La sessió s'ha aturat per límit de subscripció: a les 09:33 el CLI ha començat a
+  retornar `429 usage_limit_reached` als chunks 45-123 i l'anotació també ha fallat.
+- Estat desat i **resumible**: `.pipeline_state.json` amb 123 chunks (44 completats,
+  caché a `.chunks_traduïts.json`), `fase_actual: anotacio`. `check_completesa.py`
+  no detecta omissions ni truncaments al que hi ha traduït.
+- Tot i així el pipeline s'ha marcat com a completat i ha esborrat el `.needs_fix`,
+  cosa que faria publicar un terç de l'obra si ningú no ho revisa.
 
 ## Proposta
 
-1. Amb l'autenticació de Claude restablerta (`claude auth status` → `loggedIn: true`),
-   retraduir l'obra **sencera** amb opus (filosofia, subscripció, cost €0).
-   Còpia del fragment actual: `/tmp/vierfache-wurzel.traduccio.1793829788.bak`.
-2. Mantenir `glossari.yml`, `notes.md` i `introduccio.md` (no s'han de tocar).
-3. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm` i actualitzar
-   `metadata.yml` (estat, qualitat, estadístiques).
+1. Amb la quota restablerta (reset a les 13:00), tornar a llançar
+   `traduir_pipeline.py` sobre l'obra: reprèn els 79 chunks pendents i l'anotació.
+2. Si la represa descarta la caché per fragmentació diferent, retradueix de zero
+   (cost €0, subscripció).
+3. En acabar de veritat: `check_completesa.py`, `pre_supervisio.py --no-llm`,
+   actualitzar `metadata.yml` (estat, qualitat, estadístiques) i esborrar aquest fitxer.
