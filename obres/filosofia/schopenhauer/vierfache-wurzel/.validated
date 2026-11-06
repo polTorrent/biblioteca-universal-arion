@@ -1,0 +1,24 @@
+data: 2026-11-06
+puntuacio: 8.0/10
+supervisor: Hermes (millora contínua, quota Claude)
+
+dimensions:
+  fidelitat: 8/10
+  qualitat_pipeline: 8.0/10 mitjana sobre 123 chunks
+  completesa: 10/10 (123/123 chunks, cap omissió a check_completesa)
+  anotacio: 8/10 (72 notes crítiques)
+
+correccions_aplicades:
+  - Retraducció completa des de l'original alemany (1864); la versió anterior era indirecta, via Hillebrand (1907)
+  - Excepció al guard de chunks tallats per a abreviatures finals («d.h.», «z.B.»): 4 chunks de l'obra hi acaben legítimament
+  - recompte_unitats del validador ja no compta com a omès un número que a l'original obria línia i a la traducció queda dins la frase
+  - traduccio.md reconstruïda en prosa des dels chunks (l'anotador, amb 250 kB, retornava una tria de fragments) i 69 marques de nota recol·locades
+
+millores_recomanades:
+  - Glossari: 5 termes alemanys del glossari no apareixen al text traduït (termes del títol); valorar si calen
+  - 31 paràgrafs de més de 2000 caràcters: el chunker talla per ~3500 i la fusió els ajunta
+
+observacions:
+  - Ratio traducció/original 1,09 en paraules; cap desviació per capítol
+  - Validació final d'integritat superada (94,1 de puntuació, 0 errors crítics)
+  - Nota de font: l'obra s'havia traduït de l'anglès; ara mana l'original alemany

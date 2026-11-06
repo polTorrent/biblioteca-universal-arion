@@ -98,6 +98,10 @@ temes:
   - idealisme transcendental
 
 revisio:
-  estat: "incomplet"
+  estat: "complet"
   qualitat: 8.0
-  data_revisio: "2026-11-04"
+  data_revisio: "2026-11-06"
+  notes: >-
+    Retraducció completa des de l'original alemany (1864), 123/123 chunks,
+    qualitat mitjana 8,0. Anotació crítica: 72 notes. Ratio traducció/original
+    1,09 en paraules i cap omissió detectada per check_completesa.
