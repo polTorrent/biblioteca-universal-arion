@@ -1,6 +1,6 @@
-# Sobre la quàdruple arrel del principi de raó suficient — retraducció interrompuda (86/123)
+# Sobre la quàdruple arrel del principi de raó suficient — retraducció interrompuda (115/123)
 
-**estat:** CRÍTIC (la traducció és al 70 % de chunks; no es pot publicar)
+**estat:** CRÍTIC (falten 8 chunks; no es pot publicar)
 **data:** 2026-11-06
 **detector:** estat del pipeline + `usage_limit_reached` del CLI + `check_completesa.py`
 
@@ -14,13 +14,24 @@
 - Tot i així el pipeline ha marcat «TRADUCCIÓ PIPELINE V2 COMPLETADA», ha passat a
   `fase_actual: anotacio`, ha esborrat aquest fitxer i ha deixat `notes.md` vell
   (22/02/2026). Mateix mode de fallada que al matí.
-- `check_completesa.py` no detecta omissions dins el que hi ha traduït (ratio 0,769),
+- `check_completesa.py` no detecta omissions dins del que hi ha traduït (ratio 0,769),
   però la cua final (chunks 87-123, gairebé un terç de l'obra) no hi és.
+
+## Segona represa — 18:00-19:07, aturada pel límit de sessió (115/123)
+
+- Represa correcta: chunks 87 → 116 traduïts i avaluats (qualitat 8,0 la majoria;
+  el 109 ha sortit 6,0 i el 112 7,0). Cap 429 fins a les 19:06.
+- A les 19:06 el CLI retorna `429 usage_limit_reached` («resets 11pm») i fallen
+  els chunks 117-123. El pipeline **no ha guardat** `traduccio.md` (guarda correcta:
+  «TRADUCCIÓ NO GUARDADA… reintenta després del reset»), i `traduccio.md` continua
+  amb el text de les 14:22.
+- També ha quedat marcat el **chunk 100** («chunk tallat»): no s'ha desat i es
+  retraduirà. Pendents: 100, 117-123 (8 chunks) i tota l'anotació.
 
 ## Proposta
 
-1. Amb la quota restablerta (18:00), tornar a llançar
-   `traduir_pipeline.py` sobre l'obra: reprèn els 37 chunks pendents i l'anotació.
+1. Amb la quota restablerta (**23:00**), tornar a llançar
+   `traduir_pipeline.py` sobre l'obra: reprèn els 8 chunks pendents i l'anotació.
 2. En acabar de veritat: `check_completesa.py`, `pre_supervisio.py --no-llm`,
    actualitzar `metadata.yml` (estat, qualitat, estadístiques) i esborrar aquest fitxer.
 3. No publicar fins que el ratio s'apropi a 1,0 i `notes.md` estigui generat.
