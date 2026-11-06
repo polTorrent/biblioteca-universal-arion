@@ -10,7 +10,7 @@ Font: Wikisource rus (ru.wikisource.org) — domini públic
 
 ## I
 
-La germana gran va arribar de la ciutat a visitar la petita al poble. La gran estava casada amb un comerciant a la ciutat, i la petita amb un pagès al poble. Les germanes prenien te i xerraven. La germana gran es va posar a presumir, alabant la seva vida a la ciutat: com vivia amb espaiositat i netedat, com anava vestida, com engalanava els fills, com menjava i bevia de gust, i com anava a passejar, a festes i al teatre.
+Va arribar de la ciutat la germana gran a casa de la petita, al poble. La gran estava casada amb un comerciant a la ciutat, i la petita amb un pagès al poble. Les germanes prenien te i xerraven. La germana gran es va posar a presumir, alabant la seva vida a la ciutat: com vivia amb amplada i netedat, com anava vestida, com engalanava els fills, com menjava i bevia de gust, i com anava a passejar, a festes i al teatre.
 
 La germana petita se'n va sentir molesta, i es va posar a menysprear la vida del comerciant i a enaltir la seva de pagesa.
 
@@ -24,7 +24,7 @@ La germana gran va respondre:
 
 Escoltava Pàkhom —el marit— des de dalt l'estufa el que xerraven les dones.
 
-—Això és veritat —va dir—, pura veritat. Des que el nostre germà, de ben petit, remenava aquesta mare terra, les ximpleries no li entren al cap. L'única pena és que tenim poca terra! Si tinguéssim terra de sobres, no tindria por de ningú, ni del mateix dimoni!
+—Això és veritat —va dir—, pura veritat. Des que la gent com nosaltres, de ben petit, remenava aquesta mare terra, les ximpleries no li entren al cap. L'única pena és que tenim poca terra! Si tinguéssim terra de sobres, no tindria por de ningú, ni del mateix dimoni!
 
 Les dones van acabar el te, van xafardejar una estona més sobre vestits, van recollir la vaixella i se'n van anar a dormir.
 
@@ -34,31 +34,31 @@ Però el dimoni seia darrere l'estufa i ho havia sentit tot. Es va alegrar que l
 
 ## II
 
-A prop dels pagesos hi vivia una senyoreta de poca importància. Tenia cent vint desiatines de terra. Havia viscut sempre en pau amb els pagesos, sense molestar-los. Però va contractar un soldat retirat com a administrador, i aquest va començar a aclaparar els pagesos amb multes. Per molt que anés amb compte Pàkhom, ara el cavall se li escapava al camp d'avena, ara la vaca entrava al jardí, ara els vedells s'enfilaven als prats: per tot hi havia multa.
+A prop dels pagesos hi vivia una senyora de poca hisenda. Tenia cent vint desiatines de terra. Havia viscut sempre en pau amb els pagesos, sense molestar-los. Però va contractar un soldat retirat com a administrador, i aquest va començar a aclaparar els pagesos amb multes. Per molt que anés amb compte Pàkhom, ara el cavall se li escapava al camp d'avena, ara la vaca entrava al jardí, ara els vedells s'enfilaven als prats: per tot hi havia multa.
 
-Pàkhom pagava i renyava i pegava als de casa. I molts pecats va acumular aquell estiu per culpa de l'administrador. Ja es va alegrar quan el bestiar va tornar a l'estable: tot i que feia pena pel farratge, almenys no hi havia por.
+Pagava Pàkhom, i renyava i pegava als de casa. I molts pecats va acumular aquell estiu per culpa de l'administrador. Ja es va alegrar quan el bestiar va tornar a l'estable: tot i que feia pena pel farratge, almenys no hi havia por.
 
-A l'hivern va córrer el rumor que la senyora venia la terra i que l'hostaler de la carretera gran la volia comprar. Els pagesos van sentir-ho i es van esgarrifar. «Si la terra va a parar al hostaler —pensen—, ens escanyarà amb multes pitjor que la senyora. Sense aquesta terra no podem viure, tots en depenem.» Els pagesos van anar a la senyora tots junts a demanar-li que no vengués al hostaler, sinó a ells. Li van prometre pagar-ne més. La senyora hi va accedir. Els pagesos van intentar comprar tota la terra en comunitat, es van reunir una vegada i una altra en assemblees, però la cosa no va reeixir. El maligne els separava, no podien posar-se d'acord. I van decidir comprar-ne cadascú pel seu compte, tant com pogués. La senyora hi va consentir. Pàkhom va saber que un veí havia comprat a la senyora vint desiatines i ella li havia fiat la meitat a terminis. A Pàkhom li va fer enveja: «Compraran tota la terra —pensa— i em quedaré sense res.» Va començar a parlar-ne amb la dona.
+A l'hivern va córrer el rumor que la senyora venia la terra i que l'hostaler de la carretera gran la volia comprar. Els pagesos van sentir-ho i es van esgarrifar. «Si la terra va a parar a l'hostaler —pensen—, ens escanyarà amb multes pitjor que la senyora. Sense aquesta terra no podem viure, tots en depenem.» Els pagesos van anar a la senyora tots junts a demanar-li que no vengués a l'hostaler, sinó a ells. Li van prometre pagar-ne més. La senyora hi va accedir. Els pagesos van intentar comprar tota la terra en comunitat, es van reunir una vegada i una altra en assemblees, però la cosa no va reeixir. El maligne els separava, no podien posar-se d'acord. I van decidir comprar-ne cadascú pel seu compte, tant com pogués. La senyora hi va consentir. Pàkhom va saber que un veí havia comprat a la senyora vint desiatines i ella li havia fiat la meitat a terminis. A Pàkhom li va fer enveja: «Compraran tota la terra —pensa— i em quedaré sense res.» Va començar a parlar-ne amb la dona.
 
 —La gent compra —diu—, cal que en comprem nosaltres també, una desena de desiatines. Si no, no es pot viure: l'administrador ens mata a multes.
 
 Van pensar com comprar-la. Tenien estalviats cent rubles, van vendre un poltre, la meitat de les abelles, van posar el fill de mosso, i encara van manllevar al cunyat; així van aplegar la meitat dels diners.
 
-Pàkhom va reunir els diners, va triar la terra —quinze desiatines amb un petit bosc— i va anar a regatejar amb la senyora. Va negociar les quinze desiatines, van tancar el tracte amb una encaixada de mans i va donar la paga i senyal. Van anar a la ciutat, van fer l'escriptura, va pagar la meitat dels diners i es va comprometre a pagar la resta en dos anys.
+Va reunir Pàkhom els diners, va triar la terra —quinze desiatines amb un petit bosc— i va anar a regatejar amb la senyora. Va negociar les quinze desiatines, van tancar el tracte amb una encaixada de mans i va donar la paga i senyal. Van anar a la ciutat, van fer l'escriptura, va pagar la meitat dels diners i es va comprometre a pagar la resta en dos anys.
 
 I Pàkhom es va fer terratinent. Va manllevar llavors, va sembrar la terra comprada: va sortir bé. En un any va pagar el deute tant a la senyora com al cunyat. I Pàkhom es va convertir en propietari: llaurava i sembrava la seva terra, hi segava el fenc, en tallava estacades i hi alimentava el bestiar. Quan sortia a llaurar la seva terra eterna, o venia a mirar els brots i els prats, no cabia en si de goig. I l'herba —li semblava— hi creixia diferent, i les flors hi florien del tot diferents. Abans, quan passava per aquella terra, era terra com qualsevol altra, però ara s'havia tornat una terra del tot especial.
 
 ## III
 
-Així vivia Pàkhom, content. Tot hauria anat bé, però els pagesos van començar a espatllar-li els conreus i els prats. Els ho demanava per favor, però no s'aturaven: ara els pastors deixaven les vaques als prats, ara els cavalls del ramat de nit entraven als camps de blat. Pàkhom els feia fora i els perdonava, no els portava mai a judici, però al final es va cansar i va començar a queixar-se a l'ajuntament. Sabia que ho feien per manca d'espai, no amb mala intenció, però pensava: «No puc passar-ho per alt, d'aquesta manera m'ho espatllarien tot. Cal donar-los una lliçó.»
+Així vivia Pàkhom, content. Tot hauria anat bé, però els pagesos van començar a espatllar-li els conreus i els prats. Els ho demanava per favor, però no s'aturaven: ara els pastors deixaven les vaques als prats, ara els cavalls del ramat de nit entraven als camps de blat. Pàkhom els feia fora i els perdonava, no els portava mai a judici, però al final es va cansar i va començar a queixar-se al jutjat del vólost. Sabia que ho feien per manca d'espai, no amb mala intenció, però pensava: «No puc passar-ho per alt, d'aquesta manera m'ho espatllarien tot. Cal donar-los una lliçó.»
 
-Va donar-los una lliçó amb judici una vegada, una altra; van multar un, van multar l'altre. Els pagesos veïns van començar a guardar rancúnia contra Pàkhom; van començar de tant en tant a fer-li mal expressament. Algú va entrar de nit al bosquet i va tallar una desena de til·lers per fer-ne escorça. Pàkhom va passar pel bosc, mira: hi ha alguna cosa blanca. S'hi acosta: les escorces esteses, i les soques sobresurten. Si almenys hagués tallat els del marge, un sí un no, però el malvat els havia arrencat tots seguits. Pàkhom es va enfurismar: «Ah —pensa—, si podia saber qui ho ha fet, li faria pagar!» Va pensar i pensar qui podria ser: «No pot ser ningú més que en Siemka.» Va anar a casa d'en Siemka a buscar, no va trobar res, només es van barallar. I Pàkhom es va convèncer encara més que havia estat en Siemka. Va presentar una denúncia. El van portar a judici. Van jutjar i jutjar: van absoldre el pagès, no hi havia proves. Pàkhom es va ofendre encara més; es va barallar amb l'alcalde i els jutges.
+Va donar-los una lliçó amb judici una vegada, una altra; van multar un, van multar l'altre. Els pagesos veïns van començar a guardar rancúnia contra Pàkhom; van començar de tant en tant a fer-li mal expressament. Algú va entrar de nit al bosquet i va tallar una desena de til·lers per fer-ne escorça. Pàkhom va passar pel bosc, mira: hi ha alguna cosa blanca. S'hi acosta: les escorces esteses, i les soques sobresurten. Si almenys hagués tallat els del marge, un sí un no, però el malvat els havia arrencat tots seguits. Es va enfurismar Pàkhom: «Ah —pensa—, si podia saber qui ho ha fet, li faria pagar!» Va pensar i pensar qui podria ser: «No pot ser ningú més que en Siemka.» Va anar a casa d'en Siemka a buscar, no va trobar res, només es van barallar. I Pàkhom es va convèncer encara més que havia estat en Siemka. Va presentar una denúncia. El van portar a judici. Van jutjar i jutjar: van absoldre el pagès, no hi havia proves. Pàkhom es va ofendre encara més; es va barallar amb l'alcalde i els jutges.
 
 —Vosaltres —diu— protegiu els lladres. Si vosaltres mateixos visquéssiu honestament, no absoldríeu els lladres.
 
-Pàkhom es va barallar tant amb els jutges com amb els veïns. Van començar a amenaçar-lo de calar-li foc. A Pàkhom li anava millor amb la terra, però amb la gent cada cop pitjor.
+Pàkhom es va barallar tant amb els jutges com amb els veïns. Van començar a amenaçar-lo de calar-li foc. Pàkhom tenia més ample a la terra i més estret entre la gent.
 
-Aleshores va córrer el rumor que hi havia gent que marxava cap a terres noves. I Pàkhom pensa: «No tinc cap motiu per marxar de la meva terra, però si alguns dels nostres se n'anaven, tindríem més espai. Jo agafaria la seva terra, me l'annexionaria; la vida seria millor. Ara tot és massa estret.»
+Aleshores va córrer el rumor que hi havia gent que marxava cap a terres noves. I Pàkhom pensa: «No tinc cap motiu per marxar de la meva terra, però si alguns dels nostres se n'anaven, tindríem més espai. Jo agafaria la seva terra, me la quedaria, la ficaria al meu tros; la vida seria millor. Ara tot és massa estret.»
 
 Una vegada Pàkhom seu a casa; entra un pagès de pas. El van deixar pernoctar, el van alimentar, van conversar: d'on el portava Déu? El pagès diu que ve de riu avall, de més enllà del Volga, on havia estat treballant. Un mot porta a l'altre, i el pagès explica com la gent hi anava a establir-se. Explica que els d'allà s'havien apuntat a una comunitat i que els havien assignat deu desiatines per persona.
 
@@ -66,13 +66,13 @@ Una vegada Pàkhom seu a casa; entra un pagès de pas. El van deixar pernoctar, 
 
 A Pàkhom se li va encendre el cor. Pensa: «Per què he de patir aquí en l'estretor, si es pot viure bé? Vendré aquí la terra i la casa; amb aquests diners m'instal·laré allà i ho tindré tot. Aquí, en aquesta estretor, només hi ha pecat. Però primer cal anar a veure-ho tot en persona.»
 
-S'arranjà per a l'estiu i se'n va anar. Fins a Samara navegà pel Volga en vaixell de vapor, després va fer a peu unes quatre-centes verstes. Arribà al lloc. Tot era tal com li havien dit. Els pagesos viuen amb amplitud, deu desiatines de terra per persona, i accepten gent nova amb ganes. I si un porta diners, pot comprar, a banda de la terra assignada, en propietat perpètua, tanta com vulgui, a tres rubles la desiatina de la millor terra; tanta com vulgui!
+Es va arranjar per a l'estiu i se'n va anar. Fins a Samara va navegar pel Volga en vaixell de vapor, després va fer a peu unes quatre-centes verstes. Va arribar al lloc. Tot era tal com li havien dit. Els pagesos viuen amb amplitud, deu desiatines de terra per persona, i accepten gent nova amb ganes. I si un porta diners, pot comprar, a banda de la terra assignada, en propietat perpètua, tanta com vulgui, a tres rubles la desiatina de la millor terra; tanta com vulgui!
 
-S'informà de tot Pàkhom, tornà cap a la tardor a casa i ho posà tot a la venda. Vengué la terra amb benefici, vengué la casa, vengué tot el bestiar, es donà de baixa de la comunitat, esperà la primavera i marxà amb la família cap als nous llocs.
+Es va informar de tot Pàkhom, va tornar cap a la tardor a casa i ho va posar tot a la venda. Va vendre la terra amb benefici, va vendre la casa, va vendre tot el bestiar, es va donar de baixa de la comunitat, va esperar la primavera i va marxar amb la família cap als nous llocs.
 
 ## IV
 
-Arribà Pàkhom als nous llocs amb la família i s'inscrigué en un poble gran, a la comunitat. Va oferir beguda als ancians, va arreglar tots els papers. L'acceptaren, li assignaren per a cinc persones cinquanta desiatines de terra en diferents camps, a banda dels prats comunals. Es construí la casa, comprà bestiar. De terra en tenia tres vegades més per persona que abans. I la terra era feraç. La vida, respecte a la que tenia abans, era deu vegades millor. Terra per llaurar i farratge, en abundància. Bestiar, en podia tenir tant com volgués.
+Va arribar Pàkhom a les terres noves amb la família i es va inscriure en un poble gran, a la comunitat. Va oferir beguda als ancians, va arreglar tots els papers. El van acceptar, li van assignar per a cinc persones cinquanta desiatines de terra en diferents camps, a banda dels prats comunals. Es va construir la casa, va comprar bestiar. De terra en tenia tres vegades més per persona que abans. I la terra era feraç. La vida, respecte a la que tenia abans, era deu vegades millor. Terra per llaurar i farratge, en abundància. Bestiar, en podia tenir tant com volgués.
 
 Al principi, mentre es construïa i s'instal·lava, tot li semblà bé, però un cop s'hi acostumà, també aquesta terra li semblà estreta. El primer any sembrà blat a la terra assignada: li sortí bo. Li agafà el gust de sembrar blat, però la terra assignada era poca. I la que hi havia no servia. El blat el sembren allà en terra de fenal o en guaret. El sembren un any o dos i la deixen fins que torni a créixer fenal. Però per aquesta terra hi ha molts interessats, i no n'hi ha per a tots. També hi ha disputes; el qui té més diners vol sembrar ell sol, i els pobres cedeixen la terra als comerciants per pagar els impostos. Pàkhom volia sembrar més. Al segon any va anar a un comerciant i li va comprar terra per un any. Va sembrar més, li va sortir bé, però era lluny del poble, a unes quinze verstes de camí. Veu que als voltants els pagesos comerciants viuen en masies, s'enriqueixen. «Millor fóra —pensa Pàkhom— comprar terra en propietat perpètua i bastir-me una masia. Tot quedaria a l'abast.» I va començar a pensar com comprar terra per sempre.
 
@@ -80,7 +80,7 @@ Va viure així tres anys. Llogava terra, sembrava blat. Foren bons anys, el blat
 
 I Pàkhom va començar a buscar on comprar terra per sempre. Va trobar un pagès que havia comprat cinc-centes desiatines, però s'havia arruïnat i les venia a bon preu. Pàkhom va negociar-hi. Van discutir i discutir, i van arribar a un preu de mil cinc-cents rubles, la meitat a terminis. Ja quasi havien tancat el tracte, quan un dia un comerciant de pas va arribar a casa de Pàkhom per donar menjar al cavall. Van beure te i van xerrar. Explica el comerciant que torna de lluny, dels baixkirs. Allà, explica, va comprar dels baixkirs cinc mil desiatines de terra. I tot per mil rubles. Pàkhom li va fer preguntes. El comerciant va explicar.
 
-—Només —diu— vaig obsequiar els ancians. Bates, catifes, regalos per uns cent rubles, un caixó de te, i els vaig convidar a vi, als qui en bevien. I per vint copecs la desiatina em va costar. —I mostra l'escriptura.— La terra —diu— és al costat del riu, i tota l'estepa és de fenal.
+—Només —diu— vaig obsequiar els ancians. Bates, catifes, presents per uns cent rubles, un caixó de te, i els vaig convidar a vi, als qui en bevien. I per vint copecs la desiatina em va costar. —I mostra l'escriptura.— La terra —diu— és al costat del riu, i tota l'estepa és de fenal.
 
 Pàkhom va fer més preguntes.
 
@@ -90,9 +90,9 @@ Pàkhom va fer més preguntes.
 
 ## V
 
-Pàkhom va preguntar com arribar-hi, i quan va acomiadar el comerciant, es va preparar per partir. Va deixar la casa a càrrec de la muller, i ell va marxar amb el seu treballador. Van passar per la ciutat, van comprar te a granel, regals, vi, tot tal com havia dit el comerciant. Van caminar molt, molt, van recórrer unes cinc-centes verstes. Al setè dia van arribar al campament baixkir. Tot tal com havia dit el comerciant. Tothom viu a l'estepa, vora el riu, en kíbitkes de feltre. Ells no llauren ni mengen pa. El bestiar i les eugues van per l'estepa en ramats. Darrere les kíbitkes hi ha poltres lligats, i dos cops al dia hi porten les mares; ordenen la llet de les eugues i en fan kúmis. Les dones batuen el kúmis i fan formatge, i els homes no saben fer res més que beure kúmis i te, menjar carn d'anyell i tocar la flauta. Tots polits, alegres, celebren tot l'estiu. Gent del tot inculta que no sap rus, però afable.
+Va preguntar Pàkhom com arribar-hi, i quan va acomiadar el comerciant, es va preparar per partir. Va deixar la casa a càrrec de la muller, i ell va marxar amb el seu treballador. Van passar per la ciutat, van comprar te a granel, regals, vi, tot tal com havia dit el comerciant. Van anar i anar, van recórrer unes cinc-centes verstes. Al setè dia van arribar al campament baixkir. Tot tal com havia dit el comerciant. Tothom viu a l'estepa, vora el riu, en kíbitkes de feltre. Ells no llauren ni mengen pa. El bestiar i les eugues van per l'estepa en ramats. Darrere les kíbitkes hi ha poltres lligats, i dos cops al dia hi porten les mares; munyen la llet de les eugues i en fan kúmis. Les dones batuen el kúmis i fan formatge, i els homes no saben fer res més que beure kúmis i te, menjar carn d'anyell i tocar la flauta. Tots polits, alegres, celebren tot l'estiu. Gent del tot inculta que no sap rus, però afable.
 
-Tan bon punt van veure Pàkhom, van sortir dels kíbitkes els baixkirs i van envoltar el visitant. Es va trobar un intèrpret. Pàkhom li va dir que havia vingut per la terra. Es van alegrar els baixkirs, van agafar Pàkhom, el van dur a un bon kíbitka, el van fer seure sobre catifes, li van posar coixins de ploma sota el cos, es van seure al voltant i van començar a obsequiar-lo amb te i kúmis. Van matar un anyell i el van alimentar amb carn d'anyell. Pàkhom va treure els regals del tarantes i va començar a repartir-los entre els baixkirs. Els va obsequiar amb regals i va repartir el te. Els baixkirs es van alegrar. Van xiuxiuejar entre ells, després van manar a l'intèrpret que parlés.
+Tan bon punt van veure Pàkhom, van sortir de les kíbitkes els baixkirs i van envoltar el visitant. Es va trobar un intèrpret. Pàkhom li va dir que havia vingut per la terra. Es van alegrar els baixkirs, van agafar Pàkhom, el van dur a una bona kíbitka, el van fer seure sobre catifes, li van posar coixins de ploma sota el cos, es van seure al voltant i van començar a obsequiar-lo amb te i kúmis. Van matar un anyell i el van alimentar amb carn d'anyell. Pàkhom va treure els regals del tarantes i va començar a repartir-los entre els baixkirs. Els va obsequiar amb regals i va repartir el te. Els baixkirs es van alegrar. Van barbollar i barbollar entre ells, després van manar a l'intèrpret que parlés.
 
 —Et manen dir —diu l'intèrpret— que t'han agafat afecte i que el nostre costum és fer a l'hoste tota mena de plaer i retornar-li els regals. Tu ens has obsequiat; ara digues què dels nostre t'agrada, per poder-te correspondre.
 
@@ -112,7 +112,7 @@ Discutien els baixkirs quan arriba un home amb un barret de guineu. Tots callen 
 
 —Aquest és el caporal en persona.
 
-De seguida Pàkhom va treure la millor bata i la va oferir al caporal, i encara cinc lliures de te. El caporal les va acceptar, va seure al primer lloc, i tot seguit els baixkirs van començar a parlar-li. El caporal va escoltar, va assentir amb el cap perquè callessin, i va parlar a Pàkhom en rus.
+De seguida Pàkhom va treure la millor bata i la va oferir al caporal, i encara cinc lliures de te. El caporal les va acceptar, va seure al primer lloc, i tot seguit els baixkirs van començar a parlar-li. El caporal va escoltar i escoltar, va assentir amb el cap perquè callessin, i va parlar a Pàkhom en rus.
 
 —Molt bé —diu—, es pot fer. Agafa d'on vulguis. Terra n'hi ha molta.
 
@@ -156,9 +156,9 @@ Pàkhom es va alegrar. Van decidir sortir de bon matí. Van parlar, van beure m�
 
 ## VII
 
-Pàkhom es va estirar sobre l'edredó, però no pot dormir, no fa més que pensar en la terra. «Agafaré —pensa— un bon tros. En un dia puc fer cinquanta verstes. Els dies ara són llargs com un any; en cinquanta verstes, quanta terra hi haurà! La pitjor la vendré o la llogaré als pagesos, i la millor me la quedaré per a mi. Posaré dos parells de bous a llaurar, agafaré un parell de mossos; sembraré una cinquantena de desiatines i a la resta hi engreixaré el bestiar.»
+Es va estirar Pàkhom sobre l'edredó, però no pot dormir, no fa més que pensar en la terra. «Agafaré —pensa— un bon tros. En un dia puc fer cinquanta verstes. Els dies ara són llargs com un any; en cinquanta verstes, quanta terra hi haurà! La pitjor la vendré o la llogaré als pagesos, i la millor me la quedaré per a mi. Posaré dos parells de bous a llaurar, agafaré un parell de mossos; sembraré una cinquantena de desiatines i a la resta hi engreixaré el bestiar.»
 
-No va dormir en tota la nit Pàkhom. Només abans de l'alba va aclucar els ulls. Tot just els va aclucar i va veure un somni. Veu que és estirat en aquell mateix kíbitka i sent que algú riu a fora. Sembla que li ve de gust de veure qui riu; s'aixeca, surt del kíbitka i veu: aquell mateix caporal baixkir està assegut davant del kíbitka, s'agafa la panxa amb les dues mans i es rebenta de riure per alguna cosa. S'hi acosta i li pregunta: «De què rius?» I veu que no és el caporal baixkir, sinó el comerciant d'abans, el que els havia explicat coses sobre la terra. I tot just li pregunta al comerciant: «Fa gaire que ets aquí?», i ja no és el comerciant sinó aquell pagès que els havia visitat de terres llunyanes. I veu Pàkhom que no és el pagès, sinó el dimoni en persona, amb banyes i peülles, assegut i rient, i davant d'ell jeu un home descalç, en camisa i calçotets. I Pàkhom mira amb més atenció quin home és aquell. I veu que l'home és mort, i que és ell mateix. Pàkhom s'horroritza i es desperta. Es desperta. «Quines coses es somien!», pensa. Mira al voltant; per la porta oberta ja comença a clarejar. «Cal despertar la gent, és hora de marxar.» S'aixeca, desperta el treballador al tarantes, li mana enganxar els cavalls i va a despertar els baixkirs.
+No va dormir en tota la nit Pàkhom. Només abans de l'alba va aclucar els ulls. Tot just els va aclucar i va veure un somni. Veu que és estirat en aquella mateixa kíbitka i sent que algú riu a fora. Sembla que li ve de gust de veure qui riu; s'aixeca, surt de la kíbitka i veu: aquell mateix caporal baixkir està assegut davant de la kíbitka, s'agafa la panxa amb les dues mans i es peta de riure per alguna cosa. S'hi acosta i li pregunta: «De què rius?» I veu que no és el caporal baixkir, sinó el comerciant d'abans, el que els havia explicat coses sobre la terra. I tot just li pregunta al comerciant: «Fa gaire que ets aquí?», i ja no és el comerciant sinó aquell pagès que els havia visitat de terres llunyanes. I veu Pàkhom que no és el pagès, sinó el dimoni en persona, amb banyes i peülles, assegut i rient, i davant d'ell jeu un home descalç, en camisa i calçotets. I Pàkhom mira amb més atenció quin home és aquell. I veu que l'home és mort, i que és ell mateix. Pàkhom s'horroritza i es desperta. Es desperta. «Quines coses es somien!», pensa. Mira al voltant; per la porta oberta ja comença a clarejar. «Cal despertar la gent, és hora de marxar.» S'aixeca, desperta el treballador al tarantes, li mana enganxar els cavalls i va a despertar els baixkirs.
 
 —És hora —diu— d'anar a l'estepa, a mesurar.
 
@@ -172,43 +172,43 @@ Es van aplegar els baixkirs, van muntar —uns a cavall, uns en tarantes— i va
 
 —Vet aquí —diu— tota la nostra terra, fins on abasta la mirada. Tria la que vulguis.
 
-Els ulls de Pàkhom flamejaren: la terra era tota herbosa, plana com la palma de la mà, negra com el carbó, i a les fondalades, herbes diverses, herba fins al pit.
+Els ulls de Pàkhom flamejaren: la terra era tota herbosa, plana com la palma de la mà, negra com la llavor de cascall, i a les fondalades, herbes diverses, herba fins al pit.
 
 El caporal es va treure el barret de guineu i el va posar a terra.
 
 —Vet aquí —diu— la marca. D'aquí aniràs i aquí tornaràs. Tot el que envoltis serà teu.
 
-Pàkhom va treure els diners i els va posar al barret. Es va treure el caftan i es va quedar amb la jaqueta de sota. Es va cenyir la cintura amb la faixa i s'estirà. Va posar la bosseta amb el pa al pit i va lligar la cantimplora a la faixa. S'ajustà les botes altes, agafà l'aixada del treballador i es disposà a partir. Va pensar cap on anar; tot arreu semblava bo. Pensà: «Tant se val: aniré cap a l'est.» Es va posar de cara al sol, es va desperesar i va esperar que aparegués per damunt de l'horitzó. Pensà: «No perdré gens de temps. Amb la frescor és més fàcil caminar.» Tan bon punt va brollar el sol per damunt de l'horitzó, Pàkhom es va posar l'aixada a l'espatlla i es va internar a l'estepa.
+Va treure Pàkhom els diners i els va posar al barret. Es va treure el caftan i es va quedar amb la jaqueta de sota. Es va cenyir la cintura amb la faixa i s'estirà. Va posar la bosseta amb el pa al pit i va lligar la cantimplora a la faixa. S'ajustà les botes altes, agafà l'aixada del treballador i es disposà a partir. Va pensar i pensar cap on tirar; tot arreu semblava bo. Pensà: «Tant se val: aniré cap a l'est.» Es va posar de cara al sol, es va desperesar i va esperar que aparegués per damunt de l'horitzó. Pensà: «No perdré gens de temps. Amb la frescor és més fàcil caminar.» Tan bon punt va brollar el sol per damunt de l'horitzó, Pàkhom es va posar l'aixada a l'espatlla i es va internar a l'estepa.
 
-Pàkhom caminava ni ràpid ni lent. Va fer una versta, es va aturar, va excavar un clot i va posar els terrossos l'un damunt l'altre per fer-ho visible. Va continuar. Es va escalfar i va accelerar el pas. Va fer unes verstes més i va excavar un altre clot.
+Pàkhom no caminava ni ràpid ni lent. Va fer una versta, es va aturar, va excavar un clot i va posar els terrossos l'un damunt l'altre per fer-ho visible. Va continuar. Es va escalfar i va accelerar el pas. Va fer unes verstes més i va excavar un altre clot.
 
 Pàkhom es va girar. Al sol es veia bé el turó, la gent dempeus i les rodes dels carruatges que lluïen. Calculà que havia fet cinc verstes. Començava a tenir calor, es va treure la jaqueta, se la va posar a l'espatlla i va continuar. Va fer cinc verstes més. La calor s'intensificà. Mirà el sol: ja era hora d'esmorzar.
 
-«Un tram fet —pensa Pàkhom—. Però en són quatre en un dia, encara és aviat per girar. Només em trauré les botes.» S'assegué, es descalçà, es va penjar les botes del cinturó i va continuar. Pensà: «Faré unes cinc verstes més, i llavors giraré a l'esquerra. El lloc és massa bo per deixar-lo. Com més lluny, millor.» Anà recte. Es girà: el turó ja amb prou feines es veia, i la gent hi formigava com formigues.
+«Un tram fet —pensa Pàkhom—. Però en són quatre en un dia, encara és aviat per girar. Només em trauré les botes.» S'assegué, es descalçà, es va penjar les botes del cinturó i va continuar. Va pensar: «Faré unes cinc verstes més, i llavors giraré a l'esquerra. El lloc és massa bo per deixar-lo. Com més lluny, millor.» Anà recte. Es girà: el turó ja amb prou feines es veia, i la gent hi formigava com formigues, i alguna cosa hi brillava feblement.
 
 «Bé —pensa Pàkhom—, per aquest costat ja n'he agafat prou; cal girar. I em moro de set.» Es va aturar, va excavar un clot més gran, va apilar-hi terrossos, va deslligar la cantimplora, va beure i va girar bruscament cap a l'esquerra. Caminava i caminava; l'herba era alta i la calor forta.
 
-Pàkhom començà a cansar-se; mirà el sol: era ple migdia. «Cal descansar», pensa. Es va aturar, s'assegué. Va menjar pa amb aigua, però no es va estirar: «Si m'estiro —pensa—, m'adormiré.» Va reposar una estona i va reprendre el camí. Al principi caminava amb facilitat. El menjar li havia donat forces. Però la calor s'havia tornat abrasadora, i la son l'abatia; amb tot, continuava caminant, pensava: «Una hora de patiment, i tota una vida per gaudir.»
+Pàkhom començà a cansar-se; mirà el sol: era ple migdia. «Cal descansar», pensa. Es va aturar, s'assegué. Va menjar pa amb aigua, però no es va estirar: «Si m'estiro —pensa—, m'adormiré.» Va reposar una estona i va reprendre el camí. Al principi caminava amb facilitat. El menjar li havia donat forces. Però la calor s'havia tornat abrasadora, i la son l'abatia; amb tot, continuava caminant, pensava: «Una hora de patir, una vida de viure.»
 
-Va avançar molt per aquest costat també; ja volia girar cap a l'esquerra quan, vet aquí, una fondalada humida. Feia pena deixar-la. «El lli aquí creixeria magníficament.» Va continuar recte. La va envoltar, va excavar un clot rere la fondalada i va girar el segon angle. Mirà enrere cap al turó: per la calor l'aire tremolava i, a través de la calitja, tot just es destriaven les persones al turó: devien fer unes quinze verstes. «Bé —pensa Pàkhom—, els costats llargs ja estan fets, cal fer-ne un de curt.» Emprengué el tercer costat i accelerà el pas. Mirà el sol: ja declinava cap a la tarda, i pel tercer costat tot just havia fet dues verstes. Fins al punt de partida en quedaven quinze. «No, encara que surti un lot tort, he d'anar directe. Si no, no hi arribaré. I de terra ja n'he agafat prou.» Pàkhom va excavar de pressa un clot i va girar directament cap al turó.
+Va avançar molt per aquest costat també; ja volia girar cap a l'esquerra quan, vet aquí, una fondalada humida. Feia pena deixar-la. «El lli aquí creixeria magníficament.» Va continuar recte. La va envoltar, va excavar un clot rere la fondalada i va girar el segon angle. Mirà enrere cap al turó: per la calor l'aire tremolava i, a través de la calitja, tot just es destriaven les persones al turó: devien fer unes quinze verstes. «Bé —pensa Pàkhom—, els costats llargs ja estan fets, cal fer-ne un de curt.» Emprengué el tercer costat i accelerà el pas. Mirà el sol: ja declinava cap a la tarda, i pel tercer costat tot just havia fet dues verstes. Fins al punt de partida en quedaven quinze. «No, encara que surti un lot tort, he d'anar directe. No fos cas que n'agafés massa. I de terra ja n'he agafat prou.» Pàkhom va excavar de pressa un clot i va girar directament cap al turó.
 
 ## IX
 
-Pàkhom camina directament cap al turó, i ja li costa molt. Està xop de suor, té els peus descalços tallats i ferits, i les cames li comencen a fallar. Vol descansar, però no pot: no arribarà abans de la posta. El sol no espera, continua baixant i baixant. «Ah —pensa—, no m'hauré equivocat? No hauré agafat massa terra? I si no hi arribo a temps?» Mira endavant cap al turó, mira el sol: falta molt per arribar-hi, però el sol ja és a prop de l'horitzó.
+Camina Pàkhom directament cap al turó, i ja li costa molt. Està xop de suor, té els peus descalços tallats i ferits, i les cames li comencen a fallar. Vol descansar, però no pot: no arribarà abans de la posta. El sol no espera, continua baixant i baixant. «Ah —pensa—, no m'hauré equivocat? No hauré agafat massa terra? I si no hi arribo a temps?» Mira endavant cap al turó, mira el sol: falta molt per arribar-hi, però el sol ja és a prop de l'horitzó.
 
-Pàkhom camina així, li costa molt, però accelera el pas més i més. Caminava, caminava: encara falta molt; es posa a trotar. Llença la jaqueta, les botes, la cantimplora, el barret; només conserva l'aixada, s'hi recolza per caminar. «Ah —pensa—, m'he deixat portar per la cobdícia, ho he arruïnat tot, no hi arribaré abans de la posta!» I encara pitjor, la por li talla la respiració. Corre Pàkhom, la camisa i els pantalons se li enganxen al cos per la suor, té la boca seca. Al pit se li inflen com els manxes d'una forja, al cor li baten com un martell, i les cames —com si no fossin seves— se li dobleguen. Pàkhom s'espanta, pensa: «Que no mori per l'esforç!»
+Pàkhom camina així, li costa molt, però accelera el pas més i més. Caminava, caminava: encara falta molt; es posa a trotar. Llença la jaqueta, les botes, la cantimplora, el barret; només conserva l'aixada, s'hi recolza per caminar. «Ah —pensa—, m'he deixat portar per la cobdícia, ho he arruïnat tot, no hi arribaré abans de la posta!» I encara pitjor, la por li talla la respiració. Corre Pàkhom, la camisa i els pantalons se li enganxen al cos per la suor, té la boca seca. El pit se li infla com una manxa de ferrer, el cor li batega com un martell, i les cames —com si no fossin seves— se li dobleguen. Pàkhom s'espanta, pensa: «Que no mori per l'esforç!»
 
 Té por de morir, però no pot parar. «He corregut tant —pensa— i ara parar? Em diran beneit!» Corria, corria, ja s'hi acosta i sent: criden, xiulen els baixkirs, i pels seus crits el cor se li dispara encara més. Corre Pàkhom amb les últimes forces, i el sol ja s'acosta a l'horitzó, s'ha ficat entre la boira: gros, vermell, sagnant. Tot just es pondrà. El sol és a prop, però el lloc també ja no és gaire lluny. Veu la gent al turó que li fa senyals amb les mans, l'encoratja. Veu el barret de guineu a terra i els diners al damunt; veu el caporal, assegut a terra, agafant-se la panxa amb les mans. I Pàkhom recorda el somni. «Terra —pensa— n'hi ha molta, però Déu em deixarà viure-hi? Ai, m'he perdut, no hi arribaré!»
 
-Pàkhom mirà el sol: ja tocava la terra, el seu disc començava a enfonsar-se i feia un arc contra l'horitzó. Amb les últimes forces Pàkhom s'abocà endavant amb tot el cos, amb prou feines les cames li seguien el ritme per no caure. Arribà corrent al turó, de sobte es va fer fosc. Es girà: el sol ja s'havia post! Pàkhom va sospirar. «Els meus esforços han estat en va!» Ja s'anava a aturar quan va sentir que els baixkirs continuaven cridant, i recordà que des d'abaix semblava que s'havia post, però que des del turó el sol encara era visible. Pàkhom va fer un darrer esforç, va pujar corrent al turó. Al turó encara hi havia llum. Va pujar corrents, veu el barret. Davant del barret seu el caporal, que riu i s'agafa la panxa amb les mans. Pàkhom recordà el somni, va fer un crit, les cames se li van doblegar, i va caure de cara endavant, amb les mans tocant el barret.
+Pàkhom mirà el sol: ja tocava la terra, el seu disc començava a enfonsar-se i feia un arc contra l'horitzó. Amb les últimes forces Pàkhom s'abocà endavant amb tot el cos, amb prou feines les cames li seguien el ritme per no caure. Arribà corrent al turó, de sobte es va fer fosc. Es girà: el sol ja s'havia post! Ai! —va fer Pàkhom. «Els meus esforços han estat en va!» Ja s'anava a aturar quan va sentir que els baixkirs continuaven cridant, i recordà que des de baix semblava que s'havia post, però que des del turó el sol encara era visible. Va fer Pàkhom un darrer esforç, va pujar corrent al turó. Al turó encara hi havia llum. Va pujar corrents, veu el barret. Davant del barret seu el caporal, que riu i s'agafa la panxa amb les mans. Pàkhom recordà el somni, va fer un crit, les cames se li van doblegar, i va caure de cara endavant, amb les mans tocant el barret.
 
 —Ai, valent! —va cridar el caporal.— Molta terra has guanyat!
 
-El treballador de Pàkhom va córrer a aixecar-lo, però li rajava sang de la boca. Era mort.
+El treballador de Pàkhom va córrer a aixecar-lo, però li raja sang de la boca, i jeu mort.
 
 Els baixkirs van fer petar la llengua, compassius.
 
-El treballador va agafar l'aixada, va excavar una fossa per a Pàkhom, exactament tan llarga com havia abastat de peus a cap: tres arxins, i l'hi va enterrar.
+El treballador va agafar l'aixada, va excavar una fossa per a Pàkhom, exactament tan llarga com havia abastat de peus a cap: tres arxins, i el va enterrar.
 
 ---
 
@@ -218,9 +218,9 @@ El treballador va agafar l'aixada, va excavar una fossa per a Pàkhom, exactamen
 
 Era tardor. Per la carretera gran, a bon trot, anaven dos carruatges. A la primera carrossa hi seien dues dones. Una era la senyora, prima i pàl·lida. L'altra era la criada, lluenta de galtes i robusta. Uns cabells curts i secs sobreeixien de sota la capellina descolorida; la mà vermella, amb el guant esquinçat, els endreçava nerviosament. El pit alt, cobert amb un mocador de catifa, respirava salut; els ulls negres i vius ara seguien els camps que fugien per la finestra, ara miraven amb timidesa la senyora, ara esquadraven amb inquietud els racons de la carrossa. Davant el nas de la criada es gronxava el barret de la senyora penjat de la xarxa; als seus genolls hi jeia un cadell; els peus se li alçaven per les capses posades al terra i gairebé imperceptiblement tamborinejaven al ritme de les molles i el tintinejament dels vidres.
 
-Amb les mans plegades sobre els genolls i els ulls clucs, la senyora es balancejava feblament sobre els coixins que li havien posat a l'esquena. Amb el rostre lleugerament arrugat, tossicava per dins. Portava al cap un cofinet blanc de nit i un mocador blau lligat al coll tendre i pàl·lid. Una ratlla recta li dividia els cabells rossos, extraordinàriament llisos i engreixats, i es perdia sota el cofinet. Hi havia alguna cosa de sec, de mortal, en la blancor de la pell d'aquesta ratlla ampla. La pell flàccida, lleugerament grogosa, s'ajustava poc als contorns fins i bells del rostre i s'enrogia a les galtes i als pòmuls. Els llavis eren secs i inquiets, les pestanyes rales no es corbaven, i la capa de drap de viatge feia plecs rectes sobre el pit encavat. Tot i que tenia els ulls tancats, el rostre de la senyora expressava cansament, irritació i un patiment habitual.
+Amb les mans plegades sobre els genolls i els ulls clucs, la senyora es balancejava feblament sobre els coixins que li havien posat a l'esquena. Amb el rostre lleugerament arrugat, tossicava per dins. Portava al cap una còfia blanca de nit i un mocador blau lligat al coll tendre i pàl·lid. Una ratlla recta li dividia els cabells rossos, extraordinàriament llisos i engreixats, i es perdia sota la còfia. Hi havia alguna cosa de sec, de mortal, en la blancor de la pell d'aquesta ratlla ampla. La pell flàccida, lleugerament grogosa, s'ajustava poc als contorns fins i bells del rostre i s'enrogia a les galtes i als pòmuls. Els llavis eren secs i inquiets, les pestanyes rales no es corbaven, i la capa de drap de viatge feia plecs rectes sobre el pit encavat. Tot i que tenia els ulls tancats, el rostre de la senyora expressava cansament, irritació i un patiment habitual.
 
-El lacai, recolzat sobre el seu seient, dormitava al pescant, mentre el carter, cridant animosament, conduïa el tir de quatre cavalls grans i sudorosos, girant-se de tant en tant cap a l'altre carter, que cridava des del cotxe del darrere. Les empremtes paral·leles i amples de les rodes s'estenien uniformement i ràpidament sobre el fang calcari del camí. El cel era gris i fred, i queia una boira humida sobre els camps i la carretera. Dins el cotxe feia una calor ofegosa i feia olor de colònia i de pols. La malalta va tirar el cap enrere i va obrir els ulls lentament. Els ulls grans eren brillants i d'un bell color fosc.
+El lacai, recolzat sobre el seu seient, dormitava al pescant, mentre el postilló, cridant animosament, conduïa el tir de quatre cavalls grans i sudorosos, girant-se de tant en tant cap a l'altre postilló, que cridava des del cotxe del darrere. Les empremtes paral·leles i amples de les rodes s'estenien uniformement i ràpidament sobre el fang calcari del camí. El cel era gris i fred, i queia una boira humida sobre els camps i la carretera. Dins el cotxe feia una calor ofegosa i feia olor de colònia i de pols. La malalta va tirar el cap enrere i va obrir els ulls lentament. Els ulls grans eren brillants i d'un bell color fosc.
 
 —Altra vegada —va dir, apartant nerviosa amb la mà bella i prima la vora del mantó de la criada, que li tocava lleugerament la cama, i la boca se li va corbar dolorosament. La Matrexa va agafar el mantó amb les dues mans, es va aixecar sobre les cames fortes i va seure més lluny. El rostre fresc se li va enrojolar. Els bells ulls foscos de la malalta seguien àvidament els moviments de la criada. La senyora es va recolzar amb les dues mans al seient i va intentar incorporar-se per seure més amunt, però les forces la van abandonar. La boca se li va corbar i tot el rostre se li va desfigurar amb una expressió d'ironia impotent i amarga. —Si almenys m'ajudessis!.. Ah, no cal! Jo sola puc, només no em posis els teus sacs al darrere, fes-me el favor!.. Millor no em toquis, si no en saps! —La senyora va tancar els ulls i, tornant a aixecar les parpelles ràpidament, va mirar la criada. La Matrexa, mirant-la, es mossegava el llavi inferior vermell. Un sospir profund va pujar del pit de la malalta, però el sospir, sense acabar-se, es va convertir en tos. Es va girar, es va fer una ganyota i es va agafar el pit amb les dues mans. Quan la tos va passar, va tornar a tancar els ulls i va continuar asseguda, immòbil. La carrossa i el cotxe van entrar en un poble. La Matrexa va treure la mà grossa de sota el mocador i es va persignar.
 
@@ -248,7 +248,7 @@ El marit, després d'estar-se una estona, va entrar a l'estació. La Matrexa, sa
 
 —Si a mi em va malament, no és motiu perquè vosaltres no esmorzeu —va dir la malalta amb un lleuger somriure al doctor, que era a la finestra.
 
-«A ningú no l'importo res», va afegir per a si mateixa, tan bon punt el doctor, allunyant-se d'ella amb pas lent, va pujar corrents les escales de l'estació. «A ells els va bé, i ja n'hi ha prou. Oh, Déu meu!»
+«A ningú no li importo res», va afegir per a si mateixa, tan bon punt el doctor, allunyant-se d'ella amb pas lent, va pujar corrents les escales de l'estació. «A ells els va bé, i ja n'hi ha prou. Oh, Déu meu!»
 
 —Bé, què tal, Eduard Ivànovitx? —va dir el marit, sortint a rebre el doctor i fregant-se les mans amb un somriure alegre. —He manat que portin el cofre de licors, què en penseu?
 
@@ -256,15 +256,15 @@ El marit, després d'estar-se una estona, va entrar a l'estació. La Matrexa, sa
 
 —I bé, com està ella? —va preguntar el marit amb un sospir, baixant la veu i alçant les celles.
 
-—Ja us ho vaig dir: no pot arribar ni tan sols a Moscou, i encara menys a Itàlia. Especialment amb aquest temps.
+—Ja us ho vaig dir: no pot arribar ni tan sols a Moscou, i a Itàlia encara menys. Sobretot amb aquest temps.
 
 —Doncs què hem de fer? Ai, Déu meu! Déu meu! —El marit es va tapar els ulls amb la mà. —Porta-ho cap aquí —va afegir, dirigint-se al criat que entrava amb el cofre.
 
 —Calia quedar-se —va respondre el doctor, encoixint-se d'espatlles.
 
-—Però digueu-me, què podia fer jo? —va replicar el marit. —Vaig fer tot el possible per retenir-la, li vaig parlar dels mitjans econòmics, dels fills que hem de deixar, dels seus negocis... no vol sentir res. Fa plans de vida a l'estranger com si estigués sana. I dir-li la veritat sobre el seu estat... això seria matar-la.
+—Però digueu-me, què podia fer jo? —va replicar el marit. —Vaig fer tot el possible per retenir-la, li vaig parlar dels mitjans econòmics, dels fills que hem de deixar, dels meus afers... no vol sentir res. Fa plans de vida a l'estranger com si estigués sana. I dir-li la veritat sobre el seu estat... això seria matar-la.
 
-—Però ja està morint, heu de saber-ho, Vassili Dmítritx. Una persona no pot viure sense pulmons, i els pulmons no poden tornar a créixer. És trist, és dur, però què hi farem? La nostra obligació, la vostra i la meva, és que el seu final sigui el més tranquil possible. Aquí caldria un capellà.
+—Però si ja és morta, Vassili Dmítritx, ja la té matada la malaltia. Una persona no pot viure sense pulmons, i els pulmons no poden tornar a créixer. És trist, és dur, però què hi farem? La nostra obligació, la vostra i la meva, és que el seu final sigui el més tranquil possible. Aquí caldria un capellà.
 
 —Ai, Déu meu! Però em poseu en una situació impossible, parlant-li de les últimes voluntats. Que passi el que hagi de passar, però jo no li diré això. Sabeu com és de bona...
 
@@ -272,7 +272,7 @@ El marit, després d'estar-se una estona, va entrar a l'estació. La Matrexa, sa
 
 —Aksúixa! Aksúixa! —cridava la filla del cap de l'estació, llançant-se una jaqueta per damunt del cap i trepitjant al porxo brut del darrere. —Anem a veure la senyora de Xirkino; diuen que l'envien a l'estranger per malaltia de pit. Mai he vist com són els tísics.
 
-L'Aksúixa va sortir corrents al llindar, i les dues, agafades de les mans, van córrer cap al portal. Alentint el pas, van passar davant de la carrossa i van guaitar per la finestra abaixada. La malalta va girar el cap cap a elles, però en notar la seva curiositat, es va enfosquir i va girar la cara.
+L'Aksúixa va sortir corrents al llindar, i les dues, agafades de les mans, van córrer cap al portal. Alentint el pas, van passar davant de la carrossa i van guaitar per la finestra abaixada. La malalta va girar el cap cap a elles, però en notar la seva curiositat, va arrufar les celles i va girar la cara.
 
 —Mare de Déu! —va dir la filla del cap de l'estació, girant ràpidament el cap. —Quina bellesa era, i ara què n'ha quedat? Fa por, fins i tot. Has vist, Aksúixa?
 
@@ -294,9 +294,9 @@ Ella callava amb enuig.
 
 —El temps millorarà, potser, el camí s'assentarà, i tu estaries millor; i marxaríem tots junts.
 
-—Perdona'm. Si m'haguessis escoltat abans, ara seria a Berlín i estaria completament sana.
+—Perdona'm. Si no t'hagués fet cas fa temps, ara seria a Berlín i estaria completament sana.
 
-—Què s'hi pot fer, àngel meu, era impossible, ja ho saps. Però ara, si et quedessis un mes, et refaries magníficament; jo acabaria els afers, i ens enduria els fills...
+—Què s'hi pot fer, àngel meu, era impossible, ja ho saps. Però ara, si et quedessis un mes, et refaries magníficament; jo acabaria els afers, i ens enduríem els fills...
 
 —Els fills estan bé, i jo no.
 
@@ -304,7 +304,7 @@ Ella callava amb enuig.
 
 —I què, què hi ha de casa?... Morir a casa? —va respondre irritada la malalta. Però la paraula «morir», evidentment, la va espantar, va mirar el marit amb súplica i interrogació. Ell va baixar els ulls i va callar. La boca de la malalta de sobte es va corbar com la d'una criatura, i les llàgrimes li van brollar dels ulls. El marit es va cobrir la cara amb un mocador i es va apartar en silenci del cotxe.
 
-—No, hi aniré —va dir la malalta, va mirar cap al cel, va ajuntar les mans i va començar a xiuxiuejar paraules incoherents. —Déu meu! Per què? —deia, i les llàgrimes li queien amb més força. Va resar llargament i amb fervor, però continuava sentint la mateixa dolor i opressió al pit; al cel, als camps i al camí tot era igual de gris i ennuvolat, i la mateixa boira tardorenca, ni més ni menys densa, continuava caient sobre el fang de la carretera, sobre els sostres, sobre el cotxe i sobre les pellisses dels cotxers, que, parlant amb veus fortes i alegres, preparaven el cotxe...
+—No, hi aniré —va dir la malalta, va mirar cap al cel, va ajuntar les mans i va començar a xiuxiuejar paraules incoherents. —Déu meu! Per què? —deia, i les llàgrimes li queien amb més força. Va resar llargament i amb fervor, però continuava sentint el mateix dolor i opressió al pit; al cel, als camps i al camí tot era igual de gris i ennuvolat, i la mateixa boira tardorenca, ni més ni menys densa, continuava caient sobre el fang de la carretera, sobre els sostres, sobre el cotxe i sobre les pellisses dels cotxers, que, parlant amb veus fortes i alegres, preparaven el cotxe...
 
 ## II
 
@@ -334,7 +334,7 @@ Al pit del malalt alguna cosa va començar a borbotejar; es va doblegar i es va 
 
 En Serioga ja se'n volia anar sense esperar la resposta, però el malalt, amb els ulls, enmig de la tos, li donava a entendre que volia respondre.
 
-—Agafa les botes, Serioga —va dir, reprimint la tos i descansant una mica. —Només, escolat, compra'm una pedra, quan em mori —va afegir amb un xiulet ronc.
+—Agafa les botes, Serioga —va dir, reprimint la tos i descansant una mica. —Només, escolta, compra'm una pedra, quan em mori —va afegir amb un xiulet ronc.
 
 —Gràcies, oncle, doncs les agafaré, i la pedra, per Déu, te la compraré.
 
@@ -366,7 +366,7 @@ A la isba fins al vespre va anar entrant i sortint gent; van dinar; del malalt n
 
 De nit, a la isba, lluentejava feblament un llum de nit. La Nastàssia i una desena de cotxers dormien amb forts roncs al terra i als bancs. Només el malalt gemia feblament, tossia i es regirava al forn. Cap al matí va emmudir del tot.
 
-—Que estrany, el que he somniat aquesta nit —deia la cuinera, esmolant-se a la penombra l'endemà al matí. —He vist que l'oncle Khvèdor baixava del forn i sortia a tallar llenya. «Deixa, Nàstia —diu—, que t'ajudi»; i jo li dic: «Com pots tallar llenya?» Però ell agafa la destral i es posa a tallar, tan de pressa, tan de pressa, que les estelles volen. «Com —li dic—, si estaves malalt?» «No —diu—, estic bo.» I com que alça la destral, em ve la por. He cridat, i m'he despert. No serà que hagi mort? Oncle Khvèdor! Ei, oncle!
+—Que estrany, el que he somniat aquesta nit —deia la cuinera, desperesant-se a la penombra l'endemà al matí. —He vist que l'oncle Khvèdor baixava del forn i sortia a tallar llenya. «Deixa, Nàstia —diu—, que t'ajudi»; i jo li dic: «Com pots tallar llenya?» Però ell agafa la destral i es posa a tallar, tan de pressa, tan de pressa, que les estelles volen. «Com —li dic—, si estaves malalt?» «No —diu—, estic bo.» I com que alça la destral, em ve la por. He cridat, i m'he despertat. No serà que hagi mort? Oncle Khvèdor! Ei, oncle!
 
 En Fiódor no contestava.
 
@@ -380,7 +380,7 @@ En Fiódor no tenia parents: era de lluny. L'endemà el van enterrar al cementir
 
 ## III
 
-Va arribar la primavera. Pels carrers mullats de la ciutat, entre els terrossos gelats de fems, borbotejaven rierols precipitats; els colors de la roba i els sons de les converses de la gent que passava eren vius. Als jardins, rere les tanques, inflaven els borrons dels arbres, i les branques es gronxaven amb prou feines al vent fresc. Per tot degotaven i queien gotes transparents... Els pardals piulaven maldestrament i revolotejaven amb les seves ales petites. Al costat de sol, en tanques, cases i arbres, tot es movia i brillava. Hi havia goig i joventut al cel, a la terra i al cor de l'home.
+Va arribar la primavera. Pels carrers mullats de la ciutat, entre els terrossos gelats de fems, borbotejaven rierols precipitats; els colors de la roba i els sons de les converses de la gent que passava eren vius. Als jardins, rere les tanques, inflaven els borrons dels arbres, i les branques es gronxaven amb prou feines al vent fresc. Per tot degotaven i queien gotes transparents... Els pardals piulaven maldestrament i voletejaven amb les seves ales petites. Al costat de sol, en tanques, cases i arbres, tot es movia i brillava. Hi havia goig i joventut al cel, a la terra i al cor de l'home.
 
 En un dels carrers principals, davant d'una gran casa senyorial, hi havien estès palla fresca; a la casa hi havia aquella mateixa moribunda que havia volgut marxar a l'estranger.
 
@@ -466,11 +466,11 @@ El doctor es va apropar i li va prendre la mà. El pols batia cada cop més febl
 
 —Ets un àngel! —va dir la cosina, besant-li la mà.
 
-—No, beseu-me aquí; als morts, als morts és que els besen la mà. Déu meu! Déu meu!
+—No, beseu-me aquí; només als morts se'ls besa la mà. Déu meu! Déu meu!
 
 Aquell mateix vespre la malalta ja era un cos, i el cos, dins el taüt, reposava al saló de la gran casa. En una habitació gran amb les portes tancades, assegut sol, un sagristà llegia amb veu nasal i monòtona els salms de David. La llum brillant de les espelmes altes de plata il·luminava el front pàl·lid de la difunta, les mans pesades de cera i els plecs petrificats del llençol, que s'alçava terriblement als genolls i als dits dels peus. El sagristà, sense entendre les seves pròpies paraules, llegia rítmicament, i a la cambra silenciosa les paraules sonaven estranyament i s'esmorteien. De tant en tant, d'una habitació llunyana, arribaven sons de veus infantils i els seus passos.
 
-«Amaguis la teva faç i es torben —deia el salteri—; lleva'ls l'alè i moren i tornen a la seva pols. Envia el teu alè i són creats, i renoves la faç de la terra. Sigui la glòria del Senyor per sempre.»
+«Si amagues la teva faç, es torben —deia el salteri—; si els retires l'alè, moren i tornen a la pols. Envia el teu alè i són creats, i renoves la faç de la terra. Sigui la glòria del Senyor per sempre.»
 
 El rostre de la difunta era sever, serè i majestuós. Res no es movia ni al front fred i pur ni als llavis fermament tancats. Ella era tota atenció. Però entenia ara, almenys ara, aquelles grans paraules?
 
@@ -502,19 +502,19 @@ Els primers raigs del sol, travessant un núvol prim, van brillar al cel i van r
 
 ## I
 
-Dos vells van decidir anar a pregar a la vella Jerusalem. L'un era un pagès ric, Efim Taràssitx Xeveliov. L'altre era un home no gaire ric, Elisseu Bòdrov.
+Van decidir dos vells anar a pregar a la vella Jerusalem. L'un era un pagès ric, Efim Taràssitx Xeveliov. L'altre era un home no gaire ric, Elisseu Bòdrov.
 
-Efim era un pagès seré, no bevia vodka, no fumava ni ensumava tabac, no havia dit mai una paraula grollera en tota la seva vida, i era un home estricte i ferm. Dues vegades havia estat alcalde i se n'havia sortit amb els comptes nets. Tenia una família gran: dos fills i un nét casat, i tots vivien junts. Era un home sa, amb barba, dret; als seixanta anys tot just li començava a sortir cabell blanc a la barba. Elisseu era un vell ni ric ni pobre, que abans feia de fuster però que a la vellesa es quedava a casa i criava abelles. Un fill treballava fora, l'altre a casa. Elisseu era un home bonhomiós i alegre. Bevia vodka, ensumava tabac i li agradava cantar, però era un home pacífic que vivia en bona harmonia amb els de casa i amb els veïns. De cos era un pagès baixet, morenot, amb la barba arrissada i, com el seu patró sant —el profeta Eliseu—, amb una calba que li ocupava tot el cap.
+Efim era un pagès assenyat, no bevia vodka, no fumava ni ensumava tabac, no havia dit mai una paraula grollera en tota la seva vida, i era un home estricte i ferm. Dues vegades havia estat alcalde i se n'havia sortit amb els comptes nets. Tenia una família gran: dos fills i un nét casat, i tots vivien junts. Era un home sa, amb barba, dret; als seixanta anys tot just li començava a sortir cabell blanc a la barba. Elisseu era un vell ni ric ni pobre, que abans feia de fuster però que a la vellesa es quedava a casa i criava abelles. Un fill treballava fora, l'altre a casa. Elisseu era un home bonhomiós i alegre. Bevia vodka, ensumava tabac i li agradava cantar, però era un home pacífic que vivia en bona harmonia amb els de casa i amb els veïns. De cos era un pagès baixet, morenot, amb la barba arrissada i, com el seu patró sant —el profeta Eliseu—, amb una calba que li ocupava tot el cap.
 
 Feia temps que els vells s'havien promès anar junts, però Taràssitx mai no tenia temps lliure: els afers no paraven. Acabava una cosa i en començava una altra: ara casava el nét, ara esperava el fill petit que tornava del servei militar, ara s'havia posat a construir una isba nova.
 
-Un dia de festa es van trobar els vells, s'assegueren sobre uns troncs.
+Es van trobar un dia de festa els vells, s'assegueren sobre uns troncs.
 
 —Bé —diu Elisseu—, quan anirem a complir la nostra promesa?
 
 Efim va fer una ganyota.
 
-—Cal esperar —diu—, aquest any m'ha sortit difícil. Vaig començar aquesta isba pensant que me'n sortiria per cent i pico rubles, i ja em va per tres-cents. I encara no l'he acabada. Ja serà per a l'estiu. A l'estiu, si Déu vol, anirem segur.
+—Cal esperar —diu—, aquest any m'ha sortit difícil. Vaig començar aquesta isba pensant que me'n sortiria per cent i escaig rubles, i ja em va per tres-cents. I encara no l'he acabada. Ja serà per a l'estiu. A l'estiu, si Déu vol, anirem segur.
 
 —Al meu entendre —diu Elisseu—, no cal ajornar-ho; hem d'anar-hi ara. El moment és bo: primavera.
 
@@ -542,7 +542,7 @@ Taràssitx també va somriure.
 
 —Mira el ric que ha sortit —diu—. D'on els trauràs?
 
-—Rebuscaré a casa; alguna cosa aplego. I el que falti, vendré al veí una desena de ruscs. Fa temps que me'ls demana.
+—Remenaré a casa; alguna cosa aplego. I el que falti, vendré al veí una desena de ruscs. Fa temps que me'ls demana.
 
 —La temporada d'eixams serà bona, te'n penediràs.
 
@@ -554,11 +554,11 @@ Taràssitx també va somriure.
 
 ## II
 
-Elisseu va convèncer el seu company. Efim va rumiar i va rumiar, i l'endemà al matí es va presentar a casa d'Elisseu.
+Va convèncer Elisseu el seu company. Efim va rumiar i va rumiar, i l'endemà al matí es va presentar a casa d'Elisseu.
 
 —Bé, anem-hi —diu—. Tens raó. En la mort i en la vida, Déu hi fa el que vol. Mentre siguem vius i tinguem forces, cal anar-hi.
 
-Al cap d'una setmaneta es van apariar els dos vells.
+Al cap d'una setmaneta es van preparar els dos vells.
 
 En Taràssitx tenia diners a casa. Se'n va emportar cent rubles per al camí i dos-cents els va deixar a la seva vella.
 
@@ -566,7 +566,7 @@ També es va apariar Elisseu: va vendre al veí deu ruscs de l'abellar, i la cri
 
 Efim Taràssitx va manar al fill gran què calia fer de tot: on prendre i quants segais, on portar el fem, com refer i cobrir la isba. Cada cosa la va pensar i tot ho va manar. Elisseu, en canvi, només va manar a la vella que les cries dels ruscs venuts les posés a part i que ho donés tot al veí sense enganyar-lo; de les feines de casa no va dir res: la feina mateixa, deia, ja mostrarà què s'ha de fer i com. Vosaltres, els amos, ja sabreu fer-ho pel millor.
 
-Es van apariar els vells. Van coure coques a casa, es van cosir sàrries, van tallar onugues noves, es van calçar sabates noves, van prendre esclops de recanvi i es van posar en marxa. Els de casa els van acompanyar fins a la sortida del poble, es van acomiadar i els vells van emprendre el camí.
+Es van apariar els vells. Van coure coques a casa, es van cosir sàrries, van tallar onugues noves, es van calçar sabates noves, van prendre espardenyes d'escorça de recanvi i es van posar en marxa. Els de casa els van acompanyar fins a la sortida del poble, es van acomiadar i els vells van emprendre el camí.
 
 Va sortir Elisseu amb l'ànim alegre i, només d'allunyar-se del poble, es va oblidar de tots els seus afers. Només hi pensa, a com avenir-se bé amb el company pel camí, a no dir a ningú cap paraula aspra, a arribar al lloc sant i tornar a casa en pau i en amor. Camina Elisseu i, tot sol, o xiuxiueja una pregària o recita de memòria les vides dels sants que sap. I si troba algú pel camí o arriba a un hostal per dormir, amb tothom mira d'endolcir-se i de dir una paraula de Déu. Camina i se n'alegra. Una cosa no la sabia fer, Elisseu. Volia deixar d'ensumar tabac i va deixar la tabaquera a casa, però va sentir que se li feia molt llarg. Pel camí, un home li'n va donar. I de tant en tant s'endarrereix del company, per no portar-lo al pecat, i ensuma un polsim.
 
@@ -574,7 +574,7 @@ També camina bé Efim Taràssitx, amb pas ferm; no fa res de dolent ni diu res 
 
 ## III
 
-Van caminar cinc setmanes els vells. Van estellar els esclops de casa, ja n'havien hagut de comprar de nous, i van arribar a terres ucraïneses. Des de casa, pel jac i pel menjar, sempre havien pagat; però així que van arribar als ucraïnesos, la gent es disputava per convidar-los. Els deixaven entrar, els donaven de menjar i no prenien diners, i encara els omplien les sàrries de pa i de coques per al camí. Van passar així, sense destret, unes set-centes verstes, van passar encara una governació i van arribar a un lloc de mala collita. Deixar entrar, deixaven, i pel jac no prenien diners, però de menjar ja no en donaven. I pa no en donaven a tot arreu; d'altres vegades, ni amb diners no se'n treia. L'any passat, deia la gent, no havia granat res. Els qui eren rics s'havien arruïnat i ho havien venut tot; els qui vivien amb un terme mitjà havien quedat a la misèria; i els pobres, o se n'havien anat del tot, o anaven pel món captant, o s'aguantaven a casa com podien. A l'hivern menjaven porga i blet.
+Van caminar cinc setmanes els vells. Van esparracar les espardenyes d'escorça de casa, ja n'havien hagut de comprar de noves, i van arribar a terres ucraïneses. Des de casa, pel jac i pel menjar, sempre havien pagat; però així que van arribar als ucraïnesos, la gent es disputava per convidar-los. Els deixaven entrar, els donaven de menjar i no prenien diners, i encara els omplien les sàrries de pa i de coques per al camí. Van passar així, sense destret, unes set-centes verstes, van passar encara una governació i van arribar a un lloc de mala collita. Deixar entrar, deixaven, i pel jac no prenien diners, però de menjar ja no en donaven. I pa no en donaven a tot arreu; d'altres vegades, ni amb diners no se'n treia. L'any passat, deia la gent, no havia granat res. Els qui eren rics s'havien arruïnat i ho havien venut tot; els qui vivien amb un terme mitjà havien quedat a la misèria; i els pobres, o se n'havien anat del tot, o anaven pel món captant, o s'aguantaven a casa com podien. A l'hivern menjaven porga i blet.
 
 Una nit es van allotjar els vells en un poblet. Van comprar unes quinze lliures de pa, van passar la nit i van sortir abans de l'alba, per avançar feina abans no vingués la calor. Van fer unes deu verstes i van arribar a un riuet, es van asseure, van omplir una escudella d'aigua, hi van remullar una mica de pa, van menjar i es van canviar el calçat. Van seure i van reposar. Elisseu va treure la banya de tabac. Efim Taràssitx va moure el cap.
 
@@ -600,7 +600,7 @@ Elisseu es va acostar a la caseta. Era petita, de fang; el sòcol negre i el dam
 
 ## IV
 
-Elisseu va girar l'anella: no era tancat. Va apartar la porta i va passar pel rebedor. La porta de la casa era oberta. A l'esquerra, el forn; al davant, el racó principal; al racó, el prestatge de les imatges i la taula; darrere la taula, un banc; al banc hi ha una vella amb una camisa i els cabells escabellats, amb el cap repenjat a la taula, i al seu costat un nano prim com la cera, amb la panxa inflada, que estira la vella per la màniga i brama com un condemnat, demanant no se sap què. Elisseu va entrar a la casa. A dins hi havia una pudor espessa. Mira: darrere el forn, en un llit, hi ha una dona ajaguda. Jeu de bocaterrosa i no mira enlloc, només ronca i ara estira la cama, ara l'arronsa. I es regira d'un costat a l'altre, i d'ella ve la pudor forta; es veu que es fa sota seu i no hi ha qui la desempari. La vella va aixecar el cap i va veure l'home.
+Va girar Elisseu l'anella: no era tancat. Va apartar la porta i va passar pel rebedor. La porta de la casa era oberta. A l'esquerra, el forn; al davant, el racó principal; al racó, el prestatge de les imatges i la taula; darrere la taula, un banc; al banc hi ha una vella amb una camisa i els cabells escabellats, amb el cap repenjat a la taula, i al seu costat un nano prim com la cera, amb la panxa inflada, que estira la vella per la màniga i brama com un condemnat, demanant no se sap què. Elisseu va entrar a la casa. A dins hi havia una pudor espessa. Mira: darrere el forn, en un llit, hi ha una dona ajaguda. Jeu de bocaterrosa i no mira enlloc, només ronca i ara estira la cama, ara l'arronsa. I es regira d'un costat a l'altre, i d'ella ve la pudor forta; es veu que es fa sota seu i no hi ha qui la desempari. La vella va aixecar el cap i va veure l'home.
 
 —Què vols? —diu—. Què vols? No hi ha res, home, no hi ha res.
 
@@ -634,13 +634,13 @@ L'home i la vella es van posar a explicar com els havia vingut tot allò.
 
 —Nosaltres —diuen— ja abans vivíem pobrament, i aquí no ha granat res; des de la tardor ens hem anat menjant el que teníem. Quan ho vam haver menjat tot, vam començar a demanar als veïns i a la bona gent. Primer donaven, després van començar a dir que no. Els qui ho farien de gust, no tenien què. I fins i tot fa vergonya demanar: deus a tothom, en diners, en farina i en pa. He buscat —diu l'home— feina per a mi, i no hi ha feina. Pertot arreu la gent s'ofereix a treballar per un tros de pa. Un dia treballes i dos vas així, buscant feina. La vella i la nena van començar a anar lluny, captant. El que donen és magre: ningú no té pa. Encara ens n'anàvem mantenint, pensàvem que ens en sortiríem així fins a la collita. Però amb la primavera van deixar de donar del tot, i a sobre ens va caure la malaltia. Es va posar molt malament. Un dia mengem i dos no. Vam començar a menjar herba. I de l'herba, o de què, a la dona li va caure la malaltia. La dona va quedar al llit, i jo —diu l'home— no tinc forces. I no hi ha amb què refer-se.
 
-—Jo sola —diu la vella— m'hi he bregat, i sense menjar m'he esllomat i m'he afeblit. La nena també s'ha afeblit i s'ha esporuguit. L'hem enviada als veïns i no hi volia anar. Es ficava en un racó i no es movia. Ahir passat va venir una veïna; va veure que érem morts de gana i malalts, va fer mitja volta i se'n va anar. Ella mateixa té el marit fora i no té amb què alimentar els seus nens petits. Així hem anat quedant, esperant la mort.
+—Jo sola —diu la vella— m'hi he bregat, i sense menjar m'he esllomat i m'he afeblit. La nena també s'ha afeblit i s'ha esporuguit. L'hem enviada als veïns i no hi volia anar. Es ficava en un racó i no es movia. Abans-d'ahir va venir una veïna; va veure que érem morts de gana i malalts, va fer mitja volta i se'n va anar. Ella mateixa té el marit fora i no té amb què alimentar els seus nens petits. Així hem anat quedant, esperant la mort.
 
 Elisseu va escoltar el que deien, i aquell mateix dia va canviar de parer i no va anar a buscar el company; es va quedar a dormir allà. L'endemà al matí es va aixecar i es va posar a fer feina per la casa com si fos l'amo. Va pastar pa amb la vella i va encendre el forn. Va anar amb la nena pels veïns a buscar el que calia. De qualsevol cosa que anés a buscar, no n'hi havia: tot menjat; ni estris de casa ni roba. I Elisseu es va posar a apariar el que calia: el que podia fer ell mateix ho feia, i el que no, ho comprava. Així va passar un dia, i un altre, i un tercer. El petit es va refer, va començar a caminar pel banc i a fer-se manyac amb Elisseu. I la nena es va alegrar del tot i l'ajudava en totes les feines. Anava sempre darrere Elisseu: «Avi! Avi!» També es va aixecar la vella i va anar a cal veí. L'home també va començar a caminar resseguint la paret. Només quedava al llit la dona, i encara ella, al tercer dia, va tornar en si i va començar a demanar de menjar. «Bé —pensa Elisseu—, no me n'esperava, a perdre-hi tant de temps; ara me'n vaig.»
 
 ## VI
 
-Al quart dia arribava el desjeuni de Pasqua, i pensa Elisseu: «Deixa'm que desjunyi amb aquesta gent, els compraré alguna cosa per a la festa, i al vespre me n'aniré.» Elisseu va tornar a anar al poble i va comprar llet, farina blanca i saïm. Van coure i van pastar, ell amb la vella, i l'endemà al matí Elisseu va anar a la missa, va tornar i va desjunar amb la gent. Aquell dia també es va aixecar la dona i va començar a caminar per la casa. I l'home es va afaitar, es va posar una camisa neta —la vella l'havia rentada— i va anar al poble, a cal pagès ric, a demanar-li clemència. Al pagès ric li tenia empenyorats el segaire i la terra de conreu, i va anar a demanar-li que els hi deixés fins a la collita. Al vespre l'amo va tornar capcot i es va posar a plorar. El pagès ric no va tenir pietat: va dir: «Porta els diners.»
+Al quart dia arribava el desdejuni de Pasqua, i pensa Elisseu: «Deixa'm que desdejuni amb aquesta gent, els compraré alguna cosa per a la festa, i al vespre me n'aniré.» Elisseu va tornar a anar al poble i va comprar llet, farina blanca i saïm. Van coure i van pastar, ell amb la vella, i l'endemà al matí Elisseu va anar a la missa, va tornar i va desdejunar amb la gent. Aquell dia també es va aixecar la dona i va començar a caminar per la casa. I l'home es va afaitar, es va posar una camisa neta —la vella l'havia rentada— i va anar al poble, a cal pagès ric, a demanar-li clemència. Al pagès ric li tenia empenyorats el segaire i la terra de conreu, i va anar a demanar-li que els hi deixés fins a la collita. Al vespre l'amo va tornar capcot i es va posar a plorar. El pagès ric no va tenir pietat: va dir: «Porta els diners.»
 
 Elisseu es va tornar a capficar. «Com viuran ara? —pensa—. La gent anirà a segar i ells no tenen res: el segaire és empenyorat. Quan el sègol maduri, la gent es posarà a segar (i bé que ha nascut, pobra mare meva!), i ells no tenen res a esperar: la desiatina se l'han venuda al pagès ric. Jo me n'aniré i es tornaran a esllomar igual.» I es va esquinçar de pensaments i no se'n va anar al vespre: ho va deixar per al matí. Va anar a dormir al pati. Va resar, es va gitar i no podia dormir: cal anar-hi —que ja hi havia esmerçat massa diners i massa temps— i fa llàstima la gent. «A tots, es veu, no els pots abrigar. Volies dur-los una mica d'aigua i donar-los una llesca de pa, i mira on ha anat a parar. Ara ja et cal comprar el segaire i el camp. I així que compris el camp, compra una vaca per als nens i un cavall perquè l'home porti els feixos. Es veu que t'has embullat, germà Elisseu Kuzmitx. T'has dispersat i no trobes el fil!»
 
@@ -662,7 +662,7 @@ L'home va desenganxar el cavall, es va endur el sac al graner, va dallar una bra
 
 ## VII
 
-Elisseu es va allunyar unes cinc verstes. Va començar a clarejar. Es va asseure sota un arbre, va deslligar la sàrria i es va posar a comptar. Va comptar: li quedaven disset rubles i vint copecs. «Bé —pensa—, amb això no travessaràs el mar! I aplegar-ho en nom de Crist, potser encara serà més pecat. El compadre Efim ja hi arribarà tot sol i encendrà una espelma per mi. I a mi, es veu, em quedarà el deute fins a la mort. Gràcies, amo misericordiós: ho suportaràs.»
+Es va allunyar Elisseu unes cinc verstes. Va començar a clarejar. Es va asseure sota un arbre, va deslligar la sàrria i es va posar a comptar. Va comptar: li quedaven disset rubles i vint copecs. «Bé —pensa—, amb això no travessaràs el mar! I aplegar-ho en nom de Crist, potser encara serà més pecat. El compadre Efim ja hi arribarà tot sol i encendrà una espelma per mi. I a mi, es veu, em quedarà el deute fins a la mort. Gràcies, amo misericordiós: ho suportaràs.»
 
 Es va aixecar Elisseu, es va sacsejar la sàrria a l'esquena i va tornar enrere. Només va fer la volta al poble perquè la gent no el veiés. I aviat va ser a casa. D'anada li havia costat, i més d'una vegada s'havia forçat per seguir Efim; però de tornada Déu li va donar que anava sense cansar-se mai. Va camí de broma, brandant el bastonet, setanta verstes el dia.
 
@@ -676,7 +676,7 @@ Aquell mateix dia els d'Efim van sentir que havia tornat Elisseu i van venir a p
 
 —El vostre vell va marxar bé —diu—; ens vam separar —diu— tres dies abans de la festa de Sant Pere; el volia haver seguit, però se'm van presentar aquestes coses: vaig perdre els diners i no tenia amb què anar, i me'n vaig tornar.
 
-La gent es va estranyar: com pot ser que un home assenyat faci una cosa tan ximple, d'anar-se'n i no arribar, i només esmerçar-hi diners? Es van estranyar i ho van oblidar. I Elisseu també ho va oblidar. Es va posar a la feina de casa: va preparar llenya per a l'hivern amb el fill, va batre el gra amb les dones, va tapar els coberts, va arreplegar les abelles i va donar al veí deu bucs amb la cria. La vella li volia amagar quants eixams havien sortit dels bucs venuts, però Elisseu sabia bé quins eren eixorcs i quins havien eixamat, i al veí, en comptes de deu, li'n va donar disset. Quan ho va haver enllestit, va enviar el fill a guanyar-se el jornal i ell es va tancar a l'hivern a fer esclops i a buidar bucs.
+La gent es va estranyar: com pot ser que un home assenyat faci una cosa tan ximple, d'anar-se'n i no arribar, i només esmerçar-hi diners? Es van estranyar i ho van oblidar. I Elisseu també ho va oblidar. Es va posar a la feina de casa: va preparar llenya per a l'hivern amb el fill, va batre el gra amb les dones, va tapar els coberts, va arreplegar les abelles i va donar al veí deu bucs amb la cria. La vella li volia amagar quants eixams havien sortit dels bucs venuts, però Elisseu sabia bé quins eren eixorcs i quins havien eixamat, i al veí, en comptes de deu, li'n va donar disset. Quan ho va haver enllestit, va enviar el fill a guanyar-se el jornal i ell es va tancar a l'hivern a fer espardenyes d'escorça i a buidar bucs.
 
 ## VIII
 
@@ -692,13 +692,13 @@ A Jafa baixa tothom: setanta verstes a peu fins a Jerusalem. També en el desemb
 
 Van desembarcar i es van posar a caminar; al tercer dia, a l'hora de dinar, van arribar a Jerusalem. Es van quedar fora de la ciutat, a l'alberg rus, van fer anotar els passaports, van dinar i van anar amb el pelegrí pels llocs sants. Al Sant Sepulcre encara no hi havia entrada. Van anar al monestir del patriarca; hi van aplegar tots els pelegrins, els van seure separats, els homes i les dones. Els van manar treure's el calçat i seure en rodona. Va sortir un monjo amb una tovallola i va començar a rentar els peus a tothom; els rentava, els eixugava i els besava, i va passar per tots. A Efim li va eixugar els peus i li va fer un bes. Van assistir a vespres i a matines, van resar, van encendre espelmes i van donar recordatoris pels pares. Allà mateix els van donar de menjar i els van oferir vi. L'endemà al matí van anar a la cel·la de Maria Egipcíaca, on ella havia fet penitència. Van encendre espelmes i van fer dir un ofici. D'allà van anar al monestir d'Abraham. Van veure el jardí de Sabec, el lloc on Abraham havia volgut immolar el fill a Déu. Després van anar al lloc on Crist s'aparegué a Maria Magdalena i a l'església de Jaume, el germà del Senyor. Tots els llocs els ensenyava el pelegrí i, a cada lloc, deia quants diners calia donar. A l'hora de dinar van tornar a l'alberg i van menjar. I tot just es començaven a apariar per dormir que el pelegrí va sospirar i es va posar a remenar la roba, escorcollant.
 
-—M'han tret el portamonedes amb els diners —diu—. Vint-i-tres rubles que hi havia —diu—: dos bitllets de deu i tres monedes de calderilla.
+—M'han tret el portamonedes amb els diners —diu—. Vint-i-tres rubles que hi havia —diu—: dos bitllets de deu i tres en menuda.
 
-El pelegrí es va lamentar una estona; no hi havia res a fer: es van gitar a dormir.
+Es va planyer i planyer, el pelegrí; no hi havia res a fer: es van gitar a dormir.
 
 ## IX
 
-Efim es va gitar a dormir i li va venir la temptació. «No li han tret els diners al pelegrí —pensa—; ell no en tenia. Enlloc no ha donat res. A mi em deia que donés i ell no donava, i encara em va prendre un ruble.»
+Es va gitar Efim a dormir i li va venir la temptació. «No li han tret els diners al pelegrí —pensa—; ell no en tenia. Enlloc no ha donat res. A mi em deia que donés i ell no donava, i encara em va prendre un ruble.»
 
 Així pensa Efim i després es comença a reprendre ell mateix: «Per què he de jutjar un home? Peco. No hi pensaré més.» Però tot just s'adorm, i ja torna a recordar com el pelegrí està atent als diners i com diu d'una manera tan estranya que li han tret el portamonedes. «I no en tenia, de diners —pensa—. Tot és un pretext.»
 
@@ -712,7 +712,7 @@ Volia desfer-se del pelegrí —sempre està pecant en pensament contra ell—, 
 
 ## X
 
-Efim està així, resant i mirant endavant, cap a la capella on hi ha el sepulcre mateix i on cremen trenta-sis llànties damunt el sepulcre. Efim mira per damunt dels caps, i què és això! Sota les mateixes llànties, on crema el foc sagrat, davant de tothom veu un vellet amb un caftan de roba basta; li brilla una calba que li ocupa tot el cap, com la d'Elisseu Bòdrov. «S'hi assembla —pensa—, a Elisseu. Però no pot ser ell! No pot ser que hagi arribat abans que jo. El vaixell abans del nostre va sortir una setmana abans. No podia haver-me avançat. I al nostre vaixell no hi era. Jo he vist tots els pelegrins.»
+Està així Efim, resant i mirant endavant, cap a la capella on hi ha el sepulcre mateix i on cremen trenta-sis llànties damunt el sepulcre. Efim mira per damunt dels caps, i què és això! Sota les mateixes llànties, on crema el foc sagrat, davant de tothom veu un vellet amb un caftan de roba basta; li brilla una calba que li ocupa tot el cap, com la d'Elisseu Bòdrov. «S'hi assembla —pensa—, a Elisseu. Però no pot ser ell! No pot ser que hagi arribat abans que jo. El vaixell abans del nostre va sortir una setmana abans. No podia haver-me avançat. I al nostre vaixell no hi era. Jo he vist tots els pelegrins.»
 
 Tot just ho ha pensat, que el vellet es posa a resar i fa tres grans reverències: una davant de Déu i després al món ortodox, a banda i banda. I així que el vellet va girar el cap a la dreta, Efim el va reconèixer. És ell mateix, en Bòdrov: la barba negrosa i arrissada, i les canes a les galtes, i les celles, i els ulls, i el nas, i tota la seva fesomia. És ell mateix, Elisseu Bòdrov.
 
@@ -728,7 +728,7 @@ Efim es va estar sis setmanes a Jerusalem i va anar pertot: a Betlem, a Betània
 
 ## XI
 
-Efim va fer el camí de tornada tot sol. A mesura que s'acostava a casa li va tornar la inquietud de com devien viure sense ell. «En un any —pensa— l'aigua corre molta. Una casa es fa en un segle i es destrueix en un moment. Com haurà portat el fill els afers sense mi, com haurà anat quan s'ha obert la primavera, com haurà passat l'hivern el bestiar, si hauran arreglat així la isba?» Efim va arribar al lloc on l'any passat s'havia separat d'Elisseu. La gent, ni se la reconeixeria. On l'any passat la gent passava misèria, ara tots viuen amb prou. El camp ha granat bé. La gent s'ha refet i ha oblidat el mal d'abans. Al vespre Efim s'acosta a aquell mateix poble on l'any passat Elisseu s'havia quedat. Tot just entra al poble, que surt de darrere una caseta una nena amb una camisa blanca.
+Va fer Efim el camí de tornada tot sol. A mesura que s'acostava a casa li va tornar la inquietud de com devien viure sense ell. «En un any —pensa— l'aigua corre molta. Una casa es fa en un segle i es destrueix en un moment. Com haurà portat el fill els afers sense mi, com haurà anat quan s'ha obert la primavera, com haurà passat l'hivern el bestiar, si hauran arreglat així la isba?» Efim va arribar al lloc on l'any passat s'havia separat d'Elisseu. La gent, ni se la reconeixeria. On l'any passat la gent passava misèria, ara tots viuen amb prou. El camp ha granat bé. La gent s'ha refet i ha oblidat el mal d'abans. Al vespre Efim s'acosta a aquell mateix poble on l'any passat Elisseu s'havia quedat. Tot just entra al poble, que surt de darrere una caseta una nena amb una camisa blanca.
 
 —Avi! Avi! Vine a casa nostra.
 
@@ -738,7 +738,7 @@ Va sortir al porxo una dona amb un nen, i també el crida:
 
 —Entra, avi, que soparàs i et quedaràs a dormir.
 
-Efim va entrar. «Bona ocasió —pensa— per preguntar per Elisseu: sembla que fos en aquesta caseta on va entrar a beure aigua.» Efim va entrar; la dona li va treure la sàrria, li va donar aigua per rentar-se i el va fer seure a taula. Va portar llet, raviolis i farinetes i ho va posar a taula. En Taràssitx va donar les gràcies i va lloar aquella gent per acollir els pelegrins. La dona va moure el cap.
+Efim va entrar. «Bona ocasió —pensa— per preguntar per Elisseu: sembla que fos en aquesta caseta on va entrar a beure aigua.» Efim va entrar; la dona li va treure la sàrria, li va donar aigua per rentar-se i el va fer seure a taula. Va portar llet, varèniki i farinetes i ho va posar a taula. En Taràssitx va donar les gràcies i va lloar aquella gent per acollir els pelegrins. La dona va moure el cap.
 
 —Nosaltres —diu— no podem deixar d'acollir els pelegrins. D'un pelegrí en vam aprendre a viure. Vivíem i ens havíem oblidat de Déu, i Déu ens va castigar de manera que tots esperàvem només la mort. L'any passat vam arribar a estar tots al llit: sense res per menjar i malalts. I ens hauríem mort, si Déu no ens hagués enviat un vellet com tu. Va entrar a migdia a beure aigua, ens va veure, ens va compadir i es va quedar amb nosaltres. Ens va donar de beure i de menjar, ens va posar drets, va comprar la terra i va comprar un cavall amb carro, i el va deixar aquí.
 
@@ -836,7 +836,7 @@ I així el sabater no va fer res: només va cobrar vint copecs per la reparació
 
 Va quedar-se trist el sabater, es va gastar els vint copecs en vodka i va tornar cap a casa sense abric. Al matí al sabater li semblava que feia fred, però amb la beguda al cos estava calent sense abric. Caminava per la carretera, amb una mà tocava amb el bastó els terrossos gelats i amb l'altra portava les botes de feltre; parlava sol:
 
-—Jo —diu— estic calent fins i tot sense abric. M'he begut un got de vodka i em bull per totes les venes. No necessito el pellissó. Camino sense penes. Heus-me aquí! Què me n'importa? Puc viure sense abric. Mai me'l cal. Només que la dona es queixarà. I que fastiguejós: tu li treballes i ell et fa esperar. Ja veurem: si no portes els diners, et trauré la gorra, ben cert. Per vint copecs, què vols que faci? Beure, i prou. Diu: necessitats. Tu tens necessitats, i jo no? Tu tens casa, bestiar, de tot; jo tot el que tinc sóc jo; tu tens el teu propi pa, i jo visc de comprat; d'on vulgui, tres rubles a la setmana només per al pa. Arribo a casa, i el pa s'ha acabat; un ruble i mig més. Així que paga'm el meu!
+—Jo —diu— estic calent fins i tot sense abric. M'he begut un got de vodka i em bull per totes les venes. No necessito el pellissó. Camino sense penes. Així sóc jo, vet-ho aquí! Què me n'importa? Puc viure sense abric. Mai me'l cal. Només que la dona es queixarà. I que fastiguejós: tu li treballes i ell et fa esperar. Ja veurem: si no portes els diners, et trauré la gorra, ben cert. Per vint copecs, què vols que faci? Beure, i prou. Diu: necessitats. Tu tens necessitats, i jo no? Tu tens casa, bestiar, de tot; jo tot el que tinc sóc jo; tu tens el teu propi pa, i jo visc de comprat; d'on vulgui, tres rubles a la setmana només per al pa. Arribo a casa, i el pa s'ha acabat; un ruble i mig més. Així que paga'm el meu!
 
 Caminant així, el sabater arriba a la capella del revolt, mira: darrere la capella hi ha alguna cosa blanca. Ja fosquejava. El sabater mira amb més atenció, però no pot distingir què és. «No hi havia cap pedra aquí —pensa—. Bestiar? No s'hi assembla. De cap amunt s'assembla a una persona, però per què és blanc? I què hi faria una persona aquí?»
 
@@ -854,7 +854,7 @@ Semion va girar cua i va anar cap a l'home.
 
 ## II
 
-Semion s'acosta a l'home, l'observa: és un home jove, en la flor de la vida; no s'hi veuen cops al cos, però clarament està glaçat i espantat; seu recolzat sense mirar Semion, com si no tingués forces per alçar els ulls. Semion s'acosta del tot, i de sobte l'home com si es despertés, va girar el cap, va obrir els ulls i va mirar Semion. I amb aquella mirada, l'home li va agradar a Semion. Va llançar les botes a terra, es va descordar, va deixar la corretja sobre les botes, es va treure el caftan.
+S'acosta Semion a l'home, l'observa: és un home jove, en la flor de la vida; no s'hi veuen cops al cos, però clarament està glaçat i espantat; seu recolzat sense mirar Semion, com si no tingués forces per alçar els ulls. Semion s'acosta del tot, i de sobte l'home com si es despertés, va girar el cap, va obrir els ulls i va mirar Semion. I amb aquella mirada, l'home li va agradar a Semion. Va llançar les botes a terra, es va descordar, va deixar la corretja sobre les botes, es va treure el caftan.
 
 —Prou —diu— de parlar! Posa-t'ho! Vinga!
 
@@ -892,7 +892,7 @@ Van pel camí, i Semion diu:
 
 —A mi tant me fa.
 
-Semion se'n va sorprendre. No s'assembla a un brètol, i les paraules són suaus, però no diu res de si mateix. I pensa Semion: «Qui sap quines coses passen», i diu a l'home:
+Semion se'n va sorprendre. No s'assembla a un pillastre, i les paraules són suaus, però no diu res de si mateix. I pensa Semion: «Qui sap quines coses passen», i diu a l'home:
 
 —Doncs vine a casa meva, almenys per recuperar-te una mica.
 
@@ -904,17 +904,19 @@ La dona de Semion havia acabat la feina aviat. Havia tallat llenya, portat aigua
 
 «Si Semion menja allà —pensa— i no menja gaire per sopar, demà encara n'hi haurà prou.»
 
+La Matriona va donar voltes i voltes a la crosta i pensa: «Avui no posaré el pa a coure. De farina, just n'hi ha per a una fornada; fins divendres encara arribarem.»
+
 La Matriona va guardar el pa i es va asseure a la taula a cosir un pedaç a la camisa del marit. Cus i pensa en com el marit comprarà les pells d'ovella per a l'abric.
 
 «Que no l'enganyi l'adober. El meu home és massa senzill. Ell no enganyaria ningú, però un nen el faria caure del pal. Vuit rubles no és poc. Es pot fer un bon abric. Encara que no sigui adobat, és un abric. L'hivern passat, com ens les vam haver sense abric! Ni per anar al riu ni per sortir de casa. I ara ell ha marxat i s'ho ha posat tot, i jo no tinc res per posar-me. No és aviat. Ja hauria de ser aquí. No s'haurà posat a beure?»
 
 Tot just pensava això la Matriona, les escales van cruixir, algú va entrar. Va clavar l'agulla, va sortir al rebedor. Veu: han entrat dos: Semion i amb ell un home sense gorra i amb botes de feltre.
 
-De seguida la Matriona va ensumar el marit: fetor de vi. «Vet-ho aquí —pensa—, s'ha posat a beure.» I quan va veure que anava sense caftan, només amb la jaqueta, i que no portava res, i que callava i feia ganyotes, el cor li va caure als peus. «Ha begut els diners —pensa—, ha anat de gresca amb algun desgraciado, i a sobre l'ha portat a casa.»
+De seguida la Matriona va ensumar el marit: fetor de vi. «Vet-ho aquí —pensa—, s'ha posat a beure.» I quan va veure que anava sense caftan, només amb la jaqueta, i que no portava res, i que callava i feia ganyotes, el cor li va caure als peus. «Ha begut els diners —pensa—, ha anat de gresca amb algun perdulari, i a sobre l'ha portat a casa.»
 
 La Matriona els va deixar entrar, va entrar ella; veu: un home desconegut, jove, prim, amb el caftan d'ells. Sota el caftan no es veu camisa; no porta gorra. Tal com va entrar, no es mou ni alça els ulls. I pensa la Matriona: no és bona persona, té por.
 
-La Matriona es va enfosquir, es va apartar cap al forn, mira què passarà.
+La Matriona va arrufar les celles, es va apartar cap al forn, mira què passarà.
 
 Semion es va treure la gorra, s'asseu al banc, com si res.
 
@@ -930,7 +932,7 @@ L'estranger s'asseu al banc.
 
 La Matriona va esclatar:
 
-—He cuinat, però no per a tu. Ja veig que has begut els diners. Has sortit a comprar un abric i tornes sense caftan, i a sobre portes un rodamón despullat. No tinc sopar per a vosaltres, borratxos.
+—He cuinat, però no per a tu. Ja veig que t'has begut el seny. Has sortit a comprar un abric i tornes sense caftan, i a sobre portes un rodamón despullat. No tinc sopar per a vosaltres, borratxos.
 
 —Prou, Matriona, no diguis ximpleries! Primer pregunta quin home és...
 
@@ -954,13 +956,13 @@ Semion vol explicar a la dona que només s'ha gastat vint copecs, vol dir-li on 
 
 Va parlar i parlar, va saltar cap a Semion, l'agafa per la màniga.
 
-—Dóna'm la jaqueta! És l'única que em queda, i me l'has presa. Dóna-me-la, brivall, maleït siguis!
+—Dóna'm la jaqueta! És l'única que em queda, i me l'has presa. Dóna-me-la, gos pigat, que et parteixi un llamp!
 
 Semion va començar a treure's la jaqueta, va girar la màniga, la dona va estirar: la jaqueta va cruixir per les costures. La Matriona va agafar la jaqueta, se la va tirar al cap i va anar cap a la porta. Volia marxar, però es va aturar: li bullia el cor de ràbia i volia desfogar-se, i també volia saber quin home era aquell.
 
 ## IV
 
-La Matriona es va aturar i diu:
+Es va aturar la Matriona i diu:
 
 —Si fos un home de bé, no aniria nu; ni camisa porta! Si el portessis per res de bo, diries d'on l'has tret, aquest galant.
 
@@ -1018,7 +1020,7 @@ Va estar molt sense dormir, la Matriona, i sent que Semion tampoc no dorm: estir
 
 —L'últim pa l'hem menjat, i no n'he amassat. Demà, no sé com farem. Potser podré demanar-ne a la comare Malània.
 
-—Viurem, i menjarem.
+—Si som vius, ja menjarem.
 
 La dona va callar una estona.
 
@@ -1036,7 +1038,7 @@ Semion no va saber què dir. Diu: «Prou de parlar.» Es va girar i es va adormi
 
 ## V
 
-L'endemà al matí, Semion es va despertar. Els nens dormen, la dona ha sortit a buscar pa prestat als veïns. L'estranger d'ahir, amb els pantalons i la camisa vells, seu al banc, mira amunt. I la cara li és més clara que ahir.
+L'endemà al matí es va despertar Semion. Els nens dormen, la dona ha sortit a buscar pa prestat als veïns. L'estranger d'ahir, amb els pantalons i la camisa vells, seu al banc, mira amunt. I la cara li és més clara que ahir.
 
 I diu Semion:
 
@@ -1054,7 +1056,7 @@ Semion es va sorprendre i diu:
 
 —Mikhaïl.
 
-—Bé, Mikhaïl, si no vols explicar res de tu, és cosa teva; però cal menjar. Treballaràs el que et mani, i et donaré de menjar.
+—Bé, Mikhaila, si no vols explicar res de tu, és cosa teva; però cal menjar. Treballaràs el que et mani, i et donaré de menjar.
 
 —Que Déu et beneeixi, i jo aprendré. Ensenya'm què he de fer.
 
@@ -1062,19 +1064,19 @@ Semion va agafar fil de pega, el va posar als dits i va començar a fer la punta
 
 —No és difícil, mira...
 
-Mikhaïl va mirar, es va posar el fil als dits i de seguida ho va aprendre. Semion li va ensenyar a encolar; també ho va entendre a la primera. Li va ensenyar a passar la cerda i a cosir, i tot ho va aprendre al moment.
+Mikhaila va mirar, es va posar el fil als dits i de seguida ho va aprendre. Semion li va ensenyar a encolar; també ho va entendre a la primera. Li va ensenyar a passar la cerda i a cosir, i tot ho va aprendre al moment.
 
-Qualsevol feina que Semion li ensenyava, Mikhaïl l'agafava al vol, i al tercer dia ja treballava com si ho hagués fet tota la vida. Treballa sense parar, menja poc; quan no hi ha feina, calla i mira amunt. No surt al carrer, no diu paraules de més, no bromeja, no riu.
+Qualsevol feina que Semion li ensenyava, Mikhaila l'agafava al vol, i al tercer dia ja treballava com si ho hagués fet tota la vida. Treballa sense parar, menja poc; quan no hi ha feina, calla i mira amunt. No surt al carrer, no diu paraules de més, no bromeja, no riu.
 
 Només l'havien vist somriure una vegada: el primer vespre, quan la dona li va posar el sopar.
 
 ## VI
 
-Dia a dia, setmana a setmana, va passar un any. Mikhaïl viu com sempre a casa de Semion i treballa. Es va córrer la veu que ningú no cosia sabates tan netes i fortes com l'oficial de Semion, Mikhaïl, i de tota la rodalia venien a Semion a buscar sabates, i Semion va començar a prosperar.
+Dia a dia, setmana a setmana, va passar un any. Mikhaila viu com sempre a casa de Semion i treballa. Es va córrer la veu que ningú no cosia sabates tan netes i fortes com l'oficial de Semion, Mikhaila, i de tota la rodalia venien a Semion a buscar sabates, i Semion va començar a prosperar.
 
-Un dia d'hivern, Semion i Mikhaïl treballen; arriba a la porta un carruatge de tres cavalls amb cascavells. Miren per la finestra: el carruatge s'ha aturat davant de casa, un noi salta del pescant i obre la porta. Baixa del carruatge un senyor amb abric de pells. Entra a la casa de Semion, puja les escales. La Matriona surt corrents, obre la porta de bat a bat. El senyor s'inclina, entra, s'adreça i gairebé arriba al sostre amb el cap; ocupa tot el racó.
+Un dia d'hivern, Semion i Mikhaila treballen; arriba a la porta un carruatge de tres cavalls amb cascavells. Miren per la finestra: el carruatge s'ha aturat davant de casa, un noi salta del pescant i obre la porta. Baixa del carruatge un senyor amb abric de pells. Entra a la casa de Semion, puja les escales. La Matriona surt corrents, obre la porta de bat a bat. El senyor s'inclina, entra, s'adreça i gairebé arriba al sostre amb el cap; ocupa tot el racó.
 
-Semion s'aixeca, fa una reverència i s'admira del senyor. Mai no havia vist homes com aquell. Ell, Semion, és sec; Mikhaïl, prim; la Matriona, seca com una estella; però aquest home sembla d'un altre món: la cara vermella, inflada, el coll com un brau, tot ell com de ferro colat.
+Semion s'aixeca, fa una reverència i s'admira del senyor. Mai no havia vist homes com aquell. Ell, Semion, és sec; Mikhaila, prim; la Matriona, seca com una estella; però aquest home sembla d'un altre món: la cara vermella, inflada, el coll com un brau, tot ell com de ferro colat.
 
 El senyor es va refer, es va treure l'abric, s'asseu al banc i diu:
 
@@ -1082,7 +1084,7 @@ El senyor es va refer, es va treure l'abric, s'asseu al banc i diu:
 
 Semion avança i diu:
 
-—Jo, excel·lència.
+—Jo, senyoria.
 
 El senyor crida al seu criat:
 
@@ -1112,19 +1114,19 @@ Semion es va intimidar.
 
 —Oi tant. Pots fer-me unes botes amb aquest material per al meu peu?
 
-—Puc, excel·lència.
+—Puc, senyoria.
 
 El senyor li crida:
 
-—Mira bé! Saps per a qui cuses i de quin material? Unes botes que durin un any, que no es torçin ni es descosin. Si pots, agafa i talla; si no pots, ni agafis ni tallis. T'ho dic de bon principi: si es descusen o es torçen abans d'un any, et faré tancar a la presó; si no es descusen ni torçen fins a l'any, et pago deu rubles per la feina.
+—Mira bé! Saps per a qui cuses i de quin material? Unes botes que durin un any, que no es torcin ni es descusin. Si pots, agafa i talla; si no pots, ni agafis ni tallis. T'ho dic de bon principi: si es descusen o es torcen abans d'un any, et faré tancar a la presó; si no es descusen ni torcen fins a l'any, et pago deu rubles per la feina.
 
-Semion es va intimidar i no sap què dir. Mira Mikhaïl. Li dóna un cop de colze i xiuxiueja:
+Semion es va intimidar i no sap què dir. Mira Mikhaila. Li dóna un cop de colze i xiuxiueja:
 
 —Accepto?
 
-Mikhaïl fa que sí amb el cap: «Accepta.»
+Mikhaila fa que sí amb el cap: «Accepta.»
 
-Semion fa cas de Mikhaïl i accepta cosir les botes que durin un any sense torçar-se ni descosir-se.
+Semion fa cas de Mikhaila i accepta cosir les botes que durin un any sense torçar-se ni descosir-se.
 
 El senyor crida el criat, es fa treure la bota del peu esquerre i estira la cama.
 
@@ -1134,19 +1136,19 @@ Semion talla un paperet de deu verxoks, l'allisa, s'agenolla, es neteja bé la m
 
 —Vigila a no fer-la estreta de canya.
 
-Semion es posa a afegir un altre paperet. El senyor seu, remenant els dits dins el mitjó, mirant la gent de la casa. Veu Mikhaïl.
+Semion es posa a afegir un altre paperet. El senyor seu, remenant els dits dins el mitjó, mirant la gent de la casa. Veu Mikhaila.
 
 —Qui és? —diu.
 
 —És el meu mestre, ell les cosirà.
 
-—Vigila —diu el senyor a Mikhaïl—, recorda: cus-les de manera que durin un any.
+—Vigila —diu el senyor a Mikhaila—, recorda: cus-les de manera que durin un any.
 
-Semion mira Mikhaïl; veu que Mikhaïl no mira el senyor, sinó que fixa la mirada al racó darrere el senyor, com si hi veiés algú. Mira i mira, i de sobte somriu i s'il·lumina tot.
+Semion mira Mikhaila; veu que Mikhaila no mira el senyor, sinó que fixa la mirada al racó darrere el senyor, com si hi veiés algú. Mira i mira, i de sobte somriu i s'il·lumina tot.
 
 —Per què rius, ximple? Més val que miris que estiguin a punt a temps.
 
-I Mikhaïl diu:
+I Mikhaila diu:
 
 —Estaran just quan calgui.
 
@@ -1166,27 +1168,27 @@ I la Matriona diu:
 
 ## VII
 
-I Semion diu a Mikhaïl:
+I Semion diu a Mikhaila:
 
 —Hem agafat la feina, però com ens en sortirem? El material és car i el senyor és dur. Si ens equivoquem, estem perduts. Tu tens els ulls més fins i les mans més àgils que jo: vet aquí les mides. Talla el material, i jo acabaré les empenyes.
 
-Mikhaïl va agafar el material del senyor, el va estendre a la taula, el va doblegar, va agafar el ganivet i es va posar a tallar.
+Mikhaila va agafar el material del senyor, el va estendre a la taula, el va doblegar, va agafar el ganivet i es va posar a tallar.
 
-La Matriona s'acosta, mira com talla, i s'estranya del que fa. Ja coneixia la feina de sabater; mira i veu que Mikhaïl no talla per a botes sinó que retalla formes rodones.
+La Matriona s'acosta, mira com talla, i s'estranya del que fa. Ja coneixia la feina de sabater; mira i veu que Mikhaila no talla per a botes sinó que retalla formes rodones.
 
-Volia dir alguna cosa, però pensa: «Deu ser que no he entès com es fan les botes del senyor; Mikhaïl deu saber-ho millor, no m'hi ficaré.»
+Volia dir alguna cosa, però pensa: «Deu ser que no he entès com es fan les botes del senyor; Mikhaila deu saber-ho millor, no m'hi ficaré.»
 
-Mikhaïl va tallar el parell, va agafar el fil i va començar a cosir, no com per a botes —a dues puntes—, sinó a una punta, com es cusen les xinel·les.
+Mikhaila va tallar el parell, va agafar el fil i va començar a cosir, no com per a botes —a dues puntes—, sinó a una punta, com es cusen les xinel·les.
 
-La Matriona s'estranya, però tampoc no diu res. I Mikhaïl continua cosint. A l'hora de dinar, Semion s'alça, mira: del material del senyor, Mikhaïl ha cosit xinel·les!
+La Matriona s'estranya, però tampoc no diu res. I Mikhaila continua cosint. A l'hora de dinar, Semion s'alça, mira: del material del senyor, Mikhaila ha cosit xinel·les!
 
-Semion es queda petrificat. «Com és possible —pensa— que Mikhaïl, un any sencer, no hagi comès cap error, i ara faci una relliscada com aquesta? El senyor havia encarregat botes altes amb costura, i ell ha cosit xinel·les sense sola, ha malbaratat el material. Com me'n sortiré amb el senyor? Material com aquest no es troba!»
+Semion es queda petrificat. «Com és possible —pensa— que Mikhaila, un any sencer, no hagi comès cap error, i ara faci una relliscada com aquesta? El senyor havia encarregat botes altes amb costura, i ell ha cosit xinel·les sense sola, ha malbaratat el material. Com me'n sortiré amb el senyor? Material com aquest no es troba!»
 
-I diu a Mikhaïl:
+I diu a Mikhaila:
 
 —Què has fet, bon home? M'has matat! El senyor havia encarregat botes, i tu què has cosit?
 
-Tot just començava a renyar Mikhaïl, truquen a la porta amb estrèpit. Miren per la finestra: algú ha vingut a cavall, lliga el cavall. Obren: entra aquell mateix criat del senyor.
+Tot just començava a renyar Mikhaila, truquen a la porta amb estrèpit. Miren per la finestra: algú ha vingut a cavall, lliga el cavall. Obren: entra aquell mateix criat del senyor.
 
 —Hola!
 
@@ -1198,21 +1200,21 @@ Tot just començava a renyar Mikhaïl, truquen a la porta amb estrèpit. Miren p
 
 —Què passa? No calen les botes al senyor. El senyor ha passat a millor vida. No ha arribat a casa, ha mort al carruatge. La calessa arriba a casa, van a fer-lo baixar: havia caigut com un sac, ja rígid, mort. A dures penes l'han tret del carruatge. La senyora envia a dir: «Digues al sabater que el senyor ha estat a casa seva, que havia encarregat unes botes i havia deixat el material; doncs les botes no calen, que cusi xinel·les per al mort, com més de pressa millor, amb el mateix material. Espera que les cusi i porta-les.»
 
-Mikhaïl va agafar de la taula les retallades, les va enrotllar, va agafar les xinel·les ja fetes, les va picar l'una contra l'altra, les va eixugar amb el davantal i les va donar al noi. El noi va agafar les xinel·les.
+Mikhaila va agafar de la taula les retallades, les va enrotllar, va agafar les xinel·les ja fetes, les va picar l'una contra l'altra, les va eixugar amb el davantal i les va donar al noi. El noi va agafar les xinel·les.
 
 —Adéu, mestres! Bona hora!
 
 ## VIII
 
-Va passar un any més, i dos, i Mikhaïl ja vivia sis anys a casa de Semion. Vivia com sempre. No sortia, no parlava de més, i en tot el temps només havia somrigut dues vegades: una, quan la dona li va posar el sopar, i l'altra, davant el senyor. Semion no es cansava del seu treballador. I ja no li preguntava d'on era; només tenia por que se n'anés.
+Va passar un any més, i dos, i Mikhaila ja vivia sis anys a casa de Semion. Vivia com sempre. No sortia, no parlava de més, i en tot el temps només havia somrigut dues vegades: una, quan la dona li va posar el sopar, i l'altra, davant el senyor. Semion no es cansava del seu treballador. I ja no li preguntava d'on era; només tenia por que se n'anés.
 
-Un dia són a casa. La mestressa posa olles al forn, i els nens corren pels bancs, mirant per les finestres. Semion cus en una finestra i Mikhaïl clava un taló a l'altra.
+Un dia són a casa. La mestressa posa olles al forn, i els nens corren pels bancs, mirant per les finestres. Semion cus en una finestra i Mikhaila clava un taló a l'altra.
 
-Un nen corre pel banc cap a Mikhaïl, li posa l'espatlla al damunt i mira per la finestra.
+Un nen corre pel banc cap a Mikhaila, li posa l'espatlla al damunt i mira per la finestra.
 
-—Oncle Mikhaïl, mira, una senyora amb dues nenes, una d'elles coixa.
+—Oncle Mikhaila, mira, una senyora amb dues nenes, una d'elles coixa.
 
-Tan bon punt el nen ho diu, Mikhaïl deixa la feina, es gira cap a la finestra i mira al carrer.
+Tan bon punt el nen ho diu, Mikhaila deixa la feina, es gira cap a la finestra i mira al carrer.
 
 I Semion se'n sorprèn. Mai no mirava al carrer, i ara s'ha enganxat a la finestra, mirant alguna cosa. Semion mira també; veu: una dona va cap a casa seva, ben vestida, porta per les manetes dues nenes amb abriguets i mocadors. Les nenes són iguals com dues gotes d'aigua, impossible de distingir. Només una té la cama esquerra dolenta: camina coixejant.
 
@@ -1226,9 +1228,9 @@ La dona s'asseu a la taula. Les nenes se li aferren als genolls, intimidats per 
 
 —Voldria fer cosir sabatetes de pell a les nenes, per a la primavera.
 
-—Molt bé, es pot. No n'hem cosit mai de tan petites, però tot es pot fer. Amb costura de punt o al revés, amb tela. Mikhaïl és bon mestre.
+—Molt bé, es pot. No n'hem cosit mai de tan petites, però tot es pot fer. Amb costura de punt o al revés, amb tela. Mikhaila és bon mestre.
 
-Semion es gira cap a Mikhaïl i veu: ha deixat la feina, seu, no treu els ulls de les nenes.
+Semion es gira cap a Mikhaila i veu: ha deixat la feina, seu, no treu els ulls de les nenes.
 
 I Semion se'n sorprèn. Cert que són guapes —pensa—, morenes, grassonetes, galtaroses, i amb bons abrics i mocadors; però no entén per què les mira tant, com si les conegués.
 
@@ -1258,9 +1260,9 @@ La Matriona s'hi afegeix, vol saber de qui és la dona i de qui són les nenes.
 
 La dona es va animar i va explicar:
 
-—Fa uns sis anys, les pobres van quedar òrfenes en una mateixa setmana: el pare el van enterrar el dimarts, i la mare va morir el divendres. El pare era un pagès solitari que treballava al bosc. Li va caure un arbre al damunt, li va esclafar les entranyes. Tot just el van portar, ja era mort, i la dona, aquella mateixa setmana, va tenir bessones: aquestes nenes. Pobresa, soledat; la mare sola, sense cap vella, sense cap minyona. Sola va parir, sola va morir.
+—Fa uns sis anys, les pobres van quedar òrfenes en una mateixa setmana: el pare el van enterrar el dimarts, i la mare va morir el divendres. Les criatures es van quedar sense pare amb tres dies, i la mare no va viure ni un dia. Jo llavors vivia amb el meu home, de pagesos. Érem veïnes, pati amb pati. El pare era un pagès solitari que treballava al bosc. Li va caure un arbre al damunt, li va esclafar les entranyes. Tot just el van portar, ja era mort, i la dona, aquella mateixa setmana, va tenir bessones: aquestes nenes. Pobresa, soledat; la mare sola, sense cap vella, sense cap minyona. Sola va parir, sola va morir.
 
-L'endemà al matí vaig anar a visitar la veïna; entro a la isba i ella, pobreta, ja és freda. I com va morir, va caure sobre la nena. Aquesta, li va esclafar la cama. La gent va acudir, la van rentar, la van amortarçar, van fer la caixa i la van enterrar. Tot gràcies a la bona gent. Les nenes van quedar soles. On les posem? I jo era l'única dona del poble que alletava. El meu primer fill tenia vuit setmanes. Me les vaig quedar provisionalment. Els pagesos es van reunir, van pensar on posar les nenes, i em diuen: «Tu, Maria, queda-te-les de moment; ja ho veurem.» I jo vaig alletar la dreteta, però la malmesa no la volia alletar: no creia que visqués. Però vaig pensar: per què ha de patir una animeta d'àngel? Em va fer llàstima. Vaig començar a alletar-la, i així, un de meu i aquestes dues, tres amb el meu pit els vaig criar. Era jove, tenia forces, i bona alimentació. I Déu em va donar tanta llet que em rajava. N'alletava dues i la tercera esperava. Quan una es desengrapava, agafava la tercera. Déu va permetre que les criés, però el meu propi fill el vaig enterrar als dos anys. I Déu no em va donar més fills. Però la prosperitat va créixer. Ara vivim aquí, al molí del comerciant. Bon sou, bona vida. Però fills no en tenim. I com viuria jo sola, sense aquestes nenes? Com no les he d'estimar? Són la llum de la meva vida!
+L'endemà al matí vaig anar a visitar la veïna; entro a la isba i ella, pobreta, ja és freda. I com va morir, va caure sobre la nena. Aquesta, li va esclafar la cama. La gent va acudir, la van rentar, la van amortallar, van fer la caixa i la van enterrar. Tot gràcies a la bona gent. Les nenes van quedar soles. On les posem? I jo era l'única dona del poble que alletava. El meu primer fill tenia vuit setmanes. Me les vaig quedar de moment. Els pagesos es van reunir, van pensar on posar les nenes, i em diuen: «Tu, Maria, queda-te-les de moment; ja ho veurem.» I jo vaig alletar la dreteta, però la malmesa no la volia alletar: no creia que visqués. Però vaig pensar: per què ha de patir una animeta d'àngel? Em va fer llàstima. Vaig començar a alletar-la, i així, un de meu i aquestes dues, tres amb el meu pit els vaig criar. Era jove, tenia forces, i bona alimentació. I Déu em va donar tanta llet que em rajava. N'alletava dues i la tercera esperava. Quan una es desengrapava, agafava la tercera. Déu va permetre que les criés, però el meu propi fill el vaig enterrar als dos anys. I Déu no em va donar més fills. Però la prosperitat va créixer. Ara vivim aquí, al molí del comerciant. Bon sou, bona vida. Però fills no en tenim. I com viuria jo sola, sense aquestes nenes? Com no les he d'estimar? Són la llum de la meva vida!
 
 La dona va abraçar la nena coixa amb un braç i amb l'altra mà es va eixugar les llàgrimes de les galtes.
 
@@ -1268,27 +1270,27 @@ I la Matriona va sospirar i diu:
 
 —El refrany ho diu bé: sense pare ni mare es pot viure, però sense Déu no es pot.
 
-Van parlar així entre ells, la dona es va alçar per marxar; els mestres la van acompanyar a la porta i es van girar cap a Mikhaïl. I ell seu amb les mans plegades als genolls, mira amunt i somriu.
+Van parlar així entre ells, la dona es va alçar per marxar; els mestres la van acompanyar a la porta i es van girar cap a Mikhaila. I ell seu amb les mans plegades als genolls, mira amunt i somriu.
 
 ## X
 
-Semion s'hi acosta: «Què et passa, Mikhaïl?» Mikhaïl s'alça del banc, deixa la feina, es treu el davantal, fa una reverència als mestres i diu:
+S'hi acosta Semion: «Què et passa, Mikhaila?» Mikhaila s'alça del banc, deixa la feina, es treu el davantal, fa una reverència als mestres i diu:
 
 —Perdoneu, mestres. Déu m'ha perdonat. Perdoneu-me vosaltres també.
 
-I els mestres veuen que de Mikhaïl surt una llum. I Semion s'alça, fa una reverència a Mikhaïl i li diu:
+I els mestres veuen que de Mikhaila surt una llum. I Semion s'alça, fa una reverència a Mikhaila i li diu:
 
-—Veig, Mikhaïl, que no ets un home corrent, i no et puc retenir ni et puc preguntar. Però digues-me només una cosa: per què, quan et vaig trobar i et vaig portar a casa, eres fosc, i quan la dona et va posar el sopar, vas somriure i des d'aleshores et vas fer més clar? Després, quan el senyor va encarregar les botes, vas somriure per segona vegada i et vas fer encara més clar. I ara, quan la dona ha portat les nenes, has somrigut per tercera vegada i t'has il·luminat del tot. Digues-me, Mikhaïl, per què surts llum i per què has somrigut tres vegades.
+—Veig, Mikhaila, que no ets un home corrent, i no et puc retenir ni et puc preguntar. Però digues-me només una cosa: per què, quan et vaig trobar i et vaig portar a casa, eres fosc, i quan la dona et va posar el sopar, vas somriure i des d'aleshores et vas fer més clar? Després, quan el senyor va encarregar les botes, vas somriure per segona vegada i et vas fer encara més clar. I ara, quan la dona ha portat les nenes, has somrigut per tercera vegada i t'has il·luminat del tot. Digues-me, Mikhaila, per què surts llum i per què has somrigut tres vegades.
 
-I Mikhaïl va dir:
+I Mikhaila va dir:
 
 —Surto llum perquè estava castigat, i ara Déu m'ha perdonat. I he somrigut tres vegades perquè havia d'aprendre tres paraules de Déu. I les he apreses; una la vaig aprendre quan la teva dona va tenir pietat de mi, i per això vaig somriure la primera vegada. La segona la vaig aprendre quan el ric va encarregar les botes, i vaig somriure per segona vegada. I ara, quan he vist les nenes, he après la tercera i última paraula, i he somrigut per tercera vegada.
 
 I Semion va dir:
 
-—Digues-me, Mikhaïl, per què et va castigar Déu i quines són les tres paraules, perquè jo les sàpiga.
+—Digues-me, Mikhaila, per què et va castigar Déu i quines són les tres paraules, perquè jo les sàpiga.
 
-I Mikhaïl va dir:
+I Mikhaila va dir:
 
 —Déu em va castigar perquè vaig desobeir-lo. Jo era un àngel al cel i vaig desobeir Déu.
 
@@ -1334,9 +1336,9 @@ I quan Semion va tornar en si, la isba era com abans, i a dins no hi havia ning�
 
 ---
 
-# La candela
+# L'espelma
 
-Això passava en temps dels senyors. Hi havia senyors de tota mena. N'hi havia que recordaven Déu i la mort i tenien pietat dels homes, i n'hi havia que eren gossos, amb perdó. Però els pitjors caps eren els que havien sortit de serfs, els que del fang havien pujat a prínceps. I d'ells venia la vida més dura.
+Això passava en temps dels senyors. Hi havia senyors de tota mena. N'hi havia que recordaven Déu i la mort i tenien pietat dels homes, i n'hi havia que eren gossos, amb perdó. Però els pitjors caps eren els que havien sortit de serfs, els pujats del fang al rang. I d'ells venia la vida més dura.
 
 Un administrador com aquests es va instal·lar en una hisenda senyorial. Els pagesos feien corvea. Hi havia molta terra, i era bona; aigua, prats, boscos, de tot n'hi havia de sobres per al senyor i per als pagesos, però el senyor va posar d'administrador un criat seu d'una altra propietat.
 
@@ -1346,9 +1348,9 @@ De mica en mica, l'administrador va arribar a un punt que la gent li tenia por c
 
 Coses com aquestes passaven, que algú els eliminava; i d'aquest van començar a parlar els pagesos. Es reunien en algun racó i els més valents deien: «Fins quan aguantarem aquest malvat? Perdre'ns tots junts: matar-ne un de tal no és pecat!»
 
-Un dia es van reunir els pagesos al bosc abans de Pasqua florida: l'administrador els havia enviat a netejar el bosc del senyor. A l'hora de dinar, van començar a parlar.
+Un dia es van reunir els pagesos al bosc abans de la setmana de Pasqua: l'administrador els havia enviat a netejar el bosc del senyor. A l'hora de dinar, van començar a parlar.
 
-—Com hem de viure? —diuen. —Ens destruirà de soca-rel. Ens ha esgotat a treballar: ni de dia ni de nit no tenim descans, ni nosaltres ni les dones. I si alguna cosa no li agrada, et pica i t'escorxa. En Semion va morir de les pallisses. L'Anísim, va matar-lo als ceps. Què més hem d'esperar? Quan vingui aquest vespre i comenci a fer de les seves, només cal tombar-lo del cavall, etzibar-li un cop de destral, i s'ha acabat. L'enterrem i els caps s'amaguen dins l'aigua. Però una condició: tots a una, sense delatar-se.
+—Com hem de viure? —diuen. —Ens destruirà de soca-rel. Ens ha esgotat a treballar: ni de dia ni de nit no tenim descans, ni nosaltres ni les dones. I si alguna cosa no li agrada, et pica i t'escorxa. En Semion va morir de les pallisses. L'Anísim, va matar-lo als ceps. Què més hem d'esperar? Quan vingui aquest vespre i comenci a fer de les seves, només cal tombar-lo del cavall, etzibar-li un cop de destral, i s'ha acabat. L'enterrem i aquí no ha passat res. Però una condició: tots a una, sense delatar-se.
 
 Qui parlava era Vassili Minàiev. Era el que més ràbia tenia contra l'administrador. L'escorxava cada setmana i li havia pres la dona, se l'havia agafat de cuinera.
 
@@ -1362,7 +1364,7 @@ Al vespre van tornar a aplegar-se els pagesos, i en Vassili va dir:
 
 —Eh, gent! No sou homes, sou pardals. «Resistirem, resistirem», i quan arriba l'hora, tots sota l'ampit. Igual que els pardals contra l'esparver: «No ens rendirem, resistirem!» Però quan l'esparver ataca, tots a l'ortiga. I l'esparver agafa el que vol i se l'emporta. Surten els pardals: «Xip, xip!» I en falta un. «Qui falta? En Vanyka. Bah, s'ho mereixia.» Igual vosaltres. Que no ens rendim, doncs que no ens rendim! Quan ha agafat en Sídor, us havíeu d'haver aplegat i haver-ne acabat. Però en lloc d'això: «Resistirem, resistirem!» I quan ha vingut, tots al matollar.
 
-Van parlar-ne cada cop més, i els pagesos es van decidir del tot a matar l'administrador. La Setmana Santa, l'administrador va ordenar als pagesos que es preparessin per llaurar l'avena a la corvea el dia de Pasqua. Els pagesos se'n van sentir ofesos, i el Dissabte Sant es van reunir al pati del darrere d'en Vassili a deliberar.
+Van parlar-ne cada cop més, i els pagesos es van decidir del tot a matar l'administrador. La Setmana Santa, l'administrador va ordenar als pagesos que es preparessin per llaurar l'avena a la corvea la setmana de Pasqua. Els pagesos se'n van sentir ofesos, i durant la Setmana Santa es van reunir al pati del darrere d'en Vassili a deliberar.
 
 —Si ha oblidat Déu —diuen— i vol fer coses com aquesta, cal matar-lo de debò. Que ens perdem tots!
 
@@ -1372,15 +1374,15 @@ Va venir també en Piotr Mikheiev. Era un pagès pacífic, en Piotr, i no partic
 
 En Vassili s'hi va enfadar:
 
-—Sempre el mateix —diu—: que és pecat matar un home. Clar que és pecat, però quin home? Pecat és matar un home bo, però un gos com aquest, Déu mana matar-lo. Un gos rabiós s'ha de matar, per pietat de la gent. No matar-lo és pecat pitjor. Quanta gent farà malbé! I nosaltres, per més que patim, és pels altres. La gent ens ho agrairà. Deixa estar les baborderies, Mikheïtx. Què, potser serà menys pecat que tots anem a treballar el dia de Pasqua? Tu mateix no hi aniràs!
+—Sempre el mateix —diu—: que és pecat matar un home. Clar que és pecat, però quin home? Pecat és matar un home bo, però un gos com aquest, Déu mana matar-lo. Un gos rabiós s'ha de matar, per pietat de la gent. No matar-lo és pecat pitjor. Quanta gent farà malbé! I nosaltres, per més que patim, és pels altres. La gent ens ho agrairà. Deixa estar les bajanades, Mikheïtx. Què, potser serà menys pecat que tots anem a treballar el dia de Pasqua? Tu mateix no hi aniràs!
 
 I va parlar en Mikheïtx:
 
-—Per què no hi aniria? Si em manen, aniré a llaurar. No per a mi, sinó per servir. I Déu ja sap de qui és el pecat. Jo, germans, no parlo per mi. Si ens haguessin ensenyat a treure el mal amb el mal, la llei de Déu ens ho hauria manat; però ens han ensenyat una altra cosa. Si et poses a treure el mal, el mal entrarà en tu. Matar un home no és difícil, però la sang s'enganxa a l'ànima. Mates un home, penses que has eliminat el mal, però resulta que has posat dins teu un mal encara pitjor. Sotmet-te a la desgràcia, i la desgràcia se't sotmetrà.
+—Per què no hi aniria? Si em manen, aniré a llaurar. No per a mi. I Déu ja sap de qui és el pecat. Jo, germans, no parlo per mi. Si ens haguessin ensenyat a treure el mal amb el mal, la llei de Déu ens ho hauria manat; però ens han ensenyat una altra cosa. Si et poses a treure el mal, el mal entrarà en tu. Matar un home no és difícil, però la sang s'enganxa a l'ànima. Mates un home, penses que has eliminat el mal, però resulta que has posat dins teu un mal encara pitjor. Sotmet-te a la desgràcia, i la desgràcia se't sotmetrà.
 
 I els pagesos no es van posar d'acord: es van dividir d'opinions. Uns pensaven com en Vassili, d'altres estaven d'acord amb en Piotr, que calia no introduir el pecat sinó tenir paciència.
 
-Van celebrar el primer dia de Pasqua, el diumenge. Al vespre, l'alcalde i el sotsenyor arriben de la casa senyorial i diuen que Mikhaïl Semènytx, l'administrador, mana que l'endemà tots els pagesos surtin a llaurar l'avena a la corvea. L'alcalde va anar de casa en casa a donar l'ordre. Els pagesos van plorar, però no van gosar desobeir; al matí van sortir amb els arades i es van posar a llaurar. A l'església toquen per a la missa matinal, arreu la gent celebra la festa, però els pagesos llauren.
+Van celebrar el primer dia de Pasqua, el diumenge. Al vespre, l'alcalde amb l'escrivent arriben de la casa senyorial i diuen que Mikhaïl Semènytx, l'administrador, mana que l'endemà tots els pagesos surtin a llaurar l'avena a la corvea. L'alcalde amb l'escrivent van anar de casa en casa a donar l'ordre. Els pagesos van plorar, però no van gosar desobeir; al matí van sortir amb els arades i es van posar a llaurar. A l'església toquen per a la missa matinal, arreu la gent celebra la festa, però els pagesos llauren.
 
 L'administrador Mikhaïl Semènytx es va despertar tard, va fer una ronda per la hisenda; els de casa es van arreglar i vestir —la dona, la filla vídua, que havia vingut per la festa—; el treballador va enganxar el carretó, van anar a missa i van tornar; la treballadora va posar el samovar; l'administrador va venir, van beure te. Semènytx va beure te, va encendre la pipa i va cridar l'alcalde.
 
@@ -1392,7 +1394,7 @@ L'administrador Mikhaïl Semènytx es va despertar tard, va fer una ronda per la
 
 —Tots, jo els vaig col·locar.
 
-—Col·locar-los els has col·locat, però llauren? Vés-hi i mira; i digues que per a la tarda hi aniré jo, que vull que hagin llaurat una desiatina per cada dues soles, i que llauren bé! Si trobo un erm, no tindré en compte la festa!
+—Col·locar-los els has col·locat, però llauren? Vés-hi i mira; i digues que per a la tarda hi aniré jo, que vull que hagin llaurat una desiatina per cada dues arades, i que llauren bé! Si trobo un erm, no tindré en compte la festa!
 
 —Entès.
 
@@ -1430,7 +1432,7 @@ L'administrador seu de bon humor, eructa, repica les cordes i riu amb la cuinera
 
 —La terra es trenca bé?
 
-—Es desfà com roselles.
+—Es desfà com llavor de cascall.
 
 L'administrador calla.
 
@@ -1476,7 +1478,7 @@ L'alcalde no volia delatar els seus, però amb en Vassili tenia vella enemistat.
 
 —Què fa fàstic? No tinguis por de dir-ho.
 
-—Doncs diuen que se li rebengi la panxa i les entranyes se li escampin.
+—Doncs diuen que se li rebenti la panxa i les entranyes se li escampin.
 
 L'administrador es va alegrar, fins i tot va riure.
 
@@ -1484,7 +1486,7 @@ L'administrador es va alegrar, fins i tot va riure.
 
 —Ningú no ha dit res de bo; tots renyen, tots amenacen.
 
-—I en Petruixka Mikheiev, què diu? Ell, aquell brètol, també renega, suposo?
+—I en Petruixka Mikheiev, què diu? Ell, aquell merdós, també renega, suposo?
 
 —No, Mikhaïl Semènytx, en Piotr no renega.
 
@@ -1498,11 +1500,11 @@ L'administrador es va alegrar, fins i tot va riure.
 
 —Però què ha fet?
 
-—Una cosa molt estranya. M'hi acostava; ell llaura a la desiatina obliqua, al pujol de Turkin. M'hi acostava i sento que algú canta, entona prim, bonic; i a l'arada, entre les estepes, alguna cosa brilla.
+—Una cosa molt estranya. M'hi acostava; ell llaura a la desiatina obliqua, al pujol de Turkin. M'hi acostava i sento que algú canta, entona prim, bonic; i a l'arada, entre les manceres, alguna cosa brilla.
 
 —I bé?
 
-—Brilla com una flameta. M'acosto més, miro: una espelma de cera d'un copec, enganxada a la travessa, cremant, i el vent no l'apaga. Ell va amb la camisa nova, llaura i canta himnes de Pasqua. I quan gira i sacseja l'arada, l'espelma no s'apaga!
+—Brilla com una flameta. M'acosto més, miro: una espelma de cera de cinc copecs, enganxada a la travessa, cremant, i el vent no l'apaga. Ell va amb la camisa nova, llaura i canta himnes de Pasqua. I quan gira i sacseja l'arada, l'espelma no s'apaga!
 
 —I ha dit alguna cosa?
 
@@ -1510,7 +1512,7 @@ L'administrador es va alegrar, fins i tot va riure.
 
 —Li has dit alguna cosa?
 
-—Jo no, però s'han acostat uns pagesos i se'n reien: «Mira, en Mikheïtx no s'acabarà mai de descarregar el pecat de llaurar per la Pasqua florida.»
+—Jo no, però s'han acostat uns pagesos i se'n reien: «Mira, en Mikheïtx no s'acabarà mai de descarregar el pecat de llaurar a la setmana de Pasqua.»
 
 —I ell, què ha dit?
 
@@ -1538,7 +1540,7 @@ L'administrador va muntar a cavall i va cavalcar cap al camp. Va arribar a la so
 
 L'administrador va travessar tot el poble i va arribar a l'altre portal de sortida. El portal és tancat, i no pot baixar del cavall per obrir-lo. Va cridar perquè li obrissin, però no va trobar ningú. Va desmuntar, va obrir el portal, i des de dins del portal va intentar tornar a pujar. Va ficar el peu a l'estrep, es va alçar, va voler passar la cama per sobre la sella, però el cavall es va espantar d'un porc, va fer un bot cap a l'estacada, i l'home era pesat: no va encertar la sella, va caure de panxa sobre l'estacada. Hi havia un sol pal a l'estacada acabat en punta i més alt que els altres. I va caure-hi amb la panxa just a sobre. Li va perforar el ventre, va caure a terra.
 
-Els pagesos van arribar dels camps; els cavalls bufen, no volen entrar pel portal. Els pagesos miren: jeu bocaterrosa Mikhaïl Semènytx, braços oberts i els ulls vidriosos, i les entranyes s'han escampat per terra, i la sang fa un toll que la terra no pot empassar.
+Els pagesos van arribar dels camps; els cavalls bufen, no volen entrar pel portal. Els pagesos miren: jeu de panxa enlaire Mikhaïl Semènytx, braços oberts i els ulls vidriosos, i les entranyes s'han escampat per terra, i la sang fa un toll que la terra no pot empassar.
 
 Els pagesos es van espantar, van fer entrar els cavalls pels darreres; només en Piotr Mikheiev va baixar del cavall, es va acostar a l'administrador, va veure que era mort, li va tancar els ulls, va enganxar el carro, hi va carregar el cos mort amb el fill i el va portar a la casa senyorial.
 

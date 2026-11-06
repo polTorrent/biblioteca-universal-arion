@@ -1,0 +1,26 @@
+data: 2026-11-06
+puntuacio: 7.11/10
+supervisor: Avaluació sencera amb claude-opus-4-7 (subscripció Claude, avalua_obra_sencera.py)
+base_de_la_puntuacio: avaluació del text complet (fidelitat 7,0 · veu 7,0 · fluïdesa 7,3)
+
+dimensions:
+  fidelitat: 7.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.3/10
+
+correccions_aplicades:
+  - 93 correccions de la primera avaluació (castellanismes, símils populars, insults, inversions d'obertura, lèxic rural)
+  - 63 correccions de la segona tanda, amb dues omissions restituïdes del tot («De què viuen els homes» III i IX)
+  - 7 esmenes lèxiques finals (annexionaria, espaiositat, provisionalment, es van apariar, passat simple al cap. IV)
+  - Títol unificat a «L'espelma» al text, metadata i introducció
+
+millores_recomanades:
+  - Unificar tot el passat simple literari en perifràstic als capítols IV i VIII de «Quanta terra»
+  - Decidir si les rèpliques ucraïneses es deixen en transliteració amb nota (com fa Tolstoi)
+  - Marcar més oralitat als cotxers de «Tres morts» (contrast de classe)
+
+observacions:
+  - Cinc contes complets, en ordre, ràtio 1,285 dins l'interval dels altres capítols
+  - 0 marques [ERROR:; check_completesa sense desviacions ni omissions; pre_supervisio real_errors 0
+  - La nota és justa sobre el llindar (7) i no arriba al 7,5 intern de l'avaluador: val com a validació, no com a obra de referència
+  - Última re-avaluació pendent per límit de sessió de la subscripció (429); les 7 micro-correccions finals no s'hi van incloure
