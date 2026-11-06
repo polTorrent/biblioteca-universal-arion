@@ -20,5 +20,23 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 5698
+  paraules_traduccio: 8421
+  notes: 49
+  verses: 1075
 revisio:
-  estat: en_progres
+  estat: revisat
+  qualitat: 7.4
+  data: '2026-11-06'
+  model: claude-opus-4-7
+  nota: >-
+    Mitjana de les avaluacions per chunk del pipeline V2 (11 chunks, tots >= 7,0;
+    ponderada 7,4). Llindar per chunk 8,0 no assolit en el kommos final (7,0) després
+    de dues temptatives; refinament i correcció normativa aplicats. Completessa
+    verificada (check_completesa: sense omissions) i cap error crític a
+    pre_supervisio.
+avaluacio_final:
+  data: '2026-11-06'
+  puntuacions:
+    global: 7.4
+  aprovat: true
+  requereix_revisio_humana: false

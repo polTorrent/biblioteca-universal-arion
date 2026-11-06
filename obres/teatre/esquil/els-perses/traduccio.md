@@ -16,7 +16,7 @@ PERSES
 Cor
 
 Aquests som, d'entre els perses que han partit
-cap a la terra de Grècia, els que anomenen els Fidels,
+cap a la terra de Grècia, els que anomenen els Fidels,[1]
 guardians dels palaus opulents,
 rics en or. Per raó de l'edat
 5 ens va triar el mateix sobirà, el rei Xerxes,
@@ -31,12 +31,12 @@ ha partit, i l'Àsia clama pel seu jove rei,
 i ni un missatger ni un genet
 15 no arriba a la ciutat dels perses.
 Tots els qui van deixar Susa, Ecbàtana
-i el vell recinte de Císsia
+i el vell recinte de Císsia[2]
 han partit: uns a cavall,
 altres en naus, i a peu la infanteria,
 20 formant la massa compacta de la guerra.
 Hi van Amistres i Artafrenes,
-Megabates i Astaspes,
+Megabates i Astaspes,[3]
 capitosts dels perses,
 reis vassalls del Gran Rei,
 25 que es llancen endavant, caps d'un exèrcit immens,
@@ -85,9 +85,9 @@ tremolen pel temps que s'allarga.
 a la terra veïna de l'altra riba,
 travessant amb un rai lligat amb cordes de lli
 l'estret d'Hel·le,
-70 la filla d'Atamant,
+70 la filla d'Atamant,[4]
 i ha llançat al coll del mar,
-com un jou, un camí de mil claus.
+com un jou, un camí de mil claus.[5]
 
 [Antistrofa 1]
 I el capitost impetuós de l'Àsia populosa
@@ -97,7 +97,7 @@ per dues bandes, per terra amb la infanteria
 i per mar,
 confiat en caps ferms i durs,
 ell, home igual als déus,
-80 d'un llinatge nascut de l'or.
+80 d'un llinatge nascut de l'or.[6]
 
 [Estrofa 2]
 Té als ulls el blau fosc
@@ -116,7 +116,7 @@ Perquè l'exèrcit dels perses és irresistible,
 i el seu poble, de cor valerós.
 
 [Estrofa 3]
-Des d'antic, per voluntat dels déus,
+Des d'antic, per voluntat dels déus,[7]
 s'imposà la Moira,
 95 i ordenà als perses
 menar guerres que enderroquen torres,
@@ -190,15 +190,15 @@ de punta aguda ha triomfat?
 
 [150]
 Però vet aquí que avança, resplendent com una llum dels déus,
-la mare del rei,
-la meva reina: m'hi prosterno.
+la mare del rei,[8]
+la meva reina: m'hi prosterno.[9]
 I cal que tots l'adrecem
 amb paraules de salutació.
 
 [155]
 Oh sobirana excelsa de les perses de cintura fonda,
 mare venerable de Xerxes, salut, esposa de Darios!
-D'un déu dels perses vas ser companya de llit, i d'un déu ets també mare,
+D'un déu dels perses vas ser companya de llit, i d'un déu ets també mare,[10]
 si és que la sort divina d'antany no ha girat ara l'esquena a l'exèrcit.
 
 ATOSSA
@@ -256,7 +256,7 @@ l'aigua clara d'una font, amb la mà oferent
 em vaig acostar a l'altar: volia sacrificar una ofrena
 als déus que aparten els mals, a qui pertanyen aquests ritus.
 I vaig veure una àguila que fugia cap a l'altar
-de Febus. De por, em vaig quedar muda, amics.
+de Febus.[11] De por, em vaig quedar muda, amics.
 I després vaig veure un esparver que, a tota volada,
 s'hi llançava batent les ales i amb les urpes li arrencava
 les plomes del cap. I ella no feia res més que arraulir-se
@@ -265,7 +265,7 @@ i vosaltres, de sentir.
 
 Sabeu-ho bé: el meu fill,
 si triomfa, serà un home admirat;
-i si fracassa, no ha de retre comptes a la ciutat:
+i si fracassa, no ha de retre comptes a la ciutat:[12]
 si se salva, continuarà regnant sobre aquesta terra.
 
 COR
@@ -308,7 +308,7 @@ ATOSSA
 I què més tenen? Riquesa que basti a les seves cases?
 
 COR
-Tenen una font d'argent, un tresor de la terra.
+Tenen una font d'argent, un tresor de la terra.[13]
 
 ATOSSA
 Que potser lluiten amb arc i fletxes?
@@ -320,13 +320,13 @@ ATOSSA
 I qui és el pastor d'homes que els comanda i governa l'exèrcit?
 
 COR
-No es diuen esclaus ni súbdits de cap home.
+No es diuen esclaus ni súbdits de cap home.[14]
 
 ATOSSA
 Com podrien, doncs, resistir l'envestida d'homes enemics?
 
 COR
-Prou bé: van destruir el gran i bell exèrcit de Darios.
+Prou bé: van destruir el gran i bell exèrcit de Darios.[15]
 
 ATOSSA
 El que dius fa estremir els pares dels qui hi han anat.
@@ -376,7 +376,7 @@ contra la terra enemiga, la Hèl·lade.
 
 MISSATGER
 Són plenes de cadàvers, morts de mala mort,
-les costes de Salamina i tots els indrets veïns.
+les costes de Salamina[16] i tots els indrets veïns.
 
 COR
 [Antistrofa 2]
@@ -427,11 +427,11 @@ ATOSSA
 un dia blanc sorgit de la nit més negra.
 MISSATGER
 Artembares, cap de deu mil genets,
-ara és batut contra la costa aspra de Silènia.
-I el quiliarca Dadaces, ferit per la llança,
+ara és batut contra la costa aspra de Silènia.[17]
+I el quiliarca[18] Dadaces, ferit per la llança,
 305 va saltar de la nau amb un bot lleuger.
 Tenagó, el més valent dels bactris, de llinatge pur,
-ara habita l'illa d'Àiax batuda per la mar.
+ara habita l'illa d'Àiax[19] batuda per la mar.
 Lileu, Arsames i Argestes, el tercer,
 entorn de l'illa on s'arreceren els coloms,
 310 rodolaven i topaven contra la terra dura.
@@ -450,7 +450,7 @@ que ha dut el dol a Sardes, i Seisames el misi, jauen morts.
 I Tàribis, cap de dues-centes cinquanta naus,
 de llinatge lirneu, home de bella presència,
 325 jau mort, el dissortat, d'una mort ben poc feliç.
-I Siènnesi, el primer en coratge,
+I Siènnesi,[20] el primer en coratge,
 cap dels cilicis, que tot sol va donar
 als enemics la feina més dura, va morir amb glòria.
 Això és el que ara recordo dels capitosts:
@@ -466,7 +466,7 @@ MISSATGER
 Sàpigues-ho bé: si només hagués comptat el nombre,
 el bàrbar hauria vençut amb les seves naus. Els grecs
 en tenien, en total, tres-centes,
-340 i a banda encara deu de selectes.
+340 i a banda encara deu de selectes.[21]
 Xerxes, ho sé ben bé, en menava un miler,
 i les que sobresortien per la seva rapidesa
 eren dues-centes set: aquest és el compte.
@@ -485,7 +485,7 @@ o el meu fill, ufanós pel nombre de naus?
 MISSATGER
 Qui va començar tota la desgràcia, senyora,
 va ser un esperit venjador o un dèmon maligne vingut no se sap d'on.
-355 Un home grec, arribat del camp dels atenesos,
+355 Un home grec, arribat del camp dels atenesos,[22]
 va dir al teu fill Xerxes això:
 que, així que caigués la fosca de la nit negra,
 els grecs no s'hi quedarien, sinó que saltarien
@@ -524,7 +524,7 @@ ressonà amb cant de bon averany, i alhora,
 390 agut, l'eco de la roca de l'illa
 li tornà el crit. L'espant es va apoderar de tots els bàrbars,
 burlats en els seus càlculs: perquè no pas per fugir
-entonaven llavors els grecs el peà solemne,
+entonaven llavors els grecs el peà[23] solemne,
 sinó llançant-se al combat amb audàcia valerosa.
 395 La trompeta, amb el seu bram, ho abrandava tot.
 De seguida, amb l'embat acompassat dels rems remorosos,
@@ -589,7 +589,7 @@ ATOSSA
 445 Ai de mi, quina desgràcia més cruel, amics!
 I de quina mort dius que han perit?
 
-MISSATGER. Hi ha una illa davant la costa de Salamina,
+MISSATGER. Hi ha una illa davant la costa de Salamina,[24]
 petita, de mal ancoratge per a les naus, on Pan, amic de les danses,
 es passeja per la vora del mar.
 450 Allà els envià perquè, quan els enemics, perdudes les naus,
@@ -609,7 +609,7 @@ els colpejaren, esquarteraren com carn aquells desgraciats,
 fins que els arrencaren la vida a tots.
 465 I Xerxes esclatà en plors en veure l'abisme de mals:
 tenia un lloc des d'on dominava tot l'exèrcit,
-un alt turó a tocar de l'alta mar.
+un alt turó a tocar de l'alta mar.[25]
 Esquinçant-se els vestits i gemegant amb un crit agut,
 va donar tot seguit l'ordre a l'exèrcit de terra
 470 i es va llançar a una fuga desordenada. Aquesta és la desgràcia
@@ -644,7 +644,7 @@ dels macedonis, fins al gual de l'Axios,
 als canyars palustres de Bolbe, al mont Pangeu,
 495 a la terra edònia. Aquella nit un déu
 va desfermar un hivern fora de temps i va glaçar
-tot el corrent del sagrat Estrimó. Qui abans
+tot el corrent del sagrat Estrimó.[26] Qui abans
 no tenia els déus per res, llavors els pregava
 amb súpliques, prosternat davant la terra i el cel.
 500 Quan l'exèrcit va acabar les seves moltes invocacions,
@@ -675,7 +675,7 @@ amb quina claredat em vas mostrar els mals!
 Tanmateix, ja que la vostra paraula ho va decidir així,
 primer vull pregar als déus;
 després, com a ofrena a la Terra i als morts,
-tornaré portant de casa meva el pèlanos.
+tornaré portant de casa meva el pèlanos.[27]
 525 Sé prou bé que és per a coses ja consumades,
 però potser en el futur ens arribarà res millor.
 I vosaltres, davant del que ha passat,
@@ -728,7 +728,7 @@ i els camins glaçats d'hivern.
 [estr. 2]
 I els qui van caure primer, feu!,
 atrapats per la força, eé!,
-570 vora les ribes de Cicreu, oà!,
+570 vora les ribes de Cicreu,[28] oà!,
 són arrossegats. Gemega i rosega't
 de dolor, crida ben fort
 els dolors que arriben al cel, oà!
@@ -783,7 +783,7 @@ la llet blanca, dolça de beure, d'una vaca pura;
 la mel lluent, destil·lada per l'obrera de les flors;
 l'aigua que regalima d'una font verge;
 i aquest beuratge pur, nascut d'una mare salvatge,
-la joia d'una vinya antiga.
+la joia d'una vinya antiga.[29]
 Aquí hi ha també el fruit olorós
 de l'olivera rossa, sempre verda de fullatge,
 i flors trenades, filles de la terra que tot ho dona.
@@ -827,7 +827,7 @@ Estimat és l'home, estimat el túmul:
 estimada és l'índole que hi jeu colgada.
 Aidoneu, tu que fas tornar les ànimes,
 deixa'l pujar, Aidoneu,
-el diví sobirà, Darian!
+el diví sobirà, Darian![31]
 Eé!
 
 [antistrofa β]
@@ -839,9 +839,9 @@ ho era, perquè menava bé l'exèrcit.
 Eé!
 
 [estrofa γ]
-Balèn, antic balèn,
+Balèn, antic balèn,[30]
 vine, arriba! Puja al cim més alt del túmul,
-alça la sandàlia tenyida de safrà,
+alça la sandàlia tenyida de safrà,[32]
 fes lluir la cimera
 de la tiara reial!
 Vine, pare sense culpa, Darian, oi!
@@ -860,7 +860,7 @@ Vine, pare sense culpa, Darian, oi!
 Aiai, aiai!
 Oh tu, que en morir vas fer plorar tant els teus,
 †per què, poderós, poderós,
-aquesta doble errada, digna de plany, per a la teva terra?†
+aquesta doble errada, digna de plany, per a la teva terra?†[33]
 Per a aquesta terra s'han perdut
 totes les naus de tres rengles de rems:
 naus, ja no naus, ja no naus!
@@ -937,7 +937,7 @@ ATOSSA
 Amb enginys va junyir l'estret d'Hel·le, per obrir-se pas.
 
 DARIOS
-I fins a això va arribar, a tancar el gran Bòsfor?
+I fins a això va arribar, a tancar el gran Bòsfor?[34]
 
 ATOSSA
 Així és: algun dimoni li devia trastocar el judici.
@@ -975,7 +975,7 @@ Diuen que Xerxes, tot sol, abandonat, amb pocs homes...
 DARIOS
 I com va acabar, i on? Hi ha cap esperança de salvació?
 
-ATOSSA... va arribar, content de salvar-se, al pont que uneix les dues terres.
+ATOSSA. Va arribar, content de salvar-se, al pont que uneix les dues terres.
 
 DARIOS
 I és cert que s'ha salvat i ha tornat a aquest continent?
@@ -992,7 +992,7 @@ Ara sembla que s'ha obert una font de mals per a tots els meus.
 El meu fill, sense entendre-ho, ho ha fet amb audàcia de jove:
 ell, que va creure que contindria amb cadenes, com un esclau,
 l'Hel·lespont sagrat que flueix, el Bòsfor, corrent d'un déu;
-que va transformar el pas, el va encerclar amb grillons forjats a martell
+que va transformar el pas, el va encerclar amb grillons forjats a martell[35]
 i va obrir un camí immens per a un exèrcit immens.
 Mortal com era, es pensava, insensat,
 que dominaria tots els déus, i fins i tot Posidó. Com negar
@@ -1015,7 +1015,7 @@ que hagi buidat i abatut aquesta ciutat de Susa
 des que Zeus sobirà ens va concedir aquest honor:
 que un sol home governés tota l'Àsia, nodridora de ramats,
 empunyant el ceptre que la dirigeix.
-Un mede va ser, primer de tots, el cap de l'exèrcit;
+Un mede va ser, primer de tots, el cap de l'exèrcit;[36]
 un altre, fill d'aquell, va dur a terme l'obra,
 perquè el seny li governava el cor com un timó.
 El tercer després d'ell va ser Cir, home afortunat,
@@ -1025,11 +1025,11 @@ i va sotmetre per la força la Jònia sencera.
 
 perquè el déu no el va odiar, de tan assenyat com era.
 El fill de Ciros, el quart, va menar l'exèrcit.
-Cinquè va regnar Mardos, vergonya per a la pàtria
+Cinquè va regnar Mardos,[37] vergonya per a la pàtria
 775 i per al tron antic. A aquest, amb astúcia,
 el noble Artafrenes el va matar dins palau,
 amb uns amics a qui pertocava fer-ho.
-[Sisè fou Màrafis, i setè, Artafrenes.]
+[Sisè fou Màrafis, i setè, Artafrenes.][38]
 I jo vaig obtenir la sort que desitjava,
 780 i vaig fer moltes campanyes amb un gran exèrcit;
 però no vaig fer caure sobre la ciutat un mal tan gran.
@@ -1077,14 +1077,14 @@ grat adob per a la terra dels beocis.
 Allà els espera sofrir el més alt dels mals,
 paga de la desmesura[T] i dels pensaments impius.
 Perquè, en arribar a la terra grega, no van tenir cap escrúpol
-810 a despullar les imatges dels déus ni a cremar els temples.
+810 a despullar les imatges dels déus ni a cremar els temples.[40]
 Els altars han desaparegut, i els santuaris dels déus,
 arrencats de soca-rel, jeuen capgirats, enderrocats dels fonaments.
 Per això, com que han obrat el mal, no en sofreixen menys,
 i encara n'han de sofrir més. La font dels mals
 815 no s'ha estroncat: encara brolla.
 Tan gran serà l'ofrena de sang degollada
-a la terra de Platea, sota la llança dòrica!
+a la terra de Platea, sota la llança dòrica![39]
 I els munts de morts, fins a la tercera generació,
 diran sense veu als ulls dels mortals
 820 que qui és mortal no ha de pensar per damunt de la seva mesura.
@@ -1125,25 +1125,24 @@ Però hi aniré, i amb ornaments de palau
 Que en la desgràcia no trairem el que més estimem.
 
 COR
-[]estr. α. Oh, déus! Quina vida tan gran i tan bona,
+[ESTROFA 1] Oh, déus! Quina vida tan gran i tan bona,
 de ciutat ben regida, vam tenir la sort de viure
 quan el vell rei,
 855 que a tot bastava, net de mal,
 invencible,
 Darios, igual als déus, governava la terra!
-[]ant. α. Primer, mostràvem exèrcits gloriosos,
+[ANTISTROFA 1] Primer, mostràvem exèrcits gloriosos,
 i les lleis, fermes com torres,
 860 ho regien tot;
-i <els homes> tornaven de les guerres
+i <els homes>[41] tornaven de les guerres
 a casa, sense fatiga ni dany,
 plens de fortuna.
-[]estr.
 
 [ESTROFA 2]
 I quantes ciutats va prendre sense haver travessat
-865 el pas del riu Halis,
+865 el pas del riu Halis,[42]
 sense moure's de la seva llar!
-Com les ciutats aqueloides que voregen
+Com les ciutats aqueloides[43] que voregen
 el golf de l'Estrimó,
 870 veïnes dels poblats tracis.
 
@@ -1173,7 +1172,7 @@ i Rodes i Cnidos,
 i les ciutats de Xipre, Pafos,
 i Soli, i Salamina,
 895 la metròpoli de la qual
-és avui causa d'aquests gemecs.
+és avui causa d'aquests gemecs.[44]
 
 [EPODE]
 I les ciutats riques i plenes d'homes
@@ -1229,7 +1228,7 @@ COR
 935 Per rebre't en el teu retorn,
 et llançaré el crit de mal averany,
 el lament de cant funest
-del plorador mariandí;
+del plorador mariandí;[45]
 el llançaré, el llançaré,
 940 aquest clam ple de llàgrimes.
 
@@ -1250,7 +1249,7 @@ el gemec ple de llàgrimes.
 XERXES
 [ESTROFA 2]
 950 Ens els ha arrabassat, ens els ha arrabassat
-l'Ares dels jonis, cuirassat de naus,
+l'Ares dels jonis,[46] cuirassat de naus,
 que va decantar la victòria a l'altre bàndol
 quan segà la plana nocturna del mar
 i la riba malaurada.
@@ -1290,10 +1289,10 @@ eé, eé, desgraciats, es debaten agonitzants a la platja.
 
 COR
 I també vas deixar allà el persa,
-el teu ull fidel, que tot ho veia,
+el teu ull fidel, que tot ho veia,[47]
 980 el qui comptava els homes a milers i milers,
 Alpistos, el fill de Batanoc,
-* * * *
+* * * *[48]
 el de Sesames, fill de Megabates?
 I Partos, i el gran Ebares,
 també els vas deixar, els vas deixar?
@@ -1323,6 +1322,199 @@ seguint-te al darrere.
 XERXES
 [ESTROFA 4]
 Ja no hi són, els qui menaven l'exèrcit.
+
+COR. Se n'han anat, ai!, sense nom ni glòria.
+
+XERXES
+I, iè! Iò, iò!
+
+COR
+1005 Iò, iò, oh déus!
+Un mal que ningú no esperava
+ens heu enviat, un mal ben visible,
+tal com només Ate el sap mirar!
+
+[ANTISTROFA 4]
+XERXES. Ens ha ferit una sort que durarà tota la vida!
+
+COR. Ens ha ferit: és ben clar.
+
+XERXES
+1010 Un dolor nou, un dolor nou, dolor, dolor!
+
+COR. Ens vam topar amb els mariners jonis,
+i la sort no ens va acompanyar.
+Ah, el poble persa, desgraciat a la guerra!
+
+[ESTROFA 5]
+XERXES
+Com no? Un exèrcit tan gran
+1015 he perdut, desgraciat de mi!
+
+COR
+Què no s'ha perdut? Ha caigut del tot el poder dels perses.
+
+XERXES
+Veus el poc que queda del meu seguici?
+
+COR. Ho veig, ho veig.
+
+XERXES
+1020 I aquest buirac...
+
+COR
+Què és això que dius que has salvat?
+
+XERXES. Aquest tresor per als dards?
+
+COR
+Poca cosa, de tant com hi havia.
+
+XERXES. M'he quedat sense ningú que m'ajudi.
+
+COR
+1025 El poble joni no fuig de la llança.
+
+[ANTISTROFA 5]
+XERXES
+És un poble ardit. I jo vaig veure
+una desgràcia que ningú no esperava.
+
+COR
+Vols dir la flota que es va girar en fuga?
+
+XERXES
+1030 Davant d'aquella desgràcia em vaig estripar el vestit.
+
+COR
+Papai, papai!
+
+XERXES
+I més que papai, molt més.
+
+COR
+Perquè són dobles, i triples...
+
+XERXES. Les penes; i per als enemics, alegries.
+
+COR
+1035 I el nostre poder, escapçat...
+
+XERXES
+Estic nu, sense escorta.
+
+COR. Per la ruïna marina dels nostres.
+
+[ESTROFA 6]
+XERXES
+Banya, banya en plors la desgràcia. I vés cap a palau.
+
+COR
+Aiai, aiai! Dolor, dolor!
+
+XERXES
+1040 Crida ara i fes-me ressò.
+
+COR
+Trist present, mal sobre mal, per a uns malaurats.
+
+XERXES
+Gemega i uneix el teu cant al meu.
+
+COR
+Otototoi!
+Feixuga és aquesta desgràcia!
+1045 Ai, també això em fa molt de mal!
+
+[Antístrofa 6a]
+XERXES
+Rema, rema amb els braços, i gemega per mi.
+
+COR
+Ja ploro, desfet en lament.
+
+XERXES
+Crida ara i fes-me ressò.
+
+COR
+Això em correspon, senyor.
+
+XERXES
+1050 Alça ara la veu en planys.
+
+COR
+Otototoi!
+I s'hi barrejarà, ai!, el cop negre,
+el cop que fa gemegar.
+
+[Estrofa 7a]
+XERXES
+Colpeja't el pit i fes el crit misi.[49]
+
+COR
+1055 Pena, pena!
+
+XERXES
+I arrenca't els pèls blancs de la barba.
+
+COR
+Ben fort, ben fort, amb un gran plany.
+
+XERXES
+I crida ben agut.
+
+COR
+També això ho faré.
+
+[Antístrofa 7a]
+XERXES
+1060 Esquinça't el plec del vestit amb la punta dels dits.
+
+COR
+Pena, pena!
+
+XERXES
+I arrenca't els cabells, i plora per l'exèrcit.
+
+COR
+Ben fort, ben fort, amb un gran plany.
+
+XERXES
+I banya't els ulls.
+
+COR
+1065 Ja els tinc amarats.
+
+[EPODE]
+XERXES
+Crida ara i fes-me ressò.
+
+COR
+Oi, oi!
+
+XERXES
+Vés cap a palau entre gemecs.
+
+COR
+1070 Iò, iò! [Terra de Pèrsia, ara tan feixuga de trepitjar!]
+
+XERXES
+Que s'alci el plany per tota la ciutat!
+
+COR
+Que s'alci el plany, sí, sí!
+
+XERXES
+Ploreu, vosaltres, de pas delicat!
+
+COR
+Iò, iò! Terra de Pèrsia, ara tan feixuga de trepitjar!
+
+XERXES
+I, iè! Morts en les naus de tres rengles,
+1075 iè, iè!, morts en les barques.
+
+COR. T'acompanyaré amb planys de so dolorós.
 
 ---
 
