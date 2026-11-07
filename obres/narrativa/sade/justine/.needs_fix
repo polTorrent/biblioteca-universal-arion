@@ -1,28 +1,26 @@
 # Justine o els Infortunis de la Virtut — traducció en curs (aturada pel límit de sessió)
 
-**estat:** CRÍTIC (la traducció cobreix l'inici de la novel·la; no es pot publicar)
+**estat:** CRÍTIC (la traducció cobreix només la primera quarta part; no es pot publicar)
 **data:** 2026-11-07
-**detector:** execució del pipeline (2026-11-07 00:01–01:09) + lectura de l'estat
+**detector:** execució del pipeline (represa 05:00–05:37) + lectura de l'estat
 
 ## Evidència
 
-- Represa del pipeline engegada amb èxit: investigació, glossari, chunking (319 chunks)
-  i traducció fins al **chunk 32**. Qualitat mitjana dels chunks fets: **7,8/10**.
-- A 00:56 aproximadament el CLI de Claude ha retornat `429 usage_limit_reached`
-  («You've hit your session limit · resets 4am (Europe/Madrid)»). Els 286 chunks
-  restants han fallat en cadena i el pipeline ha fusionat igualment: **26/319 chunks
-  aprovats**, 10.863 paraules de traducció sobre 113.766 de l'original (~9,6 %).
-- `traduccio.md` s'atura de cop a mitja escena (la proposició dels quatre bandits a
-  la Dubois); no hi ha cap `[ERROR:` dins del fitxer, però el text queda tallat.
-- La fase d'anotació tampoc no s'ha pogut executar (mateix 429). El pipeline diu
-  «completat» i «validació final no superada»: **no és una obra acabada**.
-- L'estat i la caché sí que són coherents: `.pipeline_state.json` amb 32 chunks
-  completats i 319 empremtes; `.chunks_traduïts.json` amb les traduccions desades.
+- Represa engegada amb l'estat existent (32 chunks): s'han completat **45 chunks més**
+  fins al chunk 77 de 319. Qualitat mitjana dels chunks fets: **7,8/10**.
+- A 05:37 el CLI de Claude ha tornat `429 usage_limit_reached` («You've hit your
+  session limit · resets 9am (Europe/Madrid)»). Els 242 chunks restants han fallat en
+  cadena en pocs segons i el pipeline ha fusionat igualment: **77/319 chunks**, 26.727
+  paraules de traducció sobre 113.766 de l'original (~24 %).
+- La fase d'anotació no s'ha pogut executar (mateix 429); no hi ha avaluació
+  dimensional. El pipeline diu «completada»: **no és una obra acabada**.
+- L'estat i la caché són coherents: `.pipeline_state.json` amb 77 completats i 319
+  empremtes; `.chunks_traduïts.json` amb les traduccions desades.
 
 ## Proposta
 
-1. **Esperar el reset de la subscripció (04:00).** No cal fer res més: el pipeline
-   reprèn sol els chunks pendents en tornar-lo a llançar sobre la mateixa obra.
+1. **Esperar el reset de la subscripció (09:00).** El pipeline reprèn sol els chunks
+   pendents en tornar-lo a llançar sobre la mateixa obra.
 2. Comandes de represa (rutes absolutes, PATH del CLI):
 
    ```
@@ -36,4 +34,3 @@
 3. En acabar de veritat (319/319 + anotació): `check_completesa.py`,
    `pre_supervisio.py --no-llm`, avaluació dimensional ≥ 7/10 i, si passa,
    `.validated` + actualització d'estadístiques a `metadata.yml`.
-4. Còpia del text anterior a l'execució: `/tmp/traduccio.1794006062.bak`.
