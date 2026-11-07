@@ -13,18 +13,18 @@ obra:
     sobre virtut i vici a través de les desgràcies de Justine.
   font_original: https://fr.wikisource.org/wiki/Justine_ou_les_Malheurs_de_la_vertu
   estadistiques:
-    paraules_traduccio: 26727
+    paraules_traduccio: 71924
 seccions: 3
 estadistiques:
   paraules_original: 113766
-  paraules_traduccio: 26727
+  paraules_traduccio: 71924
   notes: 10
   termes_glossari: 16
 revisio:
   estat: incomplet
   data_revisio: '2026-11-07'
   qualitat: 0.0
-  nota: "Traducció parcial (77/319 chunks, ~24 %); aturada pel límit de sessió del CLI. Vegeu .needs_fix."
+  nota: "Traducció parcial (217/319 chunks, ~63 %); aturada pel límit de sessió del CLI (429, reset 00:00). Vegeu .needs_fix."
 avaluacio_final:
   data: '2026-03-17T03:43:06.638786'
   puntuacions:
