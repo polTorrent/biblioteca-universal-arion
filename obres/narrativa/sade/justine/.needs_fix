@@ -1,27 +1,39 @@
-# Justine o els Infortunis de la Virtut — traducció incompleta
+# Justine o els Infortunis de la Virtut — traducció en curs (aturada pel límit de sessió)
 
-**estat:** CRÍTIC (la traducció s'atura a l'inici de la narració; no es pot publicar)
-**data:** 2026-11-04
-**detector:** `pre_supervisio.py --json --no-llm` + lectura del final del fitxer
+**estat:** CRÍTIC (la traducció cobreix l'inici de la novel·la; no es pot publicar)
+**data:** 2026-11-07
+**detector:** execució del pipeline (2026-11-07 00:01–01:09) + lectura de l'estat
 
 ## Evidència
 
-- Cobertura **10,5 %**: 11.955 paraules de traducció contra 113.766 de l'`original.md`;
-  551 línies de `traduccio.md`.
-- La traducció arriba fins a la presentació de Juliette i Justine i la marxa del
-  convent i **s'atura just on comença el relat de Justine** («…i les seves joies el
-  consolen dels falsos esclats de l'enginy.»). Tota la novel·la queda per traduir.
-- El detector marca a més un `Placeholder trobat: '...'`.
-- `metadata.yml` diu `estat: revisat`, `qualitat: 0.0`, i `paraules_traduccio: 9592`
-  (menys de les 11.955 reals: estadística esvaïda).
-- No hi ha `.pipeline_state.json`; la caché `.chunks_traduïts.json` només té 29 chunks
-  i sense estat una re-execució reescriu el fitxer sencer.
+- Represa del pipeline engegada amb èxit: investigació, glossari, chunking (319 chunks)
+  i traducció fins al **chunk 32**. Qualitat mitjana dels chunks fets: **7,8/10**.
+- A 00:56 aproximadament el CLI de Claude ha retornat `429 usage_limit_reached`
+  («You've hit your session limit · resets 4am (Europe/Madrid)»). Els 286 chunks
+  restants han fallat en cadena i el pipeline ha fusionat igualment: **26/319 chunks
+  aprovats**, 10.863 paraules de traducció sobre 113.766 de l'original (~9,6 %).
+- `traduccio.md` s'atura de cop a mitja escena (la proposició dels quatre bandits a
+  la Dubois); no hi ha cap `[ERROR:` dins del fitxer, però el text queda tallat.
+- La fase d'anotació tampoc no s'ha pogut executar (mateix 429). El pipeline diu
+  «completat» i «validació final no superada»: **no és una obra acabada**.
+- L'estat i la caché sí que són coherents: `.pipeline_state.json` amb 32 chunks
+  completats i 319 empremtes; `.chunks_traduïts.json` amb les traduccions desades.
 
 ## Proposta
 
-1. Amb l'autenticació de Claude restablerta (`claude auth status` → `loggedIn: true`),
-   retraduir l'obra **sencera** amb sonnet (narrativa, subscripció, cost €0).
-   Còpia del fragment actual: `/tmp/justine.traduccio.1793829788.bak`.
-2. Mantenir `glossari.yml`, `notes.md`, `bibliografia.md` i `introduccio.md`.
-3. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm`, eliminar el
-   placeholder i actualitzar `metadata.yml` (estat, qualitat, estadístiques).
+1. **Esperar el reset de la subscripció (04:00).** No cal fer res més: el pipeline
+   reprèn sol els chunks pendents en tornar-lo a llançar sobre la mateixa obra.
+2. Comandes de represa (rutes absolutes, PATH del CLI):
+
+   ```
+   export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"
+   /usr/bin/python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py \
+     /home/jo/biblioteca-universal-arion/obres/narrativa/sade/justine
+   ```
+
+   Si la fragmentació nou no coincideix amb les empremtes desades, el pipeline
+   descarta la caché i retradueix (comportament correcte, no cal intervenir).
+3. En acabar de veritat (319/319 + anotació): `check_completesa.py`,
+   `pre_supervisio.py --no-llm`, avaluació dimensional ≥ 7/10 i, si passa,
+   `.validated` + actualització d'estadístiques a `metadata.yml`.
+4. Còpia del text anterior a l'execució: `/tmp/traduccio.1794006062.bak`.
