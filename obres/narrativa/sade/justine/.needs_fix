@@ -1,25 +1,25 @@
-# Justine o els Infortunis de la Virtut — traducció en curs (aturada pel límit de sessió)
+# Justine o els Infortunis de la Virtut — traducció en curs (aturada pel límit de subscripció)
 
-**estat:** CRÍTIC (la traducció cobreix només la primera quarta part; no es pot publicar)
+**estat:** CRÍTIC (171 de 319 chunks, ~53 % del text; no es pot publicar)
 **data:** 2026-11-07
-**detector:** execució del pipeline (represa 05:00–05:37) + lectura de l'estat
+**detector:** execució del pipeline (represa 14:00–15:41) + lectura de l'estat
 
 ## Evidència
 
-- Represa engegada amb l'estat existent (32 chunks): s'han completat **45 chunks més**
-  fins al chunk 77 de 319. Qualitat mitjana dels chunks fets: **7,8/10**.
-- A 05:37 el CLI de Claude ha tornat `429 usage_limit_reached` («You've hit your
-  session limit · resets 9am (Europe/Madrid)»). Els 242 chunks restants han fallat en
-  cadena en pocs segons i el pipeline ha fusionat igualment: **77/319 chunks**, 26.727
-  paraules de traducció sobre 113.766 de l'original (~24 %).
-- La fase d'anotació no s'ha pogut executar (mateix 429); no hi ha avaluació
-  dimensional. El pipeline diu «completada»: **no és una obra acabada**.
-- L'estat i la caché són coherents: `.pipeline_state.json` amb 77 completats i 319
-  empremtes; `.chunks_traduïts.json` amb les traduccions desades.
+- Les represes de 00:00, 05:00, 10:00 i 14:00 han anat avançant i desant estat i
+  caché; en aquesta darrera s'han afegit **44 chunks** (127 → 171 de 319).
+- Qualitat mitjana dels chunks fets en aquesta execució: **8,0/10**; cap bloc
+  `[ERROR:` dins `traduccio.md`. Ràtio de longitud coherent.
+- A 15:41 el CLI ha tornat `429 usage_limit_reached` («resets 7pm Europe/Madrid»):
+  els 148 chunks restants fallen en cadena en pocs segons i el pipeline fusiona
+  igualment. La fase d'anotació tampoc no s'ha executat: **no hi ha avaluació
+  dimensional ni obra acabada**, tot i que el log digui «completada».
+- L'estat és coherent: `.pipeline_state.json` amb 171 completats i 319 empremtes,
+  `.chunks_traduïts.json` amb les traduccions desades.
 
 ## Proposta
 
-1. **Esperar el reset de la subscripció (09:00).** El pipeline reprèn sol els chunks
+1. **Esperar el reset de la subscripció (19:00).** El pipeline reprèn sol els chunks
    pendents en tornar-lo a llançar sobre la mateixa obra.
 2. Comandes de represa (rutes absolutes, PATH del CLI):
 
@@ -29,8 +29,6 @@
      /home/jo/biblioteca-universal-arion/obres/narrativa/sade/justine
    ```
 
-   Si la fragmentació nou no coincideix amb les empremtes desades, el pipeline
-   descarta la caché i retradueix (comportament correcte, no cal intervenir).
 3. En acabar de veritat (319/319 + anotació): `check_completesa.py`,
    `pre_supervisio.py --no-llm`, avaluació dimensional ≥ 7/10 i, si passa,
    `.validated` + actualització d'estadístiques a `metadata.yml`.
