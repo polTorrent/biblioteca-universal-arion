@@ -1,32 +1,31 @@
-# Justine o els Infortunis de la Virtut — represa aturada pel límit de sessió de Claude
+# Justine o els Infortunis de la Virtut — falten els 11 chunks finals (309-319)
 
-**estat:** CRÍTIC (262 de 319 chunks, ~75 % del text; no es pot publicar ni validar)
-**data:** 2026-11-08 01:47
-**detector:** execució del pipeline (represa 00:01–01:47) + lectura de l'estat
+**estat:** CRÍTIC (308 de 319 chunks, 96 % del text; no es pot publicar ni validar)
+**data:** 2026-11-08 06:35
+**detector:** execució del pipeline (represa 05:01–06:32) + estat `.pipeline_state.json`
 
 ## Què ha passat
 
-- A les 00:01 s'ha reprès amb quota FREE i la fragmentació ha coincidit amb la desada:
-  s'han recuperat 218 chunks de la sessió anterior i se n'han traduït de nou els que no
-  tenien traducció desada (chunk 2 i 219–263).
-- A les **01:33 el CLI ha començat a retornar `429 usage_limit_reached`**
-  («You've hit your session limit · resets 5am (Europe/Madrid)»). Els 57 chunks
-  restants han fallat en cadena i el pipeline ha fusionat igualment i **ha esborrat
-  aquest `.needs_fix`** (comportament ja conegut).
-- `traduccio.md` ha passat de **71.924 a 87.373 paraules** (ràtio 0,77 davant les
-  113.766 de l'original, que abans era 0,63). És coherent en ordre i **sense cap
-  `[ERROR:`**, però encara li falten passatges.
-- Estat coherent i resumible: 262 completats, 319 empremtes, pendents 44 i 264–319,
-  `en_curs` = chunk_319. Còpia del text anterior a `/tmp/traduccio.*.bak`.
+- S'ha reprès a les 05:01 amb quota FREE (reset de les 05:00) i s'han traduït 46 chunks
+  (262 → 308). Cap `[ERROR:` dins `traduccio.md`.
+- A les **06:32 el CLI ha tornat a retornar `429 usage_limit_reached`** («resets 10am
+  (Europe/Madrid)»): la finestra de 5 h s'ha esgotat. Els 11 chunks restants
+  (309-319) han fallat en cadena i el pipeline ha fusionat igualment i **ha esborrat
+  aquest `.needs_fix`** (comportament conegut).
+- `traduccio.md` ha passat de **71.924 a 103.225 paraules** (ràtio 0,91 davant les
+  113.766 de l'original, abans 0,63). Coherent en ordre, sense cap `[ERROR:`.
+- **La traducció s'atura abans del final**: acaba a «Amb un flascó d'essència, me'n
+  frega diverses vegades…» quan l'original clou amb l'apostrofa al lector («Ô vous, qui
+  répandites des larmes sur les malheurs de la Vertu…») i «FIN.»
+- Estat resumible i coherent: 308 completats, pendents 309-319.
+  Còpia del text anterior: `/tmp/traduccio.1794110453.bak`.
 
 ## Proposta
 
-1. **Esperar el reset (05:00 Europe/Madrid)** i tornar a llançar la represa:
+1. **Esperar el reset (10:00 Europe/Madrid)** i tornar a llançar la represa:
    `python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/narrativa/sade/justine`
    (comprova abans amb `pgrep -f traduir_pipeline.py` que no hi ha cap pipeline corrent).
-2. Si la fragmentació nova no coincideix amb les empremtes desades, el pipeline
-   descarta la caché i retradueix: és el comportament correcte.
-3. No publicar ni validar fins que la ràtio arribi a ≥ 0,9 i hi hagi avaluació
-   dimensional ≥ 7/10 (la fase d'anotació i l'avaluació encara no s'han executat;
-   `metadata.yml` porta `qualitat: 0.0`, `aprovat: false`).
-4. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm` i commit.
+2. No publicar ni validar fins que `completats` arribi a 319, la ràtio superi 0,95 i hi
+   hagi avaluació dimensional ≥ 7/10 (`metadata.yml` porta `qualitat: 0.0`,
+   `aprovat: false`).
+3. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm` i commit.
