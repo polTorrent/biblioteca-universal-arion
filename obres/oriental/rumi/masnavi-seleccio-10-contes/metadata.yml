@@ -8,24 +8,28 @@ obra:
   any_traduccio: 2026
   llengua_original: "anglès"
   descripcio: >
-    Selecció dels 10 contes del Llibre Primer del Masnavi de Rumi, l'obra
-    mestra de la poesia mística sufí. Inclou el Proemi (Plany de la flauta
-    de canya) i els 10 contes al·legòrics que exploren la separació de
-    l'ànima respecte de Déu, l'amor diví, la guerra interior contra l'ego,
-    la necessitat d'un mestre espiritual, i la confiança en Déu. Traduït a
-    partir de la versió anglesa de James W. Redhouse (1881), de domini públic
-    (Gutenberg #61724).
+    Selecció del Llibre Primer del Masnavi de Rumi, l'obra mestra de la
+    poesia mística sufí: el Proemi (Plany de la flauta de canya) i els
+    deu primers contes al·legòrics —el Príncep i la serventa, el
+    venedor d'oli i el lloro, els dos reis jueus perseguidors dels
+    cristians, el lleó i les bèsties, la guerra major, el mercader i el
+    lloro, l'arpista, l'àrab escenita i la seva dona i la paciència sota
+    un mestre—, que exploren la separació de l'ànima
+    respecte de Déu, l'amor diví, la guerra interior contra l'ego, la
+    necessitat d'un mestre espiritual i la confiança en Déu. Traduït a
+    partir de la versió anglesa de James W. Redhouse (1881), de domini
+    públic (Gutenberg #61724).
   font_original: "https://www.gutenberg.org/ebooks/61724"
   categoria: oriental
   genere: "poesia mística"
 seccions: 11
 estadistiques:
-  paraules_original: 127053  # l'original.md és el volum sencer de Gutenberg #61724: inclou la selecció traduïda i un apèndix de ~90 anècdotes biogràfiques que la selecció no recull
-  paraules_traduccio: 39983
+  paraules_original: 58662  # Proemi + contes I-X del Llibre Primer (l'original.md inclou la portada i la citació de D'Herbelot)
+  paraules_traduccio: 39983  # text anterior, pendent de substitució per la retraducció
   notes: 18
   termes_glossari: 20
 revisio:
-  estat: "incomplet"
-  qualitat: 7.5
-  data_revisio: "2026-11-04"
-  nota: "Oda final traduïda el 2026-11-05 sense model; estadístiques alineades amb el fitxer real. Pendents: avaluació externa (Claude desautenticat) i decisió d'abast de l'apèndix biogràfic. Vegeu .needs_fix."
+  estat: "en_progres"
+  qualitat: 0
+  data_revisio: "2026-11-08"
+  nota: "Retraducció neta 2026-11-08: el fitxer anterior era un pedaç de tres passades amb el Proemi repetit sis vegades i els capítols reiniciats. Abast fixat (Proemi + contes I-X) i original.md retallat a aquest abast; l'apèndix hagiogràfic (anècdotes 90+) queda fora. Vegeu .needs_fix."

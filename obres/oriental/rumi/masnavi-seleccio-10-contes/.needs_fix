@@ -1,51 +1,65 @@
-# Masnavi (selecció de 10 contes) — traducció tallada i abast per definir
+# Masnavi (selecció de 10 contes) — pedaç de tres passades; retraducció engegada
 
-**estat:** ALTRA (el text traduït és llegible, però la selecció no es tanca i les dades no quadren)
-**data:** 2026-11-04
-**detector:** `pre_supervisio.py --json --no-llm` + lectura del final del fitxer i de `metadata.yml`
+**estat:** ALTRA (text traduït, però duplicat i desordenat)
+**data:** 2026-11-08
+**detector:** lectura de l'estructura de `traduccio.md` (números de capítol i de conte repetits)
 
-## Evidència
+## Historial
 
-- La traducció **acaba a mitges**: «…Jelālu-'d-Dīn va compondre la seva darrera oda;
-  així:—», i l'oda final (deu versos) no hi és. El relat arriba fins a la mort de Rumi
-  però deixa el volum sense cloenda.
-- `completion_pct` del detector: **31,4 %** (39.870 paraules de traducció sobre 127.053
-  de l'`original.md`, que és el llibre sencer de Gutenberg, amb un apèndix de ~90
-  anècdotes biogràfiques a partir de la línia 3824 que la selecció no recull).
-- Estadístiques de `metadata.yml` esvaïdes: diu `paraules_original: 4200` i
-  `paraules_traduccio: 10132` quan la traducció en té 39.870.
-- No hi ha `.pipeline_state.json` i `.chunks_traduïts.json` només té 2 chunks: sense
-  estat, qualsevol re-execució reescriu el fitxer sencer.
-- El pipeline no pot reprendre res; el glossarista, a més, encara té el bug de
-  `llengua_original='sànscrit'` (vegeu el `.needs_fix` del Panchatantra).
+- **2026-11-04:** detectat que la traducció s'acabava a mitges («…va compondre la seva
+  darrera oda; així:—», sense l'oda) i que `completion_pct` donava 31,4 % contra el
+  volum sencer de Gutenberg. Estadístiques de `metadata.yml` esvaïdes.
+- **2026-11-05:** oda final (deu versos) traduïda a mà i verificada u a u. Roman
+  pendent la re-avaluació externa i la decisió d'abast.
 
-## Fet el 2026-11-05 — oda final traduïda (sense model)
+## Evidència nova (2026-11-08)
 
-Amb el CLI de Claude encara desautenticat, l'agent ha traduït **a mà** el que faltava:
-l'oda final (deu versos, original anglès línies 3826-3835) ja és dins `traduccio.md`,
-després de «…va compondre la seva darrera oda; així:—», amb la mateixa disposició que
-la resta de vers del volum (sagnat, entre cometes angulars, dos hemistiquis).
-`pre_supervisio --no-llm` → `real_errors: 0`; `paraules_traduccio` actualitzat a
-`metadata.yml` (39.983). Còpia prèvia del fitxer: `/tmp/traduccio.1793851*.bak`.
+El fitxer no és una traducció seguida, sinó **tres passades encavalcades**:
 
-**Roman pendent:** la re-avaluació externa (avaluador amb opus) i la decisió d'abast
-de l'apèndix biogràfic (seccions 90-160), que la selecció no recull.
+- El Proemi (Plany de la flauta de canya) hi apareix **sis vegades** amb redaccions
+  lleugerament diferents (línies 861, 1048, 1258, 1690, 1993, 2200); «De la Veritat,
+  la llum» també sis vegades.
+- Els capítols es reinicien: CAPÍTOL I (l. 261 i 735), CAPÍTOL IV (l. 1427 i 1874).
+- La numeració de contes torna enrere tres cops (79…89 a l. 805, 984, 1201) i
+  l'«anècdota 90» (mort de Rumi, que a l'original és a la l. 3834, abans del cos del
+  llibre) apareix al mig del fitxer, abans de capítols que la precedeixen a l'original.
+- Mesclava, doncs, l'apèndix hagiogràfic del traductor (anècdotes 1-90) amb fragments
+  del cos del Llibre Primer, sense ordre.
 
-**Re-verificat el 2026-11-05 (sense model):** la traducció acaba bé, amb l'oda final
-completa (deu versos, contrastats un a un amb `original.md` 3826-3835);
-`check_completesa.py` → sense capítols amb desviació sospitosa ni omissions;
-`pre_supervisio.py --no-llm` → `real_errors: 0`, cap problema de qualitat, decisió
-CONTINUAR (el 31,5 % és contra el volum sencer, no contra la selecció).
+## Fet el 2026-11-08 (agent, quota de subscripció)
 
-## Proposta
+- **Abast fixat** (punt 1 de la proposta anterior): Proemi + contes I-X. L'apèndix
+  hagiogràfic queda **fora**; el volum de 16 contes sencer no s'empaita ara.
+- `original.md` retallat a aquest abast: portada + citació de D'Herbelot (l. 1-94) i
+  Llibre Primer des de la portada interior i el PREFACE fins al darrer vers del conte X
+  (l. 5270-12267 de l'original vell). Ara: 7.094 línies / 58.662 paraules. El text
+  sencer de Gutenberg es conserva a `gutenberg_raw.txt`; còpia a
+  `/tmp/masnavi.original.1794133553.bak`.
+- Còpia de la traducció vella: `/tmp/masnavi.traduccio.1794133553.bak`.
+- `metadata.yml` actualitzat (descripció amb els deu contes, estadístiques, estat
+  `en_progres`).
+- Investigació i glossari del pipeline fets (fiabilitat 7,5/10) i desats a
+  `.pipeline_state.json`.
+- `.chunks_traduïts.json` esborrat (2 chunks de la fragmentació vella, no reaprofitable).
 
-1. **Decidir l'abast** (producte): si la selecció acaba amb la mort de Rumi —que és com
-   acaba el Llibre Primer en la versió Redhouse—, només cal traduir l'oda final que
-   falta; si ha d'incloure l'apèndix, cal dir-ho a `metadata.yml` i traduir-lo.
-2. Amb l'autenticació de Claude restablerta (`claude auth status` → `loggedIn: true`),
-   completar l'oda amb opus (oriental, subscripció, cost €0) o, si es prefereix, refer
-   la part final. Còpia del text actual:
-   `/tmp/masnavi-seleccio-10-contes.traduccio.1793829788.bak`.
-3. Actualitzar estadístiques i `descripcio`/`seccions` a `metadata.yml` perquè
-   coincideixin amb el text real.
-4. En acabar: `check_completesa.py`, `pre_supervisio.py --no-llm`.
+## Bloqueig obert
+
+**Límit setmanal de la subscripció Claude esgotat** el 2026-11-08 a les 11:32:
+`429 usage_limit_reached — "You've hit your weekly limit · resets Nov 11, 7am"`. Els
+235 chunks queden pendents a l'estat. La clau API de `~/.hermes/anthropic_pol.token`
+respon 401 (`invalid x-api-key`: el fitxer conté una clau escapçada), així que no hi ha
+fallback de pagament.
+
+## Represa
+
+A partir del 11/11 a les 7h, des de `/home/jo/biblioteca-universal-arion`:
+
+```bash
+export PATH="$HOME/.nvm/versions/node/v24.13.0/bin:$PATH"
+/usr/bin/python3 sistema/traduccio/traduir_pipeline.py \
+  /home/jo/biblioteca-universal-arion/obres/oriental/rumi/masnavi-seleccio-10-contes
+```
+
+El pipeline reprèn sol pels chunks pendents (0 fets, 235 a la cua); si la fragmentació
+canvia, descarta la caché i retradueix. En acabar: `check_completesa.py`,
+`pre_supervisio.py --no-llm`, avaluació ≥ 7/10 i després es pot esborrar aquest fitxer.
