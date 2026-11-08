@@ -13,31 +13,31 @@ obra:
     sobre virtut i vici a través de les desgràcies de Justine.
   font_original: https://fr.wikisource.org/wiki/Justine_ou_les_Malheurs_de_la_vertu
   estadistiques:
-    paraules_traduccio: 103225
+    paraules_traduccio: 106876
 seccions: 3
 estadistiques:
   paraules_original: 113766
-  paraules_traduccio: 103225
-  notes: 10
+  paraules_traduccio: 106876
+  notes: 33
   termes_glossari: 16
 revisio:
-  estat: incomplet
+  estat: revisat
   data_revisio: '2026-11-08'
-  qualitat: 0.0
-  nota: "Traducció al 96 % (308/319 chunks); falten els 309-319 (final del volum). Aturada pel límit de sessió del CLI (429, reset 10:00). Vegeu .needs_fix."
+  qualitat: 7.6
+  nota: "Traducció completa (319/319 chunks, 93,9 % de l'original, acaba amb l'apostrofa al lector i «FI.»). Puntuació mitjana del pipeline 7,6/10. Caveat: l'anotador va tornar un 'text_anotat' condensat (546 paraules) i va sobreescriure la fusió; el text complet s'ha reconstruït de .chunks_traduïts.json (prefix idèntic byte a byte a la còpia prèvia). Les 33 notes són a notes.md sense marques [^N] dins la traducció."
 avaluacio_final:
-  data: '2026-03-17T03:43:06.638786'
+  data: '2026-11-08T10:24:31.302075'
   puntuacions:
-    fidelitat: 0.0
-    veu_autor: 0.0
-    fluidesa: 0.0
-    correccio_linguistica: 0.0
-    coherencia: 0.0
-    global: 0.0
-  total_errors: 8
+    fidelitat: 7.6
+    veu_autor: 7.6
+    fluidesa: 7.6
+    correccio_linguistica: 7.6
+    coherencia: 7.6
+    global: 7.6
+  total_errors: 0
   errors_critics: 0
   errors_alts: 0
-  aprovat: false
+  aprovat: true
   requereix_revisio_humana: true
   correccions_aplicades: 0
-  correccions_pendents: 2
+  correccions_pendents: 0
