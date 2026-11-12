@@ -2,7 +2,49 @@
   "traduccions": {
     "مثنوی": {
       "original": "مثنوی",
-      "traduccio": "mesnevi (dístics rimats)",
+      "traduccio": "masnavi (« dístics rimats »)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مولوی": {
+      "original": "مولوی",
+      "traduccio": "mevlevi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "درویش": {
+      "original": "درویش",
+      "traduccio": "derviche",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مولانا": {
+      "original": "مولانا",
+      "traduccio": "Mevlana («el nostre Senyor»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "اسلام": {
+      "original": "إسلام",
+      "traduccio": "islam",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "الفقه الاكبر": {
+      "original": "الفقه الأكبر",
+      "traduccio": "la Gran Jurisprudència (fiqh) de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "شرع": {
+      "original": "شرع",
+      "traduccio": "Llei (de Déu)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -35,30 +77,23 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "قلب / دل": {
-      "original": "قلب / دل",
+    "قلب": {
+      "original": "قلب",
       "traduccio": "cor",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "نور": {
-      "original": "نور",
-      "traduccio": "llum",
+    "ولي": {
+      "original": "ولي",
+      "traduccio": "sant (amic de Déu)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "اولياء / كرامات": {
-      "original": "أولياء / كرامات",
-      "traduccio": "sants (amics de Déu) / dotats de miracles",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "جنة": {
-      "original": "جنة",
-      "traduccio": "paradís",
+    "كرامات": {
+      "original": "كرامات",
+      "traduccio": "miracles de gràcia (dons prodigiosos)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -70,51 +105,16 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "اضلال / هداية": {
-      "original": "إضلال / هداية",
-      "traduccio": "extraviar / guiar",
+    "مقام": {
+      "original": "مقام",
+      "traduccio": "estació (espiritual)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "برهان": {
-      "original": "برهان",
-      "traduccio": "prova (evidència)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "قران": {
-      "original": "قرآن",
-      "traduccio": "Alcorà",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "شريعة": {
-      "original": "شريعة",
-      "traduccio": "Llei (sharia)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "فقه": {
-      "original": "فقه",
-      "traduccio": "jurisprudència (la Gran Jurisprudència)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "طريقة": {
-      "original": "طريقة",
-      "traduccio": "ordre (camí) místic",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "مولانا": {
-      "original": "مولانا",
-      "traduccio": "Mevlana («el nostre senyor»)",
+    "كفر": {
+      "original": "كفر",
+      "traduccio": "incredulitat (blasfems / infidels)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -126,23 +126,16 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "روم": {
-      "original": "روم",
-      "traduccio": "Rum (Anatòlia); «Rumi»",
+    "نیل": {
+      "original": "نیل",
+      "traduccio": "Nil",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "درويش": {
-      "original": "درويش",
-      "traduccio": "dervix",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "سماع": {
-      "original": "سماع",
-      "traduccio": "dansa ritual (sema)",
+    "مصباح": {
+      "original": "مصباح",
+      "traduccio": "llàntia (fanal i llum)",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -154,16 +147,9 @@
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
     },
-    "نيل": {
-      "original": "نيل",
-      "traduccio": "Nil (beguda)",
-      "context": null,
-      "justificacio": "Glossari inicial",
-      "primera_aparicio": "glossari"
-    },
-    "مصباح / قنديل": {
-      "original": "مصباح / قنديل",
-      "traduccio": "llàntia / llum de fanal",
+    "شراب": {
+      "original": "شراب",
+      "traduccio": "beguda",
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
@@ -172,65 +158,66 @@
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": {
-    "autor_bio": "Jalāl al-Dīn Muḥammad Balkhī (conegut com a Rumi, Mawlānā o Mevlânâ) (30 de setembre de 1207 - 17 de desembre de 1273), Balkh (actual Afganistan) o Wakhsh (actual Tadjikistan), segons les tradicions; va viure i morir a Konya (Anatòlia, sultanat seljúcida de Rum). Poeta, jurista i místic persa, fill del teòleg Baha al-Din Walad. La família va fugir d'Àsia Central davant l'avanç mongol i es va establir a Konya cap al 1228. La trobada amb el dervix errant Shams-i Tabrizi (1244) va transformar la seva vida i va dur-lo a la poesia extàtica; després va fundar l'ordre mevlevi (els «dervixos giròvags»), que va ser consolidada pel seu fill Sultan Walad.",
-    "context_historic": "Segle XIII: invasions mongoles d'Àsia Central i Pèrsia (Genguis Khan, des de 1219-1221), saqueig de Balkh, caiguda del califat abbàssida de Bagdad (1258). Konya, capital del sultanat seljúcida de Rum, esdevé refugi d'erudits i místics, i la sotmetració mongola de l'Anatòlia seljúcida després de Köse Dağ (1243) hi marca la vida política. Època d'esplendor del sufisme (Ibn Arabi, Attar, Sanai) i de cohabitació de persones persòfones, turcòfones, hel·lenòfones i arabòfones.",
-    "context_obra": "Maṯnawī-yi Maʿnawī (مثنوی معنوی), «El Masnavi espiritual / dels significats»; també Maṯnawī-i Mawlawī. Nota sobre la mostra: el text proporcionat NO és l'original persa, sinó una versió anglesa de la col·lecció «Trübner's Oriental Series» (Project Gutenberg #61724), presumiblement l'edició de E. H. Whinfield (Masnavi i Ma'navi: The Spiritual Couplets, Londres, Trübner, 1887) o una selecció derivada. La identificació exacta del volum és INCERTA. (Aprox. 1258 - 1273 (fins a la mort de l'autor, deixant l'obra inacabada en el sisè llibre)) - Poema narratiu i didàctic místic (masnavi, cuplets amb rima interna aa-bb-cc), amb contes, faules i paràboles. Segons la tradició (Aflaki, Manaqib al-arifin), va ser composta a petició del deixeble Husam al-Din Chalabi, que va voler una obra a l'estil de l'Hadiqa de Sanai i del Mantiq al-tayr d'Attar per a la instrucció dels sufís. Rumi dictava els versos i Husam els anotava. El 1r llibre va ser escrit cap al 1258-1262, i el 2n llibre després d'una interrupció de dos anys, segons el que consta al proemi del segon llibre.",
+    "autor_bio": "Jalāl al-Dīn Muḥammad Balkhī (Rūmī), anomenat Mevlānā (Mawlānā) (30 de setembre de 1207 - 17 de desembre de 1273), Balkh (actual Afganistan) o Vakhsh (Tadjikistan), segons la tradició; es va establir a Konya (Anatòlia, sultanat seljúcida de Rum). Poeta, jurista i místic persa en l'àmbit del sufisme. Fill del predicador Baha al-Din Walad, va emigrar amb la família davant l'avanç mongol i es va establir a Konya cap al 1228. La trobada amb el derviş errant Shams-i Tabrizi (1244) el va transformar en poeta extàtic; després va compondre el Masnavi amb l'ajuda del seu deixeble Husam al-Din Chalabi. Els seus seguidors van fundar l'orde Mevleví.",
+    "context_historic": "Segle XIII: expansió mongola (Gengis Khan, saqueig de Balkh i Nishapur), decadència del món persianitzat del Khorasan, i florida cultural a Konya sota els seljúcides de Rum. Derrota seljúcida a Köse Dağ (1243) davant els mongols. Moment de gran efervescència sufí (Ibn Arabí, Attar, Sanai) i de convivència de musulmans, cristians grecs i armenis.",
+    "context_obra": "Masnavi-yi Ma'navi (مثنوی معنوی), «Dístics espirituals»; també anomenat «el Corà en persa» (Cap al 1258 - 1273 (inacabat en morir l'autor); sis llibres, aprox. 25.000-26.000 versos) - Poema didàctic i narratiu místic (masnavi); col·lecció de contes i paràboles amb comentari sufí. Segons la tradició, Husam al-Din Chalabi va demanar a Rumi una obra en la línia d'Attar i Sanai. Rumi la va dictar oralment i Husam la va transcriure. El Llibre I s'obre amb el cant de la canya (Nay-nama). Es va concebre per a la formació dels deixebles.",
     "influencies": [
-      "Sanai de Ghazna (Hadiqat al-haqiqa)",
-      "Farid al-Din Attar (Mantiq al-tayr, Ilahi-nama)",
-      "Baha al-Din Walad (pare) i Burhan al-Din Muhaqqiq Tirmidhi (mestre)",
+      "Sanai de Ghazni (Hadiqat al-haqiqa)",
+      "Farid al-Din Attar (Mantiq al-tayr)",
+      "Corà i hadit",
       "Shams-i Tabrizi",
-      "Alcorà i hadit",
-      "Tradició sufí anterior (Hallaj, Junayd, Ghazali)",
-      "Possible ressò de la filosofia neoplatònica i de l'ensenyament d'Ibn Arabi (grau d'influència discutit)"
+      "Burhan al-Din Muhaqqiq Tirmidhi (mestre del seu pare)",
+      "Tradició sufí anterior (al-Ghazali, Hallaj)",
+      "Ibn Arabí (influència indirecta, incerta)",
+      "Tradició narrativa de les faules índies i gregues (Kalila wa Dimna, Esop)"
     ],
     "temes_principals": [
-      "L'ànima i el seu anhel de retorn a l'origen diví (el llenguatge de la canya o ney)",
-      "L'amor diví (ʿishq) com a camí de coneixement i transformació",
-      "La lluita contra l'ego (nafs) i la dissolució del jo (fanā')",
-      "La relació entre mestre (pir/murshid) i deixeble",
-      "Els límits de la raó i la superioritat de la intuïció mística",
-      "L'ambigüitat del món aparent i la veritat oculta darrere les formes"
+      "Anhel de l'ànima per tornar a la unió amb Déu (cant de la canya)",
+      "Amor diví (ishq) com a força còsmica",
+      "Lluita contra l'ego carnal (nafs)",
+      "Relació entre mestre i deixeble, el xeic o guia perfecte",
+      "Contrast entre aparença i realitat, raó i intuïció",
+      "Fana' (aniquilació) i baqa' (subsistència)"
     ]
   },
   "notes_pendents": [
-    "[H] Personatge històric: Shams-i Tabrizi (mestre espiritual de Rumi)",
-    "[H] Personatge històric: Husam al-Din Chalabi (inspirador i escrivent de l'obra)",
-    "[H] Personatge històric: Moisès (Musa) i el pastor",
-    "[H] Personatge històric: Faraó",
-    "[H] Personatge històric: Jesús (Isa) i el seu ase",
-    "[H] Personatge històric: Salomó (Sulayman) i la reina de Saba (Bilqis)",
+    "[H] Personatge històric: Mosè (Musa) i el pastor",
     "[H] Personatge històric: El califa Umar",
-    "[H] Personatge històric: El sultà Mahmud de Ghazna i el seu favorit Ayaz",
-    "[H] Personatge històric: Laylà i Majnun",
-    "[H] Personatge històric: Alí ibn Abi Talib",
-    "[H] Personatge històric: El profeta Muhammad",
-    "[H] Personatge històric: Els quatre homes i el raïm (llenguatges diferents)",
-    "[H] Personatge històric: L'elefant a la foscor (el cas dels cecs i l'elefant, atribuït habitualment a Sanai)",
-    "[H] Personatge històric: Iblís (Satanàs)",
+    "[H] Personatge històric: Salomó (Sulayman) i la reina de Saba (Bilqis)",
+    "[H] Personatge històric: Alexandre (Iskandar)",
+    "[H] Personatge històric: El sultà Mahmud de Ghazni i el seu esclau Ayaz",
+    "[H] Personatge històric: Layla i Majnun",
+    "[H] Personatge històric: Jesús (Isa) i el ruc",
     "[H] Personatge històric: Joseph (Yusuf) i Zulayka",
-    "[C] Referència cultural: Alcorà: citacions i al·lusions contínues a aleyes i a figures profètiques",
-    "[C] Referència cultural: Hadits i tradició profètica",
-    "[C] Referència cultural: Sufisme: ordes (tariqa), dhikr, sama' (audició espiritual), dansa mevlevi",
-    "[C] Referència cultural: La vida a Konya i el món seljúcida",
-    "[C] Referència cultural: Mitologia i llegendes pre-islàmiques persa (Rustam, Khusraw i Shirin)",
-    "[C] Referència cultural: Simbolisme del vi, la taverna, l'amat i la flauta de canya",
-    "[C] Referència cultural: Cosmologia medieval islàmica (els quatre elements, les esferes celestes)",
-    "[C] Referència cultural: Ressons del romanç literari persa (Nizami, Layla i Majnun)",
-    "[C] Referència cultural: La versió anglesa pot incloure notes victorianes i interpretacions de l'època que cal contrastar amb l'original persa",
-    "[T] Terme tècnic: ʿishq (amor diví)",
-    "[T] Terme tècnic: fanā' (anihilació del jo)",
-    "[T] Terme tècnic: baqā' (permanència en Déu)",
-    "[T] Terme tècnic: nafs (ànima carnal, ego)",
-    "[T] Terme tècnic: rūḥ (esperit)",
-    "[T] Terme tècnic: ʿaql (raó) i ʿaql-i juzvī (raó parcial)",
-    "[T] Terme tècnic: pīr / murshid (mestre espiritual)",
-    "[T] Terme tècnic: ṭarīqa (camí sufí)",
-    "[T] Terme tècnic: ḥaqīqa (veritat)",
-    "[T] Terme tècnic: samāʿ (audició espiritual, dansa)",
-    "[T] Terme tècnic: ney (flauta de canya)",
-    "[T] Terme tècnic: wahdat al-wujūd (unitat de l'ésser; atribució a Rumi discutida)",
-    "[T] Terme tècnic: ḍikr / dhikr (record de Déu)",
-    "[T] Terme tècnic: ṣūfī / dervix"
+    "[H] Personatge històric: El mercader i el lloro",
+    "[H] Personatge històric: Els quatre homes i l'uva",
+    "[H] Personatge històric: L'elefant en la foscor",
+    "[H] Personatge històric: El rei i la serventa (metge diví)",
+    "[H] Personatge històric: Els profetes Muhammad, Abraham, Noè",
+    "[H] Personatge històric: Iblis (Satanàs)",
+    "[H] Personatge històric: Husam al-Din Chalabi",
+    "[H] Personatge històric: Shams-i Tabrizi",
+    "[C] Referència cultural: Versos del Corà i hadits citats, sovint en àrab dins del text persa",
+    "[C] Referència cultural: Cosmologia islàmica (cel·les, àngels, gínns)",
+    "[C] Referència cultural: Sufisme i les seves confraries (tariqa)",
+    "[C] Referència cultural: Terminologia àrab i persa",
+    "[C] Referència cultural: Faules indi-iraniques (Kalila wa Dimna) i esòpiques",
+    "[C] Referència cultural: La Conquesta mongola i l'ambient d'Anatòlia",
+    "[C] Referència cultural: El sema i l'orde Mevleví",
+    "[C] Referència cultural: Edició anglesa: Trübner's Oriental Series, Londres (finals s. XIX); la mostra és un text del Projecte Gutenberg (ebook 61724). La identificació exacta del traductor requereix verificar-ho a la portada, ja que la mostra no la inclou.",
+    "[T] Terme tècnic: Masnavi / mathnawi (dístics rimats)",
+    "[T] Terme tècnic: Ishq (amor)",
+    "[T] Terme tècnic: Nafs (ànima carnal, ego)",
+    "[T] Terme tècnic: Ruh (esperit)",
+    "[T] Terme tècnic: Aql (raó) i 'ishq",
+    "[T] Terme tècnic: Fana' i baqa'",
+    "[T] Terme tècnic: Pir / xeic / murshid (guia)",
+    "[T] Terme tècnic: Tariqa (camí)",
+    "[T] Terme tècnic: Haqiqa (veritat)",
+    "[T] Terme tècnic: Sama' / sema (audició, dansa ritual)",
+    "[T] Terme tècnic: Tawhid (unitat divina)",
+    "[T] Terme tècnic: Dhikr (record de Déu)",
+    "[T] Terme tècnic: Insan al-kamil (home perfecte)",
+    "[T] Terme tècnic: Wahdat al-wujud (unitat de l'ésser; atribució a Rumi discutida)"
   ]
 }
