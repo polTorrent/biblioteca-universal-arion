@@ -200,6 +200,16 @@ class EstatPipeline:
         fragments diferents.
         """
         self.registrar_chunks(chunks, empremtes)
+        # Esborrar la caché de traduccions per índex: els fitxers desats
+        # corresponen a una altra fragmentació i, si es deixessin, la represa
+        # els tornaria a carregar per número de chunk (text barrejat o duplicat).
+        cache = self.obra_dir / ".chunks_traduïts.json"
+        if cache.exists():
+            try:
+                cache.unlink()
+                print("[EstatPipeline] Caché de chunks descartada (fragmentació nova)")
+            except OSError as e:
+                print(f"[EstatPipeline] No s'ha pogut esborrar la caché: {e}")
 
     def empremtes_chunks(self) -> list[str]:
         """Retorna les empremtes dels chunks de la sessió desada (buit si no n'hi ha)."""
