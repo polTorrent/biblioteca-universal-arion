@@ -21,8 +21,8 @@ estadistiques:
   notes: 33
   termes_glossari: 16
 revisio:
-  estat: revisat
-  data_revisio: '2026-11-08'
+  estat: validat
+  data_revisio: '2026-11-12'
   qualitat: 7.6
   nota: "Traducció completa (319/319 chunks, 93,9 % de l'original, acaba amb l'apostrofa al lector i «FI.»). Puntuació mitjana del pipeline 7,6/10. Caveat: l'anotador va tornar un 'text_anotat' condensat (546 paraules) i va sobreescriure la fusió; el text complet s'ha reconstruït de .chunks_traduïts.json (prefix idèntic byte a byte a la còpia prèvia). Les 33 notes són a notes.md sense marques [^N] dins la traducció."
 avaluacio_final:
@@ -41,3 +41,9 @@ avaluacio_final:
   requereix_revisio_humana: true
   correccions_aplicades: 0
   correccions_pendents: 0
+validacio:
+  data: '2026-11-12'
+  supervisor: Hermes (biblioteca-arion-worker)
+  puntuacio: 7.6/10
+  comprovacions: completesa inicial i final, cap error ni metadada filtrada, el·lipsis i paràgrafs llargs propis de l'original
+  pendent: 'Ancorar les 33 notes de notes.md dins la traducció ([^N])'

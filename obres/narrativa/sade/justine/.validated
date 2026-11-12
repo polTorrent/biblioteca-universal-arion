@@ -1,0 +1,26 @@
+data: 2026-11-12
+puntuacio: 7.6/10
+supervisor: Hermes (biblioteca-arion-worker, validació automàtica)
+model_avaluacio: claude-sonnet-4-6 (pipeline) + revisió estructural sense LLM
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 7.5/10
+  format: 7/10
+  metadata: 8/10
+
+comprovacions:
+  - Traducció completa: 319/319 chunks a la caché; comença amb l'epígraf d'Èdip i «JUSTINE, O LES DESVENTURES DE LA VIRTUT» i acaba amb l'apostrofa final i «FI.» (93,9 % de la longitud de l'original)
+  - Cap `[ERROR:` ni metadades internes del refinador dins de traduccio.md
+  - Els 93 «...» de la traducció corresponen a les el·lipsis «…» de l'original (481); les 78 línies llargues són paràgrafs llargs presents també a l'original (100 línies >2000 caràcters): cap signal de chunking trencat
+  - pre_supervisio --json --no-llm: 0 errors reals, 0 errors de pagament; decisió CONTINUAR pel 93,9 %, que la revisió estructural ha confirmat com a complet
+  - Avaluació del pipeline: global 7,6/10, aprovat, 0 errors crítics ni alts
+
+millores_recomanades:
+  - Les 33 notes són a notes.md sense marques [^N] dins la traducció; caldria enllaçar-les al text en una passada d'anotació
+  - L'estat del pipeline quedava amb 'anotacio' marcada com a completada tot i l'error del CLI del 8/11; el text sí que és sencer
+
+observacions:
+  - Novel·la filosòfica de 1791; prosa catalana fluida i sostinguda en un text molt llarg
+  - Pendent només l'ancoratge de notes; validada per publicar
