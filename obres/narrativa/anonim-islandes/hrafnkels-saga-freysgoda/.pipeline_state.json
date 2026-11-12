@@ -1,0 +1,68 @@
+{
+  "sessio_id": "anònim-islandès-hrafnkels-saga-freys-2026-11-12",
+  "obra": {
+    "autor": "Anònim islandès",
+    "titol": "Hrafnkels saga freysgoða (La saga d'Hrafnkell, goði de Freyr)",
+    "llengua": "islandès antic"
+  },
+  "timestamps": {
+    "inici": "2026-11-12T08:01:37.767346",
+    "ultima_activitat": "2026-11-12T09:07:00.434753"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 16,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "be82bab3fc49",
+      "3868f9759ef2",
+      "33924377c627",
+      "976d47411e73",
+      "842f7bbf5b84",
+      "41d60546d3b1",
+      "76a4a31a9b34",
+      "3f1a4f035d0e",
+      "023b88a2e564",
+      "80340552412e",
+      "74e677303887",
+      "455af4937c59",
+      "2173e952f3ea",
+      "5ed6b0842eb2",
+      "ada7e1a53758",
+      "f805ce2040f1"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.56,
+    "temps_total_min": 65.38
+  },
+  "errors": [],
+  "warnings": []
+}

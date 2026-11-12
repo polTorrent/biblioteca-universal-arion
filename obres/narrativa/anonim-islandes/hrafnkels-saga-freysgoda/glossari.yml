@@ -1,0 +1,183 @@
+# Glossari de Hrafnkels saga freysgoða
+# Termes jurídics, religiosos i socials de la Islàndia medieval (islandès antic → català)
+
+termes:
+  - id: "godhi"
+    islandes: "goði (pl. goðar)"
+    traduccio: "goði, cabdill-sacerdot"
+    definicio: >
+      Cap d'un districte (goðorð) que exerceix funcions de cabdillatge local,
+      presidència de l'assemblea i administració del culte. El càrrec era
+      propietat privada, transferible i heretable: la saga el fa servir com a
+      mesura exacta del poder d'Hrafnkell i del seu antagonista Þorgeir.
+
+  - id: "godhordh"
+    islandes: "goðorð"
+    traduccio: "goðorð, cacicat"
+    definicio: >
+      Dignitat de goði, entesa com a bé patrimonial que es pot vendre, cedir o
+      repartir. La saga articula la venjança al voltant de qui controla aquest
+      càrrec al districte de Fljótsdalshérað.
+
+  - id: "thing"
+    islandes: "þing"
+    traduccio: "ting, assemblea"
+    definicio: >
+      Assemblea judicial i legislativa. Cada districte tenia el seu ting local;
+      el ting general (alþingi) es reunia a Þingvellir. La paraula anglesa
+      «thing» prové d'aquest radical, que en islandès designa tant l'assemblea
+      com els assumptes que s'hi tracten.
+
+  - id: "thingmadhr"
+    islandes: "þingmaðr (pl. þingmenn)"
+    traduccio: "home del ting"
+    definicio: >
+      Home lliure adscrit a un goði i que l'acompanya a l'assemblea. És la base
+      armada i política del cabdill; trencar aquesta lleialtat equival a una
+      declaració de guerra.
+
+  - id: "hof"
+    islandes: "hof"
+    traduccio: "temple (hof)"
+    definicio: >
+      Edifici de culte precristià, sovint propietat del goði, que hi oficiava
+      els sacrificis. Hrafnkell aixeca un hof a Aðalból dedicat a Freyr, gest
+      que defineix el seu perfil religiós.
+
+  - id: "blot"
+    islandes: "blót"
+    traduccio: "sacrifici ritual (blót)"
+    definicio: >
+      Sacrifici d'animals, i sovint banquet sagrat, en honor dels déus.
+      Freyr era el déu de la fertilitat i de la bona anyada, i els blót que
+      s'hi dedicaven asseguraven la prosperitat de la hisenda.
+
+  - id: "heit"
+    islandes: "heit (strengja heit)"
+    traduccio: "jurament solemne"
+    definicio: >
+      Promesa vinculant feta davant testimonis. El vot d'Hrafnkell de matar
+      qui gosi muntar el seu cavall Freyfaxi és el motor de la tragèdia: un
+      jurament excessiu lliga el cabdill a la seva pròpia ruïna.
+
+  - id: "freyr"
+    islandes: "Freyr"
+    traduccio: "Freyr"
+    definicio: >
+      Déu escandinau de la fertilitat, la pau i la riquesa agrària, germà de
+      Freyja. Hrafnkell li professa una devoció que el text presenta com a
+      part d'un món ja en retrocés davant el cristianisme.
+
+  - id: "freyfaxi"
+    islandes: "Freyfaxi"
+    traduccio: "Freyfaxi, «el de la crinera de Freyr»"
+    definicio: >
+      Cavall consagrat a Freyr, de color bru amb una ratlla fosca al llom. És
+      l'animal tabú de la saga: només el seu amo el pot muntar, i l'infracció
+      d'aquesta norma per un pastor costa la vida a l'un i l'honor a l'altre.
+
+  - id: "einvigi"
+    islandes: "einvígi"
+    traduccio: "duel, combat singular"
+    definicio: >
+      Baralla formalitzada entre dos homes, amb límits i testimonis, que
+      resol un litigi per la força. La saga la distingeix de l'assassinat
+      (víg) i de l'emboscada (lagsmenn).
+
+  - id: "vig"
+    islandes: "víg"
+    traduccio: "homicidi, mort violenta"
+    definicio: >
+      Mort donada en combat obert i, per tant, declarable davant l'assemblea.
+      La diferència amb la mort per traïdoria és decisiva per a la situació
+      jurídica de l'autor: el vencedor ha de fer públic l'acte i n'ha de
+      respondre.
+
+  - id: "baetr"
+    islandes: "bætr (bæta fé)"
+    traduccio: "compensació, composició"
+    definicio: >
+      Pagament en diners o béns amb què es rescata la responsabilitat d'un
+      homicidi o d'una ofensa. Negar-se a pagar bætr equival a negar la
+      mateixa validesa del dret i empeny el litigi cap a la violència.
+
+  - id: "utlegdh"
+    islandes: "útlegð / skóggangr"
+    traduccio: "proscripció (parcial o total)"
+    definicio: >
+      Penalitat que expulsa el condemnat de la comunitat jurídica. La forma
+      greu, skóggangr («anar pels boscos»), el declara fora de la llei: qualsevol
+      el pot matar sense indemnització i els seus béns queden confiscats.
+
+  - id: "fjerand"
+    islandes: "féránsdómr"
+    traduccio: "tribunal d'embargament"
+    definicio: >
+      Tribunal especial que, un cop declarada la sentència, executa la
+      confiscació dels béns del condemnat. L'escena central de la saga és
+      precisament l'assalt a un féránsdómr reunit a Aðalból.
+
+  - id: "fjarslit"
+    islandes: "fjárskipti"
+    traduccio: "repartiment de béns"
+    definicio: >
+      Distribució del patrimoni, generalment entre hereus o socis. El
+      repartiment entre germans és el punt de partida de la fundació de la
+      hisenda familiar i, més endavant, de la ruptura entre parents.
+
+  - id: "bu"
+    islandes: "bú (setja bú, færa bú)"
+    traduccio: "hisenda, explotació agrària"
+    definicio: >
+      Unitat domèstica i econòmica: casa, terres, bestiar i dependents.
+      «Setja bú» vol dir establir-se; «færa bú» traslladar la hisenda. La
+      riquesa d'un home es mesura pel seu bú i pel nombre d'homes que el
+      serveixen.
+
+  - id: "ambatt"
+    islandes: "ambátt"
+    traduccio: "esclava, serventa"
+    definicio: >
+      Dona sotmesa a servitud. La saga esmenta esclaus i esclaves com a part
+      del patrimoni; la mort d'una ambátt estrangera dona nom a un indret
+      (Arnþrúðarstaðir) i serveix per datar el relat.
+
+  - id: "virdhing"
+    islandes: "virðing"
+    traduccio: "honor, prestigi"
+    definicio: >
+      Consideració pública que un home posseeix i que pot perdre. La humiliació
+      d'Hrafnkell, forçat a viure com un jornaler a la seva pròpia terra, és
+      una pèrdua de virðing abans que una pèrdua material.
+
+  - id: "jaftnadhr"
+    islandes: "jafnaðr (fá jafnað)"
+    traduccio: "tracte d'igual a igual"
+    definicio: >
+      Principi segons el qual dos homes es tracten com a iguals, sense
+      superioritat de cap banda. Els germans d'Hrafnkell demanen jafnaðr
+      perquè el seu parent els reconegui com a pars, no com a subordinats.
+
+  - id: "heradh"
+    islandes: "hérað"
+    traduccio: "districte, comarca"
+    definicio: >
+      Circumscripció territorial amb assemblea pròpia. Fljótsdalshérað, el
+      districte de la saga, és una de les unitats administratives de l'Islàndia
+      lliure; el control de dos goðar el divideix en dos bàndols.
+
+  - id: "heidi"
+    islandes: "heiði"
+    traduccio: "altiplà, erm"
+    definicio: >
+      Terreny alt i despoblat, cobert de landa o pedra. Els camins de la saga
+      passen per heiðar i carenes: són les vies invisibles per on arriba la
+      sorpresa armada.
+
+  - id: "thingvellir"
+    islandes: "Þingvellir"
+    traduccio: "Þingvellir"
+    definicio: >
+      Plana on es reunia l'alþingi, assemblea general de l'Islàndia lliure.
+      El topònim, «planes del ting», conserva la mateixa arrel que þing i
+      designa el centre simbòlic del dret islandès medieval.

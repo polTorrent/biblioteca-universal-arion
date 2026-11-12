@@ -1,0 +1,31 @@
+obra:
+  titol: "Hrafnkels saga freysgoða (La saga d'Hrafnkell, goði de Freyr)"
+  titol_original: "Hrafnkels saga freysgoða"
+  autor: "Anònim islandès"
+  autor_original: "Anonim"
+  traductor: "Biblioteca Arion"
+  any_original: "c. 1270-1280"
+  any_traduccio: 2026
+  llengua_original: "islandès antic"
+  categoria: "narrativa"
+  genere: "saga islandesa"
+  font_original: "https://www.sagadb.org/hrafnkels_saga_freysgoda"
+  font_url: "https://www.sagadb.org/files/text/hrafnkels_saga_freysgoda.is.txt"
+  font_edicio: "Text normalitzat (Íslenzk fornrit), Icelandic Saga Database"
+  descripcio: >
+    Saga islandesa anònima del segle XIII, considerada la més perfecta de les
+    sagues curtes. Narra l'ascens i la caiguda d'Hrafnkell, un cabdill devot de
+    Freyr que jura matar qui gosi muntar el seu cavall Freyfaxi; la mort del seu
+    pastor desferma una venjança que acaba amb la seva humiliació i el seu
+    posterior retorn al poder.
+  simbol_portada: "horse with dark mane"
+seccions: 20
+estadistiques:
+  paraules_original: 9166
+  paraules_traduccio: 10294
+  notes: 42
+  termes_glossari: 22
+revisio:
+  estat: "revisat"
+  qualitat: 7.56
+  data_revisio: "2026-11-12"

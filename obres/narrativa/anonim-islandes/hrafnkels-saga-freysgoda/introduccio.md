@@ -1,0 +1,11 @@
+# Introducció
+
+*Hrafnkels saga freysgoða* és una *Íslendingasaga* —una «saga d'islandesos»—, el gènere narratiu en prosa que a l'Islàndia dels segles XIII i XIV reconstruí, amb llibertat literària, els conflictes de la generació que havia colonitzat l'illa cap al 870. Dins d'aquest conjunt, la saga d'Hrafnkell ocupa un lloc de privilegi: és la més breu i la més perfecta de les anomenades sagues curtes (*þættir* i sagues menors), i ha estat llegida, des de Sigurður Nordal, com un estudi de cas del poder, l'orgull i la humiliació.
+
+L'obra és anònima. Se sol datar a la segona meitat del segle XIII, cap al 1270-1280, en un medi eclesiàstic del nord o de l'est, i es conserva en testimonis tardans, dels segles XV a XVII; no en queda cap còpia contemporània de la composició. L'edició de referència és la de Jón Jóhannesson a *Íslenzk fornrit* XI (*Austfirðinga sögur*, 1950), d'on provenen la divisió en capítols —editorial i moderna— i la normalització del text que aquí es tradueixen.
+
+L'argument pot resumir-se en poques línies. Hrafnkell, cabdill del districte de Fljótsdalshérað, consagra a Freyr un cavall, Freyfaxi, i jura matar qui gosi muntar-lo. Un pastor hi puja per necessitat; Hrafnkell compleix el vot i mata el seu propi home, i la venjança dels parents del mort, encapçalada per Sámur, el sorprèn al llit, el condemna a la proscripció i el despulla de la hisenda i del càrrec. La segona meitat del relat narra el retorn: anys després, Hrafnkell reconstrueix la seva posició i torna a humiliar els qui el van humiliar, fins a un final que deixa la venjança oberta.
+
+La saga no jutja els seus personatges; els mesura amb una fredor gairebé notarial, i és en aquesta contenció que resideix la seva força. El món que descriu és el de l'Islàndia lliure, amb les seves assemblees, els seus goðar i el seu dret de composició, un ordre que el text presenta ja travessat pel cristianisme i per la consciència que la fe dels avantpassats s'apaga.
+
+Aquesta traducció prioritza la veu: la prosa de la saga és curta, paratàctica, sovint irònica per omissió, i ha estat traduïda amb el mateix ritme sec, sense inflar-la ni explicar-la. Els termes jurídics i religiosos (goði, goðorð, ting, hof, blót, proscripció) es recullen al glossari, amb la forma islandesa quan el text la conserva i la traducció catalana quan el text la substitueix.

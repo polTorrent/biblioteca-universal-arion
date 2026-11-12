@@ -1,0 +1,251 @@
+{
+  "traduccions": {
+    "goði (pl. goðar)": {
+      "original": "goði (pl. goðar)",
+      "traduccio": "goði (cabdill-sacerdot)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "goðorð": {
+      "original": "goðorð",
+      "traduccio": "goðorð (cacicat, dignitat de goði)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "þingmaðr (pl. þingmenn)": {
+      "original": "þingmaðr (pl. þingmenn)",
+      "traduccio": "thingman (home del ting)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nema land (landnam)": {
+      "original": "nema land (landnám)",
+      "traduccio": "prendre terra / ocupar terra (landnám)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "einvigi": {
+      "original": "einvígi",
+      "traduccio": "duel / combat singular",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bætr (bæta fe)": {
+      "original": "bætr (bæta fé)",
+      "traduccio": "compensació (pagament de composició)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "logkænn": {
+      "original": "lögkænn",
+      "traduccio": "expert en dret / hàbil en lleis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "yfirmaðr": {
+      "original": "yfirmaðr",
+      "traduccio": "superior / home que mana sobre altres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "goð (pl.)": {
+      "original": "goð (pl.)",
+      "traduccio": "déu / déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hof": {
+      "original": "hof",
+      "traduccio": "temple (hof)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "blot": {
+      "original": "blót",
+      "traduccio": "sacrifici / ritual de sacrifici (blót)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heit (strengja heit)": {
+      "original": "heit (strengja heit)",
+      "traduccio": "jurament / promesa solemne",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "draumr (dreyma)": {
+      "original": "draumr (dreyma)",
+      "traduccio": "somni (visita onírica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ojafnaðarmaðr": {
+      "original": "ójafnaðarmaðr",
+      "traduccio": "home abusiu / home desigual en el tracte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jafnaðr (fa jafnað)": {
+      "original": "jafnaðr (fá jafnað)",
+      "traduccio": "equitat / tracte d'igual a igual",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heill": {
+      "original": "heill",
+      "traduccio": "sort / benestar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "frændsemi": {
+      "original": "frændsemi",
+      "traduccio": "parentiu / lligams familiars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mannvænn": {
+      "original": "mannvænn",
+      "traduccio": "prometedor / de bones qualitats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "linur og bliður / striður og stirðlyndur": {
+      "original": "linur og blíður / stríður og stirðlyndur",
+      "traduccio": "suau i amable / aspre i de caràcter dur",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virðing": {
+      "original": "virðing",
+      "traduccio": "honor / consideració",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fjarskipti": {
+      "original": "fjárskipti",
+      "traduccio": "repartiment de béns (anticipació d'herència)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bu (setja bu, færa bu)": {
+      "original": "bú (setja bú, færa bú)",
+      "traduccio": "explotació agrícola / llar i hisenda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bær": {
+      "original": "bær",
+      "traduccio": "masia / granja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ambatt": {
+      "original": "ambátt",
+      "traduccio": "esclava / serventa no lliure",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heiði": {
+      "original": "heiði",
+      "traduccio": "altiplà / erm d'alta muntanya",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "skriða": {
+      "original": "skriða",
+      "traduccio": "esllavissada / allau de pedres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "omegð": {
+      "original": "ómegð",
+      "traduccio": "càrrega de dependents / família nombrosa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kvongaður": {
+      "original": "kvongaður",
+      "traduccio": "casat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "farmaðr": {
+      "original": "farmaðr",
+      "traduccio": "navegant-comerciant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vetr": {
+      "original": "vetr",
+      "traduccio": "hivern (també «any» en comptar l'edat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gripr": {
+      "original": "gripr",
+      "traduccio": "possessió preuada / bé valuós (bestiar inclòs)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hestr brunmoalottur": {
+      "original": "hestr brúnmóálóttur",
+      "traduccio": "cavall bru amb ratlla fosca al llom",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (autor desconegut; la saga és transmesa sense atribució). Algunes hipòtesis acadèmiques l'han vinculada a un erudit de l'est d'Islàndia, però no hi ha cap atribució segura. (incert (probablement finals del segle XIII; anònim)), Islàndia (probablement vinculat a l'est del país, la regió de Fljótsdalur/Austfirðir, segons hipòtesis; incert). L'autor de la Hrafnkels saga és desconegut. Era probablement un erudit islandès cristià del final del segle XIII, amb bon coneixement de la geografia i la tradició oral de l'est d'Islàndia. Sigurður Nordal (1940) va defensar que la saga és una creació literària ben composta i no una simple transcripció de tradició oral; la hipòtesi d'una autoria concreta (per exemple, vinculada al monestir de Þingeyrar o a l'est del país) és especulativa.",
+    "context_historic": "La saga es va escriure en l'Islàndia posterior a la fi de l'Estat Lliure (Þjóðveldi): el 1262-1264 els islandesos van acceptar la sobirania del rei Haakon IV de Noruega (Gamli sáttmáli). L'època va ser marcada per les lluites internes de la Sturlungaöld (c. 1220-1262), la consolidació de l'Església cristiana i una intensa activitat literària en llengua vernacla. La història que narra s'ambienta al segle X, poc després de la colonització d'Islàndia (c. 870-930), en l'època pagana, abans de la conversió al cristianisme (c. 999/1000), i s'obre amb una referència al regnat de Harald Cabellera Bella (Haraldr hárfagri, c. 872-930).",
+    "context_obra": "Hrafnkels saga Freysgoða (Finals del segle XIII o inicis del XIV (aprox. c. 1300); incert. Els manuscrits conservats són posteriors (segles XV-XVII).) - Íslendingasaga (saga d'islandesos), saga familiar de gènere històric-novel·lesc; sovint considerada una «saga curta» (þáttr llarg) i un exemple de narrativa de conflicte i venjança.. No es coneix cap dedicatòria ni patró. La saga es va compondre en l'ambient culte de l'Islàndia medieval, que preservava la memòria de la colonització i dels conflictes dels primers colons. Podria haver estat escrita per a un públic islandès local, interessat en la història dels seus avantpassats i en les qüestions de justícia i poder. La seva història no es documenta en altres fonts independents (exceptuant breus mencions a la Landnámabók), i bona part de la crítica (Nordal, Hermann Pálsson, Kratz) la considera una elaboració literària més que un testimoni històric fiable. Els manuscrits medievals no han sobreviscut: la tradició depèn de còpies de papir dels segles XVII-XVIII (dependents d'un perdut manuscrit en pergamí) i de fragments medievals, la qual cosa dificulta l'establiment del text.",
+    "influencies": [
+      "Tradició oral islandesa de relats locals sobre colons i conflictes (sagnaskemmtun)",
+      "Gènere de les Íslendingasögur i el seu estil narratiu objectiu",
+      "Cultura jurídica islandesa (Alþingi, procediments legals, el codi Grágás)",
+      "Tradició genealògica dels landnámabækur (Landnámabók)",
+      "Pensament cristià medieval sobre la ironia del destí i l'orgull (superbia) i la moderació"
+    ],
+    "temes_principals": [
+      "Orgull (ofmetnaðr) i arrogància, càstig i caiguda del poderós",
+      "Justícia, llei i poder: l'ús i l'abús del dret en la societat islandesa sense estat",
+      "Religió i fe: el culte pagà a Freyr, el sacrilegi i la pèrdua de la fe en els déus",
+      "Honor, venjança i humiliació",
+      "Canvi de fortuna i transformació moral del protagonista (de tirà a cabdill més moderat que torna a perdre el poder)",
+      "Relacions entre goði (cabdill) i seguidors/thingmenn; clientelisme i lleialtat"
+    ]
+  },
+  "notes_pendents": []
+}
