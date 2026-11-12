@@ -7,7 +7,7 @@
   },
   "timestamps": {
     "inici": "2026-11-12T03:00:52.961162",
-    "ultima_activitat": "2026-11-12T13:17:41.586483"
+    "ultima_activitat": "2026-11-12T13:24:53.308697"
   },
   "fase_actual": "traduccio",
   "fases_completades": [
@@ -91,13 +91,13 @@
       "chunk_70",
       "chunk_71",
       "chunk_72",
-      "chunk_73"
-    ],
-    "en_curs": "chunk_74",
-    "pendents": [
+      "chunk_73",
+      "chunk_74",
       "chunk_75",
-      "chunk_76",
-      "chunk_77",
+      "chunk_76"
+    ],
+    "en_curs": "chunk_77",
+    "pendents": [
       "chunk_78",
       "chunk_79",
       "chunk_80",
@@ -496,7 +496,7 @@
     ]
   },
   "metriques": {
-    "qualitat_mitjana": 7.25,
+    "qualitat_mitjana": 7.26,
     "temps_total_min": 41.59
   },
   "errors": [
