@@ -1,0 +1,24 @@
+data: 2026-11-12
+puntuacio: 7.56/10
+supervisor: Hermes (biblioteca-arion-worker, supervisió automàtica)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+comprovacions:
+  - check_completesa.py: 20 capítols, ratios 1.00-1.31, cap desviació sospitosa, sense omissions confirmades
+  - pre_supervisio.py --no-llm: 0 errors reals, glossari 22 termes, metadata completa
+  - Mostreig manual (cap. 1 i cap. 10) contrastat amb l'original: fidel, sense afegits ni talls
+
+millores_recomanades:
+  - Grafies: alternança Þorgeir/Thorgeir i Þorkell/Thorkell dins el capítol 10 → unificar la forma islandesa
+  - Revisar ús de notes [N] als capítols on el text no requereix explicació
+
+observacions:
+  - Saga curta islandesa (s. XIII) traduïda amb prosa viva i ritme narratiu adequat
+  - Glossari i notes erudites (42) coherents amb la categoria
+  - Estat del pipeline queda en fase "anotacio" amb tots els chunks completats; no cal reprendre
