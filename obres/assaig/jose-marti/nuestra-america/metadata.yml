@@ -1,0 +1,49 @@
+obra:
+  titol: "Nuestra América"
+  titol_original: "Nuestra América"
+  autor: "José Martí"
+  autor_original: "José Martí Pérez"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1891
+  any_traduccio: 2026
+  llengua_original: "castellà"
+  categoria: "assaig"
+  genere: "assaig"
+  descripcio: >
+    Assaig breu i incendiari, publicat a Nova York i a Mèxic el gener de 1891,
+    on Martí polemitza contra la importació servil de fórmules polítiques i
+    culturals europees i nord-americanes a l'Amèrica hispana. Defensa el
+    govern nascut dels elements propis del país («Conocer es resolver»),
+    denuncia el menyspreu de l'indígena i del negre i del camp, i reclama una
+    Amèrica que es conegui, s'estimi i s'ensenyi com és davant dels imperis.
+    És una de les peces fundacionals del pensament llatinoamericà i del
+    modernisme hispànic en prosa.
+  temes:
+    - identitat llatinoamericana
+    - crítica al colonialisme mental
+    - govern i coneixement del país
+    - mestissatge i raça
+    - emancipació i dignitat
+  font_original: "https://es.wikisource.org/wiki/Nuestra_Am%C3%A9rica"
+  simbol_portada: "a condor over the Andes with a furrowed field below"
+tradicio_textual:
+  notes: >
+    Text publicat el gener de 1891 a La Revista Ilustrada (Nova York) i a El
+    Partido Liberal (Mèxic), datat a Mèxic el 30 de gener de 1891. L'original
+    reproduït és la transcripció íntegra de Wikisource en castellà; consta de
+    dotze paràgrafs i no s'hi ha afegit ni suprimit res. Autor mort el 1895,
+    obra en domini públic.
+seccions: 12
+estadistiques:
+  paraules_original: 3778
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: "en_progres"
+  qualitat: 0
+  data_revisio: "2026-11-13"
+  model: "claude-sonnet-4-6 (subscripció, cost €0)"
+llicencia:
+  tipus: "CC BY-SA 4.0"
+  nota: "Text original de domini públic (autor mort el 1895)"
