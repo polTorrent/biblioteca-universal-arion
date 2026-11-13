@@ -99,6 +99,10 @@ if TYPE_CHECKING:
 # (es manté la traducció prèvia): evita perdre text en silenci.
 LLINDAR_COMPLETESA_REFINAMENT = 0.85
 
+# El «text_anotat» de l'anotador només substitueix la traducció si en conserva
+# almenys aquesta proporció; si torna una mostra condensada es descarta.
+LLINDAR_ANOTAT_COMPLET = 0.85
+
 
 # =============================================================================
 # MODELS
@@ -1315,9 +1319,25 @@ class PipelineV2:
 
                 self._reportar_progres("Anotant", 1.0)
 
-            # Actualitzar traducció final amb marques si s'han generat notes
+            # Actualitzar traducció final amb marques si s'han generat notes.
+            # L'anotador rep la traducció SENCERA en un sol prompt; en obres molt
+            # llargues sovint torna només una mostra condensada («text_anotat» amb
+            # elisions «[…]»). Si la resposta és molt més curta que la traducció,
+            # no la substituïm: es queden les notes soles i el text complet.
             if text_anotat:
-                traduccio_final = text_anotat
+                ratio_anotat = len(text_anotat) / max(len(traduccio_final), 1)
+                if ratio_anotat >= LLINDAR_ANOTAT_COMPLET:
+                    traduccio_final = text_anotat
+                else:
+                    msg = (
+                        f"text_anotat descartat: només {ratio_anotat:.0%} de la "
+                        f"traducció ({len(text_anotat)} vs {len(traduccio_final)} caràcters); "
+                        "es conserva el text complet sense marques"
+                    )
+                    print(f"[Anotador] AVÍS: {msg}")
+                    avisos.append(msg)
+                    if self.dashboard:
+                        self.dashboard.log_warning("Anotador", msg)
 
             # ═══════════════════════════════════════════════════════════════
             # RESULTAT FINAL
