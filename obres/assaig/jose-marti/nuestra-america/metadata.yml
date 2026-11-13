@@ -31,17 +31,17 @@ tradicio_textual:
     Text publicat el gener de 1891 a La Revista Ilustrada (Nova York) i a El
     Partido Liberal (Mèxic), datat a Mèxic el 30 de gener de 1891. L'original
     reproduït és la transcripció íntegra de Wikisource en castellà; consta de
-    dotze paràgrafs i no s'hi ha afegit ni suprimit res. Autor mort el 1895,
+    tretze paràgrafs i no s'hi ha afegit ni suprimit res. Autor mort el 1895,
     obra en domini públic.
-seccions: 12
+seccions: 13
 estadistiques:
   paraules_original: 3778
-  paraules_traduccio: 0
-  notes: 0
-  termes_glossari: 0
+  paraules_traduccio: 3659
+  notes: 32
+  termes_glossari: 14
 revisio:
-  estat: "en_progres"
-  qualitat: 0
+  estat: "revisat"
+  qualitat: 7.6
   data_revisio: "2026-11-13"
   model: "claude-sonnet-4-6 (subscripció, cost €0)"
 llicencia:

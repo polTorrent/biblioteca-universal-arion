@@ -1,0 +1,120 @@
+# Glossari de Nuestra América (José Martí, 1891)
+# Termes del castellà colonial i del lèxic polític martià que la traducció
+# conserva o resol, amb la justificació corresponent.
+
+termes:
+  - original: "aldea / aldeano vanidoso"
+    transliteracio: ""
+    traduccio: "llogaret / vilatà vanitós"
+    notes: |
+      «Aldea» designa el nucli rural petit i, per extensió, l'horitzó mental
+      tancat. La traducció fa «llogaret» perquè conserva el to despectiu sense
+      caure en «poble», que en català és massa neutre i ampli. «Vilatà» (habitant
+      de la vila, amb aire de suficiència) recull exactament el «aldeano
+      vanidoso» de l'obertura.
+
+  - original: "alcalde"
+    transliteracio: ""
+    traduccio: "alcalde"
+    notes: |
+      Es manté perquè és el càrrec concret que Martí contraposa a l'ambició
+      universal, i perquè «batlle» ha quedat massa lligat a la institució
+      municipal catalana medieval. El context («quedi d'alcalde») demana una
+      paraula que soni a honor local i una mica ridícula.
+
+  - original: "alcancía"
+    transliteracio: ""
+    traduccio: "guardiola"
+    notes: |
+      Caixeta on es guarden els estalvis. «Guardiola» és el terme català corrent
+      i manté la imatge domèstica i mesquina que Martí vol donar de l'home de
+      llogaret que es conforma amb els seus quartos.
+
+  - original: "orden universal"
+    transliteracio: ""
+    traduccio: "ordre universal"
+    notes: |
+      Sintagma clau de l'assaig: el vilatà dona per bo l'ordre del món sencer
+      perquè té el seu llogaret en ordre. La traducció el manté literal perquè
+      l'antítesi (llogaret / univers) és el motor de la primera frase.
+
+  - original: "gigantes de las siete leguas / botas de siete leguas"
+    transliteracio: ""
+    traduccio: "gegants amb botes de set llegües / botes de set llegües"
+    notes: |
+      Referència al conte de Perrault *Le Petit Poucet* (1697). La «llegua»
+      és una unitat de distància antiga; la imatge és la del gegant que en dos
+      passes trepitja qualsevol resistència local.
+
+  - original: "vincha"
+    transliteracio: ""
+    traduccio: "vincha"
+    notes: |
+      Cinta ampla que els indígenes andins duen al front. La traducció la
+      conserva (amb nota al text) perquè és un indigenisme hispanoamericà fixat
+      i perquè la contraposició amb la «toga» del lletrat només funciona si
+      sona a peça autòctona.
+
+  - original: "alpargata"
+    transliteracio: ""
+    traduccio: "alpargata"
+    notes: |
+      Espardenya de sola de corda. Es manté, com a «vincha», dins la sèrie de
+      peces de vestir populars amb què Martí descriu els països hispanoamericans
+      que arriben al món «amb l'alpargata als peus».
+
+  - original: "charreteras y togas"
+    transliteracio: ""
+    traduccio: "xarreteres i togues"
+    notes: |
+      Insígnies militars (xarreteres) i judicials o acadèmiques (togues): les
+      aparences importades que cobrien les repúbliques acabades de néixer. El
+      català té «xarretera» per a la peça militar i «toga» per a la civil.
+
+  - original: "oidor / letrado / prebendado"
+    transliteracio: ""
+    traduccio: "oïdor / lletrat / prebendat"
+    notes: |
+      Tres figures de l'administració colonial i eclesiàstica que van quedar en
+      lloc de la societat pròpia: l'oïdor era el jutge de l'Audiència, el lletrat
+      el jurista de despatx i el prebendat el canonge beneficiat. La sèrie és
+      deliberadament irònica i s'ha de mantenir en to administratiu.
+
+  - original: "levitas"
+    transliteracio: ""
+    traduccio: "levites"
+    notes: |
+      Frac o casaca de faldó llarg, moda francesa del XIX. Aquí és la metàfora
+      de la dependència de la forma: «Les levites són encara de França, però el
+      pensament comença a ser d'Amèrica».
+
+  - original: "cirial"
+    transliteracio: ""
+    traduccio: "cirial"
+    notes: |
+      Ciri gran que es porta a les processons. Martí oposa «la raó» al «cirial»
+      per descriure la lluita entre la Il·lustració i el poder eclesiàstic.
+
+  - original: "petimetre"
+    transliteracio: ""
+    traduccio: "petimetre"
+    notes: |
+      Galan afectat i curós del seu aspecte. La paraula és un gal·licisme ja
+      incorporat al català del XIX, i la traducció la conserva perquè el
+      contrast amb «pit d'atleta» és exactament el que busca Martí.
+
+  - original: "melena zorrillesca"
+    transliteracio: ""
+    traduccio: "melena zorrillesca"
+    notes: |
+      Al·lusió a José Zorrilla, poeta romàntic de la cabellera llarga i del
+      *Don Juan Tenorio*. La poesia hispanoamericana es talla aquesta melena,
+      és a dir, deixa enrere el romanticisme importat.
+
+  - original: "estadistas naturales"
+    transliteracio: ""
+    traduccio: "estadistes naturals"
+    notes: |
+      Els governants que no surten de les escoles de còpia sinó de l'estudi
+      directe del país. «Estadista» en el sentit de qui sap conduir un estat,
+      no de polític de professió.
