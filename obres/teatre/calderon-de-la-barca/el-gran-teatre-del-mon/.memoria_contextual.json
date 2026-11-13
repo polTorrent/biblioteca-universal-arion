@@ -1,0 +1,261 @@
+{
+  "traduccions": {
+    "auto sacramental": {
+      "original": "auto sacramental",
+      "traduccio": "acte sacramental",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "autor": {
+      "original": "Autor",
+      "traduccio": "Autor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "compania": {
+      "original": "compañía",
+      "traduccio": "companyia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "comedia": {
+      "original": "comedia",
+      "traduccio": "comèdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "representacion": {
+      "original": "representación",
+      "traduccio": "representació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "teatro del mundo": {
+      "original": "teatro del mundo",
+      "traduccio": "teatre del món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "papel": {
+      "original": "papel",
+      "traduccio": "paper",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "materia / forma": {
+      "original": "materia / forma",
+      "traduccio": "matèria / forma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "parte obediencial": {
+      "original": "parte obediencial",
+      "traduccio": "part obediencial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caos": {
+      "original": "caos",
+      "traduccio": "caos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "elementos": {
+      "original": "elementos",
+      "traduccio": "elements",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fabrica del universo": {
+      "original": "fábrica del universo",
+      "traduccio": "fàbrica de l'univers",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "influjos": {
+      "original": "influjos",
+      "traduccio": "influxos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "discrecion": {
+      "original": "discreción",
+      "traduccio": "discreció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hechura": {
+      "original": "hechura",
+      "traduccio": "criatura / obra feta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ley natural": {
+      "original": "ley natural",
+      "traduccio": "llei natural",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ley de gracia": {
+      "original": "Ley de Gracia",
+      "traduccio": "Llei de Gràcia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "potencias": {
+      "original": "potencias",
+      "traduccio": "potències",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "luminares": {
+      "original": "luminares",
+      "traduccio": "lluminàries",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jardin": {
+      "original": "jardín",
+      "traduccio": "jardí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aspid de la envidia": {
+      "original": "áspid de la envidia",
+      "traduccio": "àspid de l'enveja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soberano": {
+      "original": "soberano",
+      "traduccio": "sobirà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dueno absoluto": {
+      "original": "dueño absoluto",
+      "traduccio": "senyor absolut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ostentacion de grandeza": {
+      "original": "ostentación de grandeza",
+      "traduccio": "ostentació de la (meva) grandesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fiesta": {
+      "original": "fiesta",
+      "traduccio": "festa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "recitante": {
+      "original": "recitante",
+      "traduccio": "recitant (actor)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tablado": {
+      "original": "tablado",
+      "traduccio": "taulat / escenari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "apariencias": {
+      "original": "apariencias",
+      "traduccio": "aparences (tramoia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jornada": {
+      "original": "jornada",
+      "traduccio": "jornada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prevencion": {
+      "original": "prevención",
+      "traduccio": "preparació / provisió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "carbunclo": {
+      "original": "carbunclo",
+      "traduccio": "carboncle",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aljofar": {
+      "original": "aljófar",
+      "traduccio": "aljòfar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lustro": {
+      "original": "lustro",
+      "traduccio": "lustre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Pedro Calderón de la Barca y Barreda González de Henao Ruiz de Blasco y Riaño (17 de gener de 1600 - 25 de maig de 1681), Madrid (Corona de Castella, Monarquia Hispànica). Es va formar al Col·legi Imperial dels jesuïtes de Madrid i va estudiar a les universitats d'Alcalá i de Salamanca. Va esdevenir el dramaturg principal de la cort de Felip IV, va ser nomenat cavaller de l'Orde de Santiago (1637) i va combatre a la guerra de Catalunya (1640). Es va ordenar sacerdot el 1651 i des d'aleshores va escriure gairebé només autos sacramentals per al Corpus de Madrid i comèdies per a la cort, fins a la seva mort, quan treballava en un auto.",
+    "context_historic": "Segle d'Or espanyol en la seva fase barroca, sota els regnats de Felip IV (1621-1665) i Carles II (1665-1700). És un període de decadència política i econòmica de la Monarquia Hispànica: guerra dels Trenta Anys, revoltes de Catalunya i Portugal (1640), pau de Westfàlia (1648) i dels Pirineus (1659). En l'àmbit cultural domina l'espiritualitat de la Contrareforma posterior al concili de Trento (1545-1563), amb èmfasi en el dogma eucarístic, la doctrina del lliure albir i el desengany barroc. El teatre té un paper central tant als corrals de comèdies com a la cort (Buen Retiro) i a les festes religioses del Corpus.",
+    "context_obra": "El gran teatro del mundo (auto sacramental alegórico) (Incert. La crítica la data majoritàriament cap al 1633-1636; Valbuena Prat i Parker hi van proposar dates properes a aquesta franja. Hi ha documentada una representació a València el 1641 i una a Madrid el 1649. La primera edició és del 1655 (Madrid). La data de 1645 que indica la capçalera del fitxer d'origen no està documentada i caldria revisar-la.) - Teatre religiós: auto sacramental al·legòric en un sol acte i en vers. Es va escriure per representar-se a l'aire lliure durant la festa del Corpus Christi, sobre carros, com era habitual en els autos sacramentals encarregats pels ajuntaments (especialment el de Madrid). No té dedicatòria coneguda. La seva finalitat és doctrinal i celebrativa: exaltar l'Eucaristia i exposar al·legòricament la doctrina catòlica de la salvació. La seva primera publicació va ser al volum 'Autos sacramentales, alegóricos y historiales' / 'Autos sacramentales con cuatro comedias nuevas' (Madrid, 1655). Les dades exactes d'aquesta edició s'haurien de contrastar amb l'edició crítica.",
+    "influencies": [
+      "Lope de Vega i la 'comedia nueva'",
+      "Tirso de Molina i el teatre religiós del seu temps",
+      "Tomàs d'Aquino i l'escolàstica (formació teològica)",
+      "Sant Agustí",
+      "Formació jesuítica i teologia tridentina (Francisco Suárez, Luis de Molina sobre la gràcia i el lliure albir)",
+      "Estoïcisme, sobretot Sèneca i Epictet (tòpic de la vida com a representació teatral)",
+      "Platonisme i neoplatonisme cristià",
+      "Llibres sapiencials de la Bíblia (Eclesiastès, Job)",
+      "Luis de Góngora i el culteranisme (en la dicció poètica)"
+    ],
+    "temes_principals": [
+      "Theatrum mundi: la vida humana entesa com una representació teatral, amb Déu com a autor i el Món com a escenari",
+      "La transitorietat de la vida, la mort igualadora i el desengany barroc (vanitas)",
+      "El lliure albir i la responsabilitat moral: els papers vénen donats, però cal 'representar-los' bé ('Obrar bien, que Dios es Dios')",
+      "L'ordre social estamental, legitimat i alhora relativitzat davant la mort i el judici",
+      "El judici final, la salvació i l'Eucaristia com a culminació (el banquet sagrat)"
+    ]
+  },
+  "notes_pendents": []
+}

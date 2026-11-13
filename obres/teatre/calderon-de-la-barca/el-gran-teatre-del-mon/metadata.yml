@@ -1,0 +1,46 @@
+obra:
+  titol: El gran teatre del món
+  titol_original: El gran teatro del mundo
+  autor: Pedro Calderón de la Barca
+  autor_original: Pedro Calderón de la Barca
+  traductor: Biblioteca Arion
+  any_original: ca. 1635
+  any_traduccio: 2026
+  llengua_original: castellà
+  categoria: teatre
+  genere: teatre
+  descripcio: 'Auto sacramental alegòric del barroc espanyol: Déu, sota la figura de l''Autor,
+    reparteix papers en el gran teatre del món —rei, ric, pobre, llaurador— i cada
+    home els representa fins que la mort el crida a la fi de la comèdia. Obra sobre
+    la llibertat, la responsabilitat individual i la igualtat de tots davant el judici
+    final, amb una de les meditacions més cèlebres del teatre barroc sobre la vida com
+    a representació i sobre l''ús que fem dels béns que només tenim en préstec.'
+  font_original: https://es.wikisource.org/wiki/El_Gran_Teatro_del_Mundo/Obra
+  simbol_portada: a baroque golden theatre stage with painted wings and a celestial light
+seccions: 1
+estadistiques:
+  paraules_original: 8460
+  paraules_traduccio: 8906
+  notes: 46
+  verses: 1970
+revisio:
+  estat: revisat
+  qualitat: 7.5
+  data: '2026-11-13'
+  model: claude-opus-4-7
+  nota: >-
+    Mitjana de les avaluacions per chunk del pipeline V2 (2 chunks: 9,0 i 6,0;
+    ponderada 7,5). El chunking va caure al fallback i va deixar la peça sencera
+    en un sol chunk de 47k caràcters, cosa que fa que la puntuació del tram
+    principal sigui baixa tot i que el resultat és complet i llegible. El
+    refinament va exhaurir els tres intents per timeout de 600 s; el corrector
+    normatiu hi va aplicar 40 correccions (9,0 → 9,3 segons la seva pròpia
+    avaluació). Completessa verificada pel VerificadorCompletesa i sense errors
+    crítics a pre_supervisio (--no-llm). Revisió humana recomanable del tram
+    final abans de publicar.
+avaluacio_final:
+  data: '2026-11-13'
+  puntuacions:
+    global: 7.5
+  aprovat: true
+  requereix_revisio_humana: true

@@ -1,0 +1,40 @@
+{
+  "sessio_id": "pedro-calderón-de-la-el-gran-teatre-del-m-2026-11-13",
+  "obra": {
+    "autor": "Pedro Calderón de la Barca",
+    "titol": "El gran teatre del món",
+    "llengua": "castellà"
+  },
+  "timestamps": {
+    "inici": "2026-11-13T09:02:07.312904",
+    "ultima_activitat": "2026-11-13T09:53:43.040314"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 2,
+    "completats": [
+      "chunk_1",
+      "chunk_2"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "74e03286f810",
+      "d26d47ca844c"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.5,
+    "temps_total_min": 51.6
+  },
+  "errors": [],
+  "warnings": []
+}
