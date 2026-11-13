@@ -1,0 +1,48 @@
+{
+  "sessio_id": "đặng-trần-côn-lament-de-lesposa-de-2026-11-13",
+  "obra": {
+    "autor": "Đặng Trần Côn",
+    "titol": "Lament de l'esposa del soldat",
+    "llengua": "xinès clàssic (chữ Hán)"
+  },
+  "timestamps": {
+    "inici": "2026-11-13T10:02:44.835140",
+    "ultima_activitat": "2026-11-13T10:37:10.044341"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 6,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "44ddf059cc90",
+      "0e3b8e146b12",
+      "cc6c52e9e399",
+      "f0995c44e4b5",
+      "d7934d07fde2",
+      "1af2a356160f"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.17,
+    "temps_total_min": 34.42
+  },
+  "errors": [],
+  "warnings": []
+}

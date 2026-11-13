@@ -1,0 +1,396 @@
+# Glossari del Chinh phụ ngâm (征婦吟)
+# Termes del xinès clàssic i del món vietnamita del segle XVIII
+# Referència: versos de l'original, en l'ordre en què apareixen
+
+termes:
+  - id: "feng-chen"
+    xines: "風塵"
+    transliteracio: "fēngchén"
+    traduccio: "vent i pols"
+    definicio: "Imatge tòpica del desgavell dels camins i del món en guerra. Obre el poema com a marc del trastorn que engoleix la parella."
+    usos: [1]
+
+  - id: "hong-yan"
+    xines: "紅顏"
+    transliteracio: "hóngyán"
+    traduccio: "galtes vermelles; la dona bella"
+    definicio: "Metonímia de la jove de bella figura, oposada a la sort de les armes."
+    usos: [2]
+
+  - id: "zhun"
+    xines: "屯"
+    transliteracio: "zhūn"
+    traduccio: "adversitat, penalitat"
+    definicio: "Del I King (hexagrama 3, Zhūn): dificultat inicial i embolic. Aquí, la dissort de la dona bonica."
+    usos: [2]
+
+  - id: "bi-cang"
+    xines: "彼蒼"
+    transliteracio: "bǐ cāng"
+    traduccio: "aquell cel blau"
+    definicio: "El cel com a instància que empara o desempara; fórmula de la lamentació clàssica."
+    usos: [3]
+
+  - id: "zao-yin"
+    xines: "造因"
+    transliteracio: "zàoyīn"
+    traduccio: "causar, ser-ne l’origen"
+    definicio: "Pregunta retòrica: qui ha ordit aquesta dissort."
+    usos: [3]
+
+  - id: "xi"
+    xines: "兮"
+    transliteracio: "xī"
+    traduccio: "partícula rítmica"
+    definicio: "Particula del vers de Chu (chǔ cí); allarga el vers i marca la cesura. Sovint no es tradueix o es resol amb un «oh!»."
+    usos: [3, 12, 13, 14, 15, 16, 17, 19, 28, 29, 30, 35, 36, 39, 40, 45, 46, 47, 48, 49, 50, 51, 52, 53, 58, 59, 60, 61, 63, 64, 65, 76, 77, 108, 109, 150, 156, 182, 183, 184, 185, 188, 189, 216, 217, 234, 247, 249, 253, 254, 265, 266, 273, 274, 275, 278, 279, 284, 285, 286, 287, 292, 294, 295, 300, 301, 357, 359, 360, 367, 368, 383, 402, 413, 414, 425, 426, 427, 440, 441, 442, 443, 446, 447, 450, 451, 456, 457, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469]
+
+  - id: "yin"
+    xines: "吟"
+    transliteracio: "yín"
+    traduccio: "lament, cant salmodiat"
+    definicio: "Mode de recitat en veu baixa i sostinguda, propi del gènere khúc ngâm."
+    usos: []
+
+  - id: "chang-duan-ju"
+    xines: "長短句"
+    transliteracio: "chángduǎnjù"
+    traduccio: "versos llargs i curts"
+    definicio: "Mètrica lliure, de versos desiguals, que dona al poema la seva respiració variable."
+    usos: []
+
+  - id: "gu-pi"
+    xines: "鼓鼙"
+    transliteracio: "gǔpí"
+    traduccio: "tambors de guerra"
+    definicio: "Tambor gran i tambor de cavall; el so de la lleva."
+    usos: [4]
+
+  - id: "feng-huo"
+    xines: "烽火"
+    transliteracio: "fēnghuǒ"
+    traduccio: "fogueres d’alarma"
+    definicio: "Senyal de foc encès a les torres de la frontera per avisar de l’atac."
+    usos: [5]
+
+  - id: "jiu-chong"
+    xines: "九重"
+    transliteracio: "jiǔchóng"
+    traduccio: "els nou recintes"
+    definicio: "El palau imperial, per les nou portes que en defensaven l’accés; per extensió, el sobirà."
+    usos: [6]
+
+  - id: "an-jian"
+    xines: "按劍"
+    transliteracio: "ànjiàn"
+    traduccio: "posar la mà a l’espasa"
+    definicio: "Gest de decisió i amenaça."
+    usos: [6]
+
+  - id: "xi"
+    xines: "檄"
+    transliteracio: "xí"
+    traduccio: "proclama militar"
+    definicio: "Document de crida a les armes; «volen les crides» vol dir que s’expedeixen a corre-cuita."
+    usos: [7]
+
+  - id: "jiang-jun"
+    xines: "將軍"
+    transliteracio: "jiāngjūn"
+    traduccio: "general"
+    definicio: "Aquí el cap militar convocat de nit."
+    usos: [7]
+
+  - id: "qing-ping"
+    xines: "清平"
+    transliteracio: "qīngpíng"
+    traduccio: "pau, temps de calma"
+    definicio: "Els tres-cents anys de pau que la guerra trenca."
+    usos: [8]
+
+  - id: "tian-xia"
+    xines: "天下"
+    transliteracio: "tiānxià"
+    traduccio: "tot el que hi ha sota el cel"
+    definicio: "Fórmula per al món conegut, l’imperi."
+    usos: [8]
+
+  - id: "rong-yi"
+    xines: "戎衣"
+    transliteracio: "róngyī"
+    traduccio: "vestit de guerra"
+    definicio: "El soldat substitueix el civil en el govern de l’imperi."
+    usos: [9]
+
+  - id: "wu-chen"
+    xines: "武臣"
+    transliteracio: "wǔchén"
+    traduccio: "oficials militars"
+    definicio: "Els homes d’armes que ara reben el poder."
+    usos: [9]
+
+  - id: "shi-xing"
+    xines: "使星"
+    transliteracio: "shǐxīng"
+    traduccio: "estel de l’emissari"
+    definicio: "Metàfora de l’emissari imperial, que es mou com un estel."
+    usos: [10]
+
+  - id: "tian-men"
+    xines: "天門"
+    transliteracio: "tiānmén"
+    traduccio: "porta del Cel"
+    definicio: "La porta del palau; aquí, el lloc d’on surt l’ordre d’allistament."
+    usos: [10]
+
+  - id: "xing-ren"
+    xines: "行人"
+    transliteracio: "xíngrén"
+    traduccio: "el qui parteix, el viatger"
+    definicio: "Terme tècnic per a l’home enviat a la guerra."
+    usos: [11, 111, 335]
+
+  - id: "fa"
+    xines: "法"
+    transliteracio: "fǎ"
+    traduccio: "llei, deure"
+    definicio: "L’ordre imperial que preval sobre l’afecte."
+    usos: [11]
+
+  - id: "qi-nu"
+    xines: "妻孥"
+    transliteracio: "qīnú"
+    traduccio: "muller i fills"
+    definicio: "La família que queda a casa."
+    usos: [13]
+
+  - id: "bie-mei"
+    xines: "別袂"
+    transliteracio: "biémèi"
+    traduccio: "separar les mànigues"
+    definicio: "Imatge de les mànigues amples que s’esquitllen en l’acomiadament."
+    usos: [13]
+
+  - id: "fen-xie"
+    xines: "分攜"
+    transliteracio: "fēnxié"
+    traduccio: "deixar-se anar les mans"
+    definicio: "Separar-se agafats de la mà."
+    usos: [16]
+
+  - id: "jing-qi"
+    xines: "旌旗 / 旆"
+    transliteracio: "jīngqí / pèi"
+    traduccio: "estendards / banderola"
+    definicio: "El luxe marcial de la columna que surt cap al pas fronterer."
+    usos: [14, 51, 57, 438]
+
+  - id: "sai"
+    xines: "塞"
+    transliteracio: "sài"
+    traduccio: "frontera, pas fronterer"
+    definicio: "La Gran Muralla i els passos del nord."
+    usos: [14, 54, 174, 177, 212, 286, 438]
+
+  - id: "xiao-gu"
+    xines: "簫鼓"
+    transliteracio: "xiāogǔ"
+    traduccio: "flautes i tambors"
+    definicio: "La música que acompanya la partença, aquí més aviat fúnebre."
+    usos: [15]
+
+  - id: "qi-kuo"
+    xines: "契闊"
+    transliteracio: "qìkuò"
+    traduccio: "separació i penalitat"
+    definicio: "Del Shijing: la fatiga de la vida separada."
+    usos: [17]
+
+  - id: "liang-ren"
+    xines: "良人"
+    transliteracio: "liángrén"
+    traduccio: "el meu bon home"
+    definicio: "Tractament de la dona pel marit."
+    usos: [18, 90, 114, 293, 294, 295]
+
+  - id: "tou-bi"
+    xines: "投筆"
+    transliteracio: "tóubǐ"
+    traduccio: "llançar el pinzell"
+    definicio: "Deixar l’estudi pels assumptes d’armes; tòpic del funcionari que es fa soldat."
+    usos: [19]
+
+  - id: "lian-cheng"
+    xines: "連城"
+    transliteracio: "liánchéng"
+    traduccio: "(la joia) que val moltes ciutats"
+    definicio: "Referència a la joia de He, per la qual s’oferiren quinze ciutats."
+    usos: [20]
+
+  - id: "ming-sheng"
+    xines: "明聖"
+    transliteracio: "míngshèng"
+    traduccio: "el sobirà il·lustre i savi"
+    definicio: "Lloança protocol·lària de l’emperador."
+    usos: [20]
+
+  - id: "chi-jian"
+    xines: "尺劍"
+    transliteracio: "chǐjiàn"
+    traduccio: "espasa d’un colze"
+    definicio: "Espasa curta; el valor personal davant del cap enemic."
+    usos: [21, 115]
+
+  - id: "tian-jiao"
+    xines: "天驕"
+    transliteracio: "tiānjiāo"
+    traduccio: "el fill orgullós del Cel"
+    definicio: "El cabdill dels pobles de l’estepa, tingut per indomable."
+    usos: [21]
+
+  - id: "zhang-fu"
+    xines: "丈夫"
+    transliteracio: "zhàngfū"
+    traduccio: "home de cor, home íntegre"
+    definicio: "L’home que compleix el seu deure viril, aquí el de la guerra."
+    usos: [22, 370, 476]
+
+  - id: "ma-ge"
+    xines: "馬革"
+    transliteracio: "mǎgé"
+    traduccio: "pell de cavall"
+    definicio: "«Embolicar el cadàver en una pell de cavall»: morir a la campanya, no a casa."
+    usos: [22]
+
+  - id: "tai-shan"
+    xines: "泰山 / 鴻毛"
+    transliteracio: "Tàishān / hóngmáo"
+    traduccio: "el mont Tai / una ploma d’oca"
+    definicio: "Del memorial de Sima Qian: la mort pot pesar com el mont Tai o ésser lleugera com una ploma."
+    usos: [23]
+
+  - id: "gui-kun"
+    xines: "閨閫"
+    transliteracio: "guīkǔn"
+    traduccio: "les estances de les dones, la cambra conjugal"
+    definicio: "L’espai interior que el marit abandona."
+    usos: [24]
+
+  - id: "zheng-zhan"
+    xines: "征戰 / 征"
+    transliteracio: "zhēngzhàn / zhēng"
+    traduccio: "campanya, expedició guerrera"
+    definicio: "Marxa militar llunyana, de què deriva el títol del poema (征婦, «l’esposa del qui campa»)."
+    usos: [24, 40, 46, 57, 74, 89, 100, 107, 108, 112, 128, 287, 296, 297, 311, 339, 456]
+
+  - id: "qie"
+    xines: "妾"
+    transliteracio: "qiè"
+    traduccio: "jo (la vostra serventa)"
+    definicio: "Automenció humil de la dona casada davant del marit."
+    usos: [29, 30, 32, 34, 37, 55, 58, 59, 61, 64, 65, 71, 123, 124, 128, 166, 167, 184, 185, 187, 191, 193, 194, 197, 198, 201, 202, 206, 233, 294, 295, 296, 297, 347, 348, 349, 350, 374, 402, 424, 427, 452, 474]
+
+  - id: "jun"
+    xines: "君 / 郎"
+    transliteracio: "jūn / láng"
+    traduccio: "vós, senyor / el meu estimat"
+    definicio: "Tractament respectuós i afectuós alhora, adreçat al marit."
+    usos: [28, 29, 30, 35, 36, 37, 38, 43, 44, 54, 58, 59, 60, 64, 65, 71, 73, 88, 99, 123, 125, 129, 136, 138, 139, 142, 144, 145, 160, 161, 180, 181, 183, 187, 188, 189, 190, 192, 196, 199, 200, 204, 208, 247, 249, 273, 275, 296, 297, 299, 300, 301, 309, 310, 312, 318, 324, 330, 347, 348, 349, 351, 373, 378, 389, 390, 402, 403, 423, 425, 426, 427, 428, 429, 453, 456, 457, 458, 459, 460, 461, 469, 473]
+
+  - id: "long-quan"
+    xines: "龍泉"
+    transliteracio: "Lóngquán"
+    traduccio: "l’espasa Longquan"
+    definicio: "Espasa llegendària, de la «Font del Drac»."
+    usos: [39]
+
+  - id: "shuo"
+    xines: "槊"
+    transliteracio: "shuò"
+    traduccio: "llança llarga"
+    definicio: "Arma de cavalleria."
+    usos: [40]
+
+  - id: "hu-xue"
+    xines: "虎穴"
+    transliteracio: "hǔxué"
+    traduccio: "cau del tigre"
+    definicio: "El cor de la posició enemiga."
+    usos: [40]
+
+  - id: "luan-ling"
+    xines: "鸞鈴"
+    transliteracio: "luánlíng"
+    traduccio: "cascavells en forma de fènix"
+    definicio: "Guarniments del cavall del marit."
+    usos: [45]
+
+  - id: "zheng-gu"
+    xines: "征鼓"
+    transliteracio: "zhēnggǔ"
+    traduccio: "tambor de campanya"
+    definicio: "El so que marca la marxa i, més tard, el retorn."
+    usos: [46]
+
+  - id: "he-liang"
+    xines: "河梁"
+    transliteracio: "héliáng"
+    traduccio: "el pont del riu"
+    definicio: "Lloc tòpic de l’acomiadament, des de l’antologia de Su Wu."
+    usos: [49]
+
+  - id: "yang-liu"
+    xines: "楊柳"
+    transliteracio: "yángliǔ"
+    traduccio: "salzes i pollancres"
+    definicio: "Arbres del comiat (柳, liǔ, sona com 留, liú, «retenir»)."
+    usos: [55, 253, 344]
+
+  - id: "duan-chang"
+    xines: "斷腸"
+    transliteracio: "duàncháng"
+    traduccio: "budells trencats"
+    definicio: "El cor esquinçat per la pena."
+    usos: [55]
+
+  - id: "luo-mei"
+    xines: "落梅"
+    transliteracio: "Luòméi"
+    traduccio: "«Caiguda de les flors de prunera»"
+    definicio: "Melodia de flauta (梅花落) que el marit toca lluny de casa."
+    usos: [56]
+
+  - id: "mo-shang-sang"
+    xines: "陌上桑"
+    transliteracio: "Mòshàng Sāng"
+    traduccio: "«Morera del camí»"
+    definicio: "Cançó tradicional, aquí record del festeig."
+    usos: [69, 70]
+
+  - id: "shu-fu"
+    xines: "戍夫 / 戰士 / 征夫"
+    transliteracio: "shùfū / zhànshì / zhēngfū"
+    traduccio: "soldat de guarnició / combatent / soldat de campanya"
+    definicio: "Els qui moren a la frontera mentre la dona espera."
+    usos: [78, 79, 89, 107, 108, 287]
+
+  - id: "tie-yi"
+    xines: "鐵衣"
+    transliteracio: "tiěyī"
+    traduccio: "cuirassa de ferro"
+    definicio: "L’armadura que la dona desvestirà al retorn."
+    usos: [86]
+
+  - id: "jin-zhang"
+    xines: "錦帳 / 君王"
+    transliteracio: "jǐnzhàng / jūnwáng"
+    traduccio: "cortines de brocat / el sobirà"
+    definicio: "La recompensa imperial i el luxe del retorn victoriós."
+    usos: [88]
+
+  - id: "ming-yue"
+    xines: "明月"
+    transliteracio: "míngyuè"
+    traduccio: "la lluna clara"
+    definicio: "Testimoni de la vetlla i companyia de la separació."
+    usos: [37, 73, 117, 223, 378]

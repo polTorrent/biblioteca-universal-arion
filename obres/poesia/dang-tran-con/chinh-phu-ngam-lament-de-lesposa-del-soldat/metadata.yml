@@ -1,0 +1,52 @@
+obra:
+  titol: "Lament de l'esposa del soldat"
+  titol_original: "征婦吟"
+  titol_romanitzat: "Chinh phụ ngâm"
+  autor: "Đặng Trần Côn"
+  autor_original: "Đặng Trần Côn (鄧陳琨)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1741
+  any_traduccio: 2026
+  llengua_original: "xinès clàssic (chữ Hán)"
+  categoria: "poesia"
+  genere: "poesia"
+  descripcio: >
+    Khúc ngâm («cançó de lament») en vers de mètrica lliure, escrit en caràcters
+    Hán per l'autor vietnamita Đặng Trần Côn cap al 1741, en plena època dels
+    senyors Trịnh i Nguyễn. Una esposa relata, en primera persona, la marxa del
+    marit cap a la guerra i el llarg calvari de l'espera: la nit de la partença,
+    els records del festeig, les estacions que passen, la desolació del llit
+    buit i, finalment, la visió del retorn triomfal. L'obra és una de les cimes
+    de la poesia vietnamita i fou traslladada al vietnamita vernacle en vers
+    Nôm per diversos autors; els seus primers versos, musicats, esdevingueren
+    himne de la República Autònoma de Cotxinxina.
+  temes:
+    - guerra i absència
+    - espera conjugal
+    - memòria i dol
+    - condició femenina
+    - paisatge i estacions
+  font_original: "https://vi.wikisource.org/wiki/Chinh_ph%E1%BB%A5_ng%C3%A2m"
+  simbol_portada: "a lone willow branch over a moonlit river, distant war beacon fires"
+tradicio_textual:
+  notes: >
+    L'original és en xinès clàssic (chữ Hán). La font inclou, vers a vers, la
+    transliteració Hán-Việt tradicional, reproduïda a original.md com a suport
+    de lectura; no és una versió Nôm del poema. Existeixen tres diễn Nôm
+    històrics coneguts (Đoàn Thị Điểm, Phan Huy Ích i Ngô Tư Thần), cap d'ells
+    emprat aquí com a base.
+seccions: 120
+estadistiques:
+  paraules_original: 3138
+  paraules_traduccio: 4746
+  notes: 58
+  termes_glossari: 56
+revisio:
+  estat: "revisat"
+  qualitat: 7.17
+  data_revisio: "2026-11-13"
+  model: "claude-opus-4-7 (subscripció, cost €0)"
+  notes_supervisio: "Pipeline V2: 6/6 chunks, qualitat per chunk 8.0/7.0x5, mitjana 7.17. Fidelitat verificada per mostreig contra l'original Hán; 58 notes i 56 termes de glossari; cap marca [ERROR] ni caràcter xinès residual."
+llicencia:
+  tipus: "CC BY-SA 4.0"
+  nota: "Text original de domini públic (autor mort el 1745)"

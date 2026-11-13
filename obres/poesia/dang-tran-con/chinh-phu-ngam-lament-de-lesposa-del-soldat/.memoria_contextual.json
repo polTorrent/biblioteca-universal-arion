@@ -1,0 +1,420 @@
+{
+  "traduccions": {
+    "風塵": {
+      "original": "風塵",
+      "traduccio": "vent i pols",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "紅顏": {
+      "original": "紅顏",
+      "traduccio": "galtes vermelles / la dona bella",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "屯": {
+      "original": "屯",
+      "traduccio": "adversitat, penalitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "彼蒼": {
+      "original": "彼蒼",
+      "traduccio": "el blau Cel / aquell cel blau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "造因": {
+      "original": "造因",
+      "traduccio": "causar, ser-ne l'origen",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "兮": {
+      "original": "兮",
+      "traduccio": "(partícula rítmica; no es tradueix o s'indica amb un «oh!» ocasional)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "吟": {
+      "original": "吟",
+      "traduccio": "lament, cant salmodiat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "長短句": {
+      "original": "長短句",
+      "traduccio": "versos llargs i curts (mètrica lliure)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鼓鼙": {
+      "original": "鼓鼙",
+      "traduccio": "tambors de guerra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "烽火": {
+      "original": "烽火",
+      "traduccio": "fogueres d'alarma, senyals de foc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "九重": {
+      "original": "九重",
+      "traduccio": "els nou recintes (el palau imperial / l'emperador)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "按劍": {
+      "original": "按劍",
+      "traduccio": "posar la mà a l'espasa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "檄": {
+      "original": "檄",
+      "traduccio": "proclama militar, ordre de crida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "將軍": {
+      "original": "將軍",
+      "traduccio": "general",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "清平": {
+      "original": "清平",
+      "traduccio": "pau, temps de calma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天下": {
+      "original": "天下",
+      "traduccio": "tot el que hi ha sota el cel (el món, l'imperi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "戎衣": {
+      "original": "戎衣",
+      "traduccio": "vestit de guerra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "武臣": {
+      "original": "武臣",
+      "traduccio": "oficials militars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "使星": {
+      "original": "使星",
+      "traduccio": "estel de l'emissari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天門": {
+      "original": "天門",
+      "traduccio": "porta del Cel (porta del palau)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "行人": {
+      "original": "行人",
+      "traduccio": "el qui parteix, el viatger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "法": {
+      "original": "法",
+      "traduccio": "llei, deure (ordre imperial)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "妻孥": {
+      "original": "妻孥",
+      "traduccio": "muller i fills",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "別袂": {
+      "original": "別袂",
+      "traduccio": "separar les mànigues (acomiadar-se)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "分攜": {
+      "original": "分攜",
+      "traduccio": "deixar-se anar les mans, separar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "旌旗 / 旆": {
+      "original": "旌旗 / 旆",
+      "traduccio": "estendards / banderola",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "塞": {
+      "original": "塞",
+      "traduccio": "frontera, pas fronterer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "簫鼓": {
+      "original": "簫鼓",
+      "traduccio": "flautes i tambors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "契闊": {
+      "original": "契闊",
+      "traduccio": "separació i penalitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "良人": {
+      "original": "良人",
+      "traduccio": "el meu bon home, el meu espòs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "投筆": {
+      "original": "投筆",
+      "traduccio": "llançar el pinzell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "連城": {
+      "original": "連城",
+      "traduccio": "(la joia) que val moltes ciutats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "明聖": {
+      "original": "明聖",
+      "traduccio": "el sobirà il·lustre i savi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "尺劍": {
+      "original": "尺劍",
+      "traduccio": "espasa d'un colze (de tres peus)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天驕": {
+      "original": "天驕",
+      "traduccio": "el fill orgullós del Cel (el cabdill bàrbar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "丈夫": {
+      "original": "丈夫",
+      "traduccio": "home de cor, home íntegre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "馬革": {
+      "original": "馬革",
+      "traduccio": "pell de cavall (mortalla del soldat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "泰山 / 鴻毛": {
+      "original": "泰山 / 鴻毛",
+      "traduccio": "el mont Tai / una ploma d'oca salvatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "閨閫": {
+      "original": "閨閫",
+      "traduccio": "les estances de les dones, la cambra conjugal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "征戰 / 征": {
+      "original": "征戰 / 征",
+      "traduccio": "campanya, expedició guerrera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "妾": {
+      "original": "妾",
+      "traduccio": "jo (la vostra serventa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "君 / 郎": {
+      "original": "君 / 郎",
+      "traduccio": "vós, senyor / el meu estimat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "龍泉": {
+      "original": "龍泉",
+      "traduccio": "l'espasa Longquan («Font del Drac»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "槊": {
+      "original": "槊",
+      "traduccio": "llança llarga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "虎穴": {
+      "original": "虎穴",
+      "traduccio": "cau del tigre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鸞鈴": {
+      "original": "鸞鈴",
+      "traduccio": "cascavells en forma de fènix",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "征鼓": {
+      "original": "征鼓",
+      "traduccio": "tambor de campanya",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "河梁": {
+      "original": "河梁",
+      "traduccio": "el pont del riu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "楊柳": {
+      "original": "楊柳",
+      "traduccio": "salzes i pollancres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "斷腸": {
+      "original": "斷腸",
+      "traduccio": "budells trencats (el cor esquinçat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "落梅": {
+      "original": "落梅",
+      "traduccio": "«Caiguda de les flors de prunera» (melodia de flauta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "陌上桑": {
+      "original": "陌上桑",
+      "traduccio": "morera del camí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "戍夫 / 戰士 / 征夫": {
+      "original": "戍夫 / 戰士 / 征夫",
+      "traduccio": "soldat de guarnició / combatent / soldat de campanya",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鐵衣": {
+      "original": "鐵衣",
+      "traduccio": "cuirassa de ferro",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "錦帳 / 君王": {
+      "original": "錦帳 / 君王",
+      "traduccio": "cortines de brocat / el sobirà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "明月": {
+      "original": "明月",
+      "traduccio": "la lluna clara",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Đặng Trần Côn (鄧陳琨). Nom de cortesia i pseudònims: incert; les fonts no coincideixen (c. 1705/1710/1715 – c. 1745. Les dates exactes són incertes; les fonts vietnamites donen xifres diferents), Poble de Nhân Mục (dit popularment làng Mọc), districte de Thanh Trì, província de Sơn Nam. Avui forma part de Hanoi (Vietnam). Lletrat confucià de l'època Lê trung hưng. Va obtenir el grau de hương cống (llicenciat provincial) i va ocupar càrrecs menors: segons la tradició, huấn đạo (instructor), tri huyện de Thanh Oai i ngự sử (censor imperial). Una anècdota tradicional, de valor llegendari, explica que estudiava amb una llàntia amagada en un clot durant una prohibició d'encendre llums imposada pel senyor Trịnh Giang. Va morir relativament jove. A banda del Chinh phụ ngâm, se li atribueixen diversos poemes en forma de phú (賦), com Trương Hàn tư thuần lô i Khấu môn thanh, entre d'altres; l'atribució d'alguns és incerta.",
+    "context_historic": "Segle XVIII al Đại Việt, sota la dinastia Lê restaurada (Lê trung hưng). El poder efectiu el tenien els senyors Trịnh al nord (Đàng Ngoài), enfrontats als senyors Nguyễn del sud (Đàng Trong). Durant les dècades de 1730 i 1740, en temps de Trịnh Giang i Trịnh Doanh, el país va patir revoltes camperoles i aristocràtiques generalitzades: Nguyễn Danh Phương, Nguyễn Hữu Cầu, Hoàng Công Chất, Lê Duy Mật, entre d'altres. Aquestes revoltes van comportar lleves militars massives i campanyes llargues. La cultura lletrada era confuciana i escrivia en xinès clàssic (chữ Hán). Alhora creixia la literatura en escriptura vernacla nôm (chữ Nôm).",
+    "context_obra": "征婦吟 (Chinh phụ ngâm), també anomenat 征婦吟曲 (Chinh phụ ngâm khúc): «Cant del lament de l'esposa del soldat» (c. 1740–1742. La data més citada és c. 1741, en temps de les campanyes de Trịnh Doanh contra els rebels; és aproximada) - Poesia narrativa i lírica: ngâm o khúc ngâm (cant de lament, elegia llarga) en xinès clàssic, en vers de mètrica lliure. Segons la tradició, la va motivar el patiment causat per les lleves i les guerres contra les revoltes de la dècada de 1740. No té cap dedicatari conegut. Té molta transcendència la versió en nôm en metre song thất lục bát (7-7-6-8), que és la més llegida al Vietnam. Tradicionalment s'atribueix a la poeta Đoàn Thị Điểm (1705–1748), però un corrent de crítica l'atribueix a Phan Huy Ích (1751–1822). La qüestió continua oberta. Cal no confondre l'original xinès amb la versió nôm.",
+    "influencies": [
+      "Shijing (Clàssic de la poesia), especialment els poemes sobre soldats i esposes abandonades",
+      "Chuci (Cants de Chu) i la tradició de Qu Yuan, en el vers irregular i el to elegíac",
+      "Poesia yuefu (樂府) de les dinasties Han i Tang",
+      "Poesia de frontera (邊塞詩) de la dinastia Tang: Li Bai, Wang Changling, Cen Shen, Du Fu",
+      "Gènere del lament de la dona a la cambra (閨怨, khuê oán)",
+      "Ètica confuciana: lleialtat al sobirà i fidelitat conjugal"
+    ],
+    "temes_principals": [
+      "La separació conjugal i l'espera de l'esposa",
+      "La crueltat i la inutilitat de la guerra, i el preu de la glòria militar",
+      "La solitud femenina i el pas del temps: la joventut i la bellesa que es marceixen",
+      "La tensió entre el deure confucià (lleialtat, fama) i l'amor personal",
+      "El paisatge i les estacions com a mirall dels estats d'ànim",
+      "Somni i anhel de retrobament"
+    ]
+  },
+  "notes_pendents": []
+}
