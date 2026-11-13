@@ -1,0 +1,332 @@
+{
+  "traduccions": {
+    "fortuna / fortunas": {
+      "original": "fortuna / fortunas",
+      "traduccio": "Fortuna (personificada, amb majúscula) / fortunes (plural)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "honra": {
+      "original": "honra",
+      "traduccio": "honra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "provecho": {
+      "original": "provecho",
+      "traduccio": "profit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alabanza": {
+      "original": "alabanza",
+      "traduccio": "lloança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gusto": {
+      "original": "gusto",
+      "traduccio": "gust",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mana": {
+      "original": "maña",
+      "traduccio": "traça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vuestra merced (v.m.)": {
+      "original": "Vuestra Merced (V.M.)",
+      "traduccio": "Vostra Mercè (V. M.)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "don": {
+      "original": "don",
+      "traduccio": "don",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "estado / nobles estados": {
+      "original": "estado / nobles estados",
+      "traduccio": "estat (condició social); «nobles estats»",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "justicia": {
+      "original": "justicia",
+      "traduccio": "justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caso": {
+      "original": "caso",
+      "traduccio": "cas",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "armada": {
+      "original": "armada",
+      "traduccio": "armada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "desterrado / destierro": {
+      "original": "desterrado / destierro",
+      "traduccio": "desterrat / desterrament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "preso": {
+      "original": "preso",
+      "traduccio": "pres / empresonat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moros": {
+      "original": "moros",
+      "traduccio": "moros",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "senor": {
+      "original": "señor",
+      "traduccio": "senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caballero": {
+      "original": "caballero",
+      "traduccio": "cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dios (que dios perdone)": {
+      "original": "Dios (que Dios perdone)",
+      "traduccio": "Déu (que Déu perdoni)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "animas": {
+      "original": "ánimas",
+      "traduccio": "ànimes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "presentado": {
+      "original": "presentado",
+      "traduccio": "presentat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vuestra reverencia": {
+      "original": "vuestra reverencia",
+      "traduccio": "Vostra Reverència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "santo": {
+      "original": "santo",
+      "traduccio": "sant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "evangelio": {
+      "original": "Evangelio",
+      "traduccio": "Evangeli",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bienaventurados": {
+      "original": "bienaventurados",
+      "traduccio": "benaventurats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gloria": {
+      "original": "Gloria",
+      "traduccio": "Glòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "confeso y no nego": {
+      "original": "confesó y no negó",
+      "traduccio": "va confessar i no ho va negar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "molienda": {
+      "original": "molienda",
+      "traduccio": "mòlta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "acena": {
+      "original": "aceña",
+      "traduccio": "molí d'aigua (aceña)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "molinero": {
+      "original": "molinero",
+      "traduccio": "moliner",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sangrias (mal hechas) / costales": {
+      "original": "sangrías (mal hechas) / costales",
+      "traduccio": "sagnies (mal fetes) / costals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "acemilero": {
+      "original": "acemilero",
+      "traduccio": "muleter",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aldea": {
+      "original": "aldea",
+      "traduccio": "llogaret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sobrenombre": {
+      "original": "sobrenombre",
+      "traduccio": "sobrenom",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tomar el parto": {
+      "original": "tomar el parto",
+      "traduccio": "venir-li el part",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "justar / sayete de armas": {
+      "original": "justar / sayete de armas",
+      "traduccio": "justar / saió d'armes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "truhan": {
+      "original": "truhán",
+      "traduccio": "bufó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (autoria desconeguda). Atribuït antigament, des del segle XVI-XVII, a Diego Hurtado de Mendoza (atribució avui descartada per la crítica). Altres propostes (sense consens): Juan de Ortega, Alfonso de Valdés, Lope de Rueda, Sebastián de Horozco, Cristóbal de Villalón, entre d'altres. (incert (primera meitat del segle XVI; primera edició conservada de 1554)), incert; probablement Castella, amb coneixement de Salamanca, Toledo i la seva comarca; hom ha especulat amb un entorn erasmista. L'autor és anònim i la seva identitat continua sent un dels grans enigmes de la literatura espanyola. L'atribució a Diego Hurtado de Mendoza (1503-1575), diplomàtic i humanista, la va fer Valerio Andrés Taxandro en 1608 i es va repetir durant segles, però avui es considera sense fonament sòlid. L'obra revela un autor culte, amb coneixement de la retòrica clàssica, de la tradició facètica i folklòrica, i probablement proper a cercles erasmistes.",
+    "context_historic": "Espanya del regnat de Carles I (1516-1556): imperi, crisi econòmica i fam urbana a Castella (anys 1520-1540), obsessió per l'honor i la 'limpieza de sangre', fort poder de l'Església i crítica erasmista al clergat. Es va publicar en els primers temps de la Inquisició activa; la Inquisició va prohibir l'obra en l'Índex de 1559 (Fernando de Valdés) i després en va autoritzar una versió expurgada (1573, 'Lazarillo castigado'). Context de l'humanisme renaixentista i de la guerra de les Comunitats (reflectida cronològicament; la batalla dels Gelves, 1510, apareix a la narració).",
+    "context_obra": "La vida de Lazarillo de Tormes y de sus fortunas y adversidades (Anterior a 1554 (any de les tres primeres edicions conservades: Burgos, Alcalá de Henares i Anvers; probablement composta entre c. 1525 i 1554; la datació exacta és discutida: Francisco Rico la situa entorn de 1553-1554, altres crítics la fan retrocedir a la dècada de 1530-1540). Existeix una edició d'Alcalá (Salcedo, 1554) amb interpolacions, i una continuació anònima (Anvers, 1555).) - Novel·la picaresca (iniciadora del gènere), narració autobiogràfica en prosa, sàtira social; es pot llegir també com a carta/epístola, i sovint com a paròdia de l'autobiografia i de la literatura de confessions.. Presentada com una carta de Lázaro a un destinatari anomenat 'Vuestra Merced', que li ha demanat que expliqui 'el caso' (probablement un afer de la seva dona, amb l'arxiprest de San Salvador, a Toledo). El narrador, ja pregoner a Toledo, relata la seva vida des del naixement al riu Tormes (prop de Salamanca) fins a la seva situació present, que presenta com a èxit. L'obra va aparèixer impresa anònimament, probablement per evitar problemes a causa de la seva crítica social i anticlerical. Les edicions de 1554 són tres: Burgos (Juan de Junta), Alcalá de Henares (Salcedo) i Anvers (Martín Nucio); també s'ha suggerit l'existència d'una edició anterior perduda. L'edició d'Alcalá afegeix interpolacions (l'episodi dels frares de la Mercè, el buldero, etc.; la majoria s'ha de veure, segons la crítica, com a addicions de l'editor; el text de Burgos no les conté).",
+    "influencies": [
+      "Tradició folklòrica del conte del cec i el vailet",
+      "Literatura facètica i d'anècdotes (Poggio Bracciolini, Facetiae)",
+      "Erasmisme i crítica anticlerical (Erasme de Rotterdam, Alfonso de Valdés)",
+      "L'ase d'or d'Apuleu i Llucià (Lucius o l'ase), com a model d'autobiografia picaresca",
+      "Retòrica clàssica (Ciceró, Plini el Jove; la captatio benevolentiae del pròleg)",
+      "Tradició sermonística i literatura mendicant medieval",
+      "El Lazarillo manté diàleg amb la literatura sentimental i cavalleresca, de la qual fa paròdia"
+    ],
+    "temes_principals": [
+      "L'honor, la honra i la hipocresia social",
+      "La fam i la supervivència en una societat desigual",
+      "La crítica anticlerical i la corrupció moral de l'Església (el clergue de Maqueda, el frare de la Mercè, el buldero, l'arxiprest)",
+      "L'aprenentatge a través de l'experiència i l'engany (el 'ser avisat')",
+      "L'ascens social i la deshonra aparent (el 'caso' i la ironia de la 'bona fortuna')",
+      "La fortuna i el destí enfront del lliure albir"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Lázaro González Pérez (narrador i protagonista)",
+    "[H] Personatge històric: Tomé González i Antona Pérez (pares de Lázaro)",
+    "[H] Personatge històric: El cec (amo del Tractat I)",
+    "[H] Personatge històric: El clergue de Maqueda (Tractat II)",
+    "[H] Personatge històric: L'escuder (Tractat III)",
+    "[H] Personatge històric: El frare de la Mercè (Tractat IV)",
+    "[H] Personatge històric: El buldero (venedor de butlles, Tractat V)",
+    "[H] Personatge històric: El capellà (pintor de panderos, Tractat VI)",
+    "[H] Personatge històric: L'alguatzil (Tractat VI)",
+    "[H] Personatge històric: L'arxiprest de San Salvador (Tractat VII)",
+    "[H] Personatge històric: La dona de Lázaro (criada de l'arxiprest)",
+    "[H] Personatge històric: Zaide (el pare adoptiu, Tractat I; el 'moreno' mencionat entre els amants de la mare)",
+    "[H] Personatge històric: Vuestra Merced (destinatari anònim de la carta)",
+    "[H] Personatge històric: Cesar (Carles V, esmentat com a monarca, a les Corts de Toledo)",
+    "[C] Referència cultural: La batalla dels Gelves (1510), on mor el pare de Lázaro",
+    "[C] Referència cultural: Les Corts de Toledo de 1538-1539 amb Carles V, mencionades al final",
+    "[C] Referència cultural: El riu Tormes, Salamanca i Toledo com a marc geogràfic",
+    "[C] Referència cultural: El sistema de la 'honra' i la 'limpieza de sangre' (estatuts de neteja de sang)",
+    "[C] Referència cultural: Les butlles de croada (bula de la Santa Cruzada) i la seva venda",
+    "[C] Referència cultural: El càrrec de pregoner (pregonero) a Toledo, ofici baix i infamant",
+    "[C] Referència cultural: La figura del cec i el seu ús de l'oració i les 'oracions' com a ofici (cec que resa per diners)",
+    "[C] Referència cultural: L'espiritualitat mendicant i els ordres religiosos (Mercedaris)",
+    "[C] Referència cultural: Els refranys i proverbis populars",
+    "[C] Referència cultural: El pa, el vi i el cofre (símbols de la fam)",
+    "[C] Referència cultural: El ritual de l'Eucaristia (pa consagrat), usat en el Tractat II amb tons paròdics",
+    "[C] Referència cultural: L'ús del 'Vuestra Merced' i el tractament protocolari",
+    "[C] Referència cultural: El 'caso': l'afer d'honor del final",
+    "[C] Referència cultural: El sistema de la servitud domèstica i els oficis precaris",
+    "[C] Referència cultural: El costum dels 'mancebos de clérigo'",
+    "[C] Referència cultural: Les interpolacions de l'edició d'Alcalá (1554)",
+    "[T] Terme tècnic: pícaro (l'antiheroi)",
+    "[T] Terme tècnic: honra / honor",
+    "[T] Terme tècnic: caso (l'afer)",
+    "[T] Terme tècnic: fortunas y adversidades",
+    "[T] Terme tècnic: vuestra merced (tractament)",
+    "[T] Terme tècnic: pregonero (pregoner)",
+    "[T] Terme tècnic: buldero (venedor de butlles)",
+    "[T] Terme tècnic: arcipreste (arxiprest)",
+    "[T] Terme tècnic: escudero (escuder)",
+    "[T] Terme tècnic: alguacil (alguatzil)",
+    "[T] Terme tècnic: pandero (pandero, tamborí)",
+    "[T] Terme tècnic: limpieza de sangre (neteja de sang)",
+    "[T] Terme tècnic: capellán",
+    "[T] Terme tècnic: mancebo",
+    "[T] Terme tècnic: blanca / maravedí (monedes)",
+    "[T] Terme tècnic: real (moneda)",
+    "[T] Terme tècnic: cuarto",
+    "[T] Terme tècnic: tratado (capítol/secció)",
+    "[T] Terme tècnic: captatio benevolentiae (pròleg)",
+    "[T] Terme tècnic: autobiografia ficcional"
+  ]
+}

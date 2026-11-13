@@ -1,0 +1,38 @@
+obra:
+  titol: "La vida de Llàtzer de Tormes, i de les seves fortunes i adversitats"
+  titol_original: "La vida de Lazarillo de Tormes y de sus fortunas y adversidades"
+  autor: "Anònim (atribuït antigament a Diego Hurtado de Mendoza)"
+  autor_original: "Anónimo"
+  traductor: "Biblioteca Arion"
+  any_original: 1554
+  any_traduccio: 2026
+  llengua_original: "castellà"
+  categoria: "narrativa"
+  genere: "novel·la picaresca"
+  font_original:
+    - url: "https://www.gutenberg.org/cache/epub/320/pg320.txt"
+      descripcio: "Text complet — Project Gutenberg, ebook 320 (edició de Burgos, 1554, amb les interpolacions d'Alcalá)"
+  descripcio: >
+    Primera novel·la picaresca de la literatura europea, publicada anònima el
+    1554 a Burgos, Alcalá i Amberes i aviat prohibida per la Inquisició. Llàtzer
+    explica en primera persona, com una carta a «vostra mercè», la seva infància
+    miserable a Salamanca i com va servir, una rere l'altra, amos que el dejunen
+    i l'enganyen: el cec que li ensenya a sobreviure, el capellà mesquí, el
+    escuder famolenc que fingeix opulència, el frare, el venedor de butlles, el
+    capellà i l'alguatzir, fins a arribar a pregoner de Toledo i a un matrimoni
+    sospitós. Amb un humor corrosiu i sense cap idealització, inaugura la
+    mirada crítica del gènere i és una fita absoluta de la prosa castellana del
+    Segle d'Or.
+  simbol_portada: "blind beggar with a boy"
+seccions: 9
+estadistiques:
+  paraules_original: 20088
+  paraules_traduccio: 13107
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: "en_progres"
+  qualitat: 7.39
+  data_revisio: "2026-11-13"
+  pendent: "traducció INCOMPLETA: 20 de 34 fragments (qualitat mitjana 7.39). L'execució es va aturar pel límit de sessió de Claude (429, reset a les 00:00); l'estat desa 14 fragments pendents (chunk_21–chunk_34) i es reprèn automàticament. Falta traduir el terç final, l'anotació i la portada."
+
