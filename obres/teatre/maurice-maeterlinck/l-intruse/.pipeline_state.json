@@ -1,0 +1,52 @@
+{
+  "sessio_id": "maurice-maeterlinck-lintruse-—-la-intrus-2026-11-13",
+  "obra": {
+    "autor": "Maurice Maeterlinck",
+    "titol": "L'Intruse — La Intrusa",
+    "llengua": "francès"
+  },
+  "timestamps": {
+    "inici": "2026-11-13T19:02:22.010836",
+    "ultima_activitat": "2026-11-13T19:21:32.809992"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 8,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "ddeaa0e218f9",
+      "ed61dea29c86",
+      "f2052e1b2dbe",
+      "5ba456680b5c",
+      "77668769e14b",
+      "85475972d0ef",
+      "bfa920c647d8",
+      "c335a92e2b29"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.13,
+    "temps_total_min": 19.18
+  },
+  "errors": [],
+  "warnings": []
+}

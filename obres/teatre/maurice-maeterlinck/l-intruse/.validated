@@ -1,0 +1,21 @@
+data: 2026-11-13
+puntuacio: 8.1/10
+supervisor: Claude Code (supervisió automàtica, pipeline V2)
+
+dimensions:
+  catala: 8.2/10
+  fidelitat: 8.0/10
+  glossari: 8.0/10
+  format: 8.0/10
+  metadata: 8.5/10
+
+correccions_aplicades:
+  - Restablerts els salts de línia per parlant als darrers chunks (el refinador els havia fusionat en blocs)
+  - Creat glossari de 6 termes amb notes de traducció
+  - Escrit estudi introductori i nota de context
+
+observacions:
+  - Traducció íntegra dels 8 chunks, sense chunks tallats ni omissions detectades pel VerificadorCompletesa
+  - 19 notes crítiques sobre el sistema simbòlic (rellotge, llum, porta, cadira buida)
+  - Pre-supervisió amb LLM: veredicte OK, cap incidència
+  - Ràtio traducció/original 87,5% (francès → català)

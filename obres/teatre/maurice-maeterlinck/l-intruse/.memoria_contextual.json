@@ -1,0 +1,214 @@
+{
+  "traduccions": {
+    "l'intruse": {
+      "original": "L'Intruse",
+      "traduccio": "La intrusa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aieul": {
+      "original": "aïeul",
+      "traduccio": "l'Avi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grand-pere": {
+      "original": "grand-père",
+      "traduccio": "avi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "beau-pere": {
+      "original": "beau-père",
+      "traduccio": "sogre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sœur de charite": {
+      "original": "sœur de charité",
+      "traduccio": "germana de la caritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "couvent": {
+      "original": "couvent",
+      "traduccio": "convent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nonne": {
+      "original": "nonne",
+      "traduccio": "monja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servante": {
+      "original": "servante",
+      "traduccio": "la Criada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nourrice": {
+      "original": "nourrice",
+      "traduccio": "dida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "medecin": {
+      "original": "médecin",
+      "traduccio": "metge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "accouchement": {
+      "original": "accouchement",
+      "traduccio": "part",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mariages consanguins": {
+      "original": "mariages consanguins",
+      "traduccio": "matrimonis consanguinis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chez moi, au milieu des miens": {
+      "original": "chez moi, au milieu des miens",
+      "traduccio": "a casa meva, enmig dels meus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "un etranger dans la famille": {
+      "original": "un étranger dans la famille",
+      "traduccio": "un estrany a la família",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ceux qui voient / je n'y vois pas comme vous": {
+      "original": "ceux qui voient / je n'y vois pas comme vous",
+      "traduccio": "els qui hi veuen / jo no hi veig com vosaltres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "le hasard": {
+      "original": "le hasard",
+      "traduccio": "l'atzar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "on ne sait pas ce qui peut arriver": {
+      "original": "on ne sait pas ce qui peut arriver",
+      "traduccio": "no se sap què pot passar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "enfant de cire": {
+      "original": "enfant de cire",
+      "traduccio": "infant de cera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grande horloge flamande": {
+      "original": "grande horloge flamande",
+      "traduccio": "gran rellotge flamenc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fenetres a vitraux ou domine le vert": {
+      "original": "fenêtres à vitraux où domine le vert",
+      "traduccio": "finestres amb vitralls on domina el verd",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "porte masquee": {
+      "original": "porte masquée",
+      "traduccio": "porta dissimulada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "porte vitree s'ouvrant sur une terrasse": {
+      "original": "porte vitrée s'ouvrant sur une terrasse",
+      "traduccio": "porta vidrada que dona a una terrassa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lampe": {
+      "original": "lampe",
+      "traduccio": "llum (làmpada)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dans les temps modernes": {
+      "original": "dans les temps modernes",
+      "traduccio": "en l'època actual",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "silence reprobateur": {
+      "original": "silence réprobateur",
+      "traduccio": "silenci reprovador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vous (tractament)": {
+      "original": "vous (tractament)",
+      "traduccio": "vós / vostè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Maurice Polydore Marie Bernard Maeterlinck (comte Maeterlinck des del 1932) (1862 - 1949 (Gant, 29 d'agost de 1862 - Niça, 6 de maig de 1949)), Gant (Flandes, Bèlgica), en una família burgesa catòlica francòfona. Educat al col·legi jesuïta de Sainte-Barbe de Gant, es va llicenciar en dret i, després d'una estada a París el 1886 on va conèixer Villiers de l'Isle-Adam i el cercle simbolista, va abandonar l'advocacia per la literatura. Es va donar a conèixer el 1890, quan Octave Mirbeau el va saludar a Le Figaro com un 'nou Shakespeare' arran de La Princesse Maleine. Va escriure drames simbolistes, com Pelléas et Mélisande (1892) i L'Oiseau bleu (1908), i assajos filosòfics i naturalistes, com La Vie des abeilles (1901). Va rebre el premi Nobel de Literatura el 1911. Es va instal·lar a França, va passar la Segona Guerra Mundial als Estats Units i va morir a la seva residència d'Orlamonde, a Niça.",
+    "context_historic": "Fin de siècle europeu. La Bèlgica independent (1830) vivia un fort desenvolupament industrial i colonial (l'Estat Lliure del Congo de Leopold II). Hi havia una tensió lingüística i cultural entre el Flandes neerlandòfon i una elit francòfona a la qual pertanyia l'autor. En l'àmbit cultural, el simbolisme reaccionava contra el naturalisme i el positivisme. Les revistes belgues La Jeune Belgique i La Wallonie i el grup de Les XX feien de Brussel·les un focus d'avantguarda. A París, Paul Fort i Lugné-Poe impulsaven un teatre antinaturalista enfront del Théâtre-Libre d'Antoine. També era viu l'interès per l'ocultisme, el misticisme i la psicologia de l'inconscient.",
+    "context_obra": "L'Intruse (Escrita cap al 1890. Publicada el 1890 a Brussel·les (ed. Paul Lacomblez), el mateix any que Les Aveugles. Estrenada el 20 o 21 de maig de 1891 al Théâtre d'Art de Paul Fort, a París (la data exacta i el repartiment, amb Lugné-Poe probablement en el paper de l'Avi, són incerts segons la font).) - Teatre simbolista: drama en un acte en prosa ('drama estàtic'). És la segona peça teatral de Maeterlinck, posterior a La Princesse Maleine (1889). La va escriure en el moment de la seva consagració per l'article de Mirbeau. L'estrena al Théâtre d'Art formava part d'una funció a benefici de Paul Verlaine i Paul Gauguin. No es coneix cap dedicatòria explícita (incert). L'obra concreta la recerca d'un teatre que mostri la presència invisible de la mort i del misteri en la vida quotidiana, en oposició al drama d'acció i al naturalisme.",
+    "influencies": [
+      "Jan van Ruusbroec (místic flamenc; Maeterlinck en va traduir L'Ornement des noces spirituelles, 1891)",
+      "Novalis i el romanticisme alemany",
+      "Ralph Waldo Emerson",
+      "Edgar Allan Poe",
+      "Auguste Villiers de l'Isle-Adam",
+      "Stéphane Mallarmé i el simbolisme francès",
+      "Shakespeare i els dramaturgs isabelins",
+      "Arthur Schopenhauer (pessimisme i voluntat inconscient)",
+      "Pintura flamenca antiga i prerafaelita",
+      "Georges Rodenbach i Charles Van Lerberghe (companys de Gant)"
+    ],
+    "temes_principals": [
+      "La mort com a presència invisible que s'acosta (la 'intrusa')",
+      "La ceguesa física com a clarividència: l'Avi cec percep el que els vidents no veuen",
+      "La incomunicació i la negació de l'evidència per part dels personatges racionals (el Pare i l'Oncle)",
+      "L'espera angoixosa i la fatalitat",
+      "El cicle vida-mort: la mare que mor de part i el nadó que no plora fins al final",
+      "La natura com a signe premonitori"
+    ]
+  },
+  "notes_pendents": []
+}
