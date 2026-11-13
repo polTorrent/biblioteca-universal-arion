@@ -1,0 +1,27 @@
+obra:
+  titol: "Elckerlijc — El mirall de la salvació de cadascú"
+  titol_original: "Den Spyeghel der Salicheyt van Elckerlijc"
+  autor: "Anònim (atribuït a Petrus Dorlandus)"
+  autor_original: "Anoniem (toegeschreven aan Petrus Dorlandus)"
+  traductor: "Biblioteca Arion"
+  any_original: "c. 1470"
+  any_traduccio: 2026
+  llengua_original: "neerlandès mitjà"
+  font_original:
+    - url: "https://nl.wikisource.org/wiki/Den_Spyeghel_der_Salicheyt_van_Elckerlijc"
+      descripcio: "Text complet — Wikisource neerlandès (reproducció de Project Laurens Jz Coster)"
+  descripcio: "Moralitat neerlandesa de finals del segle XV: Déu crida Cadascú (Elckerlijc) a retre comptes i aquest busca companys —la Companyia, els Parents, la Riquesa, la Bellesa, la Força, el Seny— que l'abandonen un a un; només la Virtut i la Coneixença el menen a la Confessió. És la font directa de l'Everyman anglès i una de les fites del teatre medieval europeu."
+  categoria: "teatre"
+  genere: "moralitat (moraliteit)"
+  simbol_portada: "mirror"
+seccions: 1
+estadistiques:
+  paraules_original: 6080
+  paraules_traduccio: 6225
+  notes: 0
+  termes_glossari: 16
+revisio:
+  estat: "en_progres"
+  qualitat: 7.5
+  data_revisio: "2026-11-13"
+  pendent: "anotació (notes.md) — l'agent anotador va topar amb el límit de sessió de Claude (429)"

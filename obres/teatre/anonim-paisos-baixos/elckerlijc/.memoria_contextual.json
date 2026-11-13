@@ -1,0 +1,329 @@
+{
+  "traduccions": {
+    "elckerlijc": {
+      "original": "Elckerlijc",
+      "traduccio": "Cadascú",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "spyeghel": {
+      "original": "spyeghel",
+      "traduccio": "mirall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moraliteit": {
+      "original": "moraliteit",
+      "traduccio": "moralitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "duechden (zeven duechden)": {
+      "original": "duechden (zeven duechden)",
+      "traduccio": "virtuts (les set virtuts)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "donnosel": {
+      "original": "donnosel",
+      "traduccio": "la innocència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "beestelic": {
+      "original": "beestelic",
+      "traduccio": "bestialment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "salicheyt": {
+      "original": "salicheyt",
+      "traduccio": "salvació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dootsonden (zeven dootsonden)": {
+      "original": "dootsonden (zeven dootsonden)",
+      "traduccio": "pecats mortals (els set pecats capitals)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hovaerdie": {
+      "original": "hovaerdie",
+      "traduccio": "supèrbia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghiericheyt": {
+      "original": "ghiericheyt",
+      "traduccio": "avarícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nijt": {
+      "original": "nijt",
+      "traduccio": "enveja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vresen / vreese gods": {
+      "original": "vresen / vreese Gods",
+      "traduccio": "por, temor (de Déu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghelove": {
+      "original": "ghelove",
+      "traduccio": "fe",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ontfermherticheyt": {
+      "original": "ontfermherticheyt",
+      "traduccio": "misericòrdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "eewigher glorien": {
+      "original": "eewigher gloriën",
+      "traduccio": "glòria eterna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hemelscher scaren": {
+      "original": "hemelscher scaren",
+      "traduccio": "hosts celestials",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pelgrimagie": {
+      "original": "pelgrimagie",
+      "traduccio": "pelegrinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "doot / die doot": {
+      "original": "doot / Die Doot",
+      "traduccio": "mort / la Mort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "werelt": {
+      "original": "werelt",
+      "traduccio": "món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aertschen scat / aertse goet": {
+      "original": "aertschen scat / aertse goet",
+      "traduccio": "tresor terrenal / béns terrenals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vleeselick": {
+      "original": "vleeselick",
+      "traduccio": "carnal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aenbidden": {
+      "original": "aenbidden",
+      "traduccio": "adorar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verblent": {
+      "original": "verblent",
+      "traduccio": "encegat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "almachtich": {
+      "original": "almachtich",
+      "traduccio": "totpoderós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heere": {
+      "original": "Heere",
+      "traduccio": "Senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "justicie": {
+      "original": "justicie",
+      "traduccio": "justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rijck": {
+      "original": "rijck",
+      "traduccio": "Regne",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "throne": {
+      "original": "throne",
+      "traduccio": "tron",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "regneren": {
+      "original": "regneren",
+      "traduccio": "regnar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gebot / beheet / beveele": {
+      "original": "gebot / beheet / beveele",
+      "traduccio": "manament / ordre / comandament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bedwanc oft noot": {
+      "original": "bedwanc oft noot",
+      "traduccio": "coacció o necessitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verdrach / vertrec": {
+      "original": "verdrach / vertrec",
+      "traduccio": "demora, ajornament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rekeninghe (doen / ontfaen)": {
+      "original": "rekeninghe (doen / ontfaen)",
+      "traduccio": "compte (retre comptes / demanar comptes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghescriften ende pampieren": {
+      "original": "ghescriften ende pampieren",
+      "traduccio": "escrits i papers (llibres de comptes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "esbatement / speel": {
+      "original": "esbatement / speel",
+      "traduccio": "esbatement / joc (obra dramàtica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "profijt": {
+      "original": "profijt",
+      "traduccio": "profit, benefici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moey": {
+      "original": "moey",
+      "traduccio": "cansat, abatut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "stonden": {
+      "original": "stonden",
+      "traduccio": "moments, hores",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim; l'autoria és tradicionalment atribuïda a Petrus Dorlandus (Pieter Dorland van Diest) per la versió llatina, però és incerta (Anònim per a l'Elckerlijc (c. 1470-1495, incert). Si s'accepta Petrus Dorlandus (Pieter Dorland van Diest): c. 1454 - 1507 (dates habitualment citades; certa imprecisió)), Ducat de Brabant, Països Baixos meridionals (Diest, Brabant, per a Dorlandus). Autor de l'Elckerlijc: incert, probablement àmbit brabançó. L'autor de l'Elckerlijc és anònim. Petrus Dorlandus, monjo cartoixà de Diest que va viure al monestir de Zeelhem (prop de Diest) i després a Colònia, va publicar una versió llatina titulada «Everyman» o «Homulus» (Homulus, 1536 en l'edició coneguda, atribuïda a Christianus Ischyrius), i el seu nom s'ha associat a l'Elckerlijc per la tradició que el considera autor del text neerlandès. L'atribució és discutida: altres estudiosos han proposat autors del cercle de rederijkers (cambres de retòrica) brabançons.",
+    "context_historic": "Finals del segle XV als Països Baixos borgonyons (Ducat de Borgonya, després Habsburg). Època de la devotio moderna, de florida de les cambres de retòrica (rederijkerskamers), de l'auge del teatre religiós en vernacle, de la cultura de l'ars moriendi i de la preocupació per la bona mort arran de la pesta i les guerres. Inici de la impremta als Països Baixos, amb la primera edició impresa de l'Elckerlijc per Thomas van der Noot (Brussel·les, 1501) i per Hendrik Eckert van Homberch (Anvers, c. 1495).",
+    "context_obra": "Den Spyeghel der Salicheyt van Elckerlijc (també «Elckerlijc»; títol complet d'època: «Dit is den spyeghel der salicheyt van Elckerlijc» / «Hoe dat elckerlijc mensche wert ghedacht Gode rekeninghe te doen») (Finals del segle XV; terminus ante quem: edicions impreses c. 1495 (Anvers, Homberch) i 1501 (Brussel·les, Van der Noot). Datació exacta incerta.) - Teatre moral al·legòric (esbatement / spel van sinne, morality play) en vers, en neerlandès mitjà. Probablement escrita per a representació en un entorn de cambra de retòrica o per a lectura devota. El destinatari concret és incert. L'objectiu és didàctic i espiritual: exhortar el públic a preparar-se per a la mort i al compte final davant Déu mitjançant el penediment, els sagraments i les bones obres. Hi ha un debat filològic llarg sobre la prioritat entre l'Elckerlijc i l'anglès «Everyman» (c. 1510-1520); la majoria d'estudiosos considera l'Elckerlijc l'original i l'Everyman una traducció o adaptació, tot i que s'ha defensat també el contrari.",
+    "influencies": [
+      "Devotio moderna (Geert Grote, Thomas de Kempis)",
+      "Tradició de l'ars moriendi",
+      "Teologia patrística i escolàstica sobre judici, penitència i bones obres",
+      "Exempla medievals i la tradició de la Dansa de la Mort",
+      "Llegenda de Barlaam i Josafat (paràbola de l'home i els tres amics)",
+      "Cultura dels rederijkers i del teatre moral (morality play) europeu"
+    ],
+    "temes_principals": [
+      "La inevitabilitat de la mort i el compte final davant Déu",
+      "La vanitat dels béns i dels afectes terrenals",
+      "El valor de les bones obres i de la penitència per a la salvació",
+      "El paper dels sagraments i del sacerdoci en la bona mort",
+      "L'amistat veritable i la fugacitat de les companyies mundanes"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: God (Déu)",
+    "[H] Personatge històric: Doot (la Mort)",
+    "[H] Personatge històric: Elckerlijc (Everyman, tothom)",
+    "[H] Personatge històric: Neve / Cosijn (Família i Cosins)",
+    "[H] Personatge històric: Gheselscap / Gesellen (Companyia i Amics)",
+    "[H] Personatge històric: Gheduerigh / Goeds (Béns, Riqueses)",
+    "[H] Personatge històric: Duecht / Goede Werken (Bones Obres)",
+    "[H] Personatge històric: Kennisse (Coneixement)",
+    "[H] Personatge històric: Biechte (Confessió)",
+    "[H] Personatge històric: Discretie (Discreció)",
+    "[H] Personatge històric: Sterkte (Força)",
+    "[H] Personatge històric: Schoonheit (Bellesa)",
+    "[H] Personatge històric: Vijf Sinnen (Cinc Sentits)",
+    "[H] Personatge històric: Priester (Sacerdot)",
+    "[H] Personatge històric: Doctor / Epilegant",
+    "[C] Referència cultural: Tradició cristiana medieval del Judici particular i universal",
+    "[C] Referència cultural: Paràbola dels tres amics (Barlaam i Josafat)",
+    "[C] Referència cultural: Els set sagraments, en particular la penitència i l'extrema unció",
+    "[C] Referència cultural: L'Evangeli de Mateu 25 i la doctrina de la justificació per les obres",
+    "[C] Referència cultural: La cultura de la Dansa de la Mort (Danse macabre)",
+    "[C] Referència cultural: Les cambres de retòrica (rederijkerskamers) dels Països Baixos",
+    "[C] Referència cultural: Devotio moderna",
+    "[C] Referència cultural: El «Rekeninghe» (compte, balanç): imatge comercial del judici, típica de la ciutat mercantil brabançona",
+    "[C] Referència cultural: El motiu del «mirall» (spiegel) com a gènere didàctic medieval (speculum)",
+    "[T] Terme tècnic: Spyeghel / spiegel (mirall; speculum)",
+    "[T] Terme tècnic: Salicheyt (salvació, benaurança)",
+    "[T] Terme tècnic: Rekeninghe (compte, balanç)",
+    "[T] Terme tècnic: Esbatement (peça dramàtica breu)",
+    "[T] Terme tècnic: Spel van sinne (joc d'al·legoria moral)",
+    "[T] Terme tècnic: Rederijker (retòric, membre d'una cambra de retòrica)",
+    "[T] Terme tècnic: Biechte (confessió)",
+    "[T] Terme tècnic: Goede Werken (bones obres)",
+    "[T] Terme tècnic: Ghedachtich (recordat, citat)",
+    "[T] Terme tècnic: Ars moriendi",
+    "[T] Terme tècnic: Morality play"
+  ]
+}

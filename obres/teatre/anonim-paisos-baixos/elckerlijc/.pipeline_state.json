@@ -1,0 +1,59 @@
+{
+  "sessio_id": "anònim-(atribuït-a-p-elckerlijc-—-el-mira-2026-11-13",
+  "obra": {
+    "autor": "Anònim (atribuït a Petrus Dorlandus)",
+    "titol": "Elckerlijc — El mirall de la salvació de cadascú",
+    "llengua": "neerlandès mitjà"
+  },
+  "timestamps": {
+    "inici": "2026-11-13T15:01:35.939975",
+    "ultima_activitat": "2026-11-13T15:45:55.371584"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 11,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "0a2f26b9b117",
+      "b7489b92516a",
+      "9a69e5924fb0",
+      "84d8a683f0b0",
+      "e812d1b5e0ad",
+      "8162383e4c65",
+      "bdfccca17a1a",
+      "9049bcf8e550",
+      "f2ffc2061907",
+      "4f170e095fe4",
+      "9baff9704261"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.55,
+    "temps_total_min": 44.32
+  },
+  "errors": [],
+  "warnings": [
+    "[15:45:55] Error anotació: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"ac690b11-ac48-4d69-bc24-aab745dd21fe\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 7pm (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":466,\"uuid\":\"47204320-afbb-4da2-98fb-b03428592532\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ]
+}
