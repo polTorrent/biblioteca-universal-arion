@@ -449,6 +449,262 @@ Li vaig ensenyar el pa i les tripes que duia en un cap del faldó, i ell va fer 
 
 «Doncs t'he esperat per dinar, i quan he vist que no venies, he dinat. Però en això fas com un home de bé, que més val demanar-ho per amor de Déu que robar-ho, i així Déu m'ajudi, que em sembla bé. I només et demano que no sàpiguen que vius amb mi, pel que toca a la meva honra, tot i que bé crec que serà secret, pel poc que en aquest poble se'm coneix. Tant de bo no hi hagués vingut mai!»
 
+—D'això, senyor, no us en preocupeu —li vaig dir jo—, que no hi ha ningú que m'hagi de demanar aquests comptes, ni jo que n'hagi de donar.
+
+—Ara, doncs, menja, pecador. Que, si Déu vol, aviat ens veurem fora d'aquestes penúries; tot i que et dic que, des que vaig entrar en aquesta casa, mai no m'ha anat bé. Deu ser de mal terreny, que hi ha cases desgraciades i de mal averany, que als qui hi viuen els encomanen la desgràcia. Aquesta deu ser, sens dubte, d'aquestes; però et prometo que, acabat el mes, no hi seré ni que me la donin per meva.
+
+Em vaig asseure a l'extrem del banc de pedra i, perquè no em prengués per golafre, vaig callar que ja havia berenat. Vaig començar a sopar, a mossegar les tripes i el pa, i mirava dissimuladament el desventurat del senyor, que no apartava els ulls de la meva falda, que aleshores feia de plat. Que Déu tingui de mi tanta llàstima com jo en tenia d'ell, perquè sentia el que sentia, i moltes vegades ho havia passat i ho passava cada dia. Pensava si seria bé atrevir-me a convidar-lo; però com que m'havia dit que ja havia menjat, temia que no l'acceptés, el convit. Finalment, jo desitjava que aquell pecador alleugerís la seva pena amb la meva i esmorzés com el dia abans, ja que ara hi havia millor ocasió: el menjar era millor i la meva gana, menor.
+
+Déu va voler complir el meu desig, i fins i tot penso que el seu, perquè, quan vaig començar a menjar, ell, que anava passejant, es va acostar a mi i em va dir:
+
+—Et dic, Llàtzer, que menges amb més gràcia que ningú que hagi vist mai, i que no hi ha qui t'ho vegi fer que no en senti ganes, encara que no en tingui.
+
+—Aquesta gana tan bona que tens —vaig dir jo entre mi— és la que et fa semblar bonica la meva.
+
+Amb tot, em va semblar que l'havia d'ajudar, ja que ell mateix s'ajudava i m'obria el camí, i li vaig dir:
+
+—Senyor, bones eines fan bon mestre. Aquest pa és saborosíssim, i aquesta peülla de vaca, tan ben cuita i amanida, que no hi haurà ningú a qui no convidi amb el seu sabor.
+
+—És peülla de vaca?
+
+—Sí, senyor.
+
+—Et dic que és el millor bocí del món, que no hi ha faisà que em sàpiga així.
+
+—Doncs tasteu-la, senyor, i veureu com és de bona.
+
+Li vaig posar a les mans l'altra peülla i tres o quatre racions de pa del més blanc, i es va asseure al meu costat i va començar a menjar com qui en tenia ganes, rosegant cada osset d'aquells millor que ho hauria fet un llebrer seu.
+
+—Amb almodrot —deia— aquest és un menjar singular.
+
+—Amb millor salsa ho menges tu —vaig respondre jo, baixet.
+
+—Per Déu, que m'ha sabut com si avui no hagués menjat ni un bocí.
+
+—Que em vinguin els bons anys si això és cert! —vaig dir entre mi.
+
+Em va demanar el pitxer de l'aigua i li'l vaig donar tal com l'havia portat. És senyal que, com que no li faltava l'aigua, al meu amo no li havia sobrat el menjar. Vam beure, i molt contents vam anar a dormir, com la nit passada.
+
+I per no allargar-me, d'aquesta manera vam estar vuit o deu dies, i el pecador sortia al matí amb aquell contentament i pas comptat a papar vent pels carrers, mentre el pobre Llàtzer li feia de sosteniment. Moltes vegades contemplava jo el meu desastre: que, després d'escapar dels amos ruïns que havia tingut per tal de millorar, hagués d'anar a topar amb algú que no solament no em mantenia, sinó que a ell l'havia de mantenir jo.
+
+Amb tot, li tenia afecte, en veure que no tenia ni podia més, i més aviat li tenia llàstima que no pas malvolença; i moltes vegades, per portar a l'hostal alguna cosa amb què ell pogués menjar, jo ho passava malament. Perquè un matí el pobre es va llevar en camisa i va pujar a dalt de tot de la casa a fer les seves necessitats, i mentrestant jo, per treure'm el dubte de sobre, li vaig desplegar el gipó i les calces que havia deixat al capçal, i hi vaig trobar una bosseta de vellut ras feta cent doblecs, sense ni una maleïda blanca, ni cap senyal que n'hagués tingut feia temps.
+
+«Aquest —deia jo— és pobre, i ningú no dóna el que no té. Però aquell avar de cec i aquell clergue mesquí i malaurat, que tenien tant de Déu als dos, l'un la mà que li besen i l'altre la llengua deslligada, i em feien morir de fam, d'aquells és just no estimar-los, i d'aquest, tenir-ne compassió.»
+
+Déu en sigui testimoni que encara avui, quan em topo amb algun d'hàbit com el seu, amb aquell pas i aquella pompa, me'n fa llàstima, pensant que potser pateix el que li vaig veure patir a ell. I a ell, amb tota la seva pobresa, el serviria de més bon grat que no pas els altres, pel que he dit. Només li tenia una mica de desgrat: que hauria volgut que no fos tan presumit, sinó que abaixés una mica la fantasia, ara que la necessitat li pujava tant. Però, pel que sembla, ja és costum entre ells, i ben guardat: encara que no tinguin ni un cornat de canvi, el birret ha d'anar al seu lloc. Que el Senyor hi posi remei, que amb aquest mal ja moriran.
+
+Estava jo en aquell estat, portant la vida que dic, quan la meva mala sort, que mai no es cansava de perseguir-me, no va voler que aquella vida penosa i vergonyosa durés. I és que, com que aquell any la terra havia estat estèril de pa, l'Ajuntament va acordar que tots els pobres forasters marxessin de la ciutat, amb un pregó que deia que qui fos trobat a partir d'aleshores seria assotat. I així, quan es va aplicar la llei, quatre dies després del pregó, vaig veure passar una processó de pobres assotats pels Quatre Carrers. Em va fer tanta basarda que mai no m'he atrevit a anar a captar.
+
+Aquí hauria vist, qui ho hagués pogut veure, l'abstinència de casa meva, i la tristesa i el silenci dels qui hi vivíem, tant que vam arribar a passar dos o tres dies sense menjar ni un bocí i sense dir ni una paraula. A mi em van salvar la vida unes dones filadores de cotó, que feien bonets i vivien al costat nostre; vaig fer veïnatge i amistat amb elles, i de la misèria que els portaven em donaven alguna cosa, amb la qual anava passant com podia.
+
+I no tenia tanta llàstima de mi com del meu pobre amo, que en vuit dies no va menjar ni un maleït bocí. Si més no, a casa sí que vam estar sense menjar. No sé jo com ni on anava, ni què menjava. I veure'l venir a migdia carrer avall, amb el cos estirat, més llarg que un llebrer de bona casta! I pel que fa a la seva negra honra, com en diuen, agafava una palla, de les poques que quedaven a casa, i sortia a la porta escurant-se les dents, que no tenien res entre elles, i es queixava encara d'aquell mal solar, tot dient:
+
+«Fa mala vista, però la culpa és d'aquesta casa, que porta mala sort. Com veus, és lòbrega, trista, fosca. Mentre hi siguem, patirem. Tinc ganes que s'acabi aquest mes per marxar-ne.»
+
+Un dia, enmig d'aquella persecució afligida i famèlica, no sé per quina sort o ventura, el meu pobre amo va aconseguir un real, i va tornar a casa tan ufà com si tingués el tresor de Venècia; i amb cara d'alegria i un somriure als llavis me'l va donar, dient:
+
+«Pren, Llàtzer, que Déu ja va obrint la mà. Vés a la plaça i compra pa, vi i carn: fem-li la guitza al dimoni! I encara més, per alegrar-te'n, que he llogat una altra casa, i en aquesta desastrada només hi som fins que s'acabi el mes. Maleïda sigui ella i qui hi va posar la primera teula, que amb mal peu hi vaig entrar! Per Nostre Senyor, des que hi visc no he tastat ni gota de vi ni mos de carn, ni he tingut cap descans; és que quina vista que té, i quina foscor i quina tristesa! Vés i torna aviat, i avui menjarem com comtes.»
+
+Vaig agafar el ral i el gerro i, cuitant, vaig començar a pujar pel meu carrer, encaminant els passos cap a la plaça, ben content i alegre. Però de què em serveix, si està escrit en la meva trista fortuna que cap alegria no em vingui sense neguit? I així va passar; perquè, pujant pel carrer, pensant en què m'ho gastaria perquè fos de més bon profit, i donant gràcies infinites a Déu que el meu amo hagués proveït de diners, de sobte em va sortir a l'encontre un mort que molts clergues i altra gent portaven carrer avall en un baiard. Em vaig arrambar a la paret per fer-los lloc, i quan el cos va haver passat, just al costat del llit venia una que devia ser la dona del difunt, vestida de dol, i amb ella moltes altres dones; ella anava plorant a crits i dient:
+
+«Marit i senyor meu, on me us porten? A la casa trista i desventurada, a la casa tenebrosa i fosca, a la casa on mai no mengen ni beuen!»
+
+Quan vaig sentir allò, em va semblar que el cel s'ajuntava amb la terra, i vaig dir:
+
+«Ai, pobre de mi! A casa meva porten aquest mort!»
+
+Vaig deixar el camí que duia i em vaig obrir pas enmig de la gent, i vaig tornar carrer avall tan de pressa com vaig poder cap a casa, i en entrar-hi vaig tancar a correcuita, invocant l'auxili i el favor del meu amo, abraçat a ell perquè em vingués a ajudar i a defensar l'entrada. Ell, una mica torbat, pensant que passava una altra cosa, em va dir:
+
+«Què és això, noi? Quins crits són aquests? Què tens? Per què tanques la porta amb tanta fúria?»
+
+«Ai, senyor —vaig dir jo—, acudiu, que ens porten aquí un mort!»
+
+«Com així?», va respondre ell.
+
+«Aquí dalt l'he trobat, i la seva dona anava dient: “Marit i senyor meu, on us porten? A la casa tenebrosa i fosca, a la casa trista i desventurada, a la casa on mai no mengen ni beuen!” Aquí, senyor, ens el porten.»
+
+I la veritat és que, quan el meu amo va sentir això, tot i que no tenia motius per estar gaire rialler, va riure tant que va estar una bona estona sense poder parlar. Mentrestant, jo ja havia posat el forrellat a la porta i hi tenia l'espatlla ben recolzada per reforçar-la. Va passar la gent amb el seu mort, i jo encara temia que ens l'haguessin de ficar a casa; i després, ja més tip de riure que de menjar, el bo del meu amo em va dir:
+
+«Tens raó, Llàtzer; pel que va dient la viuda, vas tenir motius per pensar el que vas pensar. Però, ja que Déu ho ha fet millor i segueixen endavant, obre, obre, i vés a buscar el menjar.»
+
+«Deixeu-los, senyor, que acabin de passar», vaig dir jo.
+
+Al final el meu amo va venir a la porta del carrer, la va obrir animant-me, que prou falta em feia, amb la por i el trasbals que duia, i em vaig tornar a posar en camí. Però, encara que aquell dia vam menjar bé, no hi vaig trobar cap gust, i en tres dies no vaig recobrar el color; i el meu amo, ben rialler cada vegada que se'n recordava, d'aquella ocurrència meva.
+
+D'aquesta manera vaig estar amb el meu tercer i pobre amo, que va ser aquest escuder, uns quants dies, i tot aquell temps amb ganes de saber a què havia vingut i per què s'estava en aquesta terra. Des del primer dia que m'hi vaig allogar vaig veure que era foraster, pel poc tracte que tenia amb la gent d'allà. Al capdavall, es va complir el meu desig i ho vaig saber. Un dia que havíem menjat raonablement i estava força content, em va explicar com li anaven les coses i em va dir que era de Castella la Vella, i que havia deixat la seva terra només per no treure's el bonet davant d'un cavaller veí seu.
+
+"Senyor —vaig dir jo—, si ell era el que dieu i tenia més que vós, no us equivocàveu en no treure-l'hi primer, ja que dieu que ell també us el treia a vós?"
+
+"Sí que ho és, i sí que té, i també me'l treia ell a mi. Però de totes les vegades que jo li'l treia primer, no hauria estat gens mal, fet que ell, alguna vegada, tingués la cortesia de fer-ho abans i se m'avancés."
+
+"Em sembla, senyor —li vaig dir jo—, que en això jo no hi miraria, sobretot amb els qui són més grans que jo i tenen més."
+
+"Ets un marrec —em va respondre— i no entens res de les coses de l'honra, que avui dia és tot el cabal dels homes de bé. Doncs t'has de fer a la idea que jo sóc, com veus, un escuder. Però, voto a Déu!, si topo el comte pel carrer i no se'm treu el bonet com cal, ben tret del tot, l'altra vegada que vingui ja sabré jo ficar-me en una casa, fent veure que hi tinc algun afer, o agafar un altre carrer, si n'hi ha, abans que arribi a mi, per no haver de treure-me'l. Perquè un fidalg no deu res a ningú més que a Déu i al rei, ni és just que un home de bé es descuidi ni un moment de fer-se valer. Recordo que un dia, al meu poble, vaig tractar malament un menestral, i vaig voler arribar a les mans, perquè cada vegada que el topava em deia: «Déu mantingui vostra mercè.» «Vós, don vilà de mala mena —li vaig dir—, per què no sou ben educat? Que us mantingui Déu, és el que m'heu de dir, com si fos qualsevol?» Des d'aleshores em va treure el bonet i em parlava com devia."
+
+"I no és bona manera de saludar —vaig dir jo— dir-li a algú que Déu el mantingui?"
+
+"Ves, malaguanyat! —va dir ell—. Això els ho diuen als homes de poca volada, però als de més alta condició, com jo, no se'ls ha de parlar amb menys que: «Us beso les mans, vostra mercè», o almenys: «Us beso, senyor, les mans», si qui em parla és cavaller. I així, aquell del meu poble que em tenia fart de «Déu el mantingui» no el vaig voler aguantar mai més, ni l'aguantaria ni l'aguantaré a cap home del món, del rei en avall, que em digui «Déu us mantingui»."
+
+"Pobre de mi —vaig dir jo—, per això té tan poca cura de mantenir-te, perquè no permets que ningú li ho demani."
+
+«Sobretot —va dir— que no sóc pas tan pobre que no tingui a la meva terra un solar de cases que, si fossin dretes i ben bastides, a setze llegües d'on vaig néixer, en aquella Costanilla de Valladolid, valdrien més de dues-centes vegades mil maravedís, tal com es podrien fer de grans i de bones; i tinc un colomar que, si no estigués enrunat com està, donaria cada any més de dos-cents colomins; i altres coses que callo, que vaig deixar per allò que tocava a la meva honra. I vaig venir a aquesta ciutat, pensant que hi trobaria un bon lloc, però no m'ha anat com pensava. Canonges i senyors de l'església, n'hi trobo molts, però és gent tan curta de gambals que ni el món sencer no els faria moure del seu pas. Cavallers de mitjana talla, també em demanen; però servir-los és una feinada, perquè d'home us heu de fer comodí de tothom, i si no, “Aneu amb Déu” us diuen. I sovint els pagaments són a llargs terminis, i el més freqüent, i el més segur, és que el menjar ja compti com a pagament. Quan ja volen reformar la consciència i satisfer-vos les suors, us paguen a la recambra amb un gipó suat o una capa o un sai espellifat. I quan un home s'acomoda amb un senyor de títol, encara hi passa la seva misèria. És que potser no tinc prou habilitat per servir i complaure aquests senyors? Per Déu, si hi topés, penso que en seria un gran home de confiança i que li faria mil serveis, perquè sabria mentir-li tan bé com qualsevol i afalagar-lo a les mil meravelles: riure-li molt les gràcies i els costums, encara que no fossin dels millors del món; no dir-li mai res que el disgustés, per molt que li convingués; ser molt diligent amb la seva persona, de paraula i d'obra; no matar-me per fer bé les coses que ell no havia de veure, i posar-me a renyir, allà on m'ho sentís, amb la gent de servei, perquè semblés que posava gran cura en tot el que a ell li tocava; si renyia amb algun criat seu, deixar anar mots punyents per atiar-li la ira, tot fent veure que defensava el culpable; dir-li bé del que bé li estigués i, al contrari, ser malèvol, escarnidor, delatar els de casa i els de fora; escorcollar i procurar saber vides alienes per explicar-les-hi; i moltes altres gales d'aquesta mena que avui dia es porten a palau. I als senyors d'allà els semblen bé, i no volen veure a les seves cases homes virtuosos, sinó que els aborreixen i els tenen en poc i els titllen de necis i de gent que no és de negocis ni de qui el senyor es pugui refiar. I els astuts, com dic, es valen avui d'aquestes arts, tal com jo faria. Però la meva ventura no vol que el trobi.»
+
+Així es planyia també de la seva adversa fortuna el meu amo, tot fent-me veure els seus grans mèrits.
+
+Estant en això, va entrar per la porta un home i una vella. L'home li demana el lloguer de la casa i la vella el del llit. Fan comptes, i de dos mesos en dos mesos van arribar a sumar el que ell no hauria reunit en un any: penso que van ser dotze o tretze reals. I ell els va donar molt bona resposta: que sortiria a la plaça a canviar una moneda de dos reals, i que tornessin a la tarda. Però la seva sortida va ser sense tornada. De manera que a la tarda ells van tornar, però ja era tard. Jo els vaig dir que encara no havia arribat. Arribada la nit, i ell que no, em va agafar por de quedar-me sol a casa, i me'n vaig anar a casa de les veïnes, els vaig explicar el cas, i allà vaig dormir. Arribat el matí, els creditors tornen i pregunten pel veí, però a l'altra porta. Les dones els responen: «Aquí teniu el seu mosso i la clau de la porta.»
+
+Ells em van preguntar per ell, i jo els vaig dir que no sabia on era, que tampoc no havia tornat a casa des que va sortir a canviar la peça, i que em pensava que se n'havia anat amb el canvi, de mi i d'ells. Quan em van sentir dir això, se'n van a buscar un agutzil i un escrivà. I vet-los aquí que tornen de seguida amb ells, i prenen la clau, i em fan cridar, i fan cridar testimonis, i obren la porta, i entren a embargar la hisenda del meu amo fins a cobrar el seu deute. Van recórrer tota la casa i la van trobar desembarassada, com he explicat, i em diuen:
+
+«Què se n'ha fet, de la hisenda del teu amo: els arcons, els tapissos, els estris de la casa?»
+
+«Això jo no ho sé», li vaig respondre.
+
+«Sens dubte —diuen ells— aquesta nit ho deuen haver amagat i endut a alguna banda. Senyor agutzil, empresoneu aquest vailet, que ell sap on és.»
+
+En això, l'agutzil s'hi va acostar i em va agafar pel coll del gipó, dient:
+
+«Minyó, ets pres si no descobreixes els béns d'aquest amo teu.»
+
+Jo, que mai no m'havia vist en una de semblant —perquè agafat pel coll, això sí, ho havia estat moltes i infinites vegades, però amb mansuetud, perquè fes de guia a qui no hi veia—, vaig tenir molta por, i plorant li vaig prometre dir el que em demanaven.
+
+«Prou bé —diuen ells—, doncs digues tot el que saps, i no tinguis por.»
+
+L'escrivà es va asseure en un banc de pedra per escriure l'inventari, preguntant-me què tenia.
+
+«Senyors —vaig dir jo—, el que té aquest meu amo, segons ell em va dir, és un molt bon solar de cases i un colomar enderrocat.»
+
+«Prou bé —diuen ells—. Per poc que valgui, ja hi ha per pagar-nos el deute. I a quina banda de la ciutat ho té?», em van preguntar.
+
+«Al seu país», vaig respondre.
+
+«Per Déu, que n'és de bo, el negoci —van dir ells—. I on és, el seu país?»
+
+«De Castella la Vella em va dir que era», els vaig dir jo.
+
+L'agutzil i l'escrivà es van fer un tip de riure, i van dir:
+
+«Amb aquest informe ja n'hi ha prou per cobrar el vostre deute, encara que fos millor.»
+
+Les veïnes, que eren presents, van dir:
+
+«Senyors, aquest és un infant innocent, i fa pocs dies que és amb aquest escuder, i no en sap res més que vostres mercès, tret que el pobret s'arriba aquí a casa nostra, i li donem de menjar el que podem per l'amor de Déu, i a les nits se n'anava a dormir amb ell.»
+
+Vista la meva innocència, em van deixar, donant-me per lliure. I l'agutzil i l'escrivà reclamen a l'home i a la dona els seus drets, i sobre això van tenir gran baralla i xivarri, perquè ells al·legaven que no estaven obligats a pagar, ja que no hi havia de què ni s'havia fet l'embargament. Els altres deien que havien deixat d'anar a un altre negoci que els importava més per venir a aquest. Finalment, després de cridar molt, al capdavall, un saig carrega amb l'alfamar vell de la vella, tot i que no anava gaire carregat. Allà se'n van tots cinc a crits. No sé com va acabar. Em penso que el pobre alfamar hauria pagat per tots, i ben empleat li estava, perquè el temps que havia de reposar i descansar dels treballs passats, se'l passava llogant-se.
+
+Així, com he contat, em va deixar el meu pobre tercer amo, i allà vaig acabar de conèixer la meva mala sort. Perquè, acarnissant-se contra mi tant com podia, em duia els afers tan a l'inrevés que els amos, que solen ser abandonats pels mossos, amb mi no anava així, sinó que era el meu amo qui em deixava i fugia de mi.
+
+Tractat Quart
+
+Com Llàtzer es va col·locar amb un frare de la Mercè, i del que li va passar amb ell
+
+Vaig haver de buscar el quart amo, i va ser un frare de la Mercè, que m'havien indicat les donetes que dic, i a qui elles anomenaven parent: gran enemic d'anar al cor i de menjar al convent, boig per voltar pel carrer, amiguíssim de negocis seglars i de fer visites, tant que penso que ell sol trencava més sabates que tot el convent. Aquest em va donar les primeres sabates que vaig trencar a la vida, però no em van durar ni vuit dies, ni jo no vaig poder seguir el seu trot més temps. I per això i per altres cosetes que no dic, me'n vaig anar.
+
+Tractat Cinquè
+
+Com Llàtzer es va col·locar amb un butller, i de les coses que li van passar amb ell
+
+Al cinquè vaig anar a raure, i va ser un butller, el més desimbolt i desvergonyit, i el que més butlles col·locava de tots els que he vist ni espero veure, i no crec que ningú n'hagi vist cap de més hàbil; perquè tenia i buscava tota mena de modes i maneres i invencions molt subtils.
+
+Quan entrava als llocs on havia de presentar la butlla, primer obsequiava els clergues o rectors amb algunes cosetes, tampoc no de gaire valor ni substància: un enciam murcià, si era en temporada, un parell de llimes o de taronges, un préssec, un parell de melicotons, i unes peres verdinals per a cadascun. Així se'ls guanyava, perquè afavorissin el seu negoci i cridessin els feligresos a prendre la butlla.
+
+Quan li donaven les gràcies, s'informava de quant en sabien. Si deien que hi entenien, no deia ni una paraula en llatí per no ensopegar; s'ajudava d'un castellà polit i ben parlat i d'una llengua desimboltíssima. I si sabia que els dits clergues eren dels reverends, vull dir dels qui s'ordenen més amb diners que amb lletres, i amb reverendes, es feia passar per un Sant Tomàs i parlava dues hores en llatí: o almenys ho semblava, encara que no ho era.
+
+Quan no li prenien les butlles de bon grat, buscava la manera que les hi prenguessin per força, i per a això empipava la gent del poble, i altres vegades s'hi empescava algun truc de molta traça. I com que seria llarg de contar tot el que li vaig veure fer, en diré un de molt subtil i graciós, amb el qual provaré bé la seva habilitat.
+
+En un lloc de la Sagra de Toledo havia predicat dos o tres dies, fent les seves acostumades gestions, i no li havien près cap butlla, ni a parer meu tenien intenció de prendre-li'n. Estava donat al diable amb allò i, pensant què podia fer, va decidir convidar el poble per despatxar la butlla l'endemà al matí.
+
+I aquella nit, després de sopar, es van posar a jugar-se la col·lació ell i l'alguatzil, i jugant van arribar a barallar-se i a dir-se males paraules. Ell va dir lladre a l'alguatzil, i l'altre a ell, falsari. Amb això, el senyor comissari, el meu senyor, va agafar una llança que hi havia al portal on jugaven. L'alguatzil va posar mà a l'espasa, que duia al cinyell. Al soroll i als crits que tots vam fer, van acudir els hostes i els veïns i es van posar pel mig, i ells, molt enfadats, intentaven desfer-se dels qui els aturaven, per matar-se. Però com que la gent s'hi apilava amb aquell gran soroll i la casa n'era plena, veient que no es podien atacar amb les armes, es deien insults, i entre uns quants l'alguatzil va dir al meu amo que era un falsari, i que les butlles que predicava eren falses.
+
+Finalment, els del poble, veient que no n'hi havia prou per posar-los en pau, van decidir d'endur-se l'alguatzil de la posada a un altre lloc. I així va quedar el meu amo molt enfadat; i després que els hostes i els veïns li van demanar que deixés córrer l'enuig i se n'anés a dormir, se'n va anar. I així ens vam gitar tots.
+
+L'endemà al matí, el meu amo se'n va anar a l'església i va fer tocar a missa i a sermó per acomiadar la butlla. El poble es va aplegar, rondinant de les butlles. Deien que eren falses i que l'alguatzir mateix, en la topada, ho havia descobert. Així, que ja tenien poques ganes de prendre-la, i amb allò la van avorrir del tot.
+
+El senyor comissari va pujar al púlpit i va començar el sermó, animant la gent perquè no es quedés sense tant de bé i indulgència com portava la santa butlla. Quan era en el millor del sermó, l'alguatzir va entrar per la porta de l'església i, després de fer oració, es va alçar i, amb veu alta i pausada, ben assenyadament, va començar a dir:
+
+«Bona gent, escolteu-me una paraula, que després escoltareu qui vulgueu. Jo vaig venir aquí amb aquest bergant que us predica, que em va enganyar i em va dir que l'ajudés en aquest negoci i que ens repartiríem el guany. Però ara, vist el mal que faria a la meva consciència i als vostres béns, i penedit del que he fet, us declaro clarament que les butlles que predica són falses, que no el cregueu ni les prengueu, que jo _directe_ ni _indirecte_ no hi tinc part, i que des d'ara deixo la vara i la llanço a terra. I si algun dia el castiguen per aquesta falsedat, que em sigueu testimonis que jo no hi estic d'acord ni l'ajudo; al contrari, us desenganyo i us declaro la seva maldat.»
+
+I va acabar el seu discurs. Alguns homes honrats que hi havia es van voler aixecar i treure l'alguatzir de l'església, per evitar l'escàndol. Però el meu amo els va aturar i va manar a tots que, sota pena d'excomunió, no l'interrompessin, sinó que el deixessin dir tot el que volgués. I així, el meu amo, al seu torn, va guardar silenci mentre l'alguatzir deia tot això.
+
+Quan l'alguatzir va callar, el meu amo li va preguntar si volia dir res més, que ho digués. L'alguatzir va dir:
+
+«Encara hi ha molt a dir de vós i de la vostra falsedat, però per ara n'hi ha prou.»
+
+El senyor comissari es va agenollar al púlpit i, juntes les mans i mirant al cel, va dir així:
+
+«Senyor Déu, a qui no s'amaga res, sinó que tot li és manifest, i a qui res no és impossible, sinó que tot li és possible, tu saps la veritat i com d'injustament m'ultrajen. En allò que a mi em toca, jo ho perdono perquè tu, Senyor, em perdonis. No miris aquell que no sap què fa ni què diu; però l'ofensa que se't fa a tu, et suplico i per justícia et demano que no la dissimulis. Perquè algú que és aquí i que potser ha pensat prendre aquesta santa butlla, fiant-se de les falses paraules d'aquell home, deixarà de fer-ho. I ja que això és un perjudici tan gran per al pròxim, et suplico jo, Senyor, que no ho dissimulis, sinó que mostra'ns ara mateix un miracle, i que sigui d'aquesta manera: que si és veritat el que aquell diu, i que jo duc maldat i falsedat, aquest púlpit s'enfonsi amb mi set alçades d'home sota terra, on ni ell ni jo no tornem a aparèixer mai. I si és veritat el que jo dic, i aquell, persuadit pel dimoni, diu maldat per privar els qui són presents d'un bé tan gran, que també sigui castigat i que tothom conegui la seva malícia.»
+
+Amb prou feines havia acabat l'oració el meu devot amo, quan el negre alguatzir va caure d'on era i va fer un cop tan fort a terra que tota l'església en va ressonar. Després va començar a bramar, a treure escuma per la boca i a torçar-la, i a fer ganyotes amb la cara, donant cops de peu i de mà i rebolcant-se pel terra d'una banda a l'altra. L'estrèpit i els crits de la gent eren tan grans que no s'entenien entre ells. Alguns estaven espantats i plens de por. Uns deien:
+
+«El Senyor el socorri i l'ajudi.»
+
+Uns altres:
+
+«Ben empleat li està, que alçava un testimoni tan fals.»
+
+Finalment, alguns dels qui hi eren, i, em va semblar, amb prou por, s'hi van acostar i el van agafar pels braços, però ell repartia grans cops de puny als qui tenia a prop. Uns altres el subjectaven per les cames i el van aguantar amb força, perquè no hi havia al món mula falsa que tirés coces tan fortes. I així el van tenir una bona estona, perquè més de quinze homes li estaven al damunt, i a tots els repartia cops a mans plenes, i si es descuidaven, als morros.
+
+En tot això, el meu amo era al púlpit, de genolls, amb les mans i els ulls alçats al cel, transportat en l'essència divina, de tal manera que el plany, el rebombori i els crits que hi havia a l'església no eren prou per apartar-lo de la seva contemplació.
+
+Aquells bons homes es van acostar a ell, i a crits el van despertar i li van suplicar que volgués socórrer aquell pobre que es moria, i que no mirés les coses passades ni el que havia dit, que ja n'havia rebut el pagament; però que si en res podia valer per alliberar-lo del perill i del turment que patia, per amor de Déu ho fes, ja que ells veien clara la culpa del culpable, i la seva veritat i bondat, perquè, a precs seus i per venjar-lo, el Senyor no havia trigat a castigar.
+
+El senyor comissari, com qui es desperta d'un dolç somni, els va mirar, va mirar el delinqüent i tots els qui hi havia al voltant, i molt pausadament els va dir:
+
+«Bons homes, vosaltres mai no havíeu de pregar per un home en qui Déu s'ha assenyalat de manera tan clara; però ja que ell ens mana que no tornem mal per mal i que perdonem les injúries, amb confiança podrem suplicar-li que compleixi el que ens mana, i que Sa Divina Majestat perdoni aquest que l'ha ofès posant obstacle a la seva santa fe. Anem tots a suplicar-li-ho.»
+
+I així va baixar del púlpit i els va encarregar que ben devotament supliquessin a Nostre Senyor que tingués a bé perdonar aquell pecador, tornar-lo a la salut i al seny, i llançar-ne el dimoni, si Sa Divina Majestat havia permès que, pel seu gran pecat, hi hagués entrat. Tots es van agenollar, i davant l'altar, amb els clergues, van començar a cantar a mitja veu una lletania. I quan ell hi va arribar amb la creu i l'aigua beneita, després d'haver cantat sobre ell, el meu amo, amb les mans alçades al cel i els ulls girats de manera que gairebé no se li veia res més que una mica de blanc, va començar una oració no menys llarga que devota, amb la qual va fer plorar tota la gent, com solen fer en els sermons de Passió, quan el predicador i l'auditori són devots. Suplicava a Nostre Senyor que, ja que no volia la mort del pecador sinó la seva vida i el seu penediment, volgués perdonar aquell home, encaminat pel dimoni i persuadit cap a la mort i el pecat, i donar-li vida i salut, perquè es penedís i confessés els seus pecats.
+
+Fet això, va manar portar la butlla i se la va posar al cap; i tot seguit el pecador de l'alguatzir va començar a poc a poc a estar millor i a tornar en si. I quan ja va haver recobrat del tot el seny, es va llançar als peus del senyor comissari i li va demanar perdó, i va confessar que havia dit allò per la boca i el manament del dimoni: en part per fer-li mal a ell i venjar-se de l'afront, i en part, i sobretot, perquè el dimoni patia molt pel bé que s'hi feia en prendre la butlla. El meu amo el va perdonar, i es van fer les paus entre ells; i a prendre la butlla hi va haver tanta pressa que gairebé no va quedar ànima vivent al poble sense butlla: marit i muller, fills i filles, nois i noies.
+
+La nova del que havia passat va córrer pels pobles veïns, i quan hi arribàvem no calia sermó ni anar a l'església, perquè venien a la posada a buscar les butlles com si les regalessin. Així, en deu o dotze pobles d'aquells voltants on vam anar, el meu amo va col·locar tantes altres mil butlles sense predicar cap sermó.
+
+Quan ell va fer la prova, confesso que jo també em vaig espantar i vaig creure que era veritat, com molts altres. Però després, en veure la rialla i la befa amb què el meu amo i l'alguatzir es prenien el negoci, vaig comprendre que tot havia estat una trama del meu amo, tan murri i enginyós. En un altre poble, que per la seva honra no vull anomenar, ens va passar el següent. El meu amo hi va predicar dos o tres sermons, i no hi havia manera que prenguessin la butlla. Veia que, per més que digués que la fiaven per un any, no hi havia res a fer: eren tan tossuts que perdia el temps. Així que va fer tocar les campanes per acomiadar-se. Va fer el sermó i es va acomiadar des del púlpit. Quan ja volia baixar, va cridar l'escrivà i a mi, que anava carregat amb unes alforges, i ens va fer pujar fins al primer graó. Va agafar les butlles que l'alguatzir duia a les mans, va posar als seus peus les que jo tenia a les alforges, i va tornar a pujar al púlpit tot content. Des d'allà es va posar a llançar les seves butlles cap a tots costats, de deu en deu i de vint en vint, i deia:
+
+«Germans meus, preneu, preneu de les gràcies que Déu us envia fins a casa vostra, i que no us sàpiga greu, que és obra ben pietosa la redempció dels captius cristians que són en terra de moros. Perquè no renegin de la nostra santa fe i no vagin a les penes de l'infern, ajudeu-los almenys amb la vostra almoina i amb cinc parenostres i cinc avemaries, perquè surtin del captiveri. I també serveixen per als pares, germans i parents que teniu al Purgatori, com ho veureu en aquesta santa butlla.»
+
+Quan el poble les va veure llançar així, com una cosa que es donava de franc i que venia de la mà de Déu, les prenien a dojo, fins i tot per als nens del bressol i per a tots els seus difunts. Comptaven des dels fills fins al darrer criat que tenien, i els comptaven pels dits. Ens vam trobar enmig d'un rebombori tan gran que per poc no m'acaben de trencar un pobre i vell saio que duia. De manera que asseguro a Vostra Mercè que en poc més d'una hora no va quedar cap butlla a les alforges, i va caldre anar a la posada a buscar-ne més.
+
+Acabades de prendre totes, va dir el meu amo des del púlpit al seu escrivà i al del consell que s'aixequessin i, perquè se sabés qui eren els qui havien de gaudir de la santa indulgència i dels perdons de la santa butlla, i perquè ell pogués donar bon compte a qui l'havia enviat, ho apuntessin. I així, tot seguit, tots de molt bon grat deien les que havien pres, comptant per ordre els fills, els criats i els difunts. Fet l'inventari, va demanar als alcaldes que per caritat, ja que ell tenia feina en un altre lloc, manessin a l'escrivà que li'n donés fe i li fes memòria de les que hi quedaven, que, segons deia l'escrivà, eren més de dues mil. Fet això, ell es va acomiadar amb molta pau i amor, i així vam partir d'aquell lloc. I fins i tot, abans que ens n'anéssim, el tinent de rector del poble i els regidors li van preguntar si la butlla valia per a les criatures que eren al ventre de les seves mares. Ell va respondre que, segons les lletres que havia estudiat, no, que ho anessin a preguntar als doctors més antics que ell, i que això era el que ell en pensava, d'aquest afer.
+
+I així vam marxar, tots molt contents del bon negoci. El meu amo deia a l'alguatzir i a l'escrivà:
+
+«Què us sembla, com aquests vilans que, només dient “Som cristians vells”, sense fer obres de caritat, es pensen salvar sense posar-hi res de la seva hisenda? Doncs, per vida del llicenciat Pascasi Gómez, que a costa seva es rescataran més de deu captius.»
+
+I així vam anar fins a un altre lloc d'aquella banda de Toledo, cap a la Manxa, com en diuen, on en vam trobar d'altres més reticents a prendre butlles. Fetes el meu amo i els altres que anàvem amb ell les nostres diligències, en dues festes que hi vam estar no se'n van col·locar ni trenta. Veient el meu amo la gran pèrdua i la molta despesa que portava, l'enginy que el subtil del meu amo va tenir per fer-los gastar en les seves butlles va ser que aquell dia va dir la missa major, i després d'acabat el sermó i tornat a l'altar, va agafar una creu que portava, de poc més d'un pam. Damunt l'altar hi havia un braser amb foc, que havien portat per escalfar-se les mans perquè feia molt de fred; el va posar darrere el missal sense que ningú s'hi fixés, i allí, sense dir res, va posar la creu damunt les brases. I, així que va haver acabat la missa i donat la benedicció, la va agafar amb un mocador, la creu ben embolicada a la mà dreta i a l'altra la butlla, i així va baixar fins a l'última grada de l'altar, on va fer com que besava la creu, i va fer senyal que vinguessin a adorar-la.
+
+I així van venir primer els alcaldes i els més ancians del lloc, un a un, com es fa. I el primer que va arribar, que era un alcalde vell, malgrat que ell li va donar a besar la creu ben delicadament, es va cremar la cara i es va fer enrere de pressa. El meu amo, en veure-ho, li va dir:
+
+«Poc a poc, quedet, senyor alcalde! Miracle!»
+
+I així van fer set o vuit més, i a tots els deia:
+
+«Poc a poc, senyors! Miracle!»
+
+Quan ell va veure que els de la cara cremada ja bastaven com a testimonis del miracle, no la va voler donar més a besar. Es va enfilar al peu de l'altar i des d'allà deia coses meravelloses: que Déu havia permès aquell miracle per la poca caritat que hi havia entre ells, i que aquella creu havia de ser portada a la santa església major del seu bisbat; que la creu cremava per la poca caritat que hi havia al poble. Hi va haver tanta pressa a l'hora de prendre la butlla que ni dos escrivans, ni els clergues, ni els sagristans no donaven l'abast a escriure. Estic segur que se'n van prendre més de tres mil, com ja he dit a V. M. Després, a l'hora de marxar, ell va anar amb gran reverència, com cal, a prendre la santa creu, dient que l'havia de fer engastar en or, com és de justícia. El consistori i els clergues del lloc li van demanar molt que els deixés allà aquella santa creu en memòria del miracle que hi havia esdevingut. Ell de cap manera no ho volia fer i, al capdavall, pregat per tants, els la va deixar; a canvi, li van donar una altra creu, vella, que tenien d'antic, de plata, que devia pesar dues o tres lliures, segons deien.
+
+I així vam marxar, alegres pel bon canvi i pel bon negoci fet. Tot això no ho va veure ningú més que jo, perquè em pujava al costat de l'altar per veure si havia quedat res a les ampolles i posar-ho a recer, com altres vegades solia fer. I quan em va veure allà, es va posar el dit a la boca fent-me senyal que callés. I així ho vaig fer, perquè em convenia, tot i que, d'ençà que vaig veure el miracle, em moria de ganes de dir-ho; però la por del meu astut amo no em deixava comentar-ho amb ningú, i mai no en va sortir res de la meva boca, perquè em va fer jurar que no descobriria el miracle. I així ho he fet fins ara. I tot i ser un xicot, em va fer molta gràcia, i vaig dir entre mi:
+
+«Quantes d'aquestes no deuen fer aquests trampistes a la gent innocent!»
+
+Finalment, vaig estar amb aquest cinquè amo prop de quatre mesos, en els quals també vaig passar moltes penalitats, encara que em donava prou bé de menjar a costa dels rectors i altres clergues d'allà on anava a predicar.
+
+Tractat Sisè
+
+Com Llàtzer es va posar amb un capellà, i el que va passar amb ell
+
+Després d'això, em vaig posar amb un mestre de pintar tamborins per moldre-li els colors, i també hi vaig patir mil mals.
+
+Quan ja era un bon xicot, un dia que entrava a l'església major, un capellà d'allà em va prendre al seu servei i em va posar a les mans un ase, quatre cànters i un assot, i vaig començar a vendre aigua per la ciutat. Aquest va ser el primer esglaó que vaig pujar per arribar a tenir bona vida, perquè ja tenia el pa assegurat. Cada dia donava al meu amo trenta maravedís de guany, i els dissabtes guanyava per a mi, i també tot el que passava dels trenta maravedís entre setmana.
+
+Em va anar tan bé en l'ofici que, al cap de quatre anys d'exercir-lo, administrant bé el que guanyava, vaig estalviar per vestir-me amb decència, de roba de segona mà: em vaig comprar un gipó de fustany vell, un saió pelat de màniga trenada i porta, una capa que havia estat de frisa i una espasa de les velles primeres de Cuéllar.
+
+Quan em vaig veure vestit d'home de bé, vaig dir al meu amo que es quedés l'ase, que no volia continuar més en aquell ofici.
+
+Tractat Setè
+
+Com Llàtzer es va posar amb un alguatzir, i el que li va passar amb ell
+
+Acomiadat del capellà, em vaig posar al servei d'un alguatzir com a home de justícia, però hi vaig durar molt poc, perquè em va semblar un ofici perillós; sobretot perquè una nit uns acollits a sagrat ens van perseguir a mi i al meu amo a cops de pedra i de garrot, i el meu amo, que els va esperar, el van tractar malament, però a mi no em van agafar. Per això vaig deixar aquell ofici.
+
 ---
 
 *Traducció de domini públic.*

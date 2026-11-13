@@ -32,7 +32,7 @@ estadistiques:
   termes_glossari: 0
 revisio:
   estat: "en_progres"
-  qualitat: 7.39
-  data_revisio: "2026-11-13"
-  pendent: "traducció INCOMPLETA: 20 de 34 fragments (qualitat mitjana 7.39). L'execució es va aturar pel límit de sessió de Claude (429, reset a les 00:00); l'estat desa 14 fragments pendents (chunk_21–chunk_34) i es reprèn automàticament. Falta traduir el terç final, l'anotació i la portada."
+  qualitat: 7.4
+  data_revisio: "2026-11-14"
+  pendent: "traducció INCOMPLETA: 32 de 34 fragments (qualitat mitjana 7.4). Represa del 14/11 00:01–00:33: s'han traduït els chunks 21–32 i s'ha aturat pel LÍMIT SETMANAL de Claude (429, reset el 18/11 a les 07:00). Falta traduir els chunks 33 i 34 (final del Tractat Setè, Tractat Vuitè i Novè), l'anotació i la portada; l'estat es reprèn automàticament."
 
