@@ -1,0 +1,285 @@
+{
+  "traduccions": {
+    "an": {
+      "original": "an",
+      "traduccio": "cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ki": {
+      "original": "ki",
+      "traduccio": "terra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kur": {
+      "original": "kur",
+      "traduccio": "món subterrani (inframón)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dijir": {
+      "original": "dijir",
+      "traduccio": "déu / divinitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nin": {
+      "original": "nin",
+      "traduccio": "senyora",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "me": {
+      "original": "me",
+      "traduccio": "me (poders divins)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jectug2": {
+      "original": "jectug2",
+      "traduccio": "orella / seny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nam-en": {
+      "original": "nam-en",
+      "traduccio": "en-ia (sobirania sacerdotal)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nam-lagar": {
+      "original": "nam-lagar",
+      "traduccio": "lagar-ia (sacerdoci de lagar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "e2": {
+      "original": "e2",
+      "traduccio": "casa / temple",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barag-dur2-jar-ra": {
+      "original": "barag-dur2-jar-ra",
+      "traduccio": "estrada del tron (Barag-durgara)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sukkal": {
+      "original": "sukkal",
+      "traduccio": "visir / missatger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "men": {
+      "original": "men",
+      "traduccio": "corona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cu-gur-ra": {
+      "original": "cu-gur-ra",
+      "traduccio": "xugurra (corona de l'estepa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pala3": {
+      "original": "pala3",
+      "traduccio": "vestit reial (pala)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gu2-en-na": {
+      "original": "gu2-en-na",
+      "traduccio": "lloc d'assemblea",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "er2": {
+      "original": "er2",
+      "traduccio": "plor / lament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cem3": {
+      "original": "cem3",
+      "traduccio": "tambor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "du6": {
+      "original": "du6",
+      "traduccio": "turó de runes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hur": {
+      "original": "hur",
+      "traduccio": "esgarrapar / fer-se talls (gest de dol)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kug": {
+      "original": "kug",
+      "traduccio": "pur / sagrat (també «argent»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ki-sikil": {
+      "original": "ki-sikil",
+      "traduccio": "donzella",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "za-gin3": {
+      "original": "za-gin3",
+      "traduccio": "lapislàtzuli",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tug2": {
+      "original": "tug2",
+      "traduccio": "vestit / roba",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "har": {
+      "original": "har",
+      "traduccio": "anell / braçalet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "na4nunuz tab-ba": {
+      "original": "na4nunuz tab-ba",
+      "traduccio": "doble collaret de comptes en forma d'ou",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cimbi": {
+      "original": "cimbi",
+      "traduccio": "kohl (maquillatge d'ulls)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tu-di-da": {
+      "original": "tu-di-da",
+      "traduccio": "pectoral",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gi 1 ninda": {
+      "original": "gi 1 ninda",
+      "traduccio": "canya d'un ninda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ec2-gana2": {
+      "original": "ec2-gana2",
+      "traduccio": "corda de mesurar camps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "edin": {
+      "original": "edin",
+      "traduccio": "estepa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sahar": {
+      "original": "sahar",
+      "traduccio": "pols / terra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jic nagar": {
+      "original": "jic nagar",
+      "traduccio": "fuster",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "zadim": {
+      "original": "zadim",
+      "traduccio": "lapidari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jic tackarin": {
+      "original": "jic tackarin",
+      "traduccio": "boix",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a-a / du5-mu": {
+      "original": "a-a / du5-mu",
+      "traduccio": "pare / fill",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mu-lu": {
+      "original": "mu-lu",
+      "traduccio": "home / persona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (tradició escrivana sumèria; sense autor identificat) (incert; composició probablement de tradició anterior al període paleobabilònic (finals del III mil·lenni aC), text conservat en còpies c. 1900-1600 aC), Mesopotàmia meridional (Sumer); els manuscrits conservats provenen sobretot de Nippur i Ur (Urim). No es coneix l'autor del poema, que pertany a la tradició literària sumèria transmesa i copiada en escoles d'escribes (edubba) del període paleobabilònic. El text ens ha arribat en tauletes d'argila copiades com a exercici d'escola i de tradició literària, no com a obra signada. Atribuir-lo a un autor concret seria especulatiu.",
+    "context_historic": "Les còpies conservades daten del període paleobabilònic (c. 2000-1600 aC), després del col·lapse de la III Dinastia d'Ur (c. 2004 aC) i durant els regnes d'Isin, Larsa i, més tard, Babilònia. El sumeri ja no era llengua parlada, però es mantenia com a llengua literària, litúrgica i escolar, i els escribes de Nippur i d'altres ciutats el copiaven en el currículum escolar. El poema reflecteix el paper central d'Inana (Ishtar en accadi) en el panteó i la reialesa sumèries, així com les concepcions mesopotàmiques de l'inframón (Kur, Irkalla).",
+    "context_obra": "In-nin šà-gur₄-ra / Inana's descent to the nether world (títol convencional; composició ETCSL 1.4.1). Alguns catàlegs antics la citen pel íncipit sumeri (an-gal-ta ki-gal-šè, «Del gran cel al gran avall»), cal verificar-ho en l'ETCSL. (Composició anterior a les còpies conservades; manuscrits c. 1900-1600 aC (període paleobabilònic). Data de la composició original incerta (possiblement finals del III mil·lenni o inicis del II aC).) - Poema mitològic narratiu sumeri (mite); relacionat amb el cicle d'Inana i Dumuzi. Context incert. Possiblement lligat al culte d'Inana i Dumuzi i als ritus de lament pel déu pastor; també va servir com a text d'ensenyament a les escoles d'escribes. El poema té un final etiològic que explica el retorn periòdic de Dumuzi a l'inframón i, possiblement, el costum dels laments rituals.",
+    "influencies": [
+      "Tradició oral i hímnica sumèria anterior (cultes d'Inana i Dumuzi)",
+      "Tradició escolar dels escribes (edubba) de Nippur",
+      "Cicle mitològic d'Inana i Dumuzi",
+      "Concepcions religioses mesopotàmiques sobre la mort i l'inframón"
+    ],
+    "temes_principals": [
+      "La mort i l'inframón com a espai inevitable i irreversible, del qual ni una deessa no pot retornar sense substitut",
+      "Poder, ambició i transgressió: Inana intenta ampliar el seu domini al regne de la seva germana",
+      "Despullament ritual i pèrdua progressiva dels atributs divins (els me)",
+      "Substitució i justícia: el principi que cal un substitut per sortir de l'inframón",
+      "Lleialtat i dol: contrast entre qui plora Inana (Ninshubur, Enki) i qui no ho fa (Dumuzi)",
+      "Cicle estacional i ritual: possible vinculació amb la vida, la mort i la renovació"
+    ]
+  },
+  "notes_pendents": []
+}

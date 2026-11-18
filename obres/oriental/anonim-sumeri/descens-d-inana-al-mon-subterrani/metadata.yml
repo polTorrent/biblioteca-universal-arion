@@ -1,0 +1,32 @@
+obra:
+  titol: "El descens d'Inanna al món subterrani"
+  titol_original: "Inana's descent to the nether world"
+  autor: "Anònim (literatura sumèria)"
+  autor_original: "Anonim (Sumerian literature)"
+  traductor: "Biblioteca Arion"
+  any_original: "c. 1900-1600 aC"
+  any_traduccio: 2026
+  llengua_original: "sumeri"
+  # La llengua de l'original és el sumeri, en transliteració (edició ETCSL);
+  # la versió de referència per a la verificació és la de l'ETCSL (anglès).
+  font_original:
+    - url: "https://etcsl.orinst.ox.ac.uk/section1/c141.htm"
+      descripcio: "Text compost en transliteració — The Electronic Text Corpus of Sumerian Literature (ETCSL), Universitat d'Oxford, composició 1.4.1"
+    - url: "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+      descripcio: "Traducció anglesa de l'ETCSL, emprada com a referència de contrast"
+  descripcio: "El mite sumeri més cèlebre del cicle d'Inanna i Dumuzid: la deessa Inanna abandona el cel i baixa al món subterrani, on regna la seva germana Erec-ki-gala, per assistir als funerals del marit d'aquesta. A cada una de les set portes li és presa una peça del vestit i dels ornaments, i en arribar davant la germana és jutjada pels set jutges Anuna i penjada d'un ganxo com a cadàver. El seu minister Nincubura demana ajut a Enlil, Nanna i finalment Enki, que crea dos éssers per rescatar el cos amb la planta i l'aigua de la vida. Inanna ressuscita, però els dimonis del món subterrani exigeixen un substitut: la víctima serà Dumuzid, el seu espòs, la captura del qual clou el poema. El text és el precedent directe dels descensos als inferns de la literatura universal i una de les obres majors de la literatura sumèria."
+  categoria: "oriental"
+  genere: "poema mitològic"
+  simbol_portada: "gate"
+seccions: 1
+estadistiques:
+  paraules_original: 2306
+  paraules_traduccio: 4186
+  notes: 25
+  termes_glossari: 18
+revisio:
+  estat: "revisat"
+  qualitat: 7.5
+  data_revisio: "2026-11-18"
+  model: "claude-sonnet-4-6"
+  pendent: "cap"

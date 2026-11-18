@@ -1,0 +1,40 @@
+{
+  "sessio_id": "anònim-(literatura-s-el-descens-dinana-al-2026-11-18",
+  "obra": {
+    "autor": "Anònim (literatura sumèria)",
+    "titol": "El descens d'Inana al món subterrani",
+    "llengua": "sumeri"
+  },
+  "timestamps": {
+    "inici": "2026-11-18T18:02:25.087989",
+    "ultima_activitat": "2026-11-18T18:31:31.299639"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 2,
+    "completats": [
+      "chunk_1",
+      "chunk_2"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "d0450b4ecef9",
+      "1973197ebfac"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.5,
+    "temps_total_min": 29.1
+  },
+  "errors": [],
+  "warnings": []
+}

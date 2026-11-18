@@ -1,0 +1,79 @@
+---
+# Glossari de termes clau — El descens d'Inanna al món subterrani (text sumeri anònim)
+# Termes sumeris amb traducció catalana i context
+# Nota: glossari de reconstrucció (2026-11-18). L'agent glossarista va donar la
+# llista en prosa i el desat va fallar; els termes provenen de la memòria
+# contextual de la sessió de traducció i s'han completat amb el context de l'obra.
+
+termes:
+  - original: inana
+    traduccio: Inanna
+    nota: "Deessa sumèria de l'amor, la guerra i la fecunditat, filla d'Enlil (o de Nanna, segons la tradició) i germana d'Ereškigal. Senyora d'Unug (Uruk), el seu temple és l'E-ana. És la protagonista del poema: baixa voluntàriament al món subterrani i n'ha de tornar a costa d'un substitut. La forma emprada en el text és «Inanna»; la traducció fixa «Inanna», grafia catalana habitual."
+
+  - original: erec-ki-gala
+    traduccio: Ereškigal
+    nota: "Reina del món subterrani, germana gran d'Inanna. El seu nom sumeri, Erec-ki-gala, significa «senyora del lloc gran» (o «de la terra gran»). Rep Inanna al seu palau, la fa despullar a les set portes i la condemna; després rep el cadàver penjat d'un ganxo i, finalment, el substitut."
+
+  - original: en-lil2
+    traduccio: Enlil
+    nota: "Déu suprem del panteó sumeri, senyor de l'aire i de l'assembla dels déus, amb seu a l'E-kur de Nippur. És el primer déu a qui Ninšubura demana ajut, i qui refusa d'intercedir-hi amb un discurs sobre la irreversibilitat dels poders de l'inframón."
+
+  - original: nanna
+    traduccio: Nanna
+    nota: "Déu de la lluna, pare d'Inanna, venerat a l'E-kišnugal d'Ur. Com Enlil, escolta el lament de Ninšubura i no intercedeix."
+
+  - original: en-ki
+    traduccio: Enki
+    nota: "Déu de la saviesa, la màgia i les aigües dolces, senyor d'Eridu. Coneix la planta i l'aigua de la vida: és l'únic déu que respon al lament, i crea dos éssers —el kurgarra i la galatura— per rescatar el cadàver."
+
+  - original: nin-cubur-ra
+    traduccio: Ninšubura
+    nota: "Ministra i confident d'Inanna, anomenada «la de les paraules bones». És l'única que compleix les instruccions de la deessa: plora, toca el tambor i recorre les cases dels déus demanant ajut. Inanna la recompensa salvant-la dels dimonis."
+
+  - original: dumu-zid
+    traduccio: Dumuzi
+    nota: "Pastor diví, espòs d'Inanna. És l'únic dels éssers trobats que no s'agenolla ni es vesteix de dol per la deessa, i per això esdevé el substitut que els dimonis s'enduen. La seva germana Geštinana es reparteix amb ell l'estada a l'inframón, mig any cadascú."
+
+  - original: galla
+    traduccio: galla
+    nota: "Dimonis de l'inframón que acompanyen la deessa rescatada per exigir el substitut. No mengen ni beuen, no coneixen el plaer ni la descendència i arrenquen l'esposa del marit i el fill del genoll del pare."
+
+  - original: kur-jara / gala-tura
+    traduccio: kurgarra / galatura
+    nota: "Els dos éssers creats per Enki a partir de la brutícia de sota les ungles, ni mascles ni femelles, per baixar a l'inframón. El primer rep la planta de la vida i el segon l'aigua de la vida; junts fan reviure Inanna."
+
+  - original: an-un-na
+    traduccio: Anunna
+    nota: "Els set jutges de l'inframón. Pronuncien la sentència contra Inanna: una mirada de mort, una paraula d'ira i un crit de culpa, i la converteixen en cadàver."
+
+  - original: ganzer
+    traduccio: Ganzer
+    nota: "El palau o entrada del món subterrani, davant del qual s'apleguen els dimonis i on la deessa retroba Ninšubura."
+
+  - original: sukkal
+    traduccio: visir
+    nota: "Càrrec de ministre o missatger diví. El mot qualifica Ninšubura i el porter Neti; «l'un davant d'ella, sense ésser visir, portava un ceptre» és una de les imatges del séquit dels dimonis."
+
+  - original: me
+    traduccio: me
+    nota: "Els poders divins o normes que defineixen les institucions còsmiques i socials. Inanna es carrega amb set me abans de baixar a l'inframón; n'hi ha, entre d'altres, del sacerdoci, la corona i el vestit reial."
+
+  - original: nam-en / nam-lagar
+    traduccio: sacerdoci d'en / sacerdoci de lagar
+    nota: "Dues dignitats sacerdotals que Inanna abandona en baixar a l'inframón. L'en és el càrrec suprem de la deessa a Unug; la funció del lagar és mal coneguda."
+
+  - original: e2
+    traduccio: casa, temple
+    nota: "En sumeri, e2 és la «casa» i, amb el nom diví o topogràfic que el segueix, el temple: E-ana («casa del cel»), E-kur («casa de la muntanya»), E-kišnugal. La llista de temples abandonats dibuixa la geografia del culte d'Inanna."
+
+  - original: ki-gal / kur
+    traduccio: terra gran / món subterrani
+    nota: "Ki-gal, «el lloc gran de sota», i kur, «muntanya, país estranger», designen l'inframón. El text els alterna per a un mateix lloc, que és també el país d'on no es torna."
+
+  - original: nam-tar
+    traduccio: destinar, decretar el destí
+    nota: "Fixar irrevocablement la sort d'algú. Inanna «fixa el destí» de la mosca que li assenyala l'amagatall de Dumuzi, i així el poema clou el relat amb una fundació ritual."
+
+  - original: za3-mi2
+    traduccio: lloança
+    nota: "Fórmula doxològica del final dels textos litúrgics sumeris («Sagrada Ereškigal, dolça és la teva lloança»), que tanca el poema com una composició de culte."
