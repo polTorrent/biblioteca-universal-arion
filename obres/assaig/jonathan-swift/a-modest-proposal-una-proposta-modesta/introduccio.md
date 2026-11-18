@@ -1,0 +1,23 @@
+# Introducció
+
+## Un degà entre la fam
+
+Jonathan Swift va néixer a Dublín el 1667, fill d'anglesos instal·lats a Irlanda, i va morir-hi el 1745 sent, des de 1713, degà de la catedral de Sant Patrici. La seva vida és la d'un home desterrat a la seva pròpia ciutat: educat a Kilkenny i a Trinity College, va buscar fortuna a Anglaterra, va servir de secretari a sir William Temple, va militar al partit whig i després al tory, i va veure com l'arribada de la casa de Hannover el 1714 li tancava la carrera política a Londres i el tornava a l'illa que ell mateix considerava un destret. Allà va escriure, amb nom o sense, la sàtira que l'ha fet més gran —els *Viatges de Gulliver* (1726)— i, sobretot, els pamflets que el van convertir en heroi popular de Dublín: les *Cartes del drapaire* (1724) contra la moneda falsa de Wood, i quatre anys més tard, aquesta *Proposta modesta*.
+
+El context immediat és una fam. La tardor de 1728 i el 1729 van ser anys de collites dolentes, de preus del gra desbocats i de mortaldat al camp irlandès. S'hi afegia una estructura econòmica dissenyada per buidar el país: els terratinents, en bona part absents, cobraven les rendes a Irlanda i les gastaven a Londres; les lleis penals mantenien els catòlics —la gran majoria de la població— fora de la propietat, de les armes i de l'educació; i les actes mercantils angleses havien ofegat la llana i el comerç irlandesos. El resultat era una població que, en paraules del pamflet, no podia ni treballar ni emigrar ni robar amb profit.
+
+## L'artefacte
+
+*Una proposta modesta* es va publicar anònimament a Dublín el 1729, sortida de la impremta de Sarah Harding, i es va reeditar de seguida a Londres. Té poc més de tres mil paraules i una sola idea: que els nadons pobres d'Irlanda es mengin. Swift no la presenta com una fantasia sinó com un càlcul, i el càlcul és impecable: dels cent vint mil infants que, segons les seves comptes, neixen cada any de pares miserables, vint mil es reservaran per a la criança —una quarta part mascles, «més del que permetem a les ovelles o als porcs»— i cent mil es vendran, als dotze mesos, a les cases benestants, que n'obtindran dos plats en un convit o quatre si la família menja sola. Després vénen els preus, els rendiments, els guants i les botes de pell, la temporada de la carn segons el calendari litúrgic, i finalment la llista d'avantatges numerats: menys papistes, rendes més segures per als propietaris, més clientela per a les tavernes, més estímul al matrimoni.
+
+La gràcia no és la idea, que ja havia circulat abans, sinó la veu. Swift escriu com un projectista pedant, un d'aquells inventors de «projectes» que desballesten el país amb esquemes de gabinet, i n'imita la fredor: parla de «carcasses», de «cria», de «bestiar», de «sementals», i fa servir la primera persona del tècnic que demana que li reconeguin el mèrit. Quan arriba al final i descarta, en un sol paràgraf esbufegat, totes les reformes assenyades que ningú no aplica —gravar els absents, consumir productes propis, una mica de misericòrdia dels terratinents—, el lector entén de cop que la proposta monstruosa és la única seriosa.
+
+## Com llegir-lo avui
+
+Convé no prendre's el to per innocència. Swift coneixia l'economia irlandesa i les seves xifres són versemblants fins i tot quan són inventades; l'exageració no és mai un error sinó un instrument. El pamflet és també un exercici de gènere: el discurs econòmic de l'època, amb la seva confiança en la comptabilitat i en les estadístiques, queda ridiculitzat pel simple fet d'aplicar-se a un objecte comestible. I hi ha, a sota, una indignació que no s'escanya mai: la de qui veu un poble morir-se de gana mentre se li explica que tot va bé.
+
+Tres segles després, *Una proposta modesta* continua sent el model de la ironia com a arma política i una de les peces més citades de la prosa anglesa. La traducció que teniu al davant respecta la grafia de l'època en els topònims i en els noms propis, manté la precisió monetària de l'original —amb el glossari corresponent— i renuncia a actualitzar els diners o les mesures. L'única llicència és la de fer sonar en català una veu que ha de resultar, alhora, ridícula i convincent.
+
+## Nota sobre el text
+
+El text original segueix l'edició del volum novè de les *Obres* de Swift preparada per Thomas Sheridan, John Nichols i George Faulkner (Dublín, 1729, reimpresa al segle XVIII), disponible a Wikisource. S'han conservat les grafies «publick», «projectors» i les majúscules de la capçalera. Les notes al peu identifiquen les referències històriques, els manlleus i els jocs de paraules que la distància fa opacs.

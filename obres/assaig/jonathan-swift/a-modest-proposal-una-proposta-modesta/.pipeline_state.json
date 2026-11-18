@@ -1,0 +1,58 @@
+{
+  "sessio_id": "jonathan-swift-una-proposta-modesta-2026-11-18",
+  "obra": {
+    "autor": "Jonathan Swift",
+    "titol": "Una proposta modesta",
+    "llengua": "anglès"
+  },
+  "timestamps": {
+    "inici": "2026-11-18T08:02:12.208258",
+    "ultima_activitat": "2026-11-18T08:27:19.726038"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 11,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "9c7c8d5c80ee",
+      "63e59c134ee9",
+      "a29d41203701",
+      "33e6fa091729",
+      "bb8555dba8ff",
+      "ea85f45a7f3c",
+      "c8ef8bc1bf27",
+      "850274652695",
+      "8d18fa30bf92",
+      "f429597c7412",
+      "ce9235cc7e70"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.72,
+    "temps_total_min": 25.13
+  },
+  "errors": [],
+  "warnings": []
+}

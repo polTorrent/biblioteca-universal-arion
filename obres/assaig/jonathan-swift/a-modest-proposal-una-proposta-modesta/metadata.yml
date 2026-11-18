@@ -1,0 +1,36 @@
+obra:
+  titol: "Una proposta modesta"
+  titol_original: "A Modest Proposal for Preventing the Children of Poor People in Ireland from Being a Burden to Their Parents or Country, and for Making Them Beneficial to the Publick"
+  autor: "Jonathan Swift"
+  autor_original: "Jonathan Swift"
+  traductor: "Biblioteca Arion"
+  any_original: 1729
+  any_traduccio: 2026
+  llengua_original: "anglès"
+  categoria: "assaig"
+  genere: "assaig satíric"
+  font_original:
+    - url: "https://en.wikisource.org/wiki/A_Modest_Proposal"
+      descripcio: "Text complet en anglès — Wikisource, The Works of the Rev. Jonathan Swift, vol. 9 (ed. Sheridan, Nichols, Faulkner et al., Dublín, 1729)"
+  descripcio: >
+    Pamflet satíric publicat anònimament a Dublín el 1729, quan Irlanda patia
+    una fam crònica sota el domini anglès. Swift, degà de la catedral de Sant
+    Patrici, hi adopta la veu d'un projectista pedant i proposa, amb una fredor
+    comptable impecable, que els nadons pobres es venguin com a aliment: dos
+    plats en un convit, guants i botes de la pell, sou net per a la mare i menys
+    papistes al regne. L'argumentació és tan exacta i tan grotesca que, tres
+    segles després, continua sent el model de la ironia com a arma política i el
+    pamflet més cèlebre de la prosa anglesa.
+  simbol_portada: "roasted baby on a platter"
+
+seccions: 1
+estadistiques:
+  paraules_original: 3443
+  paraules_traduccio: 3471
+  notes: 18
+  termes_glossari: 11
+revisio:
+  estat: "revisat"
+  qualitat: 7.7
+  data_revisio: "2026-11-18"
+  pendent: ""
