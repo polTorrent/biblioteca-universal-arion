@@ -1,0 +1,52 @@
+{
+  "sessio_id": "anònim-(cicle-mitolò-tochmarc-étaíne-—-el-2026-11-18",
+  "obra": {
+    "autor": "Anònim (cicle mitològic irlandès)",
+    "titol": "Tochmarc Étaíne — El festeig d'Étaín",
+    "llengua": "irlandès mitjà"
+  },
+  "timestamps": {
+    "inici": "2026-11-18T15:02:28.826333",
+    "ultima_activitat": "2026-11-18T17:28:49.441754"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "fusio",
+    "anotacio"
+  ],
+  "chunks": {
+    "total": 5,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "111081ef8e1e",
+      "cea19c41f486",
+      "b89fe3073074",
+      "8e96c7672b96",
+      "ac6a659a91cf"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.4,
+    "temps_total_min": 25.58
+  },
+  "errors": [
+    "[15:19:09] Error chunk 3: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"c26e2402-1526-4379-af9b-622d988b1e78\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 5pm (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":444,\"uuid\":\"b7465a90-1868-42cb-bad0-c21a6f1376a9\",\"queued_turn_count\":0,\"result_index\":0}\n",
+    "[15:19:10] Error chunk 4: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"af7bfca5-7a8f-4bca-83cd-7cad1f11438b\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 5pm (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":438,\"uuid\":\"c5f3c642-7b0a-4d8f-8e46-76c767745895\",\"queued_turn_count\":0,\"result_index\":0}\n",
+    "[15:19:12] Error chunk 5: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"bc59eece-1b18-4283-a338-113ba2aeb9f0\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 5pm (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":419,\"uuid\":\"faf7d717-df5a-4878-9263-78ae93fdc33b\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ],
+  "warnings": [
+    "[15:19:13] Error anotació: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"94ea4ca2-ccf8-4dfd-bc6e-730d8f0a818d\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 5pm (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":433,\"uuid\":\"38bd866f-fffc-4460-b0fb-740d241ca402\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ]
+}

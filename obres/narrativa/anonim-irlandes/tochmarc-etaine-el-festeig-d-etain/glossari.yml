@@ -1,0 +1,399 @@
+# Glossari de Tochmarc Étaíne.
+# Noms propis del cicle mitològic irlandès i termes jurídics i literaris de
+# l'irlandès mitjà que cal retenir per seguir el text.
+termes:
+  - original: "Midir"
+    transliteracio: "Midir"
+    traduccio: "Midir"
+    notes: |
+      Rei dels túatha dé del túmul de Brí Léith (Teathbai). És el seductor
+      diví del relat: aconsegueix Étaín, la perd per la gelosia de la seva
+      dona, la retroba mil anys després i la guanya a Eochaid als escacs.
+
+  - original: "Étaín"
+    transliteracio: "Étaín"
+    traduccio: "Étaín"
+    notes: |
+      Filla d'Ailill Echraide, després filla d'Étar per renaixement. El nom
+      deriva d'«ét» (gelosia, passió) segons l'etimologia medieval. Encarna
+      la figura de la deessa-sobirania que passa d'un espòs diví a un rei
+      mortal i torna al diví.
+
+  - original: "Eochaid Airem"
+    transliteracio: "Eochaid Airem"
+    traduccio: "Eochaid Airem"
+    notes: |
+      Rei de Temair (Tara), germà d'Ailill Anguba. «Airem» vol dir «el
+      qui conrea»: el rei que fa prosperar la terra. Midir el desafia al
+      joc i li pren la reina.
+
+  - original: "Eochaid Ollathair / in Dagda"
+    transliteracio: "Eochaid Ollathair / in Dagda"
+    traduccio: "Eochaid Ollathair / el Dagda"
+    notes: |
+      «Ollathair» és 'pare de tots'; «Dagda» és 'el déu bo' o 'el de la mà
+      hàbil'. Déu suprem dels túatha dé, senyor dels prodigis, del temps i
+      de les collites. Engendra Aengus amb la dona d'Elcmar.
+
+  - original: "Aengus / in Mac Óc"
+    transliteracio: "Aengus / in Mac Óc"
+    traduccio: "Aengus / el Mac Óc"
+    notes: |
+      Fill del Dagda i d'Eithne. «Mac Óc» és 'el fill jove': fou engendrat
+      a punta de dia i nascut abans de pondre's el sol, de manera que el
+      seu nom conté un enigma temporal. Protector d'Étaín i venjador seu.
+
+  - original: "Fuamnach"
+    transliteracio: "Fuamnach"
+    traduccio: "Fuamnach"
+    notes: |
+      Primera dona de Midir i bruixa. Transforma Étaín amb la seva vara
+      màgica i la fa vagar set anys fins a fer-la desaparèixer; mor a mans
+      del Mac Óc.
+
+  - original: "Eithni / Boand"
+    transliteracio: "Eithni / Boand"
+    traduccio: "Eithne / Boand"
+    notes: |
+      Dona d'Elcmar; Boand és la deessa del riu Boyne. La doble identitat
+      és habitual en els textos mitològics, on la dona del territori és la
+      deessa epònima del riu.
+
+  - original: "Ealcmar"
+    transliteracio: "Elcmar"
+    traduccio: "Elcmar"
+    notes: |
+      Senyor del Brug na Bóinne. El Dagda el fa fora amb un encanteri de
+      temps suspès per jeure amb la seva dona.
+
+  - original: "Ailill Anguba"
+    transliteracio: "Ailill Anguba"
+    traduccio: "Ailill Anguba"
+    notes: |
+      Germà d'Eochaid Airem. Emmalalteix d'amor per Étaín; Midir pren la
+      seva forma per anar a la cita en lloc seu.
+
+  - original: "Bresal Étailám"
+    transliteracio: "Bresal Étailám"
+    traduccio: "Bresal Étailám"
+    notes: |
+      Druida a qui Fuamnach, desposseïda, es retira; allà la troba el Mac
+      Óc i li lleva el cap.
+
+  - original: "Brí Léith"
+    transliteracio: "Brí Léith"
+    traduccio: "Brí Léith"
+    notes: |
+      Túmul feèric de Midir a Teathbai (actual comtat de Longford). El nom
+      significa 'turó del pendís'.
+
+  - original: "in Brug"
+    transliteracio: "in Brug"
+    traduccio: "el Brug"
+    notes: |
+      Brug na Bóinne, el gran túmul neolític de Newgrange, identificat amb
+      la morada del Dagda i del Mac Óc.
+
+  - original: "Temair"
+    transliteracio: "Temair"
+    traduccio: "Temair (Tara)"
+    notes: |
+      Capital simbòlica de la reialesa d'Irlanda i seu de la festa reial.
+      El text hi fa jugar als escacs davant de tota la cort.
+
+  - original: "Síd ar Femin / Síd Ban Find"
+    transliteracio: "Síd ar Femin / Síd Ban Find"
+    traduccio: "Síd ar Femin / Síd Ban Find"
+    notes: |
+      Túmul de la deessa (o del pare) Femin, on Midir s'emporta Étaín
+      convertida en cigne. Els síde són els túmuls habitats pels túatha dé.
+
+  - original: "Inber Cíchmaine"
+    transliteracio: "Inber Cíchmaine"
+    traduccio: "Inber Cíchmaine"
+    notes: |
+      Desembocadura on Étaín reneix com a filla d'Étar; se situa a la costa
+      d'Ulster.
+
+  - original: "Conchobar mac Nessa"
+    transliteracio: "Conchobar mac Nessa"
+    traduccio: "Conchobar mac Nessa"
+    notes: |
+      Rei d'Ulster del cicle d'Ulster, aquí un dels cinc reis provincials
+      sotmesos a Eochaid.
+
+  - original: "techta"
+    transliteracio: "techta"
+    traduccio: "missatgers"
+    notes: |
+      «Techt» és 'missatge' i «techta» els qui el porten. L'enviament de
+      missatgers a les cinc províncies és el gest inaugural del relat.
+
+  - original: "túath / túatha dé"
+    transliteracio: "túath / túatha dé"
+    traduccio: "túath / túatha dé"
+    notes: |
+      «Túath» és la comunitat política bàsica; «túatha dé» (Danann) és el
+      poble diví que el text anomena també «gents del Dagda».
+
+  - original: "síd"
+    transliteracio: "síd"
+    traduccio: "síd (túmul feèric)"
+    notes: |
+      Túmul funerari habitat per éssers divins, entrada a l'altre món. El
+      text juga amb la doble forma «síd» túmul / «síth» pau, que hom
+      glossava «síd ar Femin» per a evitar el joc.
+
+  - original: "fidchell"
+    transliteracio: "fidchell"
+    traduccio: "fidchell (joc de tauler)"
+    notes: |
+      Joc de tauler guerrer, aquí traduït per «escacs» per la seva
+      mecànica d'apostes i captures. Midir hi aposta bestiar, armes, or i
+      finalment Étaín.
+
+  - original: "Samain"
+    transliteracio: "Samain"
+    traduccio: "Samain"
+    notes: |
+      Festa de l'1 de novembre i inici de l'any: el moment en què el món
+      diví s'obre i la topada amb els síde és possible.
+
+  - original: "fili"
+    transliteracio: "fili"
+    traduccio: "fili (poeta)"
+    notes: |
+      Poeta i savi professional, dipositari de la memòria jurídica i
+      genealògica. Al final del text, el fili posa en vers l'acarnissament
+      contra Eochaid.
+
+  - original: "senchaid"
+    transliteracio: "senchaid"
+    traduccio: "senchaid (historiador)"
+    notes: |
+      El qui recita i transmet el saber històric. La introducció del poema
+      final li és atribuïda.
+
+  - original: "día / dé"
+    transliteracio: "día / dé"
+    traduccio: "déu"
+    notes: |
+      Genitiu «dé» en les fórmules compostes. El Dagda rep el nom perquè
+      els prodigis es deien «dé» (d'agafar o d'engendrar) que feia.
+
+  - original: "firt (pl. ferta)"
+    transliteracio: "firt / ferta"
+    traduccio: "prodigi"
+    notes: |
+      Fet miraculós o prodigi. El poder del Dagda es mesura per la seva
+      capacitat de fer-ne.
+
+  - original: "sín (pl. síne)"
+    transliteracio: "sín / síne"
+    traduccio: "temps (meteorològic), estacions"
+    notes: |
+      No és el temps successiu sinó el bon o mal temps: el Dagda «governa
+      els síne i els fruits».
+
+  - original: "toirthe (sg. torad)"
+    transliteracio: "toirthe / torad"
+    traduccio: "fruits, collites"
+    notes: |
+      Producte de la terra. La parella «sín i toirthe» ressegueix la
+      competència del Dagda sobre el món agrari.
+
+  - original: "tinchetal (pl. tinchetla)"
+    transliteracio: "tinchetal / tinchetla"
+    traduccio: "encanteri, sortilegi"
+    notes: |
+      Encís o conjur. Els «tincheadla mora» del Dagda sobre Elcmar són un
+      encadenament de prohibicions i de temps robat.
+
+  - original: "gorta ocus ítu"
+    transliteracio: "gorta ocus ítu"
+    traduccio: "fam i set"
+    notes: |
+      Parella formulaica. El Dagda les «allunya» d'Elcmar perquè el viatge
+      li sigui lleuger, però també li'n fa perdre el compte del temps.
+
+  - original: "cairdes"
+    transliteracio: "cairdes"
+    traduccio: "amistat, aliança, parentiu"
+    notes: |
+      Parentiu de sang o d'aliança. «Cairdes collaidi» és la relació
+      carnal, que crea parentiu i obligació.
+
+  - original: "cumachtae"
+    transliteracio: "cumachtae"
+    traduccio: "poder"
+    notes: |
+      Potència efectiva. Eithne cedeix al Dagda tot i el vincle amb Elcmar
+      per raó del «med a chumachtai», la mesura del seu poder.
+
+  - original: "rí (gen. ríg) / rígi"
+    transliteracio: "rí / ríg / rígi"
+    traduccio: "rei / reialesa"
+    notes: |
+      «Rí» és el rei; «rígi» la dignitat reial. La reialesa d'Eochaid és
+      el marc polític en què s'insereix el relat.
+
+  - original: "altram"
+    transliteracio: "altram"
+    traduccio: "criança en acolliment"
+    notes: |
+      Educació d'un infant en una casa aliena, institució central del dret
+      irlandès que crea lligams duradors entre famílies. Aengus és criat
+      per Midir.
+
+  - original: "dalta"
+    transliteracio: "dalta"
+    traduccio: "fill de criança"
+    notes: |
+      El criat en acolliment. És la relació que lliga Aengus i Midir.
+
+  - original: "aititiu"
+    transliteracio: "aititiu"
+    traduccio: "reconeixement de paternitat"
+    notes: |
+      Acte jurídic pel qual el pare reconeix el fill. El Dagda reconeix el
+      Mac Óc davant de tothom.
+
+  - original: "cluichemag"
+    transliteracio: "cluíchmag"
+    traduccio: "camp de joc"
+    notes: |
+      Esplanada on s'exerciten els jocs i les armes dels joves.
+
+  - original: "maccáem (pl. maccáemi)"
+    transliteracio: "maccáem / maccáemi"
+    traduccio: "jove noble, noi"
+    notes: |
+      Jove en edat d'armes, encara no guerrer fet. El text els compta per
+      cinquantenes a la cort de Midir.
+
+  - original: "óclach"
+    transliteracio: "óclach"
+    traduccio: "jove guerrer"
+    notes: |
+      Home jove armat. Midir es presenta a Tara sota aquesta figura.
+
+  - original: "toísech / lethtoísech"
+    transliteracio: "toísech / lethtoísech"
+    traduccio: "cap / cocap"
+    notes: |
+      El qui va al davant. La paraula serveix per a designar caps de
+      parentiu i de banda armada.
+
+  - original: "mug (gen. pl. mog)"
+    transliteracio: "mug / mog"
+    traduccio: "serf"
+    notes: |
+      Servent sense llibertat plena, adscrit a la casa. Midir diu que fou
+      «mog» del Dagda.
+
+  - original: "enech"
+    transliteracio: "enech"
+    traduccio: "honor (literalment, cara)"
+    notes: |
+      La cara com a seu de l'honor. «Milliud einich» és la taca d'honor,
+      la vergonya pública.
+
+  - original: "athais"
+    transliteracio: "athais"
+    traduccio: "afront, injúria"
+    notes: |
+      Ofensa pública. Étaín tem que la cita amb Midir li'n comporti una.
+
+  - original: "cáinid"
+    transliteracio: "cáinid"
+    traduccio: "vilipendiar, escarnir"
+    notes: |
+      Injuriar en vers. El fili «càine» Eochaid al final del relat.
+
+  - original: "gó"
+    transliteracio: "gó"
+    traduccio: "mentida, falsedat"
+    notes: |
+      El mot apareix en el jurament dels qui es reparteixen Étaín.
+
+  - original: "comadas"
+    transliteracio: "comadas"
+    traduccio: "escaient, adequat"
+    notes: |
+      Conveniència de rang i de persona. Eochaid tria Étaín perquè li és
+      «comadas» en forma, llinatge i bellesa.
+
+  - original: "ferann"
+    transliteracio: "ferann"
+    traduccio: "terra, territori"
+    notes: |
+      Patrimoni territorial. Les tasques que Midir rep són de desboscar i
+      d'obrir camins en terres d'altri.
+
+  - original: "caíncomrac"
+    transliteracio: "caíncomrac"
+    traduccio: "trobada amistosa, concòrdia"
+    notes: |
+      Composició de «caín» (bell, bo) i «comrac» (trobada). Designa
+      l'acord que posa fi a un conflicte.
+
+  - original: "dál"
+    transliteracio: "dál"
+    traduccio: "assemblea, trobada"
+    notes: |
+      Trobada convocada, amb valor jurídic. La cita d'Étaín i Midir és una
+      «dál» que obliga les parts.
+
+  - original: "gaisced"
+    transliteracio: "gaisced"
+    traduccio: "armes; valor guerrer"
+    notes: |
+      Conjunt de les armes i, per extensió, la proesa. És el que Midir
+      aposta a la primera partida.
+
+  - original: "gablán findchuill"
+    transliteracio: "gablán findchuill"
+    traduccio: "bastó forcat d'avellaner blanc"
+    notes: |
+      Insígnia d'alguns dignataris; el text la descriu en mans del Mac Óc
+      quan fa de missatger.
+
+  - original: "brat ocus delg"
+    transliteracio: "brat ocus delg"
+    traduccio: "mantell i fermall"
+    notes: |
+      Vestit i agulla de pit, parella formulaica de la indumentària noble.
+
+  - original: "ríar / réir"
+    transliteracio: "ríar / réir"
+    traduccio: "voluntat, exigència"
+    notes: |
+      El que algú vol imposar. Eochaid sotmet Midir a la seva «ríar» amb
+      les tasques.
+
+  - original: "ingellaid"
+    transliteracio: "ingellaid"
+    traduccio: "prometre sota garantia"
+    notes: |
+      Compromís amb fiança. El jurament d'Étaín davant de Midir és un
+      «ingellad» que no pot desfer.
+
+  - original: "anacal"
+    transliteracio: "anacal"
+    traduccio: "protecció, perdó de la vida"
+    notes: |
+      Gràcia atorgada al vençut. Midir demana que no es mati els qui
+      l'ajuden.
+
+  - original: "bithdílse"
+    transliteracio: "bithdílse"
+    traduccio: "propietat perpètua"
+    notes: |
+      Tinença irrevocable d'una terra, garantida per juraments.
+
+  - original: "láa ocus adaig"
+    transliteracio: "láa ocus adaig"
+    traduccio: "dia i nit"
+    notes: |
+      Parella formulaica del cicle temporal. El Dagda promet a Elcmar el
+      retorn «en un dia i una nit» i tot seguit li'n trenca la mesura.

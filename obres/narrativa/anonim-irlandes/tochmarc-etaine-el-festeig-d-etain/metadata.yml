@@ -1,0 +1,28 @@
+obra:
+  titol: "Tochmarc Étaíne — El festeig d'Étaín"
+  titol_original: "Tochmarc Étaíne"
+  autor: "Anònim (cicle mitològic irlandès)"
+  autor_original: "Anonim (Irish Mythological Cycle)"
+  traductor: "Biblioteca Arion"
+  any_original: "s. IX–XI (manuscrits s. XIV–XV)"
+  any_traduccio: 2026
+  llengua_original: "irlandès mitjà"
+  font_original:
+    - url: "https://celt.ucc.ie/published/G300012.html"
+      descripcio: "Text complet de les tres redaccions — Corpus of Electronic Texts (CELT, University College Cork), edició de O. Bergin i R. I. Best, Ériu 12 (1938)"
+  descripcio: "Saga cabdal del cicle mitològic irlandès: Midir, rei dels túatha de síde de Brí Léith, s'enamora d'Étaín i la guanya per a si; la gelosia de Fuamnach la transforma amb màgia i la fa desaparèixer fins que reneix mil anys després. Ja casada amb Eochaid Airem, rei de Tara, Midir la reclama i la guanya al joc d'escacs, i se l'endú en forma de cigne. El text, conservat en tres redaccions, és una de les obres majors de la literatura irlandesa medieval i una peça central del mite dels síde."
+  categoria: "narrativa"
+  genere: "saga mitològica (Tochmarc)"
+  simbol_portada: "swan"
+seccions: 3
+estadistiques:
+  paraules_original: 7786
+  paraules_traduccio: 9496
+  notes: 51
+  termes_glossari: 56
+revisio:
+  estat: "revisat"
+  qualitat: 7.4
+  data_revisio: "2026-11-18"
+  model: "claude-opus-5-5"
+  pendent: "cap"

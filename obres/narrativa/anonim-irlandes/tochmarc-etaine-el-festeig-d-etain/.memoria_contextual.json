@@ -1,0 +1,279 @@
+{
+  "traduccions": {
+    "dia / de": {
+      "original": "día / dé",
+      "traduccio": "déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "firt (pl. ferta)": {
+      "original": "firt (pl. ferta)",
+      "traduccio": "prodigi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sin (pl. sine)": {
+      "original": "sín (pl. síne)",
+      "traduccio": "temps (meteorològic), estacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "toirthe (sg. torad)": {
+      "original": "toirthe (sg. torad)",
+      "traduccio": "fruits, collites",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tinchetal (pl. tinchetla)": {
+      "original": "tinchetal (pl. tinchetla)",
+      "traduccio": "encanteri, sortilegi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gorta ocus itu": {
+      "original": "gorta ocus ítu",
+      "traduccio": "fam i set",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cairdes": {
+      "original": "cairdes",
+      "traduccio": "amistat, aliança, parentiu (segons el context)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cumachtae": {
+      "original": "cumachtae",
+      "traduccio": "poder",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ri (gen. rig)": {
+      "original": "rí (gen. ríg)",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rigi": {
+      "original": "rígi",
+      "traduccio": "reialesa, sobirania",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "altram": {
+      "original": "altram",
+      "traduccio": "fosterage (criança en acolliment)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dalta": {
+      "original": "dalta",
+      "traduccio": "fill adoptiu (de criança)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aititiu": {
+      "original": "aititiu",
+      "traduccio": "reconeixement (de paternitat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cluichemag": {
+      "original": "cluichemag",
+      "traduccio": "camp de joc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maccaem (pl. maccaemi)": {
+      "original": "maccáem (pl. maccáemi)",
+      "traduccio": "jove (noble), noi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "oclach": {
+      "original": "óclach",
+      "traduccio": "jove guerrer, jovencell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "toisech / lethtoisech": {
+      "original": "toísech / lethtoísech",
+      "traduccio": "cap, capdavanter / cocapdavanter",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mug (gen. pl. mog)": {
+      "original": "mug (gen. pl. mog)",
+      "traduccio": "serf, esclau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "enech": {
+      "original": "enech",
+      "traduccio": "honor (lit. 'cara')",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "athais": {
+      "original": "athais",
+      "traduccio": "afront, injúria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cainid": {
+      "original": "cáinid",
+      "traduccio": "vilipendiar, escarnir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "go": {
+      "original": "gó",
+      "traduccio": "mentida, falsedat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "comadas": {
+      "original": "comadas",
+      "traduccio": "escaient, adequat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ferann": {
+      "original": "ferann",
+      "traduccio": "terra, territori (patrimoni)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "samain": {
+      "original": "Samain",
+      "traduccio": "Samain (festa de l'1 de novembre)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sid": {
+      "original": "síd",
+      "traduccio": "pau / túmul feèric (síd)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caincomrac": {
+      "original": "caíncomrac",
+      "traduccio": "trobada amistosa, concòrdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dal": {
+      "original": "dál",
+      "traduccio": "assemblea, trobada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gaisced": {
+      "original": "gaisced",
+      "traduccio": "armes; valor guerrer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gablan findchuill": {
+      "original": "gablán findchuill",
+      "traduccio": "bastó forcat d'avellaner blanc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brat ocus delg": {
+      "original": "brat ocus delg",
+      "traduccio": "mantell i fermall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "riar / reir": {
+      "original": "ríar / réir",
+      "traduccio": "voluntat, exigència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ingellaid": {
+      "original": "ingellaid",
+      "traduccio": "prometre, comprometre's (sota garantia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "anacal": {
+      "original": "anacal",
+      "traduccio": "protecció, perdó de la vida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bithdilse": {
+      "original": "bithdílse",
+      "traduccio": "propietat perpètua",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "laa ocus adaig": {
+      "original": "láa ocus adaig",
+      "traduccio": "dia i nit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (tradició dels filid irlandesos; redactor desconegut, probablement d'un entorn monàstic) (Incert: la composició se sol situar entre els segles VIII i IX d.C. (fase de l'irlandès antic). Les còpies conservades són dels segles XI-XV.), Irlanda. El lloc de composició és incert. Els manuscrits es van copiar en centres com Clonmacnoise (Lebor na hUidre).. No es coneix cap autor individual. El text és obra d'un o diversos redactors lletrats, probablement clergues o filid formats en escoles monàstiques. Van fixar per escrit tradicions orals sobre els Túatha Dé Danann. El text que tenim és el resultat de diverses capes de redacció i còpia.",
+    "context_historic": "Irlanda altmedieval, cristianitzada però políticament fragmentada en reialmes (túatha) dominats per dinasties com els Uí Néill, amb Tara com a reialesa simbòlica suprema. Els monestirs eren els centres de l'escriptura i van preservar i reelaborar l'antiga tradició mitològica en clau historicista, convertint els déus precristians en una raça antiga d'Irlanda. Les incursions vikingues (des del 795) i la posterior reforma eclesiàstica dels segles XI-XII van marcar el període de còpia dels manuscrits principals.",
+    "context_obra": "Tochmarc Étaíne («El festeig/la petició d'Étaín»). Als manuscrits s'obre amb la fórmula «Incipit do Thochmarc Étaíne». (Original en irlandès antic, probablement segles VIII-IX. El conserven: Lebor na hUidre (c. 1100, fragmentari); Yellow Book of Lecan (TCD MS 1318, finals del segle XIV, l'única versió completa, identificada pels volts de 1930); Egerton 1782 (fragments). La forma lingüística transmesa té trets d'irlandès mitjà a causa de les còpies.) - Relat en prosa amb versos intercalats (prosimetrum) del cicle mitològic irlandès. Pertany al tipus tradicional tochmarc («festeig, petició de mà»), una de les categories de les llistes medievals de relats (scéla).. No té dedicatòria coneguda. Recull i harmonitza tradicions sobre Midir, Óengus i Étaín, potser per explicar topònims, la llegenda de Brug na Bóinne (Newgrange) i els orígens genealògics de reis de Tara (vincle amb Conaire Mór i Togail Bruidne Da Derga). Encaixa en l'esforç monàstic de construir una història pseudohistòrica d'Irlanda.",
+    "influencies": [
+      "Tradició oral precristiana irlandesa (mitologia dels Túatha Dé Danann i dels síde)",
+      "Saber dels filid: dindshenchas (tradició toponímica) i genealogies",
+      "Cultura llatina i cristiana monàstica (marc historicista, possibles ecos de la idea de la transmigració)",
+      "Altres relats del cicle mitològic i del cicle de l'Ulster (Conchobar, Cú Chulainn)",
+      "Ideologia de la reialesa sagrada (feis Temro, sobirania)"
+    ],
+    "temes_principals": [
+      "L'amor i el festeig entre el món humà i el món dels síde (l'Altre Món)",
+      "Metamorfosi i renaixement: Étaín transformada en bassal, cuc i mosca porpra, i renascuda 1.012 anys després",
+      "Gelosia i màgia druídica (Fúamnach, el druida Bresal Etarláim)",
+      "Reialesa i sobirania: Tara, la feis Temro i la necessitat d'una reina digna",
+      "Dret i contracte: preu de la núvia, tributs, apostes al joc de fidchell, paraula donada",
+      "Onomàstica i toponímia (dindshenchas): origen de plans, rius i calçades"
+    ]
+  },
+  "notes_pendents": []
+}
