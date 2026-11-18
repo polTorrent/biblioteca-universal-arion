@@ -26,13 +26,13 @@ obra:
   simbol_portada: "blind beggar with a boy"
 seccions: 9
 estadistiques:
-  paraules_original: 20088
-  paraules_traduccio: 13107
-  notes: 0
-  termes_glossari: 0
+  paraules_original: 20136
+  paraules_traduccio: 21867
+  notes: 37
+  termes_glossari: 14
 revisio:
-  estat: "en_progres"
+  estat: "complet"
   qualitat: 7.4
-  data_revisio: "2026-11-14"
-  pendent: "traducció INCOMPLETA: 32 de 34 fragments (qualitat mitjana 7.4). Represa del 14/11 00:01–00:33: s'han traduït els chunks 21–32 i s'ha aturat pel LÍMIT SETMANAL de Claude (429, reset el 18/11 a les 07:00). Falta traduir els chunks 33 i 34 (final del Tractat Setè, Tractat Vuitè i Novè), l'anotació i la portada; l'estat es reprèn automàticament."
+  data_revisio: "2026-11-18"
+  pendent: ""
 

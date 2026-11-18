@@ -705,6 +705,30 @@ Com Llàtzer es va posar amb un alguatzir, i el que li va passar amb ell
 
 Acomiadat del capellà, em vaig posar al servei d'un alguatzir com a home de justícia, però hi vaig durar molt poc, perquè em va semblar un ofici perillós; sobretot perquè una nit uns acollits a sagrat ens van perseguir a mi i al meu amo a cops de pedra i de garrot, i el meu amo, que els va esperar, el van tractar malament, però a mi no em van agafar. Per això vaig deixar aquell ofici.
 
+I rumiant jo de quina manera podria establir-me per tenir repòs i guanyar alguna cosa per a la vellesa, Déu va voler il·luminar-me i posar-me en un camí i una manera profitosa. Amb el favor d'amics i senyors, tot el que havia suat i patit fins aleshores va quedar ben pagat quan vaig aconseguir el que buscava: un ofici reial, perquè ningú no prospera llevat dels qui en tenen. En aquest ofici visc i resideixo avui, al servei de Déu i de vostra mercè.
+
+I és que tinc el càrrec de pregonar els vins que es venen en aquesta ciutat, i també els encants i les coses perdudes, d'acompanyar els qui pateixen persecucions per justícia i de proclamar a crits els seus delictes: pregoner, per dir-ho en bon romanç. En aquest ofici, un dia que penjàvem un lladre a Toledo i duia una bona corda d'espart, em vaig adonar de la sentència que aquell meu amo cec havia dit a Escalona, i em vaig penedir del mal pagament que li vaig donar per tot el que em va ensenyar, perquè, després de Déu, ell em va donar l'enginy per arribar on sóc ara.
+
+M'ha anat tan bé, i l'he exercit amb tanta facilitat, que quasi tot el que toca a l'ofici passa per la meva mà: tant, que a tota la ciutat el qui ha de posar vi a vendre, o qualsevol altra cosa, si Llàtzer de Tormes no hi entén, pot fer comptes que no en trau cap profit.
+
+En aquest temps, el senyor arxiprest de Sant Salvador, senyor meu, i servidor i amic de vostra mercè, em va veure l'habilitat i el bon viure, i com que sabia qui era, perquè li pregonava els vins, va procurar casar-me amb una criada seva. I com que vaig veure que d'una persona així no podia venir sinó bé i favor, vaig acordar de fer-ho.
+
+I així em vaig casar amb ella, i fins ara no me'n penedeixo; perquè, a més de ser bona noia, diligent i servicial, puc comptar amb el meu senyor arxiprest per a tot favor i ajuda. I sempre, durant l'any, a cops li dóna gairebé una càrrega de blat; per Pasqua, carn; de tant en tant, un parell de panets d'ofrena i les calces velles que ja no es posa; i ens va fer llogar una caseta arran de la seva. Els diumenges i quasi totes les festes menjàvem a casa seva. Però les males llengües, que mai no han faltat ni faltaran, no ens deixen viure, dient no sé què, i sí que sé què, perquè veuen que la meva dona va a fer-li el llit i a cuinar-li el menjar. I que Déu els ajudi tant com diuen la veritat; encara que en aquest temps sempre he tingut alguna sospiteta i he passat alguns mals sopars, esperant-la certes nits fins a les laudes i encara més, i m'ha vingut a la memòria el que em va dir el meu amo el cec a Escalona, quan estava agafat al corn; encara que de veritat sempre penso que és el diable qui m'ho porta a la memòria per fer-me viure malcasat, i no li serveix de res perquè, a més de no ser ella dona que es pagui d'aquestes bromes, el meu senyor m'ha promès allò que penso que complirà. Perquè un dia em va parlar molt llargament davant d'ella, i em va dir:
+
+«Llàtzer de Tormes, qui ha de fer cas de les dites de les males llengües, mai no prosperarà. Dic això perquè no m'estranyaria que algú, en veure entrar a casa meva la teva dona i sortir-ne, pensés mal. Ella hi entra molt a honra teva i seva, i això t'ho prometo. Per tant, no et fixis en el que poden dir, sinó en el que et toca, vull dir el teu profit.»
+
+«Senyor —li vaig dir—, jo vaig decidir d'arrambar-me als bons. És veritat que alguns dels meus amics m'han dit alguna cosa d'això, i fins i tot més de tres vegades m'han assegurat que, abans que es casés amb mi, havia parit tres vegades, parlant amb reverència de vostra mercè, perquè ella és present.»
+
+Llavors la meva dona es va posar a fer juraments contra ella mateixa, que vaig pensar que la casa s'ensorraria amb nosaltres a dins, i després es va posar a plorar i a maleir qui m'havia casat amb ella, de manera que jo hauria volgut ser mort abans que se m'hagués escapat aquella paraula de la boca. Però jo per una banda i el meu senyor per l'altra, tant li vam dir i li vam prometre que va deixar de plorar, amb el jurament que jo li vaig fer de no tornar-li a esmentar mai més en la vida res d'allò, i que jo n'estava content i ho trobava bé, que ella entrés i sortís de nit i de dia, perquè tenia ben segura la seva bondat. I així vam quedar tots tres ben avinguts. Fins al dia d'avui, mai ningú no ens ha sentit parlar del cas; al contrari, quan noto que algú vol dir-ne res, el tallo i li dic:
+
+«Mireu: si sou amic meu, no em digueu res que em pesi, que no tinc per amic qui em fa pesar; sobretot si volen posar-me a mal amb la meva dona, que és la cosa del món que més estimo, i l'estimo més que a mi mateix. I Déu em fa amb ella mil mercès, i més bé del que mereixo; que jo juraré sobre l'hòstia consagrada que és tan bona dona com n'hi ha cap dins les portes de Toledo. Qui em digui una altra cosa, em barallaré a mort amb ell.»
+
+Així no em diuen res, i jo tinc pau a casa meva.
+
+Això va ser el mateix any que el nostre victoriós Emperador va entrar en aquesta insigne ciutat de Toledo i hi va celebrar corts, i es van fer grans festes, com Vostra Mercè deu haver sentit a dir. Doncs en aquest temps jo em trobava en la meva prosperitat i al cim de tota bona fortuna.
+
+[De tot el que em succeeixi d'ara endavant, n'informaré Vostra Mercè.]
+
 ---
 
 *Traducció de domini públic.*
