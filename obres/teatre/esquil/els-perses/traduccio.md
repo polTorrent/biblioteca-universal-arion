@@ -144,21 +144,18 @@ el mortal i l'atrau a les xarxes,
 d'on no hi ha manera
 d'escapar-se'n sense mal.
 
-[115]
 Per això la meva ànima vestida de dol
 s'esquinça de por,
 oà!, per aquest exèrcit persa:
 que la ciutat no ho sàpiga,
 la gran ciutat de Susa, buida d'homes,
 
-[120]
 i que la ciutadella dels cissis
 no ho repeteixi com un cant de ressò,
 oà!, quan cridi aquest mot
 la multitud plena de dones,
 i s'esquincin els peples de lli.
 
-[126]
 Perquè tota la gent, la que mena cavalls
 i la que trepitja la terra a peu,
 com un eixam d'abelles ha partit
@@ -167,7 +164,6 @@ i ha travessat el promontori marí
 junyit d'una riba a l'altra,
 comú a les dues terres.
 
-[133]
 Els llits s'omplen de llàgrimes
 per l'enyor dels homes;
 i les dones perses, plorant tendrament,
@@ -176,7 +172,6 @@ després d'acomiadar el company de llit,
 ardit i armat de llança,
 es queda sola, sense parella.
 
-[140]
 Anem, doncs, perses: asseguts
 en aquest casal antic,
 pensem amb seny i amb consell profund,
@@ -188,21 +183,18 @@ Ha vençut la sageta que l'arc dispara,
 o bé la força de la llança
 de punta aguda ha triomfat?
 
-[150]
 Però vet aquí que avança, resplendent com una llum dels déus,
 la mare del rei,[8]
 la meva reina: m'hi prosterno.[9]
 I cal que tots l'adrecem
 amb paraules de salutació.
 
-[155]
 Oh sobirana excelsa de les perses de cintura fonda,
 mare venerable de Xerxes, salut, esposa de Darios!
 D'un déu dels perses vas ser companya de llit, i d'un déu ets també mare,[10]
 si és que la sort divina d'antany no ha girat ara l'esquena a l'exèrcit.
 
 ATOSSA
-[159]
 Per això vinc, deixant el palau de guarniments d'or
 i la cambra que vaig compartir amb Darios.
 També a mi m'esquinça el cor l'angúnia. Us diré unes paraules,
@@ -219,13 +211,11 @@ en aquest afer, perses, vells i fidels servidors:
 perquè és en vosaltres on trobo tot bon consell.
 
 COR
-[173]
 Sàpigues-ho bé, sobirana d'aquesta terra: no hauràs de dir-nos dues vegades
 res, ni de paraula ni de fet, en què el nostre poder et pugui servir de guia.
 Perquè ens crides com a consellers que et volem bé.
 
 ATOSSA
-[176]
 Sempre m'acompanyen molts somnis nocturns
 des que el meu fill, aplegant l'exèrcit,
 va partir cap a la terra dels jonis, amb ganes d'arrasar-la.

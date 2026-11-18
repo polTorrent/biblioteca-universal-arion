@@ -1,0 +1,24 @@
+data: 2026-11-18
+puntuacio: 7.4/10
+supervisor: Hermes (pipeline V2 + pre_supervisio --no-llm + check_completesa)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 9/10
+
+correccions_aplicades:
+  - 'Eliminats 10 marcadors de nota orfes ([115]…[176], residu d'una primera passada d''anotació) que apuntaven a notes inexistents: ara les 49 referències de traduccio.md casen 1:1 amb les 49 notes de notes.md'
+  - 'metadata.yml: paraules_traduccio ajustat a 8416'
+
+millores_recomanades:
+  - 'Kommos final (v. 1000-1075): el registre del dol pot guanyar densitat sense perdre claredat'
+
+observacions:
+  - 'Puntuació global 7,4: mitjana ponderada de les avaluacions per chunk del pipeline V2 (11 chunks, tots >= 7,0)'
+  - 'check_completesa: sense omissions confirmades; ràtio 1,48 estable als tres terços del text'
+  - 'pre_supervisio sense errors reals (només el fals positiu del placeholder "...", que és el·lipsi legítima de vers)'
+  - 'Mostreig d''oposició amb l''original grec (Smyth, Loeb 1922): invocació als déus ctònics, v. 629-632, resolta amb fidelitat'
+  - 'Glossari de 26 termes de la religió i la cort perses, amb transliteració i nota erudita'
