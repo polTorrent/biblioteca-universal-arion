@@ -1,0 +1,392 @@
+{
+  "traduccions": {
+    "fabula / fabella": {
+      "original": "fabula / fabella",
+      "traduccio": "faula / fauleta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "versus senarius": {
+      "original": "versus senarius",
+      "traduccio": "senari iàmbic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auctor": {
+      "original": "auctor",
+      "traduccio": "autor, inventor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dos": {
+      "original": "dos",
+      "traduccio": "mèrit, dot",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prudens consilium": {
+      "original": "prudens consilium",
+      "traduccio": "consell assenyat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "calumniari": {
+      "original": "calumniari",
+      "traduccio": "criticar amb mala fe, calumniar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libertus": {
+      "original": "libertus",
+      "traduccio": "llibert",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iurgium": {
+      "original": "iurgium",
+      "traduccio": "baralla, plet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "causa": {
+      "original": "causa",
+      "traduccio": "motiu, pretext (o causa judicial)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "latro": {
+      "original": "latro",
+      "traduccio": "bandoler, lladre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nex": {
+      "original": "nex",
+      "traduccio": "mort violenta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veritas": {
+      "original": "veritas",
+      "traduccio": "veritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "male dicere": {
+      "original": "male dicere",
+      "traduccio": "parlar malament (de), insultar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aequae leges": {
+      "original": "aequae leges",
+      "traduccio": "lleis justes, igualtat davant la llei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libertas": {
+      "original": "libertas",
+      "traduccio": "llibertat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "licentia": {
+      "original": "licentia",
+      "traduccio": "desenfrenament, llicència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "civitas": {
+      "original": "civitas",
+      "traduccio": "ciutat, cos cívic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "factio / partes": {
+      "original": "factio / partes",
+      "traduccio": "facció, bàndols",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arx": {
+      "original": "arx",
+      "traduccio": "ciutadella, acròpoli",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tyrannus": {
+      "original": "tyrannus",
+      "traduccio": "tirà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servitus": {
+      "original": "servitus",
+      "traduccio": "servitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cives": {
+      "original": "cives",
+      "traduccio": "ciutadans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mores": {
+      "original": "mores",
+      "traduccio": "costums, conducta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex": {
+      "original": "rex",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "contumelia": {
+      "original": "contumelia",
+      "traduccio": "ultratge, escarni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "superbia": {
+      "original": "superbia",
+      "traduccio": "supèrbia, vanitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bona aliena": {
+      "original": "bona aliena",
+      "traduccio": "béns aliens",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nota": {
+      "original": "nota",
+      "traduccio": "estigma, nota d'infàmia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "natura": {
+      "original": "Natura",
+      "traduccio": "la Natura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aviditas": {
+      "original": "aviditas",
+      "traduccio": "cobdícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "praeda": {
+      "original": "praeda",
+      "traduccio": "presa, botí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "societas": {
+      "original": "societas",
+      "traduccio": "associació, societat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "consors": {
+      "original": "consors",
+      "traduccio": "copartícip, soci",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iniuria": {
+      "original": "iniuria",
+      "traduccio": "injustícia, greuge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "improbitas": {
+      "original": "improbitas",
+      "traduccio": "malvestat, desvergonyiment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pater deorum": {
+      "original": "pater deorum",
+      "traduccio": "pare dels déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tonans": {
+      "original": "Tonans",
+      "traduccio": "el Tronador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hercle": {
+      "original": "hercle",
+      "traduccio": "per Hèrcules!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nuptiae / uxorem ducere": {
+      "original": "nuptiae / uxorem ducere",
+      "traduccio": "noces / prendre muller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "convicium": {
+      "original": "convicium",
+      "traduccio": "cridòria, esvalot",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "saltus": {
+      "original": "saltus",
+      "traduccio": "bosc, forest",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "laniger": {
+      "original": "laniger",
+      "traduccio": "el llaner, el de la llana",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hydrus": {
+      "original": "hydrus",
+      "traduccio": "serp d'aigua",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tigillum": {
+      "original": "tigillum",
+      "traduccio": "tronquet, biga petita",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lympha": {
+      "original": "lympha",
+      "traduccio": "aigua (poètic), aigües clares",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "exemplum": {
+      "original": "exemplum",
+      "traduccio": "exemple",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Gai Juli Fedre (Gaius Iulius Phaedrus); el praenomen i el nomen són conjecturals, deduïts de la seva condició de llibert imperial (Phaedrus Augusti libertus) (c. 15 a.C. - c. 50 d.C. (dates aproximades i incertes)), Pièria (Macedònia), segons ell mateix al pròleg del llibre III (v. 17: 'Pierio... natus'). Tradicionalment se'l considera traci; probablement va arribar a Roma de jove com a esclau.. Esclau d'origen grec o macedoni, va ser manumès per August i va entrar a la familia Caesaris, la qual cosa explica el títol 'Augusti libertus' dels manuscrits. Sota Tiberi va patir la persecució de Sejà, probablement per al·lusions polítiques que es van veure a les seves faules (pròleg del llibre III). Va continuar escrivint fins a edat avançada, sota Calígula i probablement Claudi. Les dades biogràfiques procedeixen gairebé exclusivament dels pròlegs i epílegs de la seva obra.",
+    "context_historic": "Principat julioclaudi (August, Tiberi, Calígula, Claudi). És l'època de consolidació del poder imperial, de la delació política i dels processos de lesa majestat, sobretot durant el predomini de Sejà (c. 23-31 d.C.). Els lliberts imperials tenien un paper creixent en l'administració. Al món cultural dominaven els gèneres elevats; la faula era un gènere menor, d'origen escolar i retòric, que Fedre va voler dignificar com a gènere poètic autònom en llatí.",
+    "context_obra": "Phaedri Augusti liberti Fabularum Aesopiarum libri V (Fabulae Aesopiae) (Entre c. 20 i c. 50 d.C., publicada en llibres successius. Els llibres I-II probablement sota Tiberi. El llibre III és posterior a la persecució de Sejà (probablement després del 31 d.C.). Els llibres IV-V corresponen a la vellesa de l'autor. La cronologia exacta és incerta.) - Faula en vers (fabula Aesopia), poesia didàcticomoral en senaris iàmbics. Fedre es presenta com qui 'poleix en versos senaris' la matèria trobada per Èsop i en reivindica progressivament l'autoria pròpia, sobretot als llibres posteriors. Va dedicar el llibre III a Èutic (Eutychus) i el llibre IV a Particulò (Particulo), personatges altrament desconeguts; el llibre V té una dedicatòria de destinatari incert. En el pròleg del llibre III explica l'origen de la faula com a llenguatge cifrat dels esclaus, que no gosaven dir obertament el que pensaven ('servitus obnoxia... affectus proprios in fabellas transtulit'), i esmenta els seus problemes amb Sejà. L'obra pretén tant entretenir com instruir moralment i alhora conquerir la fama literària.",
+    "influencies": [
+      "Tradició fabulística grega atribuïda a Èsop (s. VI a.C.)",
+      "Col·lecció en prosa de Demetri de Falèron (Λόγων Αἰσωπείων συναγωγαί, s. IV-III a.C., perduda)",
+      "Comèdia llatina (Plaute, Terenci), sobretot pel vers senari iàmbic",
+      "Sàtira romana (Horaci, especialment la faula del ratolí de ciutat i el de camp, Sàtires II, 6)",
+      "Ètica popular estoica i cínica (diatriba)",
+      "Ennius i Luciliusl, que ja havien inserit faules en obres de més extensió"
+    ],
+    "temes_principals": [
+      "Abús de poder dels forts sobre els febles i injustícia social (p. ex. I, 1 Lupus et agnus; I, 5 Vacca et capella, ovis et leo)",
+      "Llibertat i servitud (III, 7 Lupus ad canem; I, 15 Asinus ad senem pastorem)",
+      "Vanitat, adulació i engany (I, 13 Vulpis et corvus; I, 3 Graculus superbus et pavo)",
+      "Prudència i desconfiança envers les aparences (IV, 7; I, 23 Canis fidelis)",
+      "Crítica de la política i els governants (I, 2 Ranae regem petierunt)",
+      "Valor de la literatura i fama del poeta (pròlegs i epílegs)"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Èsop (Aesopus), fabulista frigi del s. VI a.C., autor i personatge de diverses faules",
+    "[H] Personatge històric: August (divus Augustus), patró de Fedre; apareix com a jutge a III, 10",
+    "[H] Personatge històric: Tiberi Cèsar, protagonista de l'anècdota de l'atriensis a la seva vil·la de Misè (II, 5)",
+    "[H] Personatge històric: Sejà (Lucius Aelius Seianus), prefecte del pretori i perseguidor de Fedre (pròleg del llibre III)",
+    "[H] Personatge històric: Èutic (Eutychus) i Particulò (Particulo), dedicataris dels llibres III i IV, identitat incerta",
+    "[H] Personatge històric: Sòcrates, protagonista de l'anècdota de la casa petita i els amics veritables (III, 9)",
+    "[H] Personatge històric: Simònides de Ceos, poeta grec, protagonista de IV, 23 i IV, 26 (salvat pels Dioscurs)",
+    "[H] Personatge històric: Demetri de Falèron i Menandre, protagonistes de V, 1",
+    "[H] Personatge històric: Pompeu el Gran (Appendix)",
+    "[H] Personatge històric: Júpiter, a I, 2 (les granotes demanen un rei), III, 17 i altres faules",
+    "[H] Personatge històric: Juno, a III, 18 (el paó es queixa)",
+    "[H] Personatge històric: Hèrcules i Plutus, a IV, 12",
+    "[H] Personatge històric: Minerva, a III, 17 (l'olivera)",
+    "[H] Personatge històric: Mercuri, Prometeu, Venus i Càstor i Pòl·lux, en diverses faules",
+    "[H] Personatge històric: Pisístrat, a I, 2 (context de la faula de les granotes, Atenes sota la tirania)",
+    "[H] Personatge històric: Anacarsi, Príam, Medea, Jàson i Hècuba, a les referències literàries dels pròlegs (llibres III i IV); identificació individual per verificar a cada pròleg",
+    "[H] Personatge històric: Princeps tibicen, el flautista Príncep, i el pantomim Batil, a V, 7",
+    "[C] Referència cultural: Condició de llibert (libertus) i el sistema de patronatge romà",
+    "[C] Referència cultural: Esclavitud a Roma i la faula com a llenguatge cifrat dels esclaus (pròleg del llibre III)",
+    "[C] Referència cultural: Tirania de Pisístrat a Atenes, al context de les granotes que demanen rei (I, 2)",
+    "[C] Referència cultural: Processos de lesa majestat i delació sota Tiberi",
+    "[C] Referència cultural: Atriensis i servei domèstic a les vil·les aristocràtiques (II, 5)",
+    "[C] Referència cultural: Jocs i espectacles romans: pantomima, flautistes i el teatre (V, 7)",
+    "[C] Referència cultural: Muses i Pièria com a terra natal de les Muses (pròleg del llibre III)",
+    "[C] Referència cultural: Les arts gregues i les falsificacions: Praxíteles, Miró i Zeuxis (pròleg del llibre V)",
+    "[C] Referència cultural: Divinitats i plantes consagrades: el roure de Júpiter, la murta de Venus, el llorer d'Apol·lo, el pi de Cibeles, el pollancre d'Hèrcules i l'olivera de Minerva (III, 17)",
+    "[C] Referència cultural: Tradició esòpica grega i la figura llegendària d'Èsop com a esclau savi",
+    "[C] Referència cultural: Pràctica escolar i retòrica de la faula (progymnasmata)",
+    "[T] Terme tècnic: fabula / fabella (faula, relat fictici breu amb finalitat moral)",
+    "[T] Terme tècnic: senarius iambicus (senari iàmbic, vers de sis peus, el de la comèdia llatina)",
+    "[T] Terme tècnic: promythium / epimythium (moralitat inicial / final)",
+    "[T] Terme tècnic: libellus (petit llibre, col·lecció)",
+    "[T] Terme tècnic: dos (dot, aquí 'doble mèrit' del llibre)",
+    "[T] Terme tècnic: prudentia / consilium (seny pràctic, consell)",
+    "[T] Terme tècnic: calumniari (criticar maliciosament, cavil·lar)",
+    "[T] Terme tècnic: brevitas (concisió, ideal estilístic de Fedre)",
+    "[T] Terme tècnic: libertus / patronus",
+    "[T] Terme tècnic: atriensis (esclau encarregat de l'atri i de la casa)",
+    "[T] Terme tècnic: servitus obnoxia (esclavitud submisa i exposada a càstig)",
+    "[T] Terme tècnic: improbus (malvat, desvergonyit; adjectiu clau aplicat al llop a I, 1)",
+    "[T] Terme tècnic: ius / iniuria (dret i injustícia, centrals a les faules del poder)"
+  ]
+}

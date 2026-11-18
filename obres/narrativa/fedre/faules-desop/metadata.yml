@@ -1,0 +1,39 @@
+obra:
+  titol: "Faules d'Èsop"
+  titol_original: "Fabulae Aesopiae"
+  autor: "Fedre"
+  autor_original: "Phaedrus"
+  traductor: "Biblioteca Arion"
+  any_original: "c. 30 dC"
+  any_traduccio: 2026
+  llengua_original: "llatí"
+  categoria: "narrativa"
+  genere: "faula"
+  font_original:
+    - url: "https://www.thelatinlibrary.com/phaedrus.html"
+      descripcio: "Text llatí complet dels cinc llibres — The Latin Library (Phaedr. I–V)"
+  descripcio: >
+    Els cinc llibres de faules d'Èsop que Fedre, llibert d'August, va versificar en
+    senaris iàmbics: noranta-nou faules, amb prólegs i epílegs, on animals, arbres
+    i déus fan de mirall de les febleses humanes. La fama del gènere és seva:
+    Fedre el va treure del registre escolar grec i el va convertir en instrument de
+    sàtira social, amb pinzellades contra els poderosos, els rics i els aduladors,
+    i amb la moral sovint més amarga que exemplar —el llop i l'anyell, les granotes
+    que demanen rei, la rabosa i el corb, la cigonya i la guineu—. És la font
+    llatina per on la faula esòpica va entrar a l'Edat Mitjana i a l'Europa moderna,
+    de Romulus a La Fontaine; i és, també, un dels pocs textos de la literatura
+    llatina amb protagonistes que parlen i una veu autoral declaradament
+    insolent.
+  simbol_portada: "a wolf and a lamb at a stream"
+
+seccions: 5
+estadistiques:
+  paraules_original: 9548
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: "en_progres"
+  qualitat: 0
+  data_revisio: "2026-11-18"
+  pendent: "traducció en curs"

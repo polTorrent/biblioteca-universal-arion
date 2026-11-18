@@ -1,0 +1,25 @@
+# Represa pendent — Faules d'Èsop (Fedre)
+
+**Data:** 2026-11-18 23:24
+**Motiu:** límit de subscripció Claude («session limit · resets 3am»). El pipeline
+s'ha aturat sol, no per cap error de contingut.
+
+## Estat real
+- `original.md` complet (9.548 paraules, cinc llibres, The Latin Library).
+- `traduccio.md` **incomplet**: 31/43 chunks aprovats, 32 refinats, mitjana 7.9/10.
+  Falten els chunks 37 i 39–43 (final del Llibre IV i tot el Llibre V).
+- Fases fetes: investigació, glossari, chunking, traducció (parcial), fusió.
+  **`glossari.yml` encara no és al disc** (només a `.memoria_contextual.json`).
+- Fases pendents: acabar traducció, anotació (va fallar per la mateixa quota),
+  `introduccio.md`, `portada.png`.
+
+## Pròxims passos (en reprendre, a partir de les 3:00)
+1. `pgrep -f traduir_pipeline.py` buit i quota FREE.
+2. Copiar `traduccio.md` a /tmp (el pipeline el sobreescriu).
+3. Relançar el pipeline amb la mateixa ruta absoluta; reprèn els chunks pendents
+   des de `.chunks_traduïts.json`. Si la fragmentació nova no coincideix amb
+   l'empremta desada, descartarà la caché i retraduirà tot: és el comportament
+   correcte, no l'aturis.
+4. Quan acabi: validar ≥ 7/10, comprovar `glossari.yml` i que el text arriba fins
+   al final del Llibre V, generar portada i introducció, i només aleshores
+   commitejar i esborrar aquest `.fixing`.
