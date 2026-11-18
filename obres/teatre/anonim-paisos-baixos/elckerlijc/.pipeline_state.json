@@ -7,7 +7,7 @@
   },
   "timestamps": {
     "inici": "2026-11-13T15:01:35.939975",
-    "ultima_activitat": "2026-11-13T15:45:55.371584"
+    "ultima_activitat": "2026-11-18T19:05:23.138859"
   },
   "fase_actual": "anotacio",
   "fases_completades": [
@@ -15,7 +15,8 @@
     "glossari",
     "chunking",
     "traduccio",
-    "fusio"
+    "fusio",
+    "anotacio"
   ],
   "chunks": {
     "total": 11,
@@ -50,7 +51,7 @@
   },
   "metriques": {
     "qualitat_mitjana": 7.55,
-    "temps_total_min": 44.32
+    "temps_total_min": 3.82
   },
   "errors": [],
   "warnings": [

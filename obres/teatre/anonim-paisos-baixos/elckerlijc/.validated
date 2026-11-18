@@ -1,0 +1,22 @@
+data: 2026-11-18
+puntuacio: 7.6/10
+supervisor: Hermes (millora contínua Arion, quota Claude)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 8/10
+  glossari: 7.5/10
+  format: 7/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Anotació completa (24 notes) represa després del límit de sessió del 13/11
+  - Glossari harmonitzat amb la traducció (tgoet → «els Béns»)
+  - Introducció redactada i metadades actualitzades (estat revisat, recompte de notes)
+  - El·lipsis normalitzades a caràcter «…» per al validador
+
+observacions:
+  - Traducció completa i fidel; el contrast per mostres amb l'original neerlandès mitjà dona correspondència estricta
+  - Vers rimat conservat; to oral adequat al teatre
+  - Avis del validador: recompte de paràgrafs (text en vers) i termes del glossari en la llengua original, sense incidència
+  - Portada generada amb el símbol del mirall

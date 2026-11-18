@@ -5,11 +5,11 @@ Traduït del neerlandès mitjà per Biblioteca Arion
 
 ---
 
-El mirall de la salvació de Cadascú
+El mirall de la salvació de Cadascú[1]
 
-Com Cadascú va ser convocat a retre comptes a Déu
+Com Cadascú va ser convocat[2] a retre comptes a Déu
 
-Aquí comença un bell llibret, fet a la manera d'un joc o esbattiment sobre Cadascú, i primer parla Déu totpoderós, així:
+Aquí comença un bell llibret[3], fet a la manera d'un joc o esbattiment[4] sobre Cadascú, i primer parla Déu totpoderós, així:
 
 DÉU
 
@@ -36,7 +36,7 @@ Ho veig bé: com més perdono la gent,
 més empitjora d'any en any.
 Tot el que creix va a pitjor.
 Per això ara vull, com cal,
-demanar comptes a Cadascú.
+demanar comptes[5] a Cadascú.
 Perquè si deixés el món seguir tant de temps així,
 en aquesta vida, enmig d'aquesta tempesta,
 la gent esdevindria pitjor que les bèsties
@@ -69,7 +69,7 @@ DÉU PARLA
 
 Ves-te'n de pressa a trobar Cadascú
 i digues-li de part meva, tot seguit,
-que ha d'emprendre un pelegrinatge
+que ha d'emprendre un pelegrinatge[6]
 que ningú al món no pot evitar,
 i que vingui a retre'm comptes
 sense demora; aquest és el meu manament.
@@ -166,7 +166,7 @@ CADASCÚ
 Ai, Mort, que et tinc tan a prop
 just quan menys ho esperava!
 Mort, vols els meus béns?
-Et donaré mil lliures
+Et donaré mil lliures[7]
 perquè pugui conservar la vida,
 i dona'm un ajornament.
 
@@ -174,7 +174,7 @@ LA MORT
 
 Cadascú, no pot ser.
 Jo no miro béns, tresor ni hisenda.
-Papa, duc, rei ni comte,
+Papa, duc, rei ni comte,[8]
 no els perdono, per manament de Déu.
 Si es pogués subornar la Mort amb tresors,
 tindria tots els béns del món.
@@ -273,7 +273,7 @@ Com me'n justificaré, quan tot es vegi clar?
 Ai, pobre de mi, tant de bo no fos aquí ara!
 Això seria un gran recer per a la meva ànima.
 On puc anar ara a buscar consol o consell?
-Déu, el Senyor, que ho preveu tot...
+Déu, el Senyor, que ho preveu tot…
 Per més que em planyi, no serveix de res.
 El temps s'escola, ja és quasi mitja tarda.
 Ai, pobre de mi, què he de fer ara!
@@ -288,7 +288,7 @@ ho veig, i n'estic ben content.
 Vull parlar-li sense perdre temps.
 
 CADASCÚ
-Bon dia, Companyia!
+Bon dia, Companyia![9]
 
 COMPANYIA
 
@@ -382,7 +382,7 @@ de venir amb mi, tal com has promès.
 
 COMPANYIA
 
-Això és ben evident...
+Això és ben evident…
 Aquesta promesa la dono per bona.
 Però emprendre un viatge així
 només perquè m'ho demanin, em sabria greu;
@@ -475,7 +475,7 @@ fins davant la porta.
 
 COMPANYIA
 
-Per Sant Jaume! Ni un pas no faré.
+Per Sant Jaume![10] Ni un pas no faré.
 
 Si us haguéssiu quedat al món,
 
@@ -523,7 +523,7 @@ la sang s'arrossega allà on no pot caminar.
 
 Ho provaré, tan cert com que visc.
 
-On sou, amics i parents?
+On sou, amics i parents?[11]
 
 PARENT
 
@@ -695,7 +695,7 @@ O Senyor, que ho jutjareu tot a l'Orient,
 obriu-me la vostra gràcia!
 On ets, Riquesa meva?
 
-LA RIQUESA
+LA RIQUESA[12]
 Jec aquí, closa en un recó,
 engarjolada, florida de floridura, com veus,
 macada i bruta; no em puc
@@ -767,9 +767,7 @@ Ai, Déu meu! Sé que és veritat.
 LA RIQUESA
 Pensaves que jo era teva?
 
-CADASCÚ
-
-Ho havia cregut.
+CADASCÚ. Ho havia cregut.
 
 LA RIQUESA
 Calla: només sóc un préstec
@@ -780,9 +778,7 @@ més que no pas se salven; ja ho saps d'abans.
 Creus que et seguiré, cadascú,
 fora d'aquest món? No, de cap manera!
 
-CADASCÚ
-
-Ho creia del cert, perquè sempre t'havia tingut tanta estima.
+CADASCÚ. Ho creia del cert, perquè sempre t'havia tingut tanta estima.
 
 LA RIQUESA
 Per això, la Riquesa és lladre d'ànimes; jo la conec bé.
@@ -800,10 +796,9 @@ Tu mateix t'ho has fet tot,
 i això m'agrada en aquest moment.
 N'he de riure!
 
-CADASCÚ
+CADASCÚ. T'alegres d'això,
 
-T'alegres d'això,
-perquè m'heu privat de Déu?
+Perquè m'heu privat de Déu?
 
 És ximple qui es refia de cap bé.
 
@@ -811,7 +806,7 @@ Això sí que em fa plorar, a mi, cadascú.
 
 Així que no hi voleu venir, amb mi?
 
-LA RIQUESA
+ELS BÉNS
 
 Ah, això sí que no, jo no!
 
@@ -835,13 +830,13 @@ ho prometien tot, clar com el vidre.
 
 Al capdavall, tot era fum.
 
-Aleshores em va venir al cap la meva Riquesa,
+Aleshores em van venir al cap els meus Béns,
 
 on havia posat tot el meu cor.
 
 No em van donar consol ni consell,
 
-sinó que la Riquesa va cap a la condemnació.
+sinó que els Béns van cap a la condemnació.
 
 Per això bé puc escopir-me a mi mateix.
 
@@ -853,7 +848,7 @@ Senyor Déu, qui m'aconsellarà ara,
 
 perquè encara hi trobi alleujament?
 
-Ningú millor que la meva Virtut.
+Ningú millor que la meva Virtut[13].
 
 Però, ai, té els membres tan fràgils;
 
@@ -947,7 +942,7 @@ us prego, consoleu-me, per al meu profit,
 
 o sóc perdut per sempre.
 
-Perquè Companyia, Amic, Parents i Riquesa
+Perquè Companyia, Amic, Parents i Béns
 
 m'han abandonat. Amb tota humilitat:
 
@@ -971,7 +966,7 @@ tot i que no em puc moure d'aquí.
 
 Encara tinc una germana, que anirà amb vós;
 
-es diu Coneixença, i us guiarà
+es diu Coneixença[14], i us guiarà
 
 fins al compte, que és implacable.
 
@@ -1011,7 +1006,7 @@ amb les vostres dolces paraules.
 
 CONEIXENÇA
 
-Ara ens afanyem cap a Confessió;
+Ara ens afanyem cap a Confessió[15];
 
 és un riu pur, ella us purificarà.
 
@@ -1062,7 +1057,7 @@ Cadascú, conec bé la teva pena;
 com que has vingut a mi amb la Coneixença,
 et consolaré, que et serà de profit.
 I et donaré també una joia neta,
-que només es diu Penitència.
+que només es diu Penitència[16].
 Amb ella domaràs el teu cos,
 amb abstinència i amb dolor.
 Pren-los, mira els assots purs:
@@ -1206,7 +1201,7 @@ Com es diu, aquest vestit?
 
 CONEIXENÇA
 
-El vestit del penediment.
+El vestit del penediment[17].
 A Déu li agradarà molt.
 
 VIRTUT
@@ -1245,7 +1240,7 @@ Qui serien?
 
 VIRTUT
 
-Seny i la vostra Força;
+Seny i la vostra Força;[18]
 la vostra Bellesa no pot pas quedar enrere.
 
 CONEIXENÇA
@@ -1349,7 +1344,7 @@ ELS CINC SENTITS
 [El text original s'interromp aquí]
 
 Sí, cadascú, vés a preparar-te.
-Ni emperador, ni rei, ni duc, ni comte
+Ni emperador, ni rei, ni duc, ni comte[19]
 no tenen de Déu un do tan gran
 com el més humil sacerdot, ell sol.
 De tots els sacraments purs
@@ -1358,7 +1353,7 @@ per a la salvació de l'home,
 que Déu ens va donar com a remei
 del seu costat, vora el cor,
 en aquesta vida terrenal.
-Set són els sants sacraments:
+Set són els sants sacraments:[20]
 Baptisme, Confirmació, Orde sacerdotal,
 i el Sagrament, Carn i Sang de Déu,
 Penitència, Matrimoni i la sagrada Unció.
@@ -1437,9 +1432,7 @@ FORÇA
 Cadascú, no volem separar-nos de tu
 abans que hagis acabat aquest viatge.
 
-SENY
-
-Ens quedem al teu costat, sense escatimar-nos,
+SENY. Ens quedem al teu costat, sense escatimar-nos,
 tal com vam prometre fa poc.
 
 CONEIXENÇA
@@ -1456,7 +1449,7 @@ que tremolen d'esglai.
 Estimats amics, ara no volem tornar enrere.
 Si he d'acomplir el meu pelegrinatge,
 he de davallar aquí dins,
-en aquest pou, i fer-me terra.
+en aquest pou[21], i fer-me terra.
 
 BELLESA
 Com! En aquest pou?
@@ -1515,7 +1508,7 @@ Estimada Força, espera encara!
 
 FORÇA
 
-Per Sant Eloi, ni parlar-ne!
+Per Sant Eloi[22], ni parlar-ne!
 Et penses que vull ofegar-me en aquest pou?
 
 CADASCÚ
@@ -1700,7 +1693,7 @@ CADASCÚ
 Pietat, Rei dels estols d'àngels!
 Pietat, Mare de Déu, sigueu al meu costat!
 En les vostres mans, Pare, passi el que passi,
-us encomano el meu esperit, en pau.
+us encomano el meu esperit[23], en pau.
 Jo me'n vaig amb la Virtut.
 
 CONEIXENÇA
@@ -1719,7 +1712,7 @@ L'Epíleg
 
 Rebeu-ho de bon grat, petits i grans,
 i vegeu com Cadascú arriba a la mort.
-Companyia, Amics i Riquesa
+Companyia, Amics i Béns
 abandonen Cadascú: no ho oblideu.
 Bellesa, força, Seny i els Cinc Sentits,
 tot és passatger: sapigueu-ho,
@@ -1733,7 +1726,7 @@ perquè després de la Mort el mal ja no es repara;
 no hi valen ni advocat ni paraules.
 Ai, cadascú, com pots ser
 tan orgullós, tan envejós, tu que ets tan escollit?
-Mireu aquest mirall, tingueu-lo davant dels ulls,
+Mireu aquest mirall[24], tingueu-lo davant dels ulls,
 guardeu-vos de tot orgull
 i també de tots els pecats.
 Preguem ara sense dilació

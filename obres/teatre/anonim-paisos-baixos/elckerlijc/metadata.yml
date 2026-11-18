@@ -18,10 +18,11 @@ seccions: 1
 estadistiques:
   paraules_original: 6080
   paraules_traduccio: 6225
-  notes: 0
+  notes: 24
   termes_glossari: 16
 revisio:
-  estat: "en_progres"
+  estat: "revisat"
   qualitat: 7.5
-  data_revisio: "2026-11-13"
-  pendent: "anotació (notes.md) — l'agent anotador va topar amb el límit de sessió de Claude (429)"
+  data_revisio: "2026-11-18"
+  model: "claude-opus-4-7"
+  pendent: "cap"
