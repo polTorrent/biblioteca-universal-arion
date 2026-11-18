@@ -1,0 +1,38 @@
+obra:
+  titol: "Els Menecms"
+  titol_original: "Menaechmi"
+  autor: "Plauto"
+  autor_original: "Titus Maccius Plautus"
+  traductor: "Biblioteca Arion"
+  any_original: "c. 200 aC"
+  any_traduccio: 2026
+  llengua_original: "llatí"
+  categoria: "teatre"
+  genere: "comèdia"
+  font_original:
+    - url: "https://www.thelatinlibrary.com/plautus/menaechmi.shtml"
+      descripcio: "Text llatí complet (1160 versos) — The Latin Library, edició de W. M. Lindsay (Oxford, 1904)"
+  descripcio: >
+    Comèdia de confusió sobre dos bessons idèntics separats de petits: un,
+    Menecm, criat a Epidamne; l'altre, Sosicles, que el busca des de Sicília i
+    que, per no perdre el nom del germà, s'ha fet dir també Menecm. En arribar a
+    Epidamne, criades, cortesanes, un paràsit, l'esposa del germà i el sogre
+    confonen un home amb l'altre i li reclamen deutes, àpats i amors que no són
+    seus, fins que el paràsit i el metge el prenen per boig. Plauto en fa un
+    mecanisme de rellotgeria: cada error obre el següent, i l'espectador riu
+    perquè sap més que cap personatge. És la comèdia romana que més ha pesat en
+    la tradició europea —Shakespeare en va treure Els dos gentilhomes de Verona
+    i sobretot La comèdia dels errors— i el model del gènere dels bessons.
+  simbol_portada: "two identical twin masks"
+
+seccions: 5
+estadistiques:
+  paraules_original: 9981
+  paraules_traduccio: 13700
+  notes: 46
+  termes_glossari: 18
+revisio:
+  estat: "revisat"
+  qualitat: 7.7
+  data_revisio: "2026-11-18"
+  pendent: ""

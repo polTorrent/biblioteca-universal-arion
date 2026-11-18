@@ -1,0 +1,280 @@
+{
+  "traduccions": {
+    "aegritudo": {
+      "original": "aegritudo",
+      "traduccio": "aflicció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "animus": {
+      "original": "animus",
+      "traduccio": "ànim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "benignitas": {
+      "original": "benignitas",
+      "traduccio": "generositat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "civis": {
+      "original": "civis",
+      "traduccio": "ciutadà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "advena": {
+      "original": "advena",
+      "traduccio": "foraster",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "urbs / oppidum": {
+      "original": "urbs / oppidum",
+      "traduccio": "ciutat (urbs) / vila (oppidum)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "familia": {
+      "original": "familia",
+      "traduccio": "família (llar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "adoptare": {
+      "original": "adoptare",
+      "traduccio": "adoptar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heres": {
+      "original": "heres",
+      "traduccio": "hereu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dos (dotatus)": {
+      "original": "dos (dotatus)",
+      "traduccio": "dot",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "propitius": {
+      "original": "propitius",
+      "traduccio": "propici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ludi": {
+      "original": "ludi",
+      "traduccio": "jocs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mortales": {
+      "original": "mortales",
+      "traduccio": "mortals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "parasitus": {
+      "original": "parasitus",
+      "traduccio": "paràsit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "meretrix": {
+      "original": "meretrix",
+      "traduccio": "meretriu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cocus": {
+      "original": "cocus",
+      "traduccio": "cuiner",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servus": {
+      "original": "servus",
+      "traduccio": "esclau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ancilla": {
+      "original": "ancilla",
+      "traduccio": "esclava",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "matrona": {
+      "original": "matrona",
+      "traduccio": "matrona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "medicus": {
+      "original": "medicus",
+      "traduccio": "metge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "senex": {
+      "original": "senex",
+      "traduccio": "vell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "leno": {
+      "original": "leno",
+      "traduccio": "alcavot",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mercator": {
+      "original": "mercator",
+      "traduccio": "mercader",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mammam dare": {
+      "original": "mammam dare",
+      "traduccio": "alletar (la dida)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "modius (trimodius)": {
+      "original": "modius (trimodius)",
+      "traduccio": "mòdi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "divitiae": {
+      "original": "divitiae",
+      "traduccio": "riqueses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nugae": {
+      "original": "nugae",
+      "traduccio": "bajanades",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "socer": {
+      "original": "socer",
+      "traduccio": "sogre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "avus": {
+      "original": "avus",
+      "traduccio": "avi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gemini": {
+      "original": "gemini",
+      "traduccio": "bessons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "in malam crucem": {
+      "original": "in malam crucem",
+      "traduccio": "cap a la perdició",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "obire diem": {
+      "original": "obire diem",
+      "traduccio": "morir (lit. «complir el dia»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "argumentum": {
+      "original": "argumentum",
+      "traduccio": "argument",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prologus": {
+      "original": "prologus",
+      "traduccio": "pròleg",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "comoedia / fabula": {
+      "original": "comoedia / fabula",
+      "traduccio": "comèdia / obra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "graecissare (atticissare, sicilicissitare)": {
+      "original": "graecissare (atticissare, sicilicissitare)",
+      "traduccio": "grecitzar (aticitzar, sicilianitzar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Titus Maccius Plautus (forma transmesa; el praenomen i el nomen són incerts, i alguns estudiosos proposen 'Maccus' com a part d'un sobrenom còmic) (c. 254 a.C. - 184 a.C. (dates tradicionals, aproximades; la mort és atestada per Ciceró, Brutus 60, sota els cònsols Publi Claudi i Luci Porci)), Sàrsina (Úmbria, nord de la península Itàlica), segons la tradició antiga; va desenvolupar la carrera a Roma. Plaute fou el comediògraf llatí més important i prolífic de la Roma republicana, i és el dramaturg llatí amb més obra conservada: 21 comèdies considerades essencialment genuïnes (les 'fabulae Varronianae'). Les biografies antigues (Aule Gel·li, Jeroni) contenen anècdotes de fiabilitat dubtosa, com la que el fa treballar en teatre i després en un molí; la major part de la seva vida és incerta. Va adaptar a l'escena romana models de la comèdia nova grega, amb una gran llibertat creativa.",
+    "context_historic": "Roma de finals del segle III i principis del II a.C., durant i després de la Segona Guerra Púnica (218-201 a.C.) i amb l'expansió cap a Orient i el contacte creixent amb el món hel·lenístic. El teatre s'havia introduït oficialment amb Livi Andronic (240 a.C.) i es representava en els ludi públics (Ludi Romani, Ludi Plebeii, Ludi Apollinares, Ludi Megalenses) sense teatre de pedra permanent: s'utilitzaven escenaris de fusta provisionals. Les companyies d'actors (grex) eren professionals, sovint d'esclaus o lliberts.",
+    "context_obra": "Menaechmi (T. Macci Plauti Menaechmi); a la tradició manuscrita també Menaechmi o Menaechmei. Sovint catalogada amb el subtítol de 'Els bessons' (Incerta; generalment datada c. 205-184 a.C. (Plaute és actiu entre c. 205 i 184 a.C.). No hi ha didascàlia conservada que en precisi la data. Algunes al·lusions (per exemple, al vers 411-412 i a Siracusa/Epidamne) no permeten una datació certa. La tradició sovint la situa cap al final de la carrera de Plaute, però això és incert.) - Comèdia llatina del tipus fabula palliata (comèdia d'ambientació grega); comèdia d'embolics i confusió d'identitats (error comedy). Adaptació d'un original grec perdut (de la comèdia nova o mitjana; l'autor grec no és conegut). El pròleg (vv. 1-76) indica que l'acció se situa a Epidamne (a l'Adriàtic, actual Durrës, Albània) i que la trama és 'grega, però no àtica, sinó siciliana' (vv. 10-11). Es representaria en uns ludi públics, però la circumstància concreta no és documentada. No hi ha dedicatòria: les obres de teatre romanes s'encarregaven per als magistrats que organitzaven els jocs. El text conservat conté probables interpolacions i retocs de representacions posteriors (per exemple, l'Argumentum acròstic és tardà i no és de Plaute: són resums afegits als segles posteriors, un d'ells acròstic).",
+    "influencies": [
+      "Comèdia nova grega (Menandre, Dífil, Filemó)",
+      "Comèdia mitjana grega i possiblement elements de la comèdia antiga",
+      "Teatre popular itàlic: farsa atel·lana i la tradició fescennina",
+      "Mim i tradicions còmiques de la Magna Grècia (Sicília, Tarent)",
+      "Predecessors llatins: Livi Andronic i Nevi"
+    ],
+    "temes_principals": [
+      "La confusió d'identitat i el motiu dels bessons idèntics",
+      "Els equívocs i els malentesos com a motor còmic",
+      "El matrimoni, l'adulteri i les tensions domèstiques (la uxor dotata, l'esposa rica i dominant)",
+      "La bogeria (real o fingida) i la medicina còmica",
+      "L'esclau i la llibertat (Messenió i la manumissió)",
+      "La relació entre meretrix, parasitus i patró (hospitalitat interessada)",
+      "La separació i la reunió familiar (anagnòrisi)"
+    ]
+  },
+  "notes_pendents": []
+}

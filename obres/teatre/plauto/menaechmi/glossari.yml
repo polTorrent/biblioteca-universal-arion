@@ -1,0 +1,79 @@
+---
+# Glossari de termes clau — Els Menecms (Plauto)
+# Termes llatins amb traducció catalana i context dramatúrgic
+# Nota: glossari de reconstrucció (2026-11-18). L'agent glossarista va donar la
+# llista en prosa i el desat va fallar; els termes provenen de la memòria
+# contextual de la sessió de traducció i s'han completat amb el context de l'obra.
+
+termes:
+  - original: parasitus
+    traduccio: paràsit
+    nota: "Personatge còmic de la comèdia antiga: l'home que viu d'enganxar-se als convits i a la taula dels rics a canvi d'adulacions i d'humor servil. Peniculus, el paràsit d'aquesta comèdia, rep el nom del mot llatí 'peniculus' (esponja o pinzell petit), perquè «escombra» els plats."
+
+  - original: meretrix
+    traduccio: meretriu
+    nota: "Cortesana de l'ofici típic de la comèdia nova. Erotium és la meretriu que rep Menecm i que confon l'un germà amb l'altre."
+
+  - original: matrona
+    traduccio: matrona
+    nota: "Dona casada, amb rang i autoritat dins la casa. L'esposa del Menecm d'Epidamne és l'antagonista còmica de les aventures del marit."
+
+  - original: socer
+    traduccio: sogre
+    nota: "Pare de l'esposa. El vell sogre intervé com a àrbitre dels greuges de la filla i acaba prenent part en la confusió."
+
+  - original: advena
+    traduccio: foraster
+    nota: "El qui ve de fora i no té dret de ciutadania local. Tota l'obra descansa sobre el fet que el foraster Sosicles és pres, per la seva cara, per un ciutadà d'Epidamne."
+
+  - original: civis
+    traduccio: ciutadà
+    nota: "Veí amb drets plens a la ciutat. Els epidamnis reclamen al foraster obligacions de ciutadà: deutes, dot, paraula donada."
+
+  - original: gemini
+    traduccio: bessons
+    nota: "Motiu central de la comèdia i del gènere dels errors, que Plauto fixa per a tota la tradició europea."
+
+  - original: leno
+    traduccio: alcavot
+    nota: "El qui negocia amb cortesanes. Cilindre, el cuiner, fa també d'home de confiança d'Erotium."
+
+  - original: cocus
+    traduccio: cuiner
+    nota: "Cuiner, sovint esclau. A la comèdia plautina el cuiner és una figura de fanfarroneria tècnica: presumeix de condiments i de ganivets."
+
+  - original: medicus
+    traduccio: metge
+    nota: "El metge cridat a diagnosticar la suposada follia de Menecm. Plauto en fa un galimaties de receptes i un dels retrats més còmics de la medicina antiga."
+
+  - original: servus
+    traduccio: esclau
+    nota: "Servei domèstic sense drets. Messenió, esclau de Sosicles, condueix bona part de l'acció i acaba rebent la llibertat com a premi del reconeixement dels germans."
+
+  - original: dos
+    traduccio: dot
+    nota: "Béns que la família de la núvia aporta al matrimoni. La matrona retreu al marit haver-se endut la dot i les joies per regalar-les a la meretriu."
+
+  - original: modius
+    traduccio: mòdi
+    nota: "Mesura de capacitat per a gra. La matrona amenaça de fer tornar els dots «per mòdis», és a dir, amb escreix."
+
+  - original: familia
+    traduccio: família (llar)
+    nota: "En llatí, el conjunt de persones i béns sota la potestat del cap de casa, esclaus inclosos. Quan Menecm anuncia la subhasta, ven «servi, supellex, fundi, aedes»: esclaus, estris, terres i casa."
+
+  - original: in malam crucem
+    traduccio: cap a la perdició
+    nota: "Fórmula d'imprecació, literalment «a la creu dolenta»: vagi a la creu, que hi acabi. Surt a cada pas en els intercanvis d'insults."
+
+  - original: nugae
+    traduccio: bajanades
+    nota: "Foteses, coses de no res. És el mot amb què es despatxa l'home que diu que no coneix la dona que l'acusa."
+
+  - original: argumentum
+    traduccio: argument
+    nota: "Resum de la trama. El pròleg de Plauto en dona un en vers i, cosa insòlita, juga a dir que no vol fer com els altres poetes."
+
+  - original: graecissare
+    traduccio: grecitzar
+    nota: "Fer-se passar per grec. Al pròleg, Plauto diu que la seva història «grecitza» però no «aticitza»: situa l'acció fora d'Atenes per no fer-la passar per atenesa, i de fet la fa passar per siciliana."
