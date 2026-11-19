@@ -1,0 +1,297 @@
+{
+  "traduccions": {
+    "precieuse / air precieux": {
+      "original": "précieuse / air précieux",
+      "traduccio": "preciosa / aire preciós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bel esprit": {
+      "original": "bel esprit",
+      "traduccio": "bell esperit (home d'enginy)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sottise": {
+      "original": "sottise",
+      "traduccio": "neciesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impertinence": {
+      "original": "impertinence",
+      "traduccio": "impertinència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "extravagant": {
+      "original": "extravagant",
+      "traduccio": "extravagant / esbojarrat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bourgeois (bon bourgeois)": {
+      "original": "bourgeois (bon bourgeois)",
+      "traduccio": "burgès (bon burgès)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "homme de condition": {
+      "original": "homme de condition",
+      "traduccio": "home de condició / persona de qualitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "marquis": {
+      "original": "marquis",
+      "traduccio": "marquès",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vicomte": {
+      "original": "vicomte",
+      "traduccio": "vescomte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "valet": {
+      "original": "valet",
+      "traduccio": "criat (ajuda de cambra)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "laquais": {
+      "original": "laquais",
+      "traduccio": "lacai",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servante": {
+      "original": "servante",
+      "traduccio": "criada / minyona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "provinciale / provinces": {
+      "original": "provinciale / provinces",
+      "traduccio": "provinciana / províncies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sieges (faire donner des sieges)": {
+      "original": "siéges (faire donner des siéges)",
+      "traduccio": "seients (fer portar cadires)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "seigneur": {
+      "original": "Seigneur",
+      "traduccio": "senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pecque": {
+      "original": "pecque",
+      "traduccio": "pècora / beneita presumida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rencherie (faire la rencherie)": {
+      "original": "renchérie (faire la renchérie)",
+      "traduccio": "fer-se la interessant / fer-se pregar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coquette": {
+      "original": "coquette",
+      "traduccio": "coqueta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ambigu": {
+      "original": "ambigu",
+      "traduccio": "ambigú / barreja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "donzelle": {
+      "original": "donzelle",
+      "traduccio": "donzelles (iròn.) / senyoretes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "galanterie": {
+      "original": "galanterie",
+      "traduccio": "galanteria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brutal": {
+      "original": "brutal",
+      "traduccio": "groller / bèstia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cabinet": {
+      "original": "cabinet",
+      "traduccio": "cambra / gabinet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pommade": {
+      "original": "pommade",
+      "traduccio": "pomada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lait virginal": {
+      "original": "lait virginal",
+      "traduccio": "llet virginal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "blancs d'œufs": {
+      "original": "blancs d'œufs",
+      "traduccio": "clares d'ou",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lard": {
+      "original": "lard",
+      "traduccio": "llard (sagí)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brimborions": {
+      "original": "brimborions",
+      "traduccio": "galindaines / endergues",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pendarde": {
+      "original": "pendarde",
+      "traduccio": "carn de forca / bergantes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tres humbles serviteurs": {
+      "original": "très humbles serviteurs",
+      "traduccio": "els vostres més humils servidors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jouer une piece": {
+      "original": "jouer une pièce",
+      "traduccio": "fer una mala passada / jugar una mala pastanaga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "porteurs de chaise": {
+      "original": "porteurs de chaise",
+      "traduccio": "portadors de cadira (de mans)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "violons": {
+      "original": "violons",
+      "traduccio": "violinistes / músics",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Jean-Baptiste Poquelin, conegut com a Molière (1622 (batejat el 15 de gener) - 17 de febrer de 1673), París, França. Fill d'un tapisser de la casa reial, es va formar al col·legi jesuïta de Clermont i el 1643 va fundar, amb la família Béjart, l'Illustre Théâtre, que va fer fallida. Entre 1645 i 1658 va recórrer les províncies amb una companyia ambulant i el 1658 va tornar a París sota la protecció de Monsieur, germà del rei, i més endavant de Lluís XIV. Va ser alhora autor, actor i director de companyia. Va morir pocs hores després de la quarta representació de Le Malade imaginaire.",
+    "context_historic": "Regnat de Lluís XIV (minoria sota Anna d'Àustria i Mazarino fins al 1661, i després govern personal del rei). És l'època posterior a la Fronda (1648-1653), de centralització monàrquica i de consolidació de l'ideal del classicisme francès, amb l'Acadèmia Francesa (1635) com a institució normativa. La vida cultural es repartia entre la cort, els salons aristocràtics (ruelles), entre els quals destaca l'Hôtel de Rambouillet, i els teatres parisencs en competència: l'Hôtel de Bourgogne, el Marais i la sala del Petit-Bourbon, que la companyia de Molière compartia amb els comediants italians.",
+    "context_obra": "Les Précieuses ridicules. Comédie (1659. Estrena el 18 de novembre de 1659 a la sala del Petit-Bourbon (París), després del Cinna de Corneille. L'edició original és de gener de 1660 (achevé d'imprimer del 29 de gener de 1660), a cura de Guillaume de Luyne, amb exemplars compartits per altres llibreters, entre els quals Claude Barbin i Charles de Sercy.) - Comèdia en un acte, en prosa. És una farsa satírica de costums.. És la primera obra original que Molière va estrenar a París després de tornar-hi el 1658, i li va donar el primer gran èxit a la capital. Es representava com a peça breu complementària d'una tragèdia. Es diu que l'obra podria ser una reelaboració d'una farsa provincial anterior, però aquest punt és incert. Molière hi interpretava Mascarille amb una màscara o cara enfarinada, segons la documentació, i el famós farsant Jodelet (Julien Bedeau), que s'havia incorporat a la companyia, interpretava el seu propi personatge. Segons la tradició, després de la primera representació l'obra va ser suspesa breument per pressions d'alguns cercles mundans, però el detall és incert. La publicació es va avançar perquè existia el risc d'una edició pirata (s'hi relaciona Antoine Baudeau de Somaize, també incert en els detalls). En el prefaci, Molière afirma que ataca les 'précieuses' falses o ridícules i no les veritables.",
+    "influencies": [
+      "Commedia dell'arte italiana (Tiberio Fiorilli 'Scaramouche' i la companyia italiana del Petit-Bourbon)",
+      "Farsa francesa medieval i renaixentista",
+      "Comèdia llatina: Plaute i Terenci",
+      "Comèdia espanyola del Segle d'Or",
+      "Pierre Corneille (comèdies primerenques)",
+      "Pensament llibertí i epicuri: Gassendi, Lucreci (atribució tradicional, incerta en els detalls)",
+      "Montaigne i la tradició moralista francesa"
+    ],
+    "temes_principals": [
+      "Sàtira de la preciositat: l'afectació en el llenguatge i en els costums dels salons",
+      "Influència perniciosa de les novel·les heroicopastorals (Scudéry) en la percepció de la realitat i del matrimoni",
+      "Aparença enfront de realitat: impostura social i disfressa (criats fent-se passar per marquès i vescomte)",
+      "Ambició social burgesa i desig de distinció aristocràtica",
+      "Conflicte generacional entre l'autoritat paterna (Gorgibus) i les filles, i el matrimoni concertat"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: La Grange i Du Croisy (pretendents rebutjats; també són noms dels actors de la companyia)",
+    "[H] Personatge històric: Gorgibus (bon bourgeois, pare de Magdelon i oncle de Cathos)",
+    "[H] Personatge històric: Magdelon (es fa dir 'Polixène') i Cathos (es fa dir 'Aminte')",
+    "[H] Personatge històric: Marotte (criada) i Almanzor (lacai)",
+    "[H] Personatge històric: Mascarille (criat de La Grange, disfressat de 'marquis de Mascarille'; paper de Molière)",
+    "[H] Personatge històric: Jodelet (criat de Du Croisy, disfressat de 'vicomte de Jodelet'; paper de Julien Bedeau, dit Jodelet)",
+    "[H] Personatge històric: Cyrus i Mandane (Artamène ou le Grand Cyrus de Scudéry)",
+    "[H] Personatge històric: Aronce i Clélie (Clélie, histoire romaine de Scudéry)",
+    "[H] Personatge històric: Polyxène (heroïna de la novel·la Polexandre o d'una altra novel·la del moment; atribució incerta)",
+    "[H] Personatge històric: Les 'grands comédiens' de l'Hôtel de Bourgogne (al·lusió satírica als actors rivals)",
+    "[H] Personatge històric: Perdrigeon (merceria de moda real de París)",
+    "[C] Referència cultural: La preciositat i els salons ('ruelles', 'alcôves'), en particular l'Hôtel de Rambouillet i el salon de Madeleine de Scudéry (els 'samedis')",
+    "[C] Referència cultural: La Carte de Tendre (Clélie, 1654), amb llocs com 'Billets-Doux', 'Petits-Soins', 'Billets-Galants', 'Jolis-Vers'",
+    "[C] Referència cultural: Les novel·les heroiques en diversos volums de Madeleine i Georges de Scudéry i de La Calprenède",
+    "[C] Referència cultural: El codi de la galanteria amorosa i el protocol del cortejament novel·lesc",
+    "[C] Referència cultural: Els gèneres poètics mundans: impromptu, madrigal, énigme, portrait, rondeau, recueils de pièces choisies",
+    "[C] Referència cultural: La moda masculina: canons, plomes, perruques, rhingraves, galants (cintes)",
+    "[C] Referència cultural: Les cadires de mà (chaises à porteurs) i els seus portadors",
+    "[C] Referència cultural: Al·lusions militars de fanfarronada: la demi-lune d'Arras, el setge de Gravelines i les campanyes de la guerra franco-espanyola (acabada amb el Tractat dels Pirineus, 1659)",
+    "[C] Referència cultural: La rivalitat teatral entre la companyia de Molière i l'Hôtel de Bourgogne (estils de declamació)",
+    "[C] Referència cultural: Pràctiques cortesanes com el petit coucher del rei",
+    "[C] Referència cultural: Les perífrasis precioses per a objectes quotidians: 'le conseiller des grâces' (el mirall), 'les commodités de la conversation' (les cadires), 'voiturez-nous ici...' (porteu-nos)",
+    "[C] Referència cultural: Plats, cançons i balls de moda; l'ús de violins per a un ball improvisat",
+    "[T] Terme tècnic: précieuse / préciosité",
+    "[T] Terme tècnic: ruelle, alcôve (espais de conversació dels salons)",
+    "[T] Terme tècnic: bel esprit, galant, galanterie",
+    "[T] Terme tècnic: le bon air, le bel air",
+    "[T] Terme tècnic: impromptu",
+    "[T] Terme tècnic: portrait, énigme, madrigal (gèneres de salon)",
+    "[T] Terme tècnic: Carte de Tendre",
+    "[T] Terme tècnic: bourgeois / marquis / vicomte (jerarquia social)",
+    "[T] Terme tècnic: farce i comédie de mœurs",
+    "[T] Terme tècnic: rhingrave, canons, galants (peces de vestit)",
+    "[T] Terme tècnic: porteurs de chaise",
+    "[T] Terme tècnic: perífrasi preciosa (circumlocució afectada)",
+    "[T] Terme tècnic: hyperbole i néologisme precieux",
+    "[T] Terme tècnic: scène / acte (divisió escènica clàssica)"
+  ]
+}

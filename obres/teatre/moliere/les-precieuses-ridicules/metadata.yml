@@ -1,0 +1,32 @@
+obra:
+  titol: "Les Précieuses ridicules — Les Precioses ridícules"
+  titol_original: "Les Précieuses ridicules"
+  autor: Molière
+  autor_original: Jean-Baptiste Poquelin
+  traductor: Biblioteca Arion
+  any_original: 1659
+  any_traduccio: 2026
+  llengua_original: francès
+  categoria: teatre
+  genere: teatre
+  descripcio: >
+    Comèdia en un acte i en prosa, estrenada a París el 1659. Dos enamorats
+    provincians són acomiadats amb menyspreu per dues joves que han adoptat
+    els aires i el vocabulari de les «précieuses» parisenques. Per venjar-se,
+    els fan passar els seus criats per un marquès i un vescomte de saló, que
+    les omplin de madrigals, galanteries i paraules rebuscades. Primera sàtira
+    escènica de Molière sobre la afectació del món i la primera comèdia seva
+    que triomfà a París: l'obra que fixà el gènere de la comèdia de costums i
+    que feu del mot «précieuse» un retret.
+  simbol_portada: "an elaborate lace-trimmed wig on an empty salon chair"
+  font_original: "https://fr.wikisource.org/wiki/Les_Pr%C3%A9cieuses_ridicules/%C3%89dition_Louandre,_1910"
+seccions: 19
+estadistiques:
+  paraules_original: 8499
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  qualitat: 0
+  data_revisio: "2026-11-19"
