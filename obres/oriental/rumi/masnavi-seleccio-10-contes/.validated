@@ -1,0 +1,31 @@
+data: 2026-11-19
+puntuacio: 7.03/10
+supervisor: avalua_obra_sencera.py (Claude Opus, subscripció)
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 6.0/10
+  fluidesa: 7.5/10
+
+correccions_aplicades:
+  - Versificats els tres trams que el pipeline va deixar en prosa (III 150-182, VI 75-105, VII 40-51)
+  - Tram 201-219: minúscules inicials de vers i partició de versos fusionats
+  - Punts falsos davant pronoms divins (car/ets/només/perquè/Cada dia/aquest/Summament) i als números de vers
+  - Crides de nota [^N] → [N] amb la numeració de l'original; marcador [2] → [205]
+  - «lloreta» → «lloro» masculí a tot el conte II; «Poll» → «Lloret» a II i VII
+  - «sóc» → «soc», «mons» → «móns», «Ó tu» → «Oh tu», «ginns» → «fades» (coherència amb el conte V)
+  - Castellanisms i calcs: pertrechat→proveït, mojigata→melindrosa, derviche→dervix, furóncles→furóncols, pavonejar-se→vanagloriar-se, mirar-s'el→mirar-se'l, t'esbarges→t'esbargeixes, espatlla a la roda→posa-hi el coll, va manar→va ordenar
+  - Fidelitat: «rancúnia israelítica», «quin àrab ho sabria?» (Tigris), apotegma del servei de Déu completat
+  - Exclamacions de final de vers recuperades (Mira-ho, Au amunt, Admet-ho, Ai ai)
+  - Capçalera amb autor i font reals (Redhouse, 1881); «Holywell» → «Fontsanta»; apòstrofs dobles
+
+millores_recomanades:
+  - Mètrica: falta un criteri únic i una rima sistemàtica; ara conviuen versos llargs i apariats curts (prioritat si es revisa)
+  - Cobertura de notes: 49 notes per a 271 marcadors; cal anotar per trams o afegir chunking a l'AnotadorCrític
+  - Arcaisme victorià (I trow / quoth he / 'tis) encara escàs
+  - Unificar grafies de noms propis pendents (Àhmad/Muhàmmad/Úmar) i el tractament a Déu
+
+observacions:
+  - Traducció completa (235/235 chunks, cap [ERROR:], ràtio 97,9 %) i fidelitat 8,0
+  - La puntuació global és justa al llindar (7,03); el que arrossega la nota és la veu, no el sentit
+  - Verificada amb check_completesa.py (sense omissions ni talls)
