@@ -1,0 +1,26 @@
+data: 2026-11-20
+puntuacio: 7.67/10
+supervisor: Hermes (avaluació dimensional per chunk, obra sencera, sonnet via subscripció — €0)
+
+dimensions:
+  fidelitat: 7.5/10
+  veu_autor: 7.7/10
+  fluidesa: 7.5/10
+  coherencia: 8.0/10
+  correccio_linguistica: 7.5/10
+
+verificacions:
+  - pipeline V2 complet — 6/6 chunks traduïts, cap [ERROR:], final del relat conservat
+  - ràtio traducció/original 1,13 (3.520/3.113 paraules) — sense inflació ni retall
+  - notes.md [1]-[15] coincideixen amb les crides [N] de traduccio.md; cap metatext del pipeline
+  - pre_supervisio.py --json --no-llm — cap error real ni de pagament; decisió SUPERVISAR (112,2% complet)
+  - original verificat a Wikisource (ed. Laemmert 1896, pàg. 9-29) i contrastat passatge a passatge per mostreig
+
+correccions_aplicades:
+  - 11 guions de diàleg normalitzats a la norma catalana (guió enganxat i incís entre guions)
+  - títol unificat amb el terme emprat al text («cartomàntica» en lloc de «cartomanta»)
+  - correccions normatives automàtiques del pipeline (4 aplicades, 9,3→9,5 i 9,6→9,7)
+
+observacions:
+  - Els chunks 1 i 2 queden a 7,0 (llindar intern 7,5) per preferències de l'avaluador sobre el tractament
+    vacil·lant tu/vostè, que aquí és informació narrativa i s'ha conservat expressament.

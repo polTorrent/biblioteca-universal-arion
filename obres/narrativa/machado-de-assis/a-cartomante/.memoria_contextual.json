@@ -1,0 +1,139 @@
+{
+  "traduccions": {
+    "cartomante": {
+      "original": "cartomante",
+      "traduccio": "cartomàntica",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "botar as cartas": {
+      "original": "botar as cartas",
+      "traduccio": "tirar les cartes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "filosofia": {
+      "original": "filosofia",
+      "traduccio": "filosofia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "incredulidade / negar": {
+      "original": "incredulidade / negar",
+      "traduccio": "incredulitat / negar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "misterio": {
+      "original": "mistério",
+      "traduccio": "misteri",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "supersticioso / crendices": {
+      "original": "supersticioso / crendices",
+      "traduccio": "supersticiós / supersticions, creences populars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "religiao": {
+      "original": "religião",
+      "traduccio": "religió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "magistrado / magistratura": {
+      "original": "magistrado / magistratura",
+      "traduccio": "magistrat / magistratura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "funcionalismo / emprego publico": {
+      "original": "funcionalismo / emprego público",
+      "traduccio": "funcionariat / càrrec públic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "advogado / banca de advogado": {
+      "original": "advogado / banca de advogado",
+      "traduccio": "advocat / bufet d'advocat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "provincia / comprovinciana": {
+      "original": "província / comprovinciana",
+      "traduccio": "província / paisana (de la mateixa província)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "voce / o senhor / tu": {
+      "original": "você / o senhor / tu",
+      "traduccio": "tractament: vós / vostè / tu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "casa do encontro": {
+      "original": "casa do encontro",
+      "traduccio": "casa de cites",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maluca": {
+      "original": "maluca",
+      "traduccio": "boja / ximpleta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moco": {
+      "original": "moço",
+      "traduccio": "jove / mosso",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a bordo": {
+      "original": "a bordo",
+      "traduccio": "a bord",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Joaquim Maria Machado de Assis (21 de juny de 1839 - 29 de setembre de 1908), Rio de Janeiro (Morro do Livramento), Brasil. Fill d'un pintor de parets mulat i d'una rentadora açoriana, Machado de Assis es va formar en bona part de manera autodidacta. Va treballar de tipògraf, corrector i periodista, i després com a funcionari públic, i va ascendir fins a ocupar càrrecs en el Ministeri d'Agricultura, Comerç i Obres Públiques. Va ser cofundador i primer president de l'Acadèmia Brasilera de Lletres (1897) i és considerat el màxim escriptor brasiler, autor de novel·les com Memórias Póstumas de Brás Cubas (1881) i Dom Casmurro (1899), i de més de dues-centes narracions curtes.",
+    "context_historic": "Va viure sota el Segon Imperi brasiler (Pere II, 1831-1889): abolició gradual de l'esclavitud (Llei de Ventre Lliure 1871, Llei dels Sexagenaris 1885, Llei Àuria 1888), Guerra del Paraguai (1864-1870), proclamació de la República (15 de novembre de 1889). Rio de Janeiro, capital de l'Imperi, era una ciutat amb una burgesia urbana en expansió, una premsa periòdica molt activa i una forta influència cultural francesa. Coexistien el romanticisme tardà, el realisme, el naturalisme i el positivisme.",
+    "context_obra": "A Cartomante (1884 (publicat a la Gazeta de Notícias el 28 de novembre de 1884)) - Conte (narrativa breu), realisme psicològic amb elements de misteri i tragèdia. Escrit per a la premsa periòdica carioca, la Gazeta de Notícias, on Machado publicava col·laboracions regulars. Fou recollit posteriorment al volum de contes «Várias Histórias» (Rio de Janeiro: Laemmert & C., 1896). No consta dedicatòria coneguda. Reflecteix la fascinació de la societat de l'època per l'espiritisme, la cartomància i les pràctiques adivinatòries, en tensió amb el cientisme positivista.",
+    "influencies": [
+      "Laurence Sterne (Tristram Shandy) i Xavier de Maistre (Voyage autour de ma chambre), model de narrador digressiu",
+      "Jonathan Swift i la sàtira anglesa",
+      "Shakespeare (Hamlet, Otel·lo), citat sovint",
+      "Blaise Pascal i els moralistes francesos (Montaigne)",
+      "Schopenhauer i, en part, el pessimisme filosòfic",
+      "Llegat clàssic (Bíblia, Dante, Homer) i literatura portuguesa (Garrett, Herculano, Eça de Queirós com a contrapunt)"
+    ],
+    "temes_principals": [
+      "Tensió entre superstició/fe i racionalitat/escepticisme (la citació d'Hamlet)",
+      "Adulteri i traïció de l'amistat (Rita, Camilo i Vilela)",
+      "Fatalitat, destí i ironia tràgica",
+      "Culpa, gelosia i engany",
+      "Crítica de la moral burgesa i de les aparences socials del Rio de l'Imperi"
+    ]
+  },
+  "notes_pendents": []
+}

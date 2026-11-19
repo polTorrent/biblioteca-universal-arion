@@ -1,0 +1,48 @@
+{
+  "sessio_id": "machado-de-assis-la-cartomanta-2026-11-20",
+  "obra": {
+    "autor": "Machado de Assis",
+    "titol": "La cartomanta",
+    "llengua": "portuguès"
+  },
+  "timestamps": {
+    "inici": "2026-11-20T00:02:08.908731",
+    "ultima_activitat": "2026-11-20T00:18:56.039599"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 6,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "1d1a4585303e",
+      "bdd94f500089",
+      "f69c9b1d3679",
+      "8b40ca59c991",
+      "feac8920eefe",
+      "1850df646865"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.67,
+    "temps_total_min": 16.79
+  },
+  "errors": [],
+  "warnings": []
+}

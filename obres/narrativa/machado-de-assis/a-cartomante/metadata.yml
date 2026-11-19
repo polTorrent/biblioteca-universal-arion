@@ -1,0 +1,41 @@
+obra:
+  any_original: 1884
+  any_traduccio: 2026
+  autor: Machado de Assis
+  autor_original: Joaquim Maria Machado de Assis
+  categoria: narrativa
+  descripcio: 'Conte de maduresa de Machado de Assis: un triangle amorós clandestí
+    a Rio de Janeiro, on la superstició d''una cartomàntica pesa més que les evidències
+    fins a un desenllaç sobtat. Peça central del realisme brasiler i de la ironia
+    narrativa de l''autor.
+
+    '
+  estadistiques:
+    paragrafs_original: 61
+    paraules_original: 3113
+  font_original: https://pt.wikisource.org/wiki/A_Cartomante
+  genere: narrativa
+  llengua_original: portuguès
+  simbol_portada: tarot cards scattered on a marble table with an old revolver
+  titol: La cartomàntica
+  titol_original: A Cartomante
+  traductor: Biblioteca Arion (IA + comunitat)
+avaluacio_final:
+  aprovat: true
+  correccions_pendents: 0
+  data: '2026-11-20T00:18:56'
+  errors_alts: 0
+  errors_critics: 0
+  puntuacions:
+    coherencia: 8.0
+    correccio_linguistica: 7.5
+    fidelitat: 7.5
+    fluidesa: 7.5
+    global: 7.7
+    veu_autor: 7.7
+  requereix_revisio_humana: true
+  total_errors: 0
+revisio:
+  data_revisio: '2026-11-20'
+  estat: publicat
+  qualitat: 7.7
