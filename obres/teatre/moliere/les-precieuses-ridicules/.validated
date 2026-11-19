@@ -1,0 +1,12 @@
+data: 2026-11-19
+puntuacio: 8.0/10
+supervisor: Pipeline V2 (avaluació per chunk, quota Claude) + pre_supervisió estructural
+dimensions:
+  global_pipeline: 8.0/10
+  chunks_aprovats: 18/18 (7 refinats)
+  pre_supervisio: "CONTINUAR — 0 errors reals, ratio 93,7%"
+observacions:
+  - Comèdia en un acte, 19 escenes, 18 chunks, 30 notes crítiques generades
+  - Glossari de 33 termes reconstruït de la memòria contextual i estudi introductori propi
+  - Diàleg reformatat a rèpliques amb personatge destacat (el desat del chunker ajuntava els torns de paraula)
+  - Únic avís del pre-supervisor: el detector de «placeholders» marca els tres punts suspensius del text original
