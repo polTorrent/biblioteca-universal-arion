@@ -1,0 +1,23 @@
+data: 2026-11-19
+puntuacio: 8.0/10
+supervisor: Hermes (millora contínua Arion, quota Claude)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  veu_autor: 8/10
+  format: 8/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Traducció completa dels 6 chunks (puntuació mitjana 8.0/10 al pipeline)
+  - Glossari de 14 termes d'època i tractaments, amb nota de decisió de traducció
+  - Introducció redactada amb context històric i criteris de traducció
+  - Metadades completes (estat revisat, qualitat, recompte de notes i de glossari)
+  - Portada generada amb el símbol del revòlver
+
+observacions:
+  - Estructura preservada: 138 rèpliques i 5 escenes a l'original i a la traducció
+  - Les 21 notes crítiques corresponen una a una als 21 cridats del text
+  - To oral i col·loquial mantingut; formes deformades del personatge conservades
+  - Avis del validador: cap (el·lipsis normalitzades a caràcter «…»)

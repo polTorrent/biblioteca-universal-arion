@@ -1,0 +1,349 @@
+{
+  "traduccions": {
+    "tiranie (tirania)": {
+      "original": "tiranie (tirania)",
+      "traduccio": "tirania",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "republica (republica)": {
+      "original": "republică (Republica)",
+      "traduccio": "república",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "republican / republicana": {
+      "original": "republican / republicană",
+      "traduccio": "republicà / republicana",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libertate (libertatea)": {
+      "original": "libertate (libertatea)",
+      "traduccio": "llibertat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "popor (muma din popor)": {
+      "original": "popor (mumă din popor)",
+      "traduccio": "poble («mare del poble»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "natiune (natiunea romana)": {
+      "original": "națiune (națiunea română)",
+      "traduccio": "nació (la nació romanesa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "furia poporului": {
+      "original": "furia poporului",
+      "traduccio": "la fúria del poble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "revulutie": {
+      "original": "revuluție",
+      "traduccio": "revulució (deformació de «revolució»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ginta latina («gianta latina»)": {
+      "original": "gintă latină («giantă latină»)",
+      "traduccio": "nissaga llatina / estirp llatina",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "politica («ca un ce de politica», «sa ma iau cu politica»)": {
+      "original": "politică («ca un ce de politică», «să mă iau cu politică»)",
+      "traduccio": "diplomàcia, astúcia («per política»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "papa (papa de la roma)": {
+      "original": "Papa (Papa de la Roma)",
+      "traduccio": "el Papa (el Papa de Roma)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iezuit": {
+      "original": "iezuit",
+      "traduccio": "jesuïta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cumatru": {
+      "original": "cumătru",
+      "traduccio": "compare",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nas (nasul)": {
+      "original": "naș (nașul)",
+      "traduccio": "padrí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a boteza": {
+      "original": "a boteza",
+      "traduccio": "batejar (fer de padrí)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dumnezeu / doamne fereste": {
+      "original": "Dumnezeu / Doamne ferește",
+      "traduccio": "Déu / Déu me'n guard",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "raposata": {
+      "original": "răposata",
+      "traduccio": "la difunta (al cel sia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "idee («nu intru la idee cu una, cu doua»)": {
+      "original": "idee («nu intru la idee cu una, cu două»)",
+      "traduccio": "idea («no em fico en idees així com així»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "un ce («un ce profit», «un ce de politica»)": {
+      "original": "un ce («un ce profit», «un ce de politică»)",
+      "traduccio": "un quelcom, un no-sé-què",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "conu (conul)": {
+      "original": "conu (conul)",
+      "traduccio": "el senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coana (coana)": {
+      "original": "coana (coană)",
+      "traduccio": "la senyora",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cocoana": {
+      "original": "cocoană",
+      "traduccio": "senyora (to afectuós o solemne)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pensionar": {
+      "original": "pensionar",
+      "traduccio": "pensionista (funcionari jubilat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "slujnica": {
+      "original": "slujnică",
+      "traduccio": "criada / minyona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mahala": {
+      "original": "mahala",
+      "traduccio": "raval (barri de suburbi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "halat": {
+      "original": "halat",
+      "traduccio": "bata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scufie de noapte": {
+      "original": "scufie de noapte",
+      "traduccio": "còfia de dormir / gorra de nit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "camizol": {
+      "original": "camizol",
+      "traduccio": "camisola",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tulpan": {
+      "original": "tulpan",
+      "traduccio": "mocador de cap (de gasa fina)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "canava": {
+      "original": "canava",
+      "traduccio": "canemàs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "abat-jour": {
+      "original": "abat-jour",
+      "traduccio": "pantalla (del llum)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lampa cu gaz": {
+      "original": "lampă cu gaz",
+      "traduccio": "llum de petroli",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soba": {
+      "original": "sobă",
+      "traduccio": "estufa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "faurar («11/23 faurar»)": {
+      "original": "Făurar («11/23 Făurar»)",
+      "traduccio": "febrer («11/23 de febrer»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vivat!": {
+      "original": "Vivat!",
+      "traduccio": "Visca!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bravos! / halal sa-ti fie!": {
+      "original": "Bravos! / Halal să-ți fie!",
+      "traduccio": "Bravo! / Ben fet! (Enhorabona!)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a firitisi": {
+      "original": "a firitisi",
+      "traduccio": "felicitar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bagadel («bagadel lucru»)": {
+      "original": "bagadel («bagadel lucru»)",
+      "traduccio": "bagatel·la (cosa de no res)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a trage un tighel": {
+      "original": "a trage un tighel",
+      "traduccio": "clavar una bona repassada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a baga in racori": {
+      "original": "a băga în răcori",
+      "traduccio": "fer suar fred / fer agafar por",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tura-vura; «c-o fi tunsa, c-o fi rasa»": {
+      "original": "tura-vura; «c-o fi tunsă, c-o fi rasă»",
+      "traduccio": "tant si és així com aixà; total, que...",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soro": {
+      "original": "soro",
+      "traduccio": "(ai,) mare meva / noia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bobocule": {
+      "original": "bobocule",
+      "traduccio": "poncellet / colomet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "domnule / d-le": {
+      "original": "domnule / d-le",
+      "traduccio": "senyor meu / home",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tambalau; chiote": {
+      "original": "tămbălău; chiote",
+      "traduccio": "gresca, tabola; crits d'alegria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nevricoasa": {
+      "original": "nevricoasă",
+      "traduccio": "nerviosa (dels nervis)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Ion Luca Caragiale (1852 - 1912 (n. 13 de febrer de 1852 segons el calendari gregorià, 1 de febrer segons el julià; m. 9 de juny de 1912)), Haimanale, prop de Ploiești, Valàquia (avui comuna I. L. Caragiale, comtat de Dâmbovița, Romania); morí a Berlín. Dramaturg, narrador i periodista romanès, considerat el gran clàssic de la comèdia romanesa. Va pertànyer a la societat literària Junimea, on fou amic de Mihai Eminescu, i va treballar de periodista, corrector, funcionari i director del Teatre Nacional de Bucarest (1888-1889). Decebut per la recepció de la seva obra i per un llarg plet de plagi amb Constantin Al. Ionescu-Caion, el 1904 es va establir a Berlín, on va viure fins a la mort.",
+    "context_historic": "Romania de la segona meitat del segle XIX: després de la unió dels principats (1859) i de l'abdicació forçada d'Alexandru Ioan Cuza (11 de febrer de 1866), es va instaurar la monarquia constitucional de Carol I. La independència (1877-1878) va consolidar un sistema bipartidista entre liberals i conservadors. Fou una època de modernització ràpida i sovint superficial de model francès, de retòrica política inflamada en premsa i cafès, de creixement de la burocràcia i de la petita burgesia de suburbi (mahala) de Bucarest. Els ideals de la revolució de 1848 havien esdevingut tòpics retòrics.",
+    "context_obra": "Conu Leonida față cu reacțiunea (c. 1879. Es va representar per primera vegada al Teatre Nacional de Bucarest el 1880 i es va publicar aquell mateix any (data exacta de l'estrena i de la primera publicació: incert, convé verificar-les en una edició crítica).) - Comèdia en un acte (teatre satíric de costums). És una de les primeres obres teatrals de Caragiale, posterior a O noapte furtunoasă (1879). Satiritza el liberalisme radical de retòrica 'roșie' (republicana i quaranta-vuitista) i l'entusiasme polític ignorant del petit funcionari jubilat, en el clima polític de després de la independència i de l'anomenada 'República de Ploiești' (1870). La sàtira apunta contra la demagògia de la premsa liberal, i no tant contra els ideals mateixos. Dedicatòria: incert.",
+    "influencies": [
+      "Junimea i la crítica de Titu Maiorescu contra les 'formes sense fons'",
+      "Mihai Eminescu (amistat i afinitats ideològiques en l'etapa del diari Timpul)",
+      "Molière i la comèdia de caràcters",
+      "El vodevil i la comèdia francesa del segle XIX (Eugène Labiche, entre d'altres)",
+      "La tradició del teatre romanès anterior, especialment Vasile Alecsandri",
+      "El periodisme satíric de l'època"
+    ],
+    "temes_principals": [
+      "La sàtira de la demagògia política i del discurs revolucionari buit",
+      "La por i la covardia que s'amaguen sota una retòrica heroica",
+      "La ignorància pretensiosa i la deformació del llenguatge polític i culte",
+      "La vida domèstica de la petita burgesia del suburbi bucarestí",
+      "La confusió entre realitat i fantasia política: una nit de carnaval presa per una contrarevolució ('reacțiunea')"
+    ]
+  },
+  "notes_pendents": []
+}

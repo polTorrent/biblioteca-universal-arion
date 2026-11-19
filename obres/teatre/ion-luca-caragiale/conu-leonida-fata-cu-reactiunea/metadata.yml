@@ -1,0 +1,37 @@
+obra:
+  titol: "El senyor Leonida davant la reacció"
+  titol_original: "Conul Leonida față cu reacțiunea"
+  autor: Ion Luca Caragiale
+  autor_original: Ion Luca Caragiale
+  traductor: Biblioteca Arion
+  any_original: 1880
+  any_traduccio: 2026
+  llengua_original: romanès
+  categoria: teatre
+  genere: teatre
+  descripcio: >
+    Farsa en un acte, satírica i enormement popular a Romania. El senyor
+    Leonida, pensionar, viu encara del record de la revolució de 1848, que va
+    presenciar de jove; la seva dona, Efimița, i la criada Safta l'aguanten
+    com poden. Quan a la ciutat comença a parlar-se de «reacció», Leonida,
+    convençut que el règim torna, espanta la casa amb teories, pànics i un
+    revòlver. Comèdia de costums de la Romania de 1880 i obra mestra del
+    diàleg còmic de Caragiale.
+  simbol_portada: "an old revolver on a lamp lit table in a modest room"
+  font: "Wikisource en romanès (domini públic)"
+  font_original: "https://ro.wikisource.org/wiki/Conu_Leonida_fa%C8%9B%C4%83_cu_reac%C8%9Biunea"
+seccions: 1
+estadistiques:
+  paraules_original: 2931
+  paraules_traduccio: 3346
+  notes: 21
+  termes_glossari: 14
+revisio:
+  estat: revisat
+  qualitat: 8.0
+  data_revisio: "2026-11-19"
+  revisor: "Pipeline V2 — avaluació dimensional"
+  detall:
+    fidelitat: 8.0
+    veu_autor: 8.0
+    fluidesa: 8.0

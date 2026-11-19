@@ -1,0 +1,48 @@
+{
+  "sessio_id": "ion-luca-caragiale-el-senyor-leonida-da-2026-11-19",
+  "obra": {
+    "autor": "Ion Luca Caragiale",
+    "titol": "El senyor Leonida davant la reacció",
+    "llengua": "romanès"
+  },
+  "timestamps": {
+    "inici": "2026-11-19T04:01:55.346067",
+    "ultima_activitat": "2026-11-19T04:24:59.226324"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 6,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "20fc5ae58280",
+      "3385319f87bd",
+      "a5842ff8faa0",
+      "e4ce216d1107",
+      "100df4ecc8df",
+      "7f977fe8655c"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 23.06
+  },
+  "errors": [],
+  "warnings": []
+}
