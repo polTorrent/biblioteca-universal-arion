@@ -1,0 +1,13 @@
+data: 2026-11-19
+puntuacio: 7.5/10
+supervisor: Pipeline V2 (avaluació dimensional, quota Claude) + validador estructural
+dimensions:
+  global_pipeline: 7.5/10
+  catala_corrector: 9.7/10
+  validador_estructural: 97.1%
+  pre_supervisio: "SUPERVISAR — 0 errors reals, ratio 114,5%"
+observacions:
+  - Sis himnes, 11 chunks, 34 notes crítiques generades
+  - Vers rimat preservat als himnes 5 i 6
+  - Glossari de 10 termes i estudi introductori propis
+  - Únic avís del validador: la comprovació de termes del glossari busca el mot original dins la traducció (els termes són alemanys)
