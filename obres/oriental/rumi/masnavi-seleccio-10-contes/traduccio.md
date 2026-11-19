@@ -1,7 +1,7 @@
 # Masnavi — Selecció de 10 contes
 *Jalal al-Din Rumi (Mevlānā)*
 
-Traduït del anglès per Biblioteca Arion
+Traduït de l'anglès per Biblioteca Arion
 
 ---
 
@@ -77,7 +77,7 @@ DE QONYA.
 
 PRÒLEG.
 
-Aquest és el llibre dels Dístics Rimats (Mathnawī, Mesnevī). Conté les arrels de les arrels de les arrels de la (única veritable) Religió (de l’islam), i tracta del descobriment dels misteris de la reunió i del coneixement cert. És la Gran Jurisprudència de Déu, la Llei més gloriosa de la Divinitat, l’Evidència més manifesta de l’Ésser Diví. La resplendor que en neix «és com la d’un fanal on hi ha una llàntia»[37] que escampa raigs més brillants que l’alba. És el paradís del cor, amb fonts i fullatge. Una d’aquestes fonts és «la font anomenada Salsabīl»[38] entre els germans d’aquest orde religiós (de devots místics coneguts com els _mevlevīs_ o _derviches dansaires_); però els sants i els agraciats amb el do dels miracles l’anomenen «l’Estació Bona»[39] i «el Millor Lloc de Repòs».[40]. Els justos hi menjaran i hi beuran, i els virtuosos s’hi alegraran i s’hi gojaran. Com el Nil d’Egipte, és una beguda per als qui tenen paciència, però un engany per al poble del Faraó i per als blasfems; tal com ho ha dit Déu, lloat sigui el seu nom: «Així n’extravia molts i així n’encamina molts; però així no n’extravia (ningú), llevat dels malvats.»[41] És un consol per al cor dels homes, que treu els neguits. És una exposició de l’Alcorà, una ampliació dels aliments espirituals que endolceix el caràcter. Està escrit «per les mans d’escribes honorables», [42] que hi inscriuen la prohibició: «Que ningú no el toqui, llevat dels purificats.»[43] És (una revelació) «baixada (de dalt estant) pel Senyor de (tots) els móns, [44] a la qual la vanitat no s’acosta ni per davant ni per darrere».[45]. Déu la vigila i l’observa, car. Ell és «el millor dels Guardians»[46] i «el més Compassiu dels misericordiosos».[47]. Té (molts) noms, i el més alt és Déu, exalçat sigui el seu nom.
+Aquest és el llibre dels Dístics Rimats (Mathnawī, Mesnevī). Conté les arrels de les arrels de les arrels de la (única veritable) Religió (de l’islam), i tracta del descobriment dels misteris de la reunió i del coneixement cert. És la Gran Jurisprudència de Déu, la Llei més gloriosa de la Divinitat, l’Evidència més manifesta de l’Ésser Diví. La resplendor que en neix «és com la d’un fanal on hi ha una llàntia»[37] que escampa raigs més brillants que l’alba. És el paradís del cor, amb fonts i fullatge. Una d’aquestes fonts és «la font anomenada Salsabīl»[38] entre els germans d’aquest orde religiós (de devots místics coneguts com els _mevlevīs_ o _dervixos dansaires_); però els sants i els agraciats amb el do dels miracles l’anomenen «l’Estació Bona»[39] i «el Millor Lloc de Repòs».[40] Els justos hi menjaran i hi beuran, i els virtuosos s’hi alegraran i s’hi gojaran. Com el Nil d’Egipte, és una beguda per als qui tenen paciència, però un engany per al poble del Faraó i per als blasfems; tal com ho ha dit Déu, lloat sigui el seu nom: «Així n’extravia molts i així n’encamina molts; però així no n’extravia (ningú), llevat dels malvats.»[41] És un consol per al cor dels homes, que treu els neguits. És una exposició de l’Alcorà, una ampliació dels aliments espirituals que endolceix el caràcter. Està escrit «per les mans d’escribes honorables», [42] que hi inscriuen la prohibició: «Que ningú no el toqui, llevat dels purificats.»[43] És (una revelació) «baixada (de dalt estant) pel Senyor de (tots) els móns, [44] a la qual la vanitat no s’acosta ni per davant ni per darrere».[45] Déu la vigila i l’observa, car. Ell és «el millor dels Guardians»[46] i «el més Compassiu dels misericordiosos».[47] Té (molts) noms, i el més alt és Déu, exalçat sigui el seu nom.
 
 Ens hem limitat a dir ben poc, perquè el poc és indici de molt: un glop pot revelar un estany, com un grapat de gra pot donar la mesura d'una era de batre sencera, per gran que sigui.
 
@@ -133,7 +133,7 @@ No et vendis per diners, no siguis esclau de la cobdícia.
 Aboca rius en una tasseta:
 només en podrà prendre el que li cap. 20
 L'ull és una gerra que mai no s'acontenta;
-l'ostra s'omple abans de donar la perla.[56].
+l'ostra s'omple abans de donar la perla.[56]
 El cor que sagna d'una fletxa d'amor
 resta lluny del vici de la cobdícia.
 Vine, doncs, amor, hoste benvingut;
@@ -413,7 +413,7 @@ Parla, ficaner, amb franquesa i sense disfresses;
     El sol que il·lumina i escalfa aquest món d'aquí baix,
     si s'acostés massa, ho abocaria tot a la ruïna. 110
     No sembris discòrdia pel món;
-    no facis gala del sant naixement del Sol de Tebrīz[65].
+    no facis gala del sant naixement del Sol de Tebrīz[65]
     La disputa no s'acaba mai. Val molt més
     que guardis en la memòria aquesta guerra de paraules.
 
@@ -610,7 +610,7 @@ Qui pot perdonar també pot condemnar;
 Com Ismael sota el ganivet del pare, [68]
 lliura també tu la vida per un príncep així; 200
 així la teva ànima, en l'estada benaurada que l'espera,
-com Mahoma, serà en pau amb el teu Déu.
+com Muhàmmad, serà en pau amb el teu Déu.
 Els qui l'estimen s'alegren sobretot quan maten
 els seus goigs terrenals amb les pròpies mans, com qui juga.
 
@@ -728,7 +728,7 @@ entre el que va fer ell i el que van fer els mags, una distància enorme.
 Que Déu maleeixi la seva bruixeria diabòlica!
 Que la benedicció de Déu sigui per a Moisès, que va triar la millor part!
 
-Per a mi, tots els descreguts són com simis amb forma d'home; [^70]
+Per a mi, tots els descreguts són com simis amb forma d'home; [70]
 només de parlar-ne, em sento malament.
 Tot el que fan els homes, els simis ho copien;
 imiten els nostres actes, però de pensar, ni idea.
@@ -736,16 +736,16 @@ Fan amb astúcia el que han vist fer a l'home,
 però no en busquen la raó: se'ls escapa.
 L'home actua per raó; el simi, per simple capritx.
 Que la perdició s'endugui tots aquests imitadors, i el simi també!
-L'hipòcrita[^71] resa[^72] imitant el sant com un simi,
+L'hipòcrita[71] resa[72] imitant el sant com un simi,
 per aparença o per pitjor motiu: la seva religió no és més que fingiment.
-En la peregrinació, el culte, el dejuni i l'almoina, [^73]
+En la peregrinació, el culte, el dejuni i l'almoina, [73]
 creients i hipòcrites competeixen a veure qui en fa més.
 Els creients guanyaran el dia del judici final;
 els hipòcrites rebran llavors el seu salari.
 Uns i altres juguen una mateixa gran partida d'obres,
-com els bàndols de mervites i razites[^74] amb les seves creences.
+com els bàndols de mervites i razites[74] amb les seves creences.
 Cadascú anirà allà on vagi el seu bàndol,
-i serà jutjat segons els seus actes.[^75]
+i serà jutjat segons els seus actes.[75]
 
 Digues-los «creients» i el cor els fa festa;
 digues-los «hipòcrites» i veuràs la tempesta.
@@ -779,7 +779,7 @@ en notar-la, l'escup a terra.
 La percepció de les coses del món ens guia aquí baix;
     el sentit fi de la religió mena allà on resplendeixen les glòries de Déu.
     La salut dels sentits, l'home la demana al metge;
-    el seny de la religió, al Senyor el demanem.[76]. 60
+    el seny de la religió, al Senyor el demanem.[76] 60
     Per tenir percepcions sanes, cal que el cos estigui sa;
     els gaudis de la religió passen pel sofriment.
     La salut de l'ànima ve del desgast de la carn,
@@ -818,9 +818,9 @@ Hi ha massa dimonis que van pel món amb figura d'home;
     Els justos tracten amb lleialtat, sinceritat i confiança;
     els malvats només imaginen frau i recel.
     Un lleó de llana és l'artifici d'un captaire; [78]
-    Musaylima, en un moment, passa per Mahoma.[79].
+    Musaylima, en un moment, passa per Muhàmmad.[79]
     Sabem que Musaylima era un mentider i un farsant;
-    Mahoma fou fidel en la sort i en la desgràcia.
+    Muhàmmad fou fidel en la sort i en la desgràcia.
     El vi de l'amor de Déu era l'aliment de la seva ànima.
     El vi que embriaga, llença'l fora de la teva copa. 80
 
@@ -954,8 +954,8 @@ Pels seus forats es fa malbé el menjar, i ja no en queda res.
 Tapa primer els forats dels ratolins i assegura el graner;
 l'hivern és a les portes: posa el blat a recer.
 
-Escolteu què va dir aquell que el Senyor mateix va fer Cap dels Caps: [^84]
-«No cal cap culte perfecte, tret de quan la guerra dona treva.» [^85]
+Escolteu què va dir aquell que el Senyor mateix va fer Cap dels Caps: [84]
+«No cal cap culte perfecte, tret de quan la guerra dona treva.» [85]
 Si no hi hagués ratolins que ens destruïssin el gra aplegat,
 on seria el nostre blat, fruit de cinquanta estius de feina? 60
 Tot el que han donat els nostres dies jau rosegat a trossos;
@@ -973,7 +973,7 @@ Si la Teva gràcia ens guia i ens duu pel camí,
 cap lladre no ens podrà prendre la pau de l'ànima ni la llum del dia.
 
 Cada nit deslligues l'ànima del parany de la carn,
-perquè esguardi i aprengui els registres amagats de la Teva voluntat.[^86]
+perquè esguardi i aprengui els registres amagats de la Teva voluntat.[86]
 Cada nit l'ànima és com un ocell que ha deixat la gàbia,
 i vaga lliure. Llavors no veu ni jutge ni sentència.
 De nit el presoner oblida els barrots i les cadenes;
@@ -1064,7 +1064,7 @@ parla dels sants: la seva glòria els amara.
 Sense la seva guia no t'aventuris en aquest laberint;
 respon com Abraham: «No m'agrada el que s'esvaeix!»[95]
 En els dies d'aflicció, cerca el sol del consol:
-el faldó del «Sol de Tabriz» t'esborrarà la pena, sens dubte.[96].
+el faldó del «Sol de Tabriz» t'esborrarà la pena, sens dubte.[96]
 No saps el camí cap a aquest home bo, i el dolor t'assetja?
 Pregunta-ho al seu amic, que també és el meu, el gran Husam al-Din.[97]
 
@@ -1078,7 +1078,7 @@ La carn és un planter d'enveja i de baralla.
 Embruten l'ànima; l'enveja és la perdició de la vida mortal.
 Si l'enveja vol matar-te l'ànima, invoca el Senyor:
 el Déu de la misericòrdia et pot salvar amb la seva Paraula veritable.
-«Netegeu la meva casa, vosaltres dos», va dir un dia el Déu d'Abraham.[98].
+«Netegeu la meva casa, vosaltres dos», va dir un dia el Déu d'Abraham.[98]
 La seva casa és el nostre cos: casa de glòria, tot i ser d'argila. 115
 Si l'enveja et domina el pit contra qui no envejava ningú,
 en resulten taques infames: el cor s'embruta i s'oblida tot el bé.
@@ -1122,7 +1122,7 @@ El Lleó de Déu, [99] Alí, diu: «Totes les paraules dites per follia
     Qui s'hi refia a la lleugera, sense pensar,
     acabarà enllardat, enfangat, escarnit i escopit.
     Qui deixa anar vent, simple vent, s'ha de rentar;
-    si no, la seva oració no val res: la impuresa l'anul·la.[101].
+    si no, la seva oració no val res: la impuresa l'anul·la.[101]
 
 Les paraules del visir eren només: «Sigues diligent en l'oració.»
     Els seus actes proclamaven ben alt: «Del deure, no te'n preocupis mai.» 135
@@ -1182,7 +1182,7 @@ Sigues home. Que ningú no es burli de tu amb engany. Tria el teu propi camí;
 
 no te n'apartis, vegis el que vegis«».
     A un li deia: «La teva unitat ho és tot; fora de tu, mai no ha existit res ni existirà».
-    Un llibre ensenyava: «L'univers és unitat. Qui ensenya que n'hi ha dos no és més que un bis».
+    Un llibre ensenyava: «L'univers és unitat. Qui ensenya que n'hi ha dos no és més que un guenyo».
     L'últim proclamava: «En realitat, cent no són sinó un».
     Qui, si no un boig, s'hauria deixat seduir per aquestes doctrines?
 
@@ -1265,7 +1265,7 @@ la paraula de l'Illetrat[104] va deixar com a ximples.
 Qui no vol morir per amor del nostre Déu totpoderós, Senyor de tots,
 l'hem de dir soca i tronc, un bloc sense vida.
 Si Ell toca amb el caliu viu de l'amor un cor mort de pedra,
-a l'instant es torna imant i ja no s'aparta del pol.[105].
+a l'instant es torna imant i ja no s'aparta del pol.[105]
 No et pavoneges com si fossis dotat d'astúcia i d'enginy;
 els humils obtenen amb més seguretat els rics dons del somriure del Cel. 220
 
@@ -1275,7 +1275,7 @@ Què ets tu, home? Pots comparar-te amb Ell, ni en pensament?
 Què és tota la terra? Un bri d'herba que gosaria desafiar el seu poder?
 
 Una vegada, una dona, descarriada pel pecat immund de l'adulteri,
-Déu, en càstig, la va transformar en l'estel de Venus.[106].
+Déu, en càstig, la va transformar en l'estel de Venus.[106]
 De dona a Venus? Un canvi ben trist, de debò.
 Torna't pols i cendra: hi ha menys vergonya en això. Has perdut el seny?
 La teva ànima és la que t'ha d'alçar a la més alta estança del cel;
@@ -1441,8 +1441,8 @@ Els altres insistien: «Vazīr, això no ho negarem,
     No tenim mà per moure'ns; no sabem defensar-nos.
     No tenim alè ni paraula per demanar ajuda en la necessitat.»
 
-Per entendre aquest vers meu, pondera l'Alcorà.[^110]
-Allí Déu va dir: «Tu no vas llançar l'arena quan la vas llançar.» [^111]
+Per entendre aquest vers meu, pondera l'Alcorà.[110]
+Allí Déu va dir: «Tu no vas llançar l'arena quan la vas llançar.» [111]
 Tot i que disparem una sageta ràpida cap al blanc,
 l'arc, la sageta i nosaltres mateixos venim de l'arca de Déu.
 Aquí no hi ha coacció, tot i que Déu ho pot forçar tot.
@@ -1537,7 +1537,7 @@ Així, un per un, els va preparar perquè cadascun fos el cap:
 A tots va nomenar successor i a tots ho va fer creure.
 Tot el que deia a un, ho revelava a cadascun d'ells.
 A cadascun d'ells li va donar un volum escrit de cap a cap;
-cap no s'assemblava a l'altre, tots diferents, difícils de fer concordar.[112].
+cap no s'assemblava a l'altre, tots diferents, difícils de fer concordar.[112]
 Les doctrines eren variades i de colors sempre canviants,
 dispars de sentit, com les formes de les coses que veiem.
 Els preceptes i manaments eren un veritable laberint d'astúcia,
@@ -1739,7 +1739,7 @@ són maleïts des del naixement: no hi ha sort més fosca.
 Quantes fonts broten, una de salada, l'altra de dolça;
 el seu gust canvia mentre els dies i les nits competeixen.
 Als bons els és promesa dalt del cel una herència
-d'aigües dolces; [122] l'Escriptura ho repeteix més d'una vegada.[123].
+d'aigües dolces; [122] l'Escriptura ho repeteix més d'una vegada.[123]
 El desig del cercador, si ho mirem bé,
 és una guspira de la flama del llibre sant.
 No hi ha flama sense el cos que la fa cremar;
@@ -1783,7 +1783,7 @@ De la puresa neixen els colors rics, les bones qualitats;
     les taques, morals o de tint, vénen de les impureses grolleres.
 
 El «Bateig de Déu» és el nom de tot el bé que hi ha en l'home;
-    la «Maledicció de Déu», el de tot el mal que portem dins.[^124]
+    la «Maledicció de Déu», el de tot el mal que portem dins.[124]
     En qualsevol d'aquests dos mars on desemboquin els nostres rierols,
     només tornen a la font d'on els ve l'aigua.
     Dels cims de les muntanyes baixen els torrents a tota pressa;
@@ -1792,7 +1792,7 @@ El «Bateig de Déu» és el nom de tot el bé que hi ha en l'home;
 Escolta ara el consell que seguí aquell gos jueu.
     Vora un foc féu un ídol espantós,
     i corregué el pregó: «Qui vulgui salvar l'ànima,
-    que adori aquest ídol; si no, serà cremat al foc fins a fer-se carbó.» [^125]
+    que adori aquest ídol; si no, serà cremat al foc fins a fer-se carbó.» [125]
     Després de fer del seu propi odi un ídol per a ell mateix,
     de seguida, aquell diable, n'inventà un segon.
 
@@ -1824,14 +1824,14 @@ Esmicolar un ídol també pot semblar ben fàcil;
 arrencar la carn de soca-rel, no: és massa dur, em temo.
 
 Voleu veure el retrat de la carn, joves inquiets?
-Llegiu la descripció de l'infern, amb les seves set boques badades.[^126]
+Llegiu la descripció de l'infern, amb les seves set boques badades.[126]
 
 De la carn de cada ànima en surt una mena d'engany.
 Cada engany és un remolí a punt d'engolir les hosts del Faraó.
 Cerca, doncs, refugi en Moisès i en el Déu de Moisès.
 No deixis la fe de Déu pels faraons i els seus homes.
 Adora l'únic Déu veritable; abraça la fe d'Ahmed.
-Salva l'ànima i el cos: deslliura't d'Abu-Jahl.[^127]
+Salva l'ànima i el cos: deslliura't d'Abu-Jahl.[127]
 El jueu va portar una mare cristiana davant aquell ídol,
 amb un infant als braços i un foc ardent.
 «Prosterna't i adora —va cridar—, venera aquest tros de fusta insensible;
@@ -2015,10 +2015,10 @@ però els pecadors continuen consumint-se damunt la terra. 130
 Les ones del Mar Roig, embravides per ordre divina,
 respectaren el poble d'Israel, però els exèrcits del Faraó s'ofegaren.
 La terra, de nou, s'obrí de bat a bat a la paraula de Jehovà,
-devorà Coré i la seva riquesa, però perdonà Moisès.[133].
+devorà Coré i la seva riquesa, però perdonà Moisès.[133]
 
 A la mà de Jesús, escalfada pel seu alè, l'argila modelada
-s'alçà com ocells vius, desplegà les ales i s'envolà.[134].
+s'alçà com ocells vius, desplegà les ales i s'envolà.[134]
 Les teves lloances i els teus elogis també són alè del teu cos:
 la sinceritat els dona vida, i pugen fins al cel.
 
@@ -2141,7 +2141,7 @@ No es van desconcertar; de seguida van respondre així:
     No hi ha guany millor que la confiança posada en el Senyor.
     Què hi ha més digne de lloança que fonamentar-se en la seva paraula?
     Quanta gent fuig d'aquest perill i cau en aquell!
-    Hi ha qui salta de la paella al foc i va a parar de ple a les flames.[140].
+    Hi ha qui salta de la paella al foc i va a parar de ple a les flames.[140]
     Hom trama un parany i hi cau ell mateix.
     El que pensava que era salut, descobreix que és la mort mateixa. 20
     Tanca la porta amb clau quan la traïció s'amaga dins de casa seva.
@@ -2194,7 +2194,7 @@ Fins que arribis a la meta: l'arbre de la vida, carregat de fruit.
 Allà la brisa fresca remourà el fullatge espès
 i a cada moment escamparà fruits per menjar i per guardar.
 El credo de la coacció és dormir entre bandolers;
-a l'ocell intempestiu el maten sense pietat.[142]. 45
+a l'ocell intempestiu el maten sense pietat.[142] 45
 Si critiques i picotejes els senyals de Déu cercant-hi defectes,
 per més home que et creguis, el teu atac és de dona.
 El poc seny que tenies ha pres el vol;
@@ -2213,7 +2213,7 @@ són dragons insaciables que obren unes gargamelles de bat a bat.
 Una munió de falsos savis ordeix estratagemes
 capaces d'ensorrar muntanyes, si les poguessin deixar anar.
 Així les descriu Déu mateix en el seu llibre santíssim:
-«Amb aquestes arts arrencarien els turons».[^143] Fixa-t'hi.
+«Amb aquestes arts arrencarien els turons».[143] Fixa-t'hi.
 Fora de la sort que la Providència va decretar de bell antuvi,
 ni a força de caçar ni a força de treballar ningú no fa créixer la seva hisenda. 55
 L'enginy de l'home i els seus plans es reduiran a no res.
@@ -2225,10 +2225,10 @@ Un matí, un ximple va arribar corrents, mig esbufegant,
 allà on Salomó havia instal·lat el seu tribunal.
 Tenia les galtes pàl·lides i els llavis blaus, de l'espant.
 Salomó li va dir: «Què et passa? Parla clar.»
-El pobre desgraciat va respondre: «L'àngel de la mort, senyor, [^144]
+El pobre desgraciat va respondre: «L'àngel de la mort, senyor, [144]
 m'acaba de clavar una mirada que m'ha tallat l'alè.» 60
 Salomó va dir: «Què vols que faci per tu?»
-Ell va respondre: «Ordeneu al vent, ara mateix, [^145]
+Ell va respondre: «Ordeneu al vent, ara mateix, [145]
 que em porti de seguida a l'Hindustan.
 Potser, fugint-hi, podré salvar la vida.»
 
@@ -2374,7 +2374,7 @@ Mira bé i veuràs què li manca: allò que l'ha d'animar.
 Li falta la vida, i l'ànima, tan bonica com és!
 Demana-li la vida. No, no! Encara que sigui el retrat d'un rei.
 Els caps de tots els lleons de la terra es van inclinar, humils i submisos,
-quan Déu va lloar el gos dels Set Dorments.[152]. Com és possible!
+quan Déu va lloar el gos dels Set Dorments.[152] Com és possible!
 Dir-li gos, retreure-li la manca de llinatge,
 no li fa cap mal: Déu al cel li ha donat un lloc.
 No va ser la ploma la que va prescriure les qualitats de la forma:
@@ -2495,12 +2495,12 @@ fins que els seus mals el menen, pobre home, a la tomba.
 
 El Profeta va dir: «La meva missió és predicar als homes la veritat;
     molts maldecaps l'assetjaran mentre duri la meva vida.»
-    La coacció només és com collar un os trencat, [^156]
+    La coacció només és com collar un os trencat, [156]
     o lligar un múscul esquinçat i desfet.
     Tu no t'has trencat la cama pel camí de Déu:
     per què te la lligues amb tauletes? Llença aquests embenats inútils.
     Qui perdi de debò una cama en el just combat de Déu,
-    veurà venir el Buraq, carro de llum.[^157] 185
+    veurà venir el Buraq, carro de llum.[157] 185
     Ell va portar la religió; ara el porten a ell.
     Va acceptar els preceptes de Déu; ara Déu l'accepta a ell.
     Les ordres del Gran Rei les ha complert amb valentia;
@@ -2509,7 +2509,7 @@ El Profeta va dir: «La meva missió és predicar als homes la veritat;
     ara reposa per damunt d'ells i en governa l'ordre.
 
 Si tens en tanta estima les formes materials,
-    dubtaràs d'aquelles paraules: «La lluna es va partir», en dos trossos.[^158]
+    dubtaràs d'aquelles paraules: «La lluna es va partir», en dos trossos.[158]
     Renova la fe al cor, no només amb l'alè de la boca,
     hipòcrita, que adores en secret el desig que et domina. 190
     Mentre el desig mana, la fe no pot ser forta;
@@ -2681,7 +2681,7 @@ El món es renova a cada instant, i nosaltres seguim
     La seva llargada i la seva extensió, de tan ràpid com és,
     semblen efectes de l'acte creador de Déu. 265
     Estudiós d'aquest misteri, doctor de gran saber,
-    és el nostre Husāmu-''d-Dīn, [163] les lloances del qual omplirien llibres.
+    és el nostre Husāmu-'d-Dīn, [163] les lloances del qual omplirien llibres.
 
 El lleó, enfurismat per la fam que el rosegava,
 va veure que la llebre venia saltant per la plana.
@@ -2770,12 +2770,12 @@ Un corrent d'aigua s'endú la palla sense esforç,
     Moisès, tot sol, amb el Mar Roig a les seves ordres,
     pot ofegar l'immens estol impiu del Faraó que el perseguia.
     Un mosquit, per decret de Déu, pot anul·lar un Nimrod;
-    les seves febles ales li poden rebentar les sutures del crani.[^164] 305.
+    les seves febles ales li poden rebentar les sutures del crani.[164] 305.
 
 La fi de qui actua segons el que li maquina un enemic
     és la de qui confia en qui li té enveja.
-    El càstig del Faraó per haver escoltat Hamà[^165]
-    s'assembla al de Nimrod, que va posar la fe en Satanàs.[^166].
+    El càstig del Faraó per haver escoltat Hamà[165]
+    s'assembla al de Nimrod, que va posar la fe en Satanàs.[166]
 
 L'enemic que parla amb aire d'amic fa un joc fals:
     lloa l'esquer, però sigues-ne cert, et tendeix un parany.
@@ -2876,16 +2876,16 @@ L'home pot descobrir una trampa en cada desig de la carn, però no en quedarà a
 Pel decret de Déu la nostra raó deixa de veure-hi clar, com la lluna, quan s'enfosqueix del tot, pot amagar-me el sol.
 A qui gosa negar la providència sobirana de Déu, la mateixa providència li decreta la ceguesa i la manca de seny.
 
-El Pare del gènere humà, el primer Senyor Nomenclador, [^168] tenia en cada nervi una vena de coneixement ben nodrida.
+El Pare del gènere humà, el primer Senyor Nomenclador, [168] tenia en cada nervi una vena de coneixement ben nodrida.
 Coneixia els noms de totes les coses, sense cap error; de la primera a l'última, la seva ment les retenia sense que res se li escapés.
 Fos quin fos el nom que donava, aquell nom perdurava inalterat. Si deia: «Aquesta cosa és activa», mai no es tornava peresosa.
 Des del principi sabia qui creuria en la paraula de Déu; des del principi també coneixia qui seria l'infidel envers el seu Senyor.
 
-Demana a qui les coneix bé la fama de les coses, i el misteri d'aquest símbol: «Déu li va ensenyar els noms.» [^169]
+Demana a qui les coneix bé la fama de les coses, i el misteri d'aquest símbol: «Déu li va ensenyar els noms.» [169]
 Entre nosaltres, el nom de cada cosa és el que sembla; per a Déu, el nom de cada cosa és el que ell jutja que és.
 Moisès va proclamar que el seu bastó era una simple vara; Déu, que n'era el Creador, el va anomenar drac.
-Tots els bàndols tenien Úmar[^170] per idòlatra; Déu, el dia de la creació, el va anomenar creient.
-Allò que els homes anomenen llavor en aquest món passatger, Déu ho va marcar amb el segell: «Pare de la mort».[^171]
+Tots els bàndols tenien Úmar[170] per idòlatra; Déu, el dia de la creació, el va anomenar creient.
+Allò que els homes anomenen llavor en aquest món passatger, Déu ho va marcar amb el segell: «Pare de la mort».[171]
 En el regne del no-res aquella llavor va rebre una forma, existent amb el seu Déu, ni més ni menys: un cuc.
 D'això va brollar l'essència del nostre nom davant el Creador, que serà la nostra fi.
 Ell anomena cadascú segons el seu estat final, no segons allò que només és una sort passatgera.
@@ -2894,7 +2894,7 @@ Quan la ment de l'home es fortifica amb la llum,
 albira l'ànima i, al capdavall, tots els misteris.
 Quan veu el regne de la veritat resplendir,
 cau en adoració, venera i hi passa els dies.
-La lloança d'Adam, de qui portem amb orgull el nom beneït, [^172]
+La lloança d'Adam, de qui portem amb orgull el nom beneït, [172]
 la podria recitar fins al dia del judici, i encara no s'acabaria.
 
 Així ho va voler el decret de la Providència:
@@ -2902,10 +2902,10 @@ una sola prohibició, i amb tot el seu saber li va costar ben cara.
 Es va preguntar: «Han posat aquesta prohibició per privar-me de la joia,
 o es pot eludir amb una glossa?»
 La seva ment ja havia deduït una interpretació,
-i els apetits, torbats, van preferir tastar el blat.[^173]
+i els apetits, torbats, van preferir tastar el blat.[173]
 Una espina va esquinçar així el peu del jardiner de l'Edèn.
 Un lladre va veure l'ocasió, va saquejar el jardí i va fugir.
-Passat l'estupor, el jardiner va tornar en si.[^174]
+Passat l'estupor, el jardiner va tornar en si.[174]
 Va veure que el lladre s'havia endut el tresor sense vigilància.
 Va esclatar en sanglots: «Déu meu, he pecat greument», i va sospirar:
 «Una foscor va caure damunt meu, i em vaig apartar del camí.»
@@ -3123,7 +3123,7 @@ No els demanis el perquè de les hipèrboles.
 La llebre havia tancat el lleó en un calabós ben segur.
 Per al lleó, més vergonya encara: que una llebre el fes rabiar.
 I és una vergonya, i un motiu d'estupor,
-l'estat en què queda qui volia enlairar-se com Fakhru-''d-Dīn.[176].
+l'estat en què queda qui volia enlairar-se com Fakhru-'d-Dīn.[176]
 Oh, sí, un bon lleó, al fons d'un pou!
 El seu orgull de carn i ossos, la llebre que el va fer caure a l'infern. 470
 El seu orgull, la llebre, és lliure i fa el que vol,
@@ -3195,7 +3195,7 @@ La nostra carn és un infern, i l'infern, un drac de foc.
 Oceans sencers no n'apaguen les flames furioses.
 Els set oceans de la terra es perdrien dins la seva gola,
 i els seus focs, ben alts, farien tremolar la humanitat.
-Carbó de pedra i malvats de cor dur: això és el seu aliment; [^178]
+Carbó de pedra i malvats de cor dur: això és el seu aliment; [178]
 s'hi enfonsen, ralea miserable i abjecta.
 Tanmateix, la seva gana insaciable no es calmarà mai,
 fins que la veu de Déu li cridi: «T'has assossegat?»
@@ -3203,8 +3203,8 @@ fins que la veu de Déu li cridi: «T'has assossegat?»
 Mira la meva flama, la meva fúria: un rugit de foc que no para.»
 S'empassa un univers sencer, en el seu deliri cruel,
 i a l'instant crida: «Més menjar! Més menjar! Més menjar!»
-Déu, des del No-lloc, [^179] posarà el peu damunt l'infern.
-Llavors deixarà de cremar: «Ell ho va voler, i així va ser!» [^180]
+Déu, des del No-lloc, [179] posarà el peu damunt l'infern.
+Llavors deixarà de cremar: «Ell ho va voler, i així va ser!» [180]
 
 Els nostres desigs carnals no són sinó una part de l'infern;
     les parts tenen les qualitats del seu tot. 10
@@ -3227,7 +3227,7 @@ Hem lliurat el nostre combat i hem vençut en la lluita exterior.
     perquè d'aquestes poques paraules en treguis la moral.
 
 Un ambaixador del Cèsar[181] va arribar davant d'Omar, [182]
-    per deserts sense fi, fins a la famosa Medina.[183].
+    per deserts sense fi, fins a la famosa Medina.[183]
     Va preguntar: «On és el palau del califa, bons homes, [184]
     perquè hi dugui la meva cavalcada, el meu seguici?» 20
     La gent va respondre: «No hi trobaràs cap palau de califa;
@@ -3241,12 +3241,12 @@ Un ambaixador del Cèsar[181] va arribar davant d'Omar, [182]
 
 Qui neteja el cor de tot el verí de les passions,
 aviat hi veurà una cort lluminosa i la presència divina.
-Quan el cor d'Ahmed va quedar net del foc i del fum del mal, [^186]
-arreu on es girava, el rostre de Déu li parlava.[^187]
+Quan el cor d'Ahmed va quedar net del foc i del fum del mal, [186]
+arreu on es girava, el rostre de Déu li parlava.[187]
 Mentre l'home té per companyia el pensament malvat,
 com podrà reconèixer enlloc el rostre de Déu?
 Qui obre una finestra del cor cap al cel
-veu en cada partícula de pols un raig del Sol de Justícia.[^188]
+veu en cada partícula de pols un raig del Sol de Justícia.[188]
 Déu es mostra, brillant, enmig de les altres coses,
 com la lluna majestuosa entre el centelleig dels estels.
 
@@ -3262,11 +3262,11 @@ Us heu embolicat el cap i els ulls amb el mantell.
 La vista no us deixa veure el que teniu al davant.»
 
 L'home és l'ull del món; tota la resta és només pell i closca.
-Ull de debò és qui s'esforça a veure el seu «Amic» tal com és.[^189]
+Ull de debò és qui s'esforça a veure el seu «Amic» tal com és.[189]
 Si no veiem l'Amic, més ens valdria ser cecs;
 l'amic que no és constant, millor oblidat.
 
-Quan l'ambaixador de Roma va sentir aquelles paraules tan savies, [^190]
+Quan l'ambaixador de Roma va sentir aquelles paraules tan savies, [190]
 la curiositat se li va despertar de cop.
 Va buscar Úmar amb un zel i una ànsia redoblats,
 però pel camí va perdre el cavall i fins i tot el bagul.
@@ -3280,7 +3280,7 @@ però «Qui cerca, troba» és un vell refrany ben sabut.
 Al capdavall, va veure una dona àrab del desert,
 que li va dir que Úmar dormia profundament sota una palmera.
 Sota una palmera! Lluny del brogit i l'anar i venir dels homes.
-L'ombra d'aquella palmera cobria l'Ombra de Déu![^191]
+L'ombra d'aquella palmera cobria l'Ombra de Déu![191]
 
 Va anar cap a l'arbre i es va aturar a distància;
 va veure Úmar, i una tremolor va delatar la seva por.
@@ -3373,7 +3373,7 @@ En tu, elecció i coacció són totes dues fantasies; però vistes pels sants, p
     Un home, massa de carn i sang barrejades,
     si el Senyor el mou, pot partir muntanyes, valls, mines i mars.
     La força del més fort dels homes només pot esberlar una pedra; [196]
-    el Poder que dona vida a l'ànima de l'home pot partir la lluna.[197].
+    el Poder que dona vida a l'ànima de l'home pot partir la lluna.[197]
     Si el cor de l'home només deslliga la boca del sac del misteri,
     l'ànima s'enlaira de seguida més enllà de la ruta dels estels.
     Si el misteri del cel arribés a revelar-se,
@@ -3562,18 +3562,18 @@ que ell visqui enjaulat mentre vosaltres us esteu als arbres. 10
 Si així és com han d'obrar els amics de veritat:
 deixar-lo a la gàbia mentre vosaltres gaudiu dels boscos.
 Voldria que recordéssiu l'amic perdut
-quan alceu les copes plenes, abans d'anar cap als camps.»[203].
+quan alceu les copes plenes, abans d'anar cap als camps.»[203]
 
 Dolç és ser pensat per la dama llunyana,
 l'estimada que amb amor el cor li inflama.
 Tu t'esbarges amb els qui més has volgut,
 ell es rosega el cor, sense repòs, vençut.
-Beuràs una copa per l'amor del pobre Poll, [^1]
+Beuràs una copa per l'amor del pobre Poll, [204]
 si vols que lloï el teu amor, tan sols.
 O si penses en aquell que viu captiu,
 vessaràs tot el vi a terra, com un plor viu.
 On és la promesa, on és el jurament
-que li va fer la boca de mel?[^2]
+que li va fer la boca de mel?[2]
 Si la seva absència fou només una escapada,
 has posat l'oblit davant la fila de les seves culpes.
 Els mals que li fas per despit i menyspreu
@@ -3856,7 +3856,7 @@ I deixar-me així, amb els ulls buits!
 La teva llengua m'era més cara que tot l'or del món;
 al so de la teva veu dolça, la joia m'esclatava.»
 
-O llengua! Ets foc, i també ets paller![^222]
+O llengua! Ets foc, i també ets paller![222]
 La meva paciència és el paller! Escolta com cruixen les flames!
 L'ànima meva es queixa de tu en secret, i amargament;
 i, tanmateix, fa tot el que tu vols, sense fallar.
@@ -3878,14 +3878,14 @@ Ai! Aquell meu ocell àgil, que s'enlairava sense por,
 va arribar al fons de la meva caiguda i va seguir el rastre del meu llinatge diví.
 
 Tots els ignorants van darrere les desgràcies.
-Llegeix des de «Ho juro» fins a «misèria», pobre esclau.[^223]
+Llegeix des de «Ho juro» fins a «misèria», pobre esclau.[223]
 El teu rostre em va alliberar de la misèria,
 i la teva ajuda és com el corrent clar que neix de l'escuma.
 El penediment és criar fantasmes de dia;
 la negligència no allunya les realitats dures.
 En Déu hi ha, sens dubte, un zel per la veritat.
 Per voluntat de Déu, el cor es veu forçat a esclatar.
-Zel té Aquell que és infinitament «altre» que tota cosa, [^224]
+Zel té Aquell que és infinitament «altre» que tota cosa, [224]
 més enllà de tota lloança, benedicció i acció de gràcies, en el pols del cor.
 
 Ai! Les meves llàgrimes ardents s'han fet llac salobre,
@@ -4014,7 +4014,7 @@ Sàpigues-ho: la gelosia té l'arrel en Déu, el nostre Senyor;
 la de l'home brotà d'aquella vara d'honor.
 
 Deixem aquest tema tan profund; entonem el plor i el lament
-    contra la duresa del flagell amb què l'amor ens castiga.[229]. 230
+    contra la duresa del flagell amb què l'amor ens castiga.[229] 230
     Crido perquè. Ell es complau a sentir els meus crits;
     els meus gemecs i planys són el Seu delit.
     Com no havia de plorar davant el Seu caprici cruel?
@@ -4085,9 +4085,9 @@ Paga, Bellesa, el tribut que deu el teu dolç rostre;
     Si la bondat i la tirania, l'alegria i el dolor són nous,
     tot el que és nou ha de morir. Déu hereta.[231] Això és cert.
     Ja és l'alba. Oh tu, única causa de l'alba!
-    Excusa'm davant les lleis de Husāmu-''d-Dīn.[232].
+    Excusa'm davant les lleis de Husāmu-'d-Dīn.[232]
     Tu veus les excuses dels àngels i de les ànimes;
-    tu ets la vida de l'ànima; el lluïment del corall ve de tu.[233]. 265
+    tu ets la vida de l'ànima; el lluïment del corall ve de tu.[233] 265
     De la teva llum han brollat els homes i la claror de l'alba.[234]
     Tots som sostinguts per tu, copa de vi abocat.
     Per què el teu do em manté en un suspens constant,
@@ -4247,7 +4247,7 @@ fugen de tu amb horror, en aquesta hora de la teva caiguda.
 Les nostres paraules no són sinó mentides, tot embuts i tergiversacions.[236]
     Sense la gràcia divina, són pura il·lusió.
     Sense la gràcia de Déu i l'ajut dels seus sants,
-    el millor «registre» de l'home només pot ser un reguitzell de taques i queixes.[237].
+    el millor «registre» de l'home només pot ser un reguitzell de taques i queixes.[237]
     Déu meu! Només la teva gràcia ens sosté com a homes.
     No escau a cap ploma citar-ne cap altre al costat teu. 340
     Als teus servents els has concedit amb bondat un seny encertat.
@@ -4295,23 +4295,23 @@ Aquestes paraules meves vénen de l'Esperit suprem,
 per recordar-te el gran designi etern del cel.
 Sents un perfum de flors, i encara no hi ha flors;
 somnies la fermentació, i el vi encara no és fet.
-Aquell aroma t'atraurà fins on creixen les flors, [^238]
-fins a les delícies del dolç paradís, «on corren els rius».[^239]
+Aquell aroma t'atraurà fins on creixen les flors, [238]
+fins a les delícies del dolç paradís, «on corren els rius».[239]
 És el perfum de l'esperança el que guia les nostres ànimes,
-com l'esperança va fer sortir Jacob a cercar el seu fill.[^240]
+com l'esperança va fer sortir Jacob a cercar el seu fill.[240]
 Les males notícies i la por li van costar la vista;
 la reunió, esperada, li va retornar la llum.
 Si no ets un Josep, sigues almenys un Jacob.
 Plora i lamenta't com ell, i com ell trobaràs l'alegria.
-Si no ets Xirín, pots ser Farhad; [^241]
-i si no ets l'estimada Leila, mira els deliris de Majnun.[^242]
-Fes cas del consell del savi de l'antiga Gazna.[^243]
+Si no ets Xirín, pots ser Farhad; [241]
+i si no ets l'estimada Leila, mira els deliris de Majnun.[242]
+Fes cas del consell del savi de l'antiga Gazna.[243]
 De la vida vella sempre et pot néixer una vida nova:
 «Per donar-se aires, primer cal tenir una cara bonica;
 si no tens bellesa, no t'apuntis a aquesta cursa.»
 Una cara lletja és lletja arreu del món,
 i la ceguesa és una desgràcia, sigui on sigui.
-Davant de Josep, no facis coqueteries; [^244]
+Davant de Josep, no facis coqueteries; [244]
 abaixa el cap i fes-li súpliques humils i dolces.
 
 El lloro es va fer el mort, a manera de pregària.
@@ -4333,7 +4333,7 @@ Has sentit dir potser que en temps del bon Umar
     i un sol plaer feia que el cor dels homes s'alegrés cent vegades més.
     El seu cant encisava totes les reunions on anava,
     i l'aplaudiment esclatava com un tro, fins a no poder més.
-    Era com la veu d'Israfil, que el dia del Judici[^245]
+    Era com la veu d'Israfil, que el dia del Judici[245]
     despertarà els morts amb la trompeta: la seva veu alegrava fins i tot el més trist.
     Era un bon amic d'Israfil i el seu captaire;
     les seves notes feien créixer plomes a la pell de l'elefant.
@@ -4399,7 +4399,7 @@ tan bon punt hi llueixo, es torna clara com el migdia.»
 Ell va ensenyar a Adam el nom veritable de cada cosa,
     i per Adam als homes els ho va transmetre.
     Pren la llum d'Adam, o pren-la del Senyor;
-    beu el vi de l'àmfora o de la carbassa, com et plagui.[^250]
+    beu el vi de l'àmfora o de la carbassa, com et plagui.[250]
     No hi ha gaire distància entre la carbassa i l'àmfora.
     La carbassa no s'embriaga, com tu, amb el nèctar del raïm.
     Treu aigua del rierol o de la boca d'un càntir:
@@ -4408,10 +4408,10 @@ Ell va ensenyar a Adam el nom veritable de cada cosa,
 Cerca la llum on vulguis, a la lluna o al sol.
     La lluna rep la claror de la bóta d'or del dia.
     Beu la llum que puguis de qualsevol estel que llueixi.
-    El Profeta va dir: «Els estels són tots deixebles meus.» Escolta![^251]
-    Va dir encara: «Feliços els qui em veuen la cara, [^252]
+    El Profeta va dir: «Els estels són tots deixebles meus.» Escolta![251]
+    Va dir encara: «Feliços els qui em veuen la cara, [252]
     i feliços els qui els miren al seu lloc.»
-    Va dir: «Enhorabona a tots els qui tinguin la fortuna[^253]
+    Va dir: «Enhorabona a tots els qui tinguin la fortuna[253]
     de mirar els meus deixebles, miralls de la meva mirada.»
     Si, amb l'ajut d'un ciri, encens una llàntia,
     l'ull que en veu la llum hi veu la marca del ciri. 40
@@ -4475,7 +4475,7 @@ Oh, tu que has errat amunt i avall en aquesta recerca,
 
 Va arribar Ahmed, company tendre i bondadós.
     «Parla'm, Humayrā», va dir, «parla'm.»[257]
-    Posa la sabata al foc, Humayrā, de pressa.[258].
+    Posa la sabata al foc, Humayrā, de pressa.[258]
     Les roques es faran robins amb la sang dels seus peus al fang.
     Humayrā és nom de dona, l'estimada del poeta.
     És costum dels àrabs. Vol dir l'Ànima. Ara, endavant.
@@ -4539,7 +4539,7 @@ Per això els sants han dit, per ensenyar millor:
 Les seves paraules, ells mateixos, les seves figures, sigui el que sigui,
 són tot Ànima Absoluta, sense cap rastre visible.
 El cos és enemic jurat de la seva vida espiritual,
-com una sola partida de tric-trac plena de noms.[266].
+com una sola partida de tric-trac plena de noms.[266]
 El cos torna a la terra i aviat és fang;
 l'ànima perdura com la sal i no coneix la corrupció.
 Aquesta sal, Muhàmmad la supera en sabor;
@@ -4613,17 +4613,17 @@ et va fer veure un ruixat.
 Aquell ruixat no era de gotes que cauen dels núvols;
 era un ruixat de misericòrdia: el seu núvol i el seu cel, la seva crida.»
 
-[“A les regions de l'ànima hi ha tants de cels![^268]
+[“A les regions de l'ànima hi ha tants de cels![268]
     Dicten les seves ordres a les esferes de la terra i de l'aire.
     Els alts i baixos del camí de l'esperit són tot un món:
     tants turons per pujar, tants mars per travessar.”]—_Sanāʼī._.
 
-    El món invisible té altres núvols i altres cels; [^269]
+    El món invisible té altres núvols i altres cels; [269]
     altre és el seu sol, i és Déu qui li dona l'aigua.
     La seva pluja no ve dels núvols que coneixem:
     és la misericòrdia de Déu que la forma quan cau. 135
     Aquestes pluges només les veuen els ulls dels sants;
-    els homes, «desconcertats davant la creació renovada», [^270] les titllen d'engany.
+    els homes, «desconcertats davant la creació renovada», [270] les titllen d'engany.
 
 Hi ha una pluja que porta aliment allà on passa;
     n'hi ha una altra que arruïna un món sencer.
@@ -4644,7 +4644,7 @@ Hi ha una pluja que porta aliment allà on passa;
     L'aire vivifica igualment, encara que les soques mortes no en sentin la força;
     només allò que és viu es refresca amb la pluja. 145
 
-El Profeta va aconsellar: «Amb les brises fresques de primavera[^271]
+El Profeta va aconsellar: «Amb les brises fresques de primavera[271]
     no us tapeu el cos: us retornen el vigor.
     Deixeu-les obrar lliurement i us enfortiran els tendons.
     Mireu com, gràcies a elles, els arbres es vesteixen de fulles.
@@ -4661,7 +4661,7 @@ La fredor de la tardor, davant Déu, és la luxúria de la carn i l'orgull;
     De saviesa, al cap, en tens només una espurna:
     busca la saviesa perfecta i no te n'apartis.
     D'allà et vindrà el que falta al teu cabal incomplet.
-    Posa la saviesa perfecta al coll de la carn, com un collaret.[^272]
+    Posa la saviesa perfecta al coll de la carn, com un collaret.[272]
 
 Ara veus que la brisa de primavera, en la pràctica, és qui,
     perfecte en si mateix, ajuda els homes a perfeccionar-se.
@@ -4716,12 +4716,12 @@ L'esquena, doblegada, semblava el ventre d'un càntir de vi;
 les celles, sobre els ulls, penjaven com corretges de gropera.
 La veu, que havia estat la joia de tothom qui l'escoltava,
 era ara esquerdada, desafinada, aspra; ningú no la podia suportar.
-Les seves notes, que haurien fet enrabiar la mateixa Venus, [^273]
+Les seves notes, que haurien fet enrabiar la mateixa Venus, [273]
 ara eren rebuzns d'ase a la vellesa.
 
 Què hi ha de bell que no vagi cap a la ruïna?
 On és el sostre que un dia no s'enfonsarà?
-Només resten les paraules del sant[^274] de Déu,
+Només resten les paraules del sant[274] de Déu,
 que duraran fins que els ecos de la seva veu ressonin en la trompeta del Judici.
 Ell és l'alegria interior que alegra l'home interior;
 la font d'on van brollar els nostres éssers quan va començar el temps.
@@ -4738,7 +4738,7 @@ El nostre joglar, ja vell, va veure com la pobresa el collava.
     per amor teu tocaré l'arpa, tu que em convides a menjar.»
 
 Amb l'arpa penjada a l'espatlla se n'anà en cerca de Déu,
-    al cementiri de Yathrab; [^275] s'assegué sobre l'herba, i es digué:
+    al cementiri de Yathrab; [275] s'assegué sobre l'herba, i es digué:
     «Demanaré a Déu la paga de les cordes de l'arpa:
     els precs més humils del cor, ell no els descarta.»
     Va tocar una estona i, ajagut, va plorar;
@@ -4758,7 +4758,7 @@ Amb el son, l'ànima s'alliberà de la presó i del dolor,
     i no envejaria els àngels a la seva llar celestial. 195
     Amb els ulls embenats veuria regnes infinits;
     colliria flors de tota mena, i no m'embrutaria els dits.
-    Com l'ànec a l'estany, m'enfonsaria dins el llac de mel.[^276]
+    Com l'ànec a l'estany, m'enfonsaria dins el llac de mel.[276]
     Em banyaria a la font de Job mateix, i faria festa amb el vi.
     Perquè Job, amb el vi del cel, va quedar net per tots els porus;
     de cap a peus en va sortir guarit, sense cap nafra.»
@@ -5109,7 +5109,7 @@ Aquest món és només un negatiu: tu cerca'n la imatge real.
     escolta'm, doncs: aquest conte és per a tu.
 
 En temps antics hi havia un Califa, segons es diu,
-    que feia ombra a la generositat d'Hàtim Tai.[^282]
+    que feia ombra a la generositat d'Hàtim Tai.[282]
     La fama de la seva liberalitat corria per tot el país;
     la seva mà alleujava tota pobresa i tota necessitat.
     Fins i tot el mar s'hauria eixugat de tant com donava,
@@ -5142,7 +5142,7 @@ Alcem les mans al cel; ens esgarrifen les fiblades de la fam. 5
 Fins i tot els captaires s'avergonyeixen de la nostra misèria.
 Amb tanta desgràcia, els dies ens són negres com la nit.
 La parentela ens defuig, com si fóssim uns estranys,
-com si fóssim el jueu errant, per por que els importunem amb deutes.[283].
+com si fóssim el jueu errant, per por que els importunem amb deutes.[283]
 Quan vaig a demanar mig grapat de llenties,
 els veïns em desitgen la mort; la seva ira em cau al damunt.
 Entre nosaltres, els àrabs, ens enorgulleixen la guerra i els regals;
@@ -5186,11 +5186,11 @@ ben fosc per dins, per més que llueixi per fora.
 No espera res de Déu ni té res de bo a mostrar,
 i, tanmateix, presumeix de saber més que set i Adam.
 Ni Satanàs no s'ha deixat veure mai davant seu,
-i ell es proclama vicari del mateix Déu.[284].
+i ell es proclama vicari del mateix Déu.[284]
 Agafa, com un plagiari, uns quants mots dels gnòstics
 per menar la gent com si fos dipositari de secrets.
 Fa de crític, certament, i es queixa de Bayazid, [285]
-quan el mateix Yazid s'avergonyiria del seu credo escarit.[286].
+quan el mateix Yazid s'avergonyiria del seu credo escarit.[286]
 Del pa i de la taula del cel no n'ha sabut mai res;
 al gos vil, Déu no li ha llançat ni l'os més eixut.
 I va pregonant amb pompa: «Tinc la taula parada;
@@ -5358,7 +5358,7 @@ El mercader que posa a la venda esclaus sense cap defecte
 
 «L'ofici de derviche passa de llarg el teu enteniment;
 captar almoines, per a la gent, és bogeria evident.
-Els veritables derviches s'aparten de la riquesa i del poder;
+Els veritables dervixos s'aparten de la riquesa i del poder;
 el Senyor, amb majestat, els dona el pa a cada hora.
 El nostre Déu és just. Quan s'ha vist mai que el just
 tracti injustament els pobres que hi confien?
@@ -5700,7 +5700,7 @@ Mira un sol per a tu, contingut i amagat en una mota de pols;
     Aquells neciets pensaven: «És un home. No és realment res més.»[301]
     Ai dels neciets! No tenen gens de seny. 265
 
-El camell del profeta Sàlih tenia forma de bèstia; [^302]
+El camell del profeta Sàlih tenia forma de bèstia; [302]
     la seva gent li va tallar els garrons, per ignorància, si més no.
     Li van barrar l'aigua i li van negar de beure.
     Quin pagament més ingrat per tot el menjar i la beguda que n'havien rebut!
@@ -5709,7 +5709,7 @@ El camell del profeta Sàlih tenia forma de bèstia; [^302]
     Així el camell de Sàlih, com el cos del sant, la forma de carn,
     es va fer un parany; d'allà havia de venir, com una tempesta, la ruïna dels pecadors.
     Quin terrible càstig va caure sobre aquella raça pecadora!
-    «El camell de Déu i el seu abeurador»: [^303] així ens ho diu el text. 270
+    «El camell de Déu i el seu abeurador»: [303] així ens ho diu el text. 270
     La venjança de Déu va perseguir aquella gent vil
     i en va reclamar el preu de la sang vessada, de punta a punta del país.
 
@@ -5835,7 +5835,7 @@ Per això Déu va enviar els seus servidors des del cel: el fum i el foc,
 per perseguir els descreguts fins al pou espantós de l'infern.»
 
 Mireu els condemnats i els beneïts, ajuntats en una sola escena;
-    però entre ells s'obre «un gran abisme» que ningú no travessa.[306].
+    però entre ells s'obre «un gran abisme» que ningú no travessa.[306]
     Els «fills del foc» i els de «la llum» semblaven barrejats,
     però una barrera infranquejable els tenia separats.
     El ric filó d'or jeu encastat dins la terra,
@@ -5893,7 +5893,7 @@ Tota planta, tota llaminadura de mel d'aquest món d'aquí baix,
 
 Un altre tema, amic, grava-te'l ben fort a la ment.
 És tan palès com la teva ànima, i tan subtil com ella. 355
-Ara és verinós com la mossegada mortal de la escurçó;
+Ara és verinós com la mossegada mortal de l'escurçó;
 ara és tan saludable com l'aliment baixat del cel.
 Ara letal; ara remei, per voluntat de Déu.
 Tan aviat blasfèmia com, a l'instant, l'estremiment d'un èxtasi sant.
@@ -6324,7 +6324,7 @@ en l'esperança de joguines i llepolies, estudia fins que és savi.
 Quan surt de l'escola, ocupa un seient de justícia o de poder;
 abans va pagar la matrícula; ara és l'amo de la situació!
 Així Abbās[321] va sortir a la guerra amb ànim ferotge,
-per abatre Mahoma i aturar l'islam.
+per abatre Muhàmmad i aturar l'islam.
 Va acabar essent, fins a la mort, defensor de la fe;
 el Califat, en la seva nissaga, estava destinat a la fama! 555
 Així he vingut jo, amb l'esperança de prosperar en aquesta cort;
@@ -6685,7 +6685,7 @@ La teva bèstia no és amiga de fer camí per camí ral.
 Quants traginers hi han perdut per això la càrrega!
 No saps el camí? Mira quin senderol triaria la bèstia
 i pren l'altre: així aniràs segur.
-«Consulta-les» [^1]; però no facis res del que t'aconsellin,
+«Consulta-les» [324]; però no facis res del que t'aconsellin,
 que qui no les contradiu mai, corre cap a la ruïna.
 No et deixis dur pel desig ni per tots els vents del capritx:
 els homes s'hi esgarrien, cecs davant la veritat de Déu.
@@ -6714,9 +6714,9 @@ El Profeta digué a ʿAlí: «»Cosí, escolta'm.
     De totes les formes d'adoració, tria aquesta, que és la millor;
     deixaràs enrere tots els rivals i t'enduràs el premi.
     Un cop escollit així el teu Mestre, obeeix-lo
-    sense reserves, com Moisès, que recorria aquell camp.[326].
+    sense reserves, com Moisès, que recorria aquell camp.[326]
     Passi el que passi, vigila, i no preguntis res;
-    no fos cas que el guia es girés i t'allunyés d'aquell indret.[327].
+    no fos cas que el guia es girés i t'allunyés d'aquell indret.[327]
     Si enfonsa un vaixell, [328] que de la teva boca no surti cap queixa;
     si ofega un infant, [329] que no se't escapi cap paraula groixuda.
 

@@ -1,71 +1,397 @@
-## [1] Sobre la traducció indirecta
+# Notes crítiques
 
-Aquesta traducció parteix de la versió anglesa de James W. Redhouse (1881), no de l'original persa. Redhouse, orientalista britànic i compilador del primer gran diccionari turc-anglès, va versificar el Masnavi en dístics rimats anglesos amb un registre deliberadament arcaïtzant. La seva traducció, tot i ser meritòria per l'època, reflecteix les convencions victorianes de la traducció poètica: tendència a l'embelliment retòric, omissió ocasional de passatges considerats «indelicats» i ús d'un anglès arcaic que afegeix una capa addicional de distància respecte de l'original. Hem consultat puntualment les traduccions de Reynold A. Nicholson (1926, prosa literal amb notes) i Jawid Mojaddedi (2004, vers anglès modern) per contrastar lectures dubtoses. El lector que vulgui apropar-se més a l'original persa farà bé de recórrer a l'edició crítica de Nicholson publicada per Brill.
+*Notes generades automàticament per l'Agent Anotador Crític.*
 
-## [2] La flauta de canya (ney)
+---
 
-La flauta de canya (*ney* en persa) és el símbol central del Proemi i, per extensió, de tot el Masnavi. La canya ha estat arrencada del canyar (la seva terra natal) i foradada per fer-ne un instrument: la seva música és el plany de la separació. L'al·legoria és transparent per al lector sufí: l'ànima humana, separada de Déu (el canyar original), expressa el seu dolor d'exili a través del cos buit (la canya buida). Només qui ha estat buidat del jo (*nafs*) pot convertir-se en instrument de la melodia divina. El *ney* és també l'instrument ritual de la cerimònia *sema* dels dervixos mevlevís, on acompanya la dansa giratòria.
+## [37]la Gran Jurisprudència de Déu
 
-## [3] El Sinaí i l'èxtasi de Moisès
+**Tipus:** Terminologia
 
-Al Proemi (v. 25-27), la muntanya del Sinaí apareix com a imatge de l'ànima que tremola d'amor davant la manifestació divina. La referència és corànica (Alcorà 7:143): quan Moisès va demanar veure Déu, Déu es va manifestar a la muntanya i aquesta es va desintegrar, i Moisès va caure desmaiat. En la lectura sufí, aquest passatge il·lustra la impossibilitat de contenir l'experiència directa de Déu dins les facultats humanes ordinàries: la muntanya mateixa --símbol de solidesa-- no pot resistir la teofania. L'amor diví (*ishq*) és una força que destrueix tota forma fixa.
+> «la Gran Jurisprudència de Déu»
 
-## [4] L'ego (nafs) i l'ànima (ruh)
+El prefaci juga amb termes de la ciència religiosa: _uṣūl al-dīn_ («arrels de la religió») i _fiqh_ («jurisprudència»). _Al-Fiqh al-akbar_ és també el títol d'un tractat de credo atribuït a Abu Hanifa. Rumi presenta el poema com una ciència suprema de la unió amb Déu i no com una obra jurídica.
 
-Dos termes aràbics recurrents al Masnavi que el lector català ha de distingir. El *nafs* (نفس) és l'ego, el jo inferior, la part de l'ésser humà que busca la gratificació sensual i l'autoafirmació; en la tradició sufí es classifica en graus, des del *nafs al-ammara* (l'ego que ordena el mal) fins al *nafs al-mutma'inna* (l'ànima assossegada). El *ruh* (روح) és l'esperit o ànima superior, el buf diví que connecta l'ésser humà amb Déu. Al conte V (El lleó i les bèsties), Rumi utilitza l'al·legoria del lleó (ego) i la llebre (intel·ligència espiritual) per il·lustrar la tensió entre ambdues forces.
+## [38]MEVLĀNĀ (EL NOSTRE SENYOR)
 
-## [5] El mirall com a símbol del cor purificat
+**Tipus:** Terminologia
 
-La imatge del mirall travessa tot el Masnavi. En la cosmologia sufí, el cor humà (*qalb*) és un mirall destinat a reflectir la llum divina, però el rovell de l'ego, l'enveja i les passions mundanes l'enfosqueix. La pràctica espiritual (*suluk*) consisteix a polir aquest mirall. Al Proemi, Rumi diu que el mirall sense rovell pot reflectir la veritat, però que el cos opac impedeix la visió. Al conte V, el lleó es destrueix en contemplar el seu propi reflex dins el pou: l'ego es venç a si mateix quan es veu tal com és.
+> «MEVLĀNĀ (EL NOSTRE SENYOR)»
 
-## [6] Conte I: El príncep i la serventa
+Mevlānā (pers. Mawlānā, «el nostre senyor») és el títol honorífic donat a Rumi a Anatòlia. Rūmī significa «d'Anatòlia»: Rūm designava el territori de l'antic Imperi Romà d'Orient. Les formes Mevlevī o Mawlawī, aplicades a l'orde, deriven del mateix títol.
 
-Aquest conte narra com un príncep s'enamora d'una serventa malalta. Els metges de la cort fracassen perquè confien en la seva ciència sense invocar Déu (sense dir *insha'Allah*, «si Déu vol»). Un metge diví, enviat per Déu, diagnostica una malaltia d'amor i descobreix que la serventa estima un orfebre de Samarcanda. El metge fa venir l'orfebre, el fa emmalaltir amb un verí lent i, quan la serventa perd l'amor per l'home desfigurat, es cura. L'al·legoria és múltiple: la malaltia és l'oblit de Déu, el metge diví és el mestre espiritual (*pir*), i l'orfebre de Samarcanda representa les atraccions mundanes que perden la seva lluentor quan se les veu en la seva veritable natura.
+## [39]MEVLĀNĀ SHEMSU-''D-DĪN AHMED, EL EFLĀKĪ, EL 'ĀRIFĪ
 
-## [7] Conte II: L'olier i el lloro
+**Tipus:** Personatges
 
-Un olier posseeix un lloro bell que vigila la botiga. Un dia, el lloro vessa l'oli i l'olier, enfurismat, li pega al cap i el deixa calb. El lloro emmudeix de tristesa. Quan veu passar un dervix calb, creu que també li han pegat per vessar oli. La moralitat és que la raó discursiva jutja per analogies superficials i és incapaç de comprendre les realitats espirituals. El conte adverteix contra el perill d'aplicar les categories del món material a les veritats divines.
+> «MEVLĀNĀ SHEMSU-''D-DĪN AHMED, EL EFLĀKĪ, EL 'ĀRIFĪ»
 
-## [8] Contes III i IV: Els reis jueus perseguidors de cristians
+Shams al-Dīn Aḥmad-i Aflākī (m. 1360), hagiògraf de l'orde mevlevi. És l'autor dels _Manāqib al-ʿārifīn_ («Les gestes dels gnòstics»), redactats a mitjan segle XIV. És la font principal de les anècdotes sobre Rumi, la seva família i el seu cercle; són de caràcter hagiogràfic més que estrictament històric.
 
-Aquests dos contes formen un díptic sobre la persecució religiosa i la hipocresia. Al conte III, un rei jueu persegueix els cristians, i un visir maliciós --que aparentment es converteix al cristianisme-- sembra la discòrdia entre els fidels dividint-los en sectes amb dotze volums contradictoris. Al conte IV, un segon rei jueu intenta destruir els cristians mitjançant un foc on crema els que no renuncien a la fe, però un infant llançat a les flames crida a la seva mare que hi entri: el foc resulta ser un jardí per als fidels. El tema és la fe autèntica davant la falsedat, i el foc que no crema els justos (paral·lel corànic amb Abraham al forn de Nimrod, Alcorà 21:68-69).
+## [40]JAMES W. REDHOUSE, M.R.A.S., ETC.
 
-## [9] Úmar ibn al-Khattab
+**Tipus:** Variants Textuals
 
-Úmar ibn al-Khattab (c. 584-644), segon califa de l'islam, és esmentat diverses vegades al Masnavi com a model de justícia, pietat i govern recte. En la tradició sufí, Úmar encarna la conversió radical: d'enemic declarat del profeta Mahoma a un dels seus companys més devots. La seva figura serveix a Rumi per il·lustrar el poder transformador de la fe. El lector català pot trobar un paral·lel en la figura de sant Pau, perseguidor convertit.
+> «JAMES W. REDHOUSE, M.R.A.S., ETC.»
 
-## [10] Jesús i Moisès en la tradició islàmica
+James W. Redhouse (1811-1892), orientalista i lexicògraf, va publicar el 1881 el Llibre I del _Masnavi_ en prosa anglesa amb els passatges poètics versificats. La versió catalana depèn d'aquest text anglès i no del persa. Les divergències respecte a l'original (amplificacions, adaptacions d'imatges) s'han de comparar amb l'edició persa de R. A. Nicholson (1925-1940).
 
-El Masnavi fa referències constants a Jesús (Isa) i Moisès (Musa), que en l'islam són profetes (*nabi*) i missatgers (*rasul*) de Déu, predecessors de Mahoma. Jesús, nascut de la Verge Maria per un miracle diví (Alcorà 3:45-47), és venerat com a «Esperit de Déu» (*Ruh Allah*) i se li atribueix el poder de ressuscitar els morts i guarir els malalts. Moisès és «Aquell que parlà amb Déu» (*Kalim Allah*). Rumi els invoca no com a figures d'una religió rival sinó com a avatars de la mateixa veritat espiritual que ell predica. Aquesta visió inclusiva és característica del sufisme.
+## [41]cap a l'any 600 de l'Hègira
 
-## [11] El sufisme (tasawwuf)
+**Tipus:** Context Històric
 
-El sufisme (*tasawwuf* en àrab) és la tradició mística de l'islam, centrada en la recerca de l'experiència directa de Déu. El terme pot derivar de *suf* (llana), per la vestimenta austera dels primers ascetes, o de *safa* (puresa). Els sufís practiquen el *dhikr* (record de Déu), la meditació, la dansa ritual (*sema*) i segueixen un mestre espiritual (*shaykh* o *pir*). El camí sufí (*tariqat*) va des de la *shari'a* (llei externa) fins a la *haqiqat* (veritat interior), passant per estacions (*maqamat*) i estats (*ahwal*). Rumi és considerat el cim de la poesia sufí, i el Masnavi n'és el manual pedagògic per excel·lència.
+> «cap a l'any 600 de l'Hègira»
 
-## [12] Conte V: El lleó i les bèsties
+La cita és de Barthélemy d'Herbelot, _Bibliothèque Orientale_ (1697). L'any 600 H correspon a c. 1203-1204 dC, una data aproximada. Rumi va néixer el 604 H (1207) i va compondre el _Masnavi_ vers 1258-1273. Konoui vol dir «de Konya» (Iconium).
 
-Aquesta faula, que Rumi atribueix al *Kalila i Dimna* (la versió àrab de les faules índies del Panchatantra), narra com les bèsties del bosc ofereixen un tribut diari al lleó a canvi de pau. Una llebre astuta retarda el tribut i enganya el lleó fent-lo mirar dins un pou on veu el seu propi reflex i s'hi llança. L'al·legoria sufí és que el lleó és el *nafs* (ego), les bèsties són les facultats de l'ànima, i la llebre és la intel·ligència espiritual que venç l'ego no per força sinó per astúcia. El pou amb el reflex és el mirall on l'ego es destrueix en contemplar-se.
+## [42]Dístics Rimats (Mathnawī, Mesnevī)
 
-## [13] Conte VII: El mercader i el lloro
+**Tipus:** Terminologia
 
-Un mercader viatja a l'Índia i, per encàrrec del seu lloro, porta notícies als lloros del bosc indi. En sentir les noves, un lloro indi cau mort. El mercader ho explica al seu lloro, que també cau mort. El mercader el treu de la gàbia per plorar-lo i el lloro s'envola, lliure: havia après del lloro indi que per escapar de la presó calia fer-se el mort. L'al·legoria és que el mestre espiritual ensenya a morir a l'ego (*fana*) per alliberar l'ànima de la gàbia del cos. La mort mística --morir abans de morir, com diu un hadith profètic-- és la clau de la llibertat espiritual.
+> «Dístics Rimats (Mathnawī, Mesnevī)»
 
-## [14] Conte VIII: L'arpista
+_Mathnawī_ (àrab _mathnā_, «doblat») designa una forma poètica persa de dístics amb rima interna (aa, bb, cc…). A diferència del _ghazal_, permet extensió il·limitada i és el vehicle tradicional de la poesia narrativa i didàctica (Nizami, Attar, Sanai). Per antonomàsia, _el_ Masnavi és el de Rumi.
 
-Un arpista vell i empobrit toca l'arpa al cementiri implorant Déu. S'adorm i en somnis Déu envia un missatge al califa Úmar perquè el recompensi. L'al·legoria tracta de la gràcia divina (*tawfiq*): quan les capacitats humanes s'esgoten, Déu intervé directament. L'art verdader no neix del talent sinó de l'abandonament a la voluntat divina. L'arpista al cementiri és la imatge de l'ànima que ha renunciat al món i, per això mateix, rep la inspiració.
+## [43]Urmiyya
 
-## [15] Conte IX: El pobre àrab beduí i la seva dona
+**Tipus:** Geografia
 
-Un àrab del desert viu en la misèria i la seva dona el reprèn amargament. Ell predica la conformitat amb la voluntat de Déu (*tawakkul*): la pobresa material no és una desgràcia sinó una benedicció que allibera del lligam amb el món. Finalment, l'àrab porta com a present una gerra d'aigua de pluja al califa de Bagdad --sense saber que el Tigris hi passa al costat. El califa accepta el regal amb gràcia i l'omple d'or. L'ensenyament és que Déu accepta les ofrenes humils dels fidels amb la mateixa generositat, i que la confiança en Déu mai no és defraudada.
+> «Urmiyya»
 
-## [16] La fórmula «si Déu vol» (insha'Allah)
+Urmia (pers. Urūmiyya), ciutat de l'Azerbaidjan occidental, a l'Iran, a l'oest del llac del mateix nom. És un lloc d'origen de població majoritàriament kurda en aquella època, cosa que dona sentit a la citada oposició «kurd/àrab».
 
-Al conte I, Rumi destaca que els metges de la cort fracassen perquè no diuen *insha'Allah* (إن شاء الله, «si Déu vol») abans d'emprendre la cura. Aquesta fórmula no és una simple cortesia sinó l'expressió de la submissió a la voluntat divina (*tawakkul*). L'Alcorà prescriu explícitament no dir mai «faré tal cosa demà» sense afegir «si Déu vol» (Alcorà 18:23-24). L'orgull dels metges que confien en la seva ciència sense reconèixer la sobirania divina és, per a Rumi, la malaltia més greu: la idolatria de la raó humana.
+## [44]el Sinaí es sacseja quan Déu hi davalla, ‘i Moisès...
 
-## [17] El Kalila i Dimna i les fonts narratives de Rumi
+**Tipus:** Intertextualitat
 
-Rumi esmenta explícitament el *Kalila i Dimna* com a font del conte V (El lleó i les bèsties). Aquesta col·lecció de faules, d'origen indi (Panchatantra, s. III aC), va ser traduïda al persa mitjà (pahlavi) al segle VI, de l'àrab d'Ibn al-Muqaffa' (s. VIII) al persa per Rudaki i Nasr Allah Munshi, i circulava àmpliament en el món persa de Rumi. Rumi, però, transforma radicalment les seves fonts: les faules originals són tractats de prudència política, mentre que en el Masnavi es converteixen en al·legories místiques.
+> «el Sinaí es sacseja quan Déu hi davalla, ‘i Moisès s'estremeix.’»
 
-## [18] Husam al-Din Chelebi: l'amanuense del Masnavi
+Cf. Alcorà 7:143: Déu es manifesta a la muntanya, que es converteix en pols, i Moisès cau fulminat. Rumi hi llegeix l'amor com a força que fa moure fins i tot la matèria.
 
-El Masnavi va ser dictat per Rumi al seu deixeble Husam al-Din Hasan ibn Muhammad ibn Akhi Turk, conegut com a Chelebi. Segons la tradició, va ser Husam al-Din qui va demanar a Rumi que composés una obra de la magnitud del Masnavi. Rumi va treure de dins el seu turbant els primers divuit versos del Proemi, ja escrits, i va començar a dictar. L'obra es va interrompre durant dos anys amb la mort de la dona de Husam al-Din, i es va reprendre fins a la mort de Rumi el 1273. El sisè llibre va quedar incomplet. Husam al-Din és invocat per Rumi al llarg de l'obra com a «llum de la veritat» (*Husam al-Din* significa literalment «espasa de la fe»).
+## [45]oximel […] mirobàlans
+
+**Tipus:** Terminologia
+
+> «oximel […] mirobàlans»
+
+_Sakanjabīn_ (oximel): barreja de vinagre i mel, remei habitual de la medicina galènica. Els mirobàlans (_halīla_) són fruits purgants. Els dos termes remeten a la farmacopea medieval islàmica; el pas és una crítica a la medicina que ignora la causa real.
+
+## [46]Úmar
+
+**Tipus:** Personatges
+
+> «Úmar»
+
+ʿUmar ibn al-Khaṭṭāb (r. 634-644), segon califa, proverbial per la seva austeritat i justícia. Apareix de nou en les històries VI i VIII. El príncep es compara amb ell com a servidor humil del «Muhammad» que és el metge.
+
+## [47]les cebes i les llentilles perdudes […] «Doneu-nos...
+
+**Tipus:** Intertextualitat
+
+> «les cebes i les llentilles perdudes […] «Doneu-nos el nostre pa de cada dia.»»
+
+La primera al·lusió remet a Alcorà 2:61 (cf. Nm 11:5): els israelites, cansats del _mannà_, reclamen les verdures d'Egipte. La segona remet a Alcorà 5:112-115, la «taula» que Jesús demana al cel. La petició «el pa de cada dia» recorda el parenostre evangèlic (Mt 6:11), que Rumi atribueix a Jesús.
+
+## [48]Akhi-Turk (el meu germà Turc)
+
+**Tipus:** Personatges
+
+> «Akhi-Turk (el meu germà Turc)»
+
+Segons el prefaci, el poema és dedicat a Husam al-Dīn Ḥasan, conegut com a Chalabi, que va demanar l'obra i la va transcriure (cf. Context). _Akhī_ («germà») indica pertinença a les fraternitats de la _futuwwa_, molt actives a l'Anatòlia seljúcida. Husam al-Din va morir el 1284.
+
+## [49]A Holywell, vora el camí gran, prop del Cap del Po...
+
+**Tipus:** Variants Textuals
+
+> «A Holywell, vora el camí gran, prop del Cap del Pont»
+
+«Holywell» no té correlat persa i sembla una adaptació anglesa. Les traduccions modernes que hem consultat situen el lloc en un carrer o barri de Samarcanda, prop del cap del pont (cf. Nicholson, I, v. 1-). Cal verificar-ho amb l'edició persa i amb el text de Redhouse.
+
+## [50]mervites i razites
+
+**Tipus:** Context Cultural
+
+> «mervites i razites»
+
+Els habitants de Marv (Merv) i de Rayy, ciutats del Khorasan i de l'Iran central, eren associats a faccions i escoles rivals (hanafites i xafiïtes). Eren un exemple proverbial de rivalitat sectària al món persianitzat.
+
+## [51]els Dorments de la Cova
+
+**Tipus:** Intertextualitat
+
+> «els Dorments de la Cova»
+
+Cf. Alcorà 18:9-26: set joves cristians que van dormir tres-cents anys en una cova per fugir de la persecució. Un gos els custodia (més endavant, «el gos dels Set Dorments»). Per a Rumi, la seva «cova» és el cercle d'un mestre.
+
+## [52]Laylà […] Majnūn
+
+**Tipus:** Personatges
+
+> «Laylà […] Majnūn»
+
+Laylà i Qays, anomenat Majnūn («el posseït»), són els amants de la tradició àrab (segle VII), difosa a Pèrsia pel poema de Nizami (1188). L'anècdota del califa que no troba Laylà bella il·lustra que l'amor veu amb uns altres ulls.
+
+## [53]el Bayazid de l'època, el Junayd del temps
+
+**Tipus:** Personatges
+
+> «el Bayazid de l'època, el Junayd del temps»
+
+Bāyazīd Basṭāmī (m. 874) és el model del sufí extàtic. Junayd de Bagdad (m. 910) és el model del sufí «sobri», mestre d'una mística moderada. L'elogi aplica a Husam al-Din la unió dels dos tipus de santedat.
+
+## [54]«El Cinyell del Cel»
+
+**Tipus:** Intertextualitat
+
+> ««El Cinyell del Cel»»
+
+Sura 85 (_al-Burūj_), literalment «Les constel·lacions» o «Els signes del zodíac». Els versets 4-9 condemnen els «companys de la fossa» (_aṣḥāb al-ukhdūd_) que van cremar els creients. És la base del relat del foc i de l'infant que parla.
+
+## [55]La flauta de canya
+
+**Tipus:** Terminologia
+
+> «La flauta de canya»
+
+_Nay_: flauta de canya oberta i sense llengüeta, instrument de la música mevlevi. El _Nay-nama_ («Llibre de la canya»), els primers 18 dístics del poema, és la clau del conjunt: la canya arrencada del canyar representa l'ànima separada de Déu. La versificació de Redhouse n'amplia i n'adapta el text.
+
+## [56]el vent […] de ʿĀd
+
+**Tipus:** Intertextualitat
+
+> «el vent […] de ʿĀd»
+
+Cf. Alcorà 69:6-8 i 7:65-72. El poble de ʿĀd va ser destruït per un vent gèlid i tempestuós després de rebutjar el profeta Hūd. El «cercle» de protecció traçat per Hūd és tradició exegètica, no pas text alcoràric.
+
+## [57]el vell Galè
+
+**Tipus:** Personatges
+
+> «el vell Galè»
+
+Galè de Pèrgam (129-c. 216), metge grec, autoritat de la medicina islàmica medieval (_Jālīnūs_). La tradició persa l'apareix sovint al costat de Plató com a emblema del saber humà, superat aquí per l'amor.
+
+## [59]L'àngel de la mort […] l'Hindustan
+
+**Tipus:** Intertextualitat
+
+> «L'àngel de la mort […] l'Hindustan»
+
+Hi ha una versió talmúdica del relat (_Sukkah_ 53a) amb escrivans de Salomó enviats a Luz. En el _Masnavi_ el motiu il·lustra que el destí no s'esquiva. La història és emparentada amb la de «la cita a Samarra».
+
+## [60]«Si Déu vol»
+
+**Tipus:** Terminologia
+
+> ««Si Déu vol»»
+
+_In shāʾ Allāh_. Cf. Alcorà 18:23-24, que prescriu afegir-la a tot propòsit de futur. Els metges l'ometen per orgull, i el fracàs en mostra la lliçó.
+
+## [61]Gabriel […] Buraq
+
+**Tipus:** Intertextualitat
+
+> «Gabriel […] Buraq»
+
+Al·lusió al _Miʿrāj_, l'ascensió nocturna de Mahoma. Gabriel s'atura a la _Sidrat al-muntahā_ («el lotus del límit») i diu que, si avançava un pas més, es cremaria. El _Burāq_ és la muntura alada que el porta; el «carro de llum» de la traducció és inexacte.
+
+## [62]Un mosquit […] pot anul·lar un Nimrod
+
+**Tipus:** Intertextualitat
+
+> «Un mosquit […] pot anul·lar un Nimrod»
+
+Segons la tradició, un mosquit va entrar al cervell de Nimrod, el rei que va llançar Abraham al foc (cf. Alcorà 21:68-69) i va morir turmentat. Es tracta de llegenda exegètica, no d'un text alcoràric.
+
+## [63]Luqmān
+
+**Tipus:** Personatges
+
+> «Luqmān»
+
+Luqmān, savi presentat a l'Alcorà (sura 31), proverbial per la seva saviesa. La tradició posterior li atribueix faules (d'on la identificació amb Esop) i episodis com el de les espines.
+
+## [64]Humayrā
+
+**Tipus:** Personatges
+
+> «Humayrā»
+
+«La Rogeta»: sobrenom afectuós de ʿĀʾisha, esposa de Mahoma, segons la tradició. Rumi l'empra per il·lustrar que l'ànima no té sexe; el nom femení és un tret de l'amor.
+
+## [65]el Sol de Tebrīz
+
+**Tipus:** Personatges
+
+> «el Sol de Tebrīz»
+
+Shams-i Tabrīzī, dervix errant que Rumi va conèixer a Konya el 1244 i que va desaparèixer vers 1247. Rumi li dedica el _Dīwān-i Shams-i Tabrīzī_. Dóna nom a la «llum» que il·lumina l'obra sencera i és el mestre que transforma Rumi en poeta (cf. Context).
+
+## [66]l'_esse_ […] el _posse_ […] _nil_
+
+**Tipus:** Variants Textuals
+
+> «l'_esse_ […] el _posse_ […] _nil_»
+
+Els termes llatins (_esse_, _posse_, _nil_, _dictum_, _passim_, _sine qua non_) són probablement afegits de Redhouse per traduir l'abstracció filosòfica de Rumi. No són en el persa. La traducció catalana els conserva, i convindria decidir si cal mantenir-los.
+
+## [67]Bilāl
+
+**Tipus:** Personatges
+
+> «Bilāl»
+
+Bilāl ibn Rabāḥ, afroetíop alliberat, primer almuetzí de l'islam, conegut per la seva bella veu.
+
+## [68]Ismael sota el ganivet del pare
+
+**Tipus:** Intertextualitat
+
+> «Ismael sota el ganivet del pare»
+
+En la tradició islàmica, el fill que Abraham va estar a punt de sacrificar és generalment Ismael (cf. Alcorà 37:100-107, on el fill no és nomenat; la Bíblia, Gn 22, parla d'Isaac). Rumi l'empra com a model d'abandonament total a la voluntat divina.
+
+## [69]Elies va enfonsar la nau a consciència
+
+**Tipus:** Intertextualitat
+
+> «Elies va enfonsar la nau a consciència»
+
+L'episodi correspon a Alcorà 18:60-82, on el servent de Déu (la tradició l'anomena Khiḍr) fa un forat a la nau davant l'estupor de Moisès. Khiḍr s'identifica en moltes tradicions amb Elies, de manera que «Elies» pot ser una lectura de Redhouse. Convé comprovar-ho en la seva edició.
+
+## [76]Sanāʼī
+
+**Tipus:** Personatges
+
+> «Sanāʼī»
+
+Sanāʾī de Ghazna (m. c. 1131), poeta del _Hadīqat al-ḥaqīqa_ («El jardí tancat de la veritat»), model del poema místic en _masnavi_. És l'anomenat «savi de l'antiga Gazna» (cf. Context).
+
+## [77]la síncope, no la sintaxi
+
+**Tipus:** Terminologia
+
+> «la síncope, no la sintaxi»
+
+Joc de paraules de Rumi entre _naḥw_ («sintaxi», gramàtica) i _maḥw_ («esborrament», extinció, equivalent a l'aniquilament del jo, _fanāʾ_). La conversa del barquer mostra que el saber gramatical no salva en la prova. Redhouse sacrifica el joc fònic.
+
+## [80]Musaylima
+
+**Tipus:** Personatges
+
+> «Musaylima»
+
+Musaylima ibn Ḥabīb, pretès profeta de la tribu dels Banū Ḥanīfa (Yamāma), contemporani de Mahoma. Va morir el 632 en la guerra de l'apostasia. Els heresiògrafs musulmans el posen com el fals profeta per excel·lència, i en aquest passatge és l'impostor oposat al veritable.
+
+## [97]el gran Husam al-Din
+
+**Tipus:** Personatges
+
+> «el gran Husam al-Din»
+
+Husam al-Dīn Chalabi (m. 1284), deixeble de Rumi i amanuense del _Masnavi_. El poeta l'invoca sovint com a dedicatari i inspirador. Cf. nota 7.
+
+## [100]El Lleó de Déu, Alí
+
+**Tipus:** Personatges
+
+> «El Lleó de Déu, Alí»
+
+ʿAlī ibn Abī Ṭālib (m. 661), cosí i gendre de Mahoma, quart califa. El títol _Asad Allāh_ («Lleó de Déu») evoca la seva valentia. Va ser figura fonamental de la cadena espiritual del sufisme, per això Rumi li atribueix sentències.
+
+## [121]Un altre rei jueu, perseguidor dels cristians
+
+**Tipus:** Context Històric
+
+> «Un altre rei jueu, perseguidor dels cristians»
+
+Els exegetes relacionen l'episodi de la fossa de foc amb la persecució dels cristians de Najran (c. 523) pel rei himiarita Dhū Nuwās, convertit al judaisme. El _Masnavi_ no el nomena. L'episodi reelabora un cas històric concret, i el relat és de caràcter polèmic i exemplar.
+
+## [123]Abu-Jahl
+
+**Tipus:** Personatges
+
+> «Abu-Jahl»
+
+ʿAmr ibn Hishām, cap dels Quraysh i adversari de Mahoma, mort a Badr (624). El sobrenom _Abū Jahl_ («pare de la ignorància») li ve dels musulmans; abans era _Abū l-Ḥakam_ («pare de la saviesa»). Per a Rumi és l'emblema de l'intel·lecte sense l'ànima.
+
+## [136]El llibre de Kalila i Dimna
+
+**Tipus:** Intertextualitat
+
+> «El llibre de Kalila i Dimna»
+
+Col·lecció de faules animals que deriva del _Panchatantra_ sànscrit, via una versió pahlavi, i que va fer cèlebre en àrab Ibn al-Muqaffaʿ (m. c. 757). La història del lleó i la llebre en té un paral·lel directe, i Rumi la transforma en lliçó sobre el lliure albir i l'ego.
+
+## [163]la puput
+
+**Tipus:** Intertextualitat
+
+> «la puput»
+
+Cf. Alcorà 27:20-28: la puput (_hudhud_) és l'ocell de Salomó que informa de la reina de Saba. La tradició li atribuïa la capacitat de veure l'aigua sota terra, que és el que la puput afirma aquí.
+
+## [176]Fakhru-''d-Dīn
+
+**Tipus:** Personatges
+
+> «Fakhru-''d-Dīn»
+
+Fakhr al-Dīn al-Rāzī (1149-1209), teòleg i filòsof asharita, símbol del racionalisme escolàstic que Rumi critica. El seu llibre era llegit a les madrasses de l'època de Rumi.
+
+## [185]Un ambaixador del Cèsar va arribar davant d'Omar
+
+**Tipus:** Context Històric
+
+> «Un ambaixador del Cèsar va arribar davant d'Omar»
+
+Anècdota llegendària, molt difosa en la literatura sufí, sobre la senzillesa d'Umar a Medina. El «Cèsar» és l'emperador romà d'Orient (Rūm), amb qui el califat va tenir relacions diplomàtiques i bèl·liques.
+
+## [246]la veu d'Israfil
+
+**Tipus:** Intertextualitat
+
+> «la veu d'Israfil»
+
+Isrāfīl és l'arcàngel que farà sonar la trompeta de la resurrecció (cf. Alcorà 39:68). A la tradició sufí, els sants són els «Isrāfīl» del present perquè desperten els cors morts.
+
+## [278]Un pal de fusta de casa seva, al retir de Mustafà,...
+
+**Tipus:** Context Cultural
+
+> «Un pal de fusta de casa seva, al retir de Mustafà, va deixar anar un sanglot de dolor»
+
+És el tronc de palmera de la mesquita de Medina (_al-ustuwāna al-ḥannāna_), sobre el qual Mahoma s'havia repenjat abans que s'instal·lés el _minbar_. La tradició diu que va gemegar en veure-se abandonat.
+
+## [281]Hàtim Tai
+
+**Tipus:** Personatges
+
+> «Hàtim Tai»
+
+Ḥātim al-Ṭāʾī, poeta àrab preislàmic (m. c. 578), símbol de la generositat en la literatura àrab i persa.
+
+## [301]El camell del profeta Sàlih
+
+**Tipus:** Intertextualitat
+
+> «El camell del profeta Sàlih»
+
+Cf. Alcorà 7:73-79 i 11:61-68: el poble de Thamūd mata la camella enviada com a senyal i és destruït. La detallada seqüència dels tres colors dels rostres és tradició exegètica.
+
+## [310]la ciutat de Bagdad
+
+**Tipus:** Context Històric
+
+> «la ciutat de Bagdad»
+
+Hi ha un anacronisme: Bagdad va ser fundada el 762, i Umar és de Medina, mig segle abans. Rumi empra «califa» i «Bagdad» de forma genèrica. Quan va escriure, la ciutat havia estat saquejada pels mongols (1258) i el califat abbàssida havia caigut (cf. Context històric).
+
+## [330]Un perdonavides de Qazvín va anar a trobar un arti...
+
+**Tipus:** Context Cultural
+
+> «Un perdonavides de Qazvín va anar a trobar un artista per fer-se gravar a la pell un dibuix»
+
+El tatuatge amb agulla i tinta d'índigo era practicat a Pèrsia. Qazvín, ciutat de l'Iran nord-occidental, en tenia fama. El lleó (signe de Leo) és motiu heràldic i astrològic persa; l'anècdota defensa la paciència davant els mestres.
