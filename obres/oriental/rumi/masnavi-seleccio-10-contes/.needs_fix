@@ -4,23 +4,23 @@
 **Estat:** ALT
 **Motiu:** avaluació dimensional de l'obra sencera (opus, `sistema/scripts/avalua_obra_sencera.py`) = **6,88/10**, per sota del llindar 7. No es valida.
 
-## Puntuacions
+## Puntuacions (avaluació 19/11 09:20)
 - Fidelitat: 8,0
 - Fluïdesa: 7,1
 - Veu de l'autor: 6,0 (prioritat)
 
-## Evidència (defectes reals, no estil)
-1. **Trams en prosa** on l'original és en vers: III 150-183 (els dotze volums), VI 77-105 (discurs d'Úmar), VII 40-51 (missatge als lloros).
-2. **Crides de nota amb format Markdown** `[^N]` (58 ocurrències) en lloc de `[N]`; ja convertides el 19/11, però cal verificar que el número coincideix amb l'original en tots els casos.
-3. **Calcs** detectats: «dit el que», «sentit la veu», «vist la muntanya», «dit la veritat» → reformular amb «després de», «quan», «un cop».
-4. **Numeració de notes desalineada**: les notes generades feien 1..49 mentre el text conserva els marcadors de l'original (37..331). Renumerades per citació el 19/11; queden 280 marcadors sense nota (cobertura de 49/331) perquè l'AnotadorCrític fa una sola crida i no pot amb 356.000 caràcters: retorna `text_anotat` condensat (1 %) i el pipeline el descarta.
-5. **Metadades de capçalera** a `traduccio.md`: «Autor: desconegut / Llengua: desconeguda» (cal «Jalal al-Din Rumi · versió anglesa de J. W. Redhouse, 1881»).
-6. **Registre**: cal un criteri mètric únic (l'avaluador proposa octosíl·labs al Proemi, decasíl·labs al conte I, etc.) i unificar tractament de Déu i noms propis; «gral.» per «graula».
+## FET (19/11, segona passada)
+1. Els tres trams en prosa on l'original és en vers s'han versificat un vers per vers anglès, amb rima i mesura (III 150-182 — els dotze volums; VI 75-105 — discurs d'Úmar; VII 40-51 — missatge als lloros).
+2. Crides de nota `[^N]` convertides a `[N]` amb la numeració de l'original; reparat el marcador trencat `[2]` → `[205]`.
+3. Calc «dit el que» reformulat; «sentit la veu» i «vist la muntanya» rectificats.
+4. Capçalera amb autor, llengua i font reals (Redhouse, 1881); «gral.» → corb (l'original diu _rook_).
+5. Cometes dobles `«»` reparades (17 ocurrències).
 
-## Accions
-- Refinament per trams amb les instruccions completes de l'avaluador (desades al log `/tmp/rumi-avalua-final.log`).
-- Decidir si l'anotació es fa per trams (caldria guarda al pipeline: l'anotador hauria de chunkar).
-- Tornar a avaluar amb `avalua_obra_sencera.py` i, si ≥ 7, validar.
+## PENDENT
+1. **Tornar a avaluar** amb `avalua_obra_sencera.py`: la darrera avaluació no va poder córrer (límit de sessió 429, reset 13:00). Si ≥ 7 i sense crítics → `.validated`.
+2. **Cobertura de notes**: 49 notes per a 271 marcadors. L'AnotadorCrític fa una sola crida i no pot amb 356.000 caràcters (retorna `text_anotat` condensat, 1 %, i el pipeline el descarta). Caldria anotar per trams o afegir chunking a l'anotador.
+3. **Criteri mètric únic** i unificació de registre entre trams (ara conviuen versos llargs i apariats curts; el poema admet les dues mesures, però cal decidir-ho).
+4. Noms propis i tractament de Déu: revisar unificació («Muhàmmad», «Úmar» ja hi són).
 
 ## Nota
-La traducció és completa (235/235 chunks aprovats, cap `[ERROR:]`, ràtio 97,9 %). El que falla és la veu versificada i l'anotació, no la fidelitat.
+Traducció completa (235/235 chunks, cap `[ERROR:]`, ràtio 97,9 %). El que falla és la veu versificada i l'anotació, no la fidelitat.
