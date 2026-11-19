@@ -1,0 +1,40 @@
+obra:
+  titol: "Himnes a la Nit"
+  titol_original: "Hymnen an die Nacht"
+  autor: "Novalis"
+  autor_original: "Novalis (Georg Friedrich Philipp von Hardenberg)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1800
+  any_traduccio: 2026
+  llengua_original: "alemany"
+  categoria: "poesia"
+  genere: "poesia"
+  descripcio: >
+    Sis himnes en prosa poètica i vers lliure, escrits per Novalis entre 1799
+    i 1800 després de la mort de la seva promesa Sophie von Kühn, i publicats
+    al darrer número de l'Athenäum dels germans Schlegel. El jo poètic abandona
+    la llum del dia —el regne de la vigília, de la mesura i de la ciència— i
+    davalla cap a la nit, que és alhora dol, recés i revelació: la nit obre els
+    ulls interiors, consagra l'amor més enllà de la mort i culmina en la visió
+    de Crist i en l'anhel de la pàtria celestial. Amb aquest text, central en el
+    primer romanticisme alemany, Novalis converteix el dol íntim en mite i
+    funda una poètica de la interioritat que influirà en tot el segle XIX.
+  temes:
+    - nit i llum
+    - dol i transfiguració de l'estimada
+    - anhel de mort i de redempció
+    - cristianisme i romanticisme
+  simbol_portada: "poppy flower under a starry night"
+  font_original:
+    - url: "http://www.zeno.org/Literatur/M/Novalis/Gedichte/Hymnen+an+die+Nacht"
+      descripcio: "Text complet en alemany — Zeno.org, Novalis: Schriften (Werke Friedrich von Hardenbergs, Band 1) i primera edició a l'Athenäum, Berlin, 1800"
+seccions: 6
+estadistiques:
+  paraules_original: 3185
+  paraules_traduccio: 3647
+  notes: 34
+  termes_glossari: 10
+revisio:
+  estat: "revisat"
+  qualitat: 7.5
+  data_revisio: "2026-11-19"

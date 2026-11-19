@@ -1,0 +1,58 @@
+{
+  "sessio_id": "novalis-himnes-a-la-nit-2026-11-19",
+  "obra": {
+    "autor": "Novalis",
+    "titol": "Himnes a la Nit",
+    "llengua": "alemany"
+  },
+  "timestamps": {
+    "inici": "2026-11-19T18:03:15.501340",
+    "ultima_activitat": "2026-11-19T18:47:02.455932"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 11,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "5b93325e7578",
+      "74978f15964a",
+      "7f0624419d41",
+      "151a613c51e7",
+      "2a9687d66228",
+      "eac39c12910a",
+      "d72db6b173ed",
+      "00359ba44b07",
+      "2d081805926b",
+      "19245d8d8cf5",
+      "f555383423bf"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.45,
+    "temps_total_min": 43.78
+  },
+  "errors": [],
+  "warnings": []
+}

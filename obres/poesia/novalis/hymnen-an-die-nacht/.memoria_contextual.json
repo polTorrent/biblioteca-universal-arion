@@ -1,0 +1,276 @@
+{
+  "traduccions": {
+    "licht": {
+      "original": "Licht",
+      "traduccio": "llum",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nacht": {
+      "original": "Nacht",
+      "traduccio": "nit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gemuth (grafia moderna: gemut)": {
+      "original": "Gemüth (grafia moderna: Gemüt)",
+      "traduccio": "ànim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "seele": {
+      "original": "Seele",
+      "traduccio": "ànima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sinnbegabte": {
+      "original": "Sinnbegabte",
+      "traduccio": "dotat de sentits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "allgegenwart": {
+      "original": "Allgegenwart",
+      "traduccio": "omnipresència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ahndung / ahndungsvoll / ahnden": {
+      "original": "Ahndung / ahndungsvoll / ahnden",
+      "traduccio": "pressentiment / ple de pressentiment / pressentir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "wehmuth (grafia moderna: wehmut)": {
+      "original": "Wehmuth (grafia moderna: Wehmut)",
+      "traduccio": "melangia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "zeitlos und raumlos": {
+      "original": "zeitlos und raumlos",
+      "traduccio": "sense temps i sense espai",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fremdling": {
+      "original": "Fremdling",
+      "traduccio": "foraster",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "wollust": {
+      "original": "Wollust",
+      "traduccio": "voluptat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "thoren (grafia moderna: toren)": {
+      "original": "Thoren (grafia moderna: Toren)",
+      "traduccio": "insensats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "geisterglut": {
+      "original": "Geisterglut",
+      "traduccio": "ardor dels esperits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "konig der irdischen natur": {
+      "original": "König der irdischen Natur",
+      "traduccio": "rei de la natura terrenal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "reiche der welt": {
+      "original": "Reiche der Welt",
+      "traduccio": "regnes del món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bundnisse": {
+      "original": "Bündnisse",
+      "traduccio": "aliances",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "herrschaft": {
+      "original": "Herrschaft",
+      "traduccio": "domini",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "weltkoniginn (grafia moderna: weltkonigin)": {
+      "original": "Weltköniginn (grafia moderna: Weltkönigin)",
+      "traduccio": "reina del món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heere": {
+      "original": "Heere",
+      "traduccio": "estols",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mohn": {
+      "original": "Mohn",
+      "traduccio": "cascall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "balsam": {
+      "original": "Balsam",
+      "traduccio": "bàlsam",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gezelte": {
+      "original": "Gezelte",
+      "traduccio": "pavellons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "thautropfen (grafia moderna: tautropfen)": {
+      "original": "Thautropfen (grafia moderna: Tautropfen)",
+      "traduccio": "gotes de rosada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sayten (grafia moderna: saiten)": {
+      "original": "Sayten (grafia moderna: Saiten)",
+      "traduccio": "cordes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mantel": {
+      "original": "Mantel",
+      "traduccio": "mantell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tagewerk / geschaftigkeit": {
+      "original": "Tagewerk / Geschäftigkeit",
+      "traduccio": "tasca diària / afany",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "trauben": {
+      "original": "Trauben",
+      "traduccio": "raïms",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "des mandelbaums wunderol": {
+      "original": "des Mandelbaums Wunderöl",
+      "traduccio": "oli meravellós de l'ametller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gruft": {
+      "original": "Gruft",
+      "traduccio": "cripta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brautnacht": {
+      "original": "Brautnacht",
+      "traduccio": "nit de noces",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "opfer": {
+      "original": "Opfer",
+      "traduccio": "sacrifici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "der nacht geweihte": {
+      "original": "der Nacht Geweihte",
+      "traduccio": "els consagrats a la nit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "schlaf (heiliger schlaf)": {
+      "original": "Schlaf (Heiliger Schlaf)",
+      "traduccio": "son (sant son)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "selige / selig": {
+      "original": "Selige / selig",
+      "traduccio": "benaurats / benaurat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "allmacht": {
+      "original": "Allmacht",
+      "traduccio": "omnipotència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Georg Philipp Friedrich Freiherr von Hardenberg, conegut amb el pseudònim de Novalis (2 de maig de 1772 - 25 de març de 1801), Oberwiederstedt, comtat de Mansfeld (avui Saxònia-Anhalt, Alemanya). Va morir a Weißenfels.. Va néixer en una família de la petita noblesa saxona de tradició pietista (Herrnhuter). Va estudiar dret a Jena, Leipzig i Wittenberg, i mineralogia a la Bergakademie de Freiberg, on va ser deixeble d'Abraham Gottlob Werner. Va treballar com a funcionari de les salines de Weißenfels. La mort de la seva promesa Sophie von Kühn el 1797, quan ella tenia quinze anys, va marcar decisivament la seva obra. Va morir de tuberculosi als 28 anys, poc després de prometre's amb Julie von Charpentier.",
+    "context_historic": "Primer Romanticisme alemany (Frühromantik), anomenat també Romanticisme de Jena, entre 1795 i 1801 aproximadament. Era un moment d'impacte de la Revolució Francesa i de les guerres revolucionàries, amb el Sacre Imperi Romanogermànic en descomposició. Culturalment l'època va ser marcada per l'idealisme postkantià (Fichte, Schelling), pel classicisme de Weimar (Goethe, Schiller) i pel cercle de Jena: August Wilhelm i Friedrich Schlegel, Caroline Schlegel, Dorothea Veit, Ludwig Tieck i Schleiermacher. El cercle publicava la revista Athenaeum (1798-1800).",
+    "context_obra": "Hymnen an die Nacht (Entre 1799 i principis de 1800. Es va publicar a l'Athenaeum, vol. III, segon fascicle, l'agost de 1800. Existeix una versió manuscrita anterior, en part versificada, i la versió impresa a l'Athenaeum, majoritàriament en prosa rítmica. La mostra correspon a la versió de l'Athenaeum. La datació exacta del manuscrit és incerta.) - Poesia lírica: cicle d'himnes en prosa poètica (prosa rítmica) i vers. L'obra neix del dol per Sophie von Kühn (1782-1797), morta el 19 de març de 1797. L'experiència clau, de tipus visionari, la va viure davant la tomba de Sophie a Grüningen el 13 de maig de 1797; la va registrar al seu diari i es reelabora al tercer himne. L'obra no té una dedicatòria explícita, però l'estimada morta és la figura central, sense que se'n digui el nom. La mort del seu germà Erasmus (abril de 1797) també forma part del context. L'obra es va publicar al darrer número de l'Athenaeum per iniciativa del cercle de Jena, sobretot de Friedrich Schlegel.",
+    "influencies": [
+      "Johann Gottlieb Fichte (Wissenschaftslehre, estudiada intensament el 1795-1796: Fichte-Studien)",
+      "Friedrich Schlegel i el cercle de l'Athenaeum",
+      "Friedrich Schiller (professor seu a Jena; el cinquè himne dialoga amb 'Die Götter Griechenlands')",
+      "Goethe (Wilhelm Meisters Lehrjahre, amb el qual polemitza a Heinrich von Ofterdingen)",
+      "Jakob Böhme i la mística alemanya (lectures intensificades el 1800)",
+      "Pietisme moravià dels Germans de Herrnhut (Zinzendorf)",
+      "Frans Hemsterhuis (neoplatonisme)",
+      "Friedrich Schleiermacher (Über die Religion, 1799)",
+      "Plotí i la tradició neoplatònica",
+      "Edward Young (Night Thoughts), com a antecedent de la poesia nocturna i sepulcral (influència discutida)"
+    ],
+    "temes_principals": [
+      "La nit com a revelació, intimitat i infinit, per oposició al dia i la llum terrenals",
+      "La mort com a pas cap a una vida superior i com a reunió amb l'estimada",
+      "L'amor transfigurat i la mediació de l'estimada (Sophie) com a figura de la saviesa i del diví",
+      "La història de les religions: del món dels déus grecs al cristianisme. Crist és el vencedor de la mort (cinquè himne)",
+      "L'anhel (Sehnsucht) de retorn a la pàtria celestial"
+    ]
+  },
+  "notes_pendents": []
+}
