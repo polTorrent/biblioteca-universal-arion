@@ -1,0 +1,343 @@
+termes:
+# Glossari de les Faules d'Èsop (Fedre)
+# Termes llatins de la traducció, amb la seva equivalència catalana
+
+  - id: "fabula-fabella"
+    llati: "fabula / fabella"
+    transliteracio: "fabula / fabella"
+    traduccio: "faula / fauleta"
+    definicio: >
+      Mot bàsic del gènere: «faula»; el diminutiu fabella té matís de composició breu i modesta.
+       Fedre en fa el marc de tota l'obra.
+    usos: [6]
+
+  - id: "versus-senarius"
+    llati: "versus senarius"
+    transliteracio: "versus senarius"
+    traduccio: "senari iàmbic"
+    definicio: >
+      Senari iàmbic: vers de sis peus iàmbics, metre del diàleg dramàtic llatí. Fedre se serveix
+       d'aquest metre per donar a la faula dignitat poètica.
+
+  - id: "auctor"
+    llati: "auctor"
+    transliteracio: "auctor"
+    traduccio: "autor, inventor"
+    definicio: >
+      «Autor» en el sentit d'inventor o garant de la matèria; el terme subratlla la doble funció
+       de qui troba el tema i de qui el posa per escrit.
+    usos: [2]
+
+  - id: "dos"
+    llati: "dos"
+    transliteracio: "dos"
+    traduccio: "mèrit, dot"
+    definicio: >
+      ‘Dot’ i, per extensió metafòrica, ‘mèrit’ o qualitat d'una cosa; al pròleg, el doble mèrit
+       del llibre.
+    usos: [4]
+
+  - id: "prudens-consilium"
+    llati: "prudens consilium"
+    transliteracio: "prudens consilium"
+    traduccio: "consell assenyat"
+    definicio: >
+      El seny pràctic, el consell assenyat: la segona de les dues finalitats de la faula, juntam
+      ent amb el riure.
+
+  - id: "calumniari"
+    llati: "calumniari"
+    transliteracio: "calumniari"
+    traduccio: "criticar amb mala fe, calumniar"
+    definicio: >
+      Parlar malament amb mala fe, calumniar; designa l'atac de la maledicència contra l'autor.
+    usos: [5]
+
+  - id: "libertus"
+    llati: "libertus"
+    transliteracio: "libertus"
+    traduccio: "llibert"
+    definicio: >
+      Llibert: esclau alliberat. Fedre, llibert d'August, viu la condició de dependència envers 
+      el patró.
+    usos: [1]
+
+  - id: "iurgium"
+    llati: "iurgium"
+    transliteracio: "iurgium"
+    traduccio: "baralla, plet"
+    definicio: >
+      Baralla, disputa, i també plet judicial; mot propi de l'escena del litigi.
+
+  - id: "causa"
+    llati: "causa"
+    transliteracio: "causa"
+    traduccio: "motiu, pretext (o causa judicial)"
+    definicio: >
+      Motiu o pretext, i alhora causa judicial; el doble sentit sosté el joc de la faula del llo
+      p i el gos.
+
+  - id: "latro"
+    llati: "latro"
+    transliteracio: "latro"
+    traduccio: "bandoler, lladre"
+    definicio: >
+      Bandoler, lladre de camins; figura del qui pren per força.
+
+  - id: "nex"
+    llati: "nex"
+    transliteracio: "nex"
+    traduccio: "mort violenta"
+    definicio: >
+      Mort violenta, execució; oposada a la mort natural.
+
+  - id: "veritas"
+    llati: "veritas"
+    transliteracio: "veritas"
+    traduccio: "veritat"
+    definicio: >
+      Veritat; al·legada com a garantia del relat en els pròlegs.
+
+  - id: "male-dicere"
+    llati: "male dicere"
+    transliteracio: "male dicere"
+    traduccio: "parlar malament (de), insultar"
+    definicio: >
+      Parlar malament d'algú, insultar; equivalent col·loquial de calumniari.
+
+  - id: "aequae-leges"
+    llati: "aequae leges"
+    transliteracio: "aequae leges"
+    traduccio: "lleis justes, igualtat davant la llei"
+    definicio: >
+      Lleis iguals per a tothom, igualtat davant la llei; ideal polític invocat contra el poder 
+      arbitrari.
+
+  - id: "libertas"
+    llati: "libertas"
+    transliteracio: "libertas"
+    traduccio: "llibertat"
+    definicio: >
+      Llibertat; tema central de les faules polítiques i del pròleg del llibre III.
+
+  - id: "licentia"
+    llati: "licentia"
+    transliteracio: "licentia"
+    traduccio: "desenfrenament, llicència"
+    definicio: >
+      Llicència, desenfrenament; la llibertat que ultrapassa la mesura.
+
+  - id: "civitas"
+    llati: "civitas"
+    transliteracio: "civitas"
+    traduccio: "ciutat, cos cívic"
+    definicio: >
+      Ciutat com a cos cívic i polític, no sols com a espai urbanitzat.
+
+  - id: "factio-partes"
+    llati: "factio / partes"
+    transliteracio: "factio / partes"
+    traduccio: "facció, bàndols"
+    definicio: >
+      Facció, bàndol polític; el joc de partits que divideix la ciutat.
+
+  - id: "arx"
+    llati: "arx"
+    transliteracio: "arx"
+    traduccio: "ciutadella, acròpoli"
+    definicio: >
+      Ciutadella, acròpolis; el lloc alt que domina i sotmet la ciutat.
+    usos: [7]
+
+  - id: "tyrannus"
+    llati: "tyrannus"
+    transliteracio: "tyrannus"
+    traduccio: "tirà"
+    definicio: >
+      Tirà, el qui exerceix el poder fora de la llei; figura recurrent en les faules sobre el po
+      der.
+    usos: [7]
+
+  - id: "servitus"
+    llati: "servitus"
+    transliteracio: "servitus"
+    traduccio: "servitud"
+    definicio: >
+      Servitud, esclavatge; condició oposada a la llibertat.
+    usos: [21]
+
+  - id: "cives"
+    llati: "cives"
+    transliteracio: "cives"
+    traduccio: "ciutadans"
+    definicio: >
+      Ciutadans; els qui formen el cos polític.
+
+  - id: "mores"
+    llati: "mores"
+    transliteracio: "mores"
+    traduccio: "costums, conducta"
+    definicio: >
+      Costums, conducta, maneres de fer; objecte habitual de la crítica moral.
+
+  - id: "rex"
+    llati: "rex"
+    transliteracio: "rex"
+    traduccio: "rei"
+    definicio: >
+      Rei; el poder monàrquic vist des de la moral de la faula.
+
+  - id: "contumelia"
+    llati: "contumelia"
+    transliteracio: "contumelia"
+    traduccio: "ultratge, escarni"
+    definicio: >
+      Ultratge, escarni, tracte despectiu.
+
+  - id: "superbia"
+    llati: "superbia"
+    transliteracio: "superbia"
+    traduccio: "supèrbia, vanitat"
+    definicio: >
+      Supèrbia, vanitat; el vici del qui es creu superior.
+
+  - id: "bona-aliena"
+    llati: "bona aliena"
+    transliteracio: "bona aliena"
+    traduccio: "béns aliens"
+    definicio: >
+      Béns d'altri; allò que es cobeja o es pren indegudament.
+
+  - id: "nota"
+    llati: "nota"
+    transliteracio: "nota"
+    traduccio: "estigma, nota d'infàmia"
+    definicio: >
+      Nota d'infàmia, estigma; la marca que deshonora.
+
+  - id: "natura"
+    llati: "Natura"
+    transliteracio: "Natura"
+    traduccio: "la Natura"
+    definicio: >
+      La Natura personificada, que reparteix dots i marca límits als vivents.
+
+  - id: "aviditas"
+    llati: "aviditas"
+    transliteracio: "aviditas"
+    traduccio: "cobdícia"
+    definicio: >
+      Cobdícia, afany insaciable de posseir.
+
+  - id: "praeda"
+    llati: "praeda"
+    transliteracio: "praeda"
+    traduccio: "presa, botí"
+    definicio: >
+      Presa, botí; allò que es caça o es roba.
+    usos: [34]
+
+  - id: "societas"
+    llati: "societas"
+    transliteracio: "societas"
+    traduccio: "associació, societat"
+    definicio: >
+      Associació, pacte de societat; la unió d'interessos entre animals.
+
+  - id: "consors"
+    llati: "consors"
+    transliteracio: "consors"
+    traduccio: "copartícip, soci"
+    definicio: >
+      Copartícip, soci en el botí.
+
+  - id: "iniuria"
+    llati: "iniuria"
+    transliteracio: "iniuria"
+    traduccio: "injustícia, greuge"
+    definicio: >
+      Injustícia, greuge, dany fet contra dret.
+
+  - id: "improbitas"
+    llati: "improbitas"
+    transliteracio: "improbitas"
+    traduccio: "malvestat, desvergonyiment"
+    definicio: >
+      Malvestat, desvergonyiment; la conducta del qui no té escrúpols.
+
+  - id: "pater-deorum"
+    llati: "pater deorum"
+    transliteracio: "pater deorum"
+    traduccio: "pare dels déus"
+    definicio: >
+      «Pare dels déus»: apel·latiu de Júpiter.
+
+  - id: "tonans"
+    llati: "Tonans"
+    transliteracio: "Tonans"
+    traduccio: "el Tronador"
+    definicio: >
+      «El Tronador»: epítet poètic de Júpiter.
+
+  - id: "hercle"
+    llati: "hercle"
+    transliteracio: "hercle"
+    traduccio: "per Hèrcules!"
+    definicio: >
+      Interjecció: «per Hèrcules!»; jurament col·loquial.
+
+  - id: "nuptiae-uxorem-ducere"
+    llati: "nuptiae / uxorem ducere"
+    transliteracio: "nuptiae / uxorem ducere"
+    traduccio: "noces / prendre muller"
+    definicio: >
+      Noces, i la locució «prendre muller» (casarse); vocabulari del matrimoni.
+
+  - id: "convicium"
+    llati: "convicium"
+    transliteracio: "convicium"
+    traduccio: "cridòria, esvalot"
+    definicio: >
+      Cridòria, esvalot, crits de la gentada.
+
+  - id: "saltus"
+    llati: "saltus"
+    transliteracio: "saltus"
+    traduccio: "bosc, forest"
+    definicio: >
+      Bosc, boscúria, terreny feréstec; escenari de la caça.
+
+  - id: "laniger"
+    llati: "laniger"
+    transliteracio: "laniger"
+    traduccio: "el llaner, el de la llana"
+    definicio: >
+      «El llaner», el qui porta llana: designació poètica del moltó.
+
+  - id: "hydrus"
+    llati: "hydrus"
+    transliteracio: "hydrus"
+    traduccio: "serp d'aigua"
+    definicio: >
+      Serp d'aigua; animal fabulós de la tradició grega.
+
+  - id: "tigillum"
+    llati: "tigillum"
+    transliteracio: "tigillum"
+    traduccio: "tronquet, biga petita"
+    definicio: >
+      Tronquet, biga petita; la biga de la servitud (tigillum sortis).
+
+  - id: "lympha"
+    llati: "lympha"
+    transliteracio: "lympha"
+    traduccio: "aigua (poètic), aigües clares"
+    definicio: >
+      Aigua, en registre poètic; aigües clares.
+
+  - id: "exemplum"
+    llati: "exemplum"
+    transliteracio: "exemplum"
+    traduccio: "exemple"
+    definicio: >
+      Exemple, cas modèlic que la faula proposa com a ensenyament.

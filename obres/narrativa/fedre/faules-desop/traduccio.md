@@ -7,19 +7,19 @@ Traduït del llatí per Biblioteca Arion
 
 ## Llibre 1
 
-LLIBRE PRIMER DE LES FAULES ESÒPIQUES DE FEDRE, LLIBERT D'AUGUST
+LLIBRE PRIMER DE LES FAULES ESÒPIQUES DE FEDRE, LLIBERT D'AUGUST[^1]
 
 Pròleg
 
-La matèria que Isop, l'autor, va trobar,
+La matèria que Isop, l'autor[^2], va trobar,
 
-jo l'he polida en senaris iàmbics.
+jo l'he polida en senaris iàmbics[^3].
 
-Doble és el mèrit del llibret: fa riure
+Doble és el mèrit del llibret[^4]: fa riure
 
 i alliçona la vida amb consell assenyat.
 
-I si algú en volgués criticar amb mala fe
+I si algú en volgués criticar amb mala fe[^5]
 
 que hi parlin els arbres, i no només les feres,
 
@@ -41,7 +41,7 @@ Respon l'anyell: «Però si jo no havia nascut!»
 «Doncs, per Hèrcules, ton pare va parlar malament de mi»;
 i així l'agafa i l'esquinça amb una mort injusta.
 Aquesta faula s'ha escrit per aquells homes
-que amb pretextos falsos aixafen els innocents.
+que amb pretextos falsos aixafen els innocents.[^6]
 
 II. Les granotes demanen un rei
 
@@ -49,7 +49,7 @@ Quan Atenes floria amb lleis justes,
 una llibertat insolent va trasbalsar la ciutat
 i el desenfrenament va deslligar l'antic fre.
 Aleshores, conjurats els bàndols de les faccions,
-el tirà Pisístrat s'apodera de la ciutadella.
+el tirà Pisístrat s'apodera de la ciutadella[^7].
 Com que els àtics ploraven la trista servitud
 —no perquè ell fos cruel, sinó perquè tota càrrega
 pesa a qui no hi està avesat— i van començar a queixar-se,
@@ -132,7 +132,7 @@ va dir: “Ara, tot sol, ens asseca tots els llacs
 i ens obliga, pobretes, a morir en terra eixuta.
 Què serà de nosaltres si arriba a tenir fills?”»
 
-VII. La guineu i la màscara de tragèdia
+VII. La guineu i la màscara de tragèdia[^8]
 
 Una guineu va veure per atzar una màscara de tragèdia.
 Després de girar-la d'aquí i d'allà un cop i un altre,
@@ -185,7 +185,7 @@ XI. L'ase i el lleó van de cacera
 
 Qui no val res i fa el fatxenda amb paraules
 enganya els qui no el coneixen i fa riure els qui el coneixen.
-Un lleó volia anar de cacera amb un aset per company:
+Un lleó volia anar de cacera amb un aset[^26] per company:
 el va amagar entre la brossa i alhora li va dir
 que espantés les feres amb aquella veu seva tan estranya,
 i ell atraparia les que fugissin. L'orelludet,
@@ -256,7 +256,7 @@ XVI. L'ovella, el cérvol i el llop
 
 Quan un estafador crida gent de mala fe com a fiadors,
 no vol enllestir l'afer, sinó ordir-ne un de mal.
-El cérvol demanava a l'ovella un modi de blat,
+El cérvol demanava a l'ovella un modi de blat[^9],
 amb el llop de fiador. Però ella, que ja temia el parany:
 «El llop té per costum arrabassar i desaparèixer;
 i tu, fugir-me de la vista d'una revolada.
@@ -393,7 +393,7 @@ Aquesta història pot escaure als avars
 i als qui, nascuts humils, volen passar per rics.
 Un gos que desenterrava ossos humans
 va trobar un tresor.
-I com que havia profanat els déus Manes,
+I com que havia profanat els déus Manes[^10],
 aquests li van infondre la cobdícia de riqueses
 perquè expiés l'ofensa feta a allò sagrat.
 Així, mentre vigilava l'or oblidant-se de menjar,
@@ -480,7 +480,7 @@ Jo, per la meva part, seguiré amb tota cura el costum del vell.
 Però si em ve de gust intercalar-hi alguna cosa,
 perquè la varietat del que dic agradi,
 voldria, lector, que t'ho prenguessis de bon grat,
-amb una condició: que la brevetat t'ho compensi.
+amb una condició: que la brevetat t'ho compensi[^11].
 I, per no allargar-me lloant-la,
 escolta per què cal dir no als cobdiciosos
 i oferir als moderats fins i tot allò que no han demanat.
@@ -558,7 +558,7 @@ d'aquí ho pot aprendre la credulitat ximple.
 
 V. Tiberi Cèsar i l'esclau de l'atri
 
-Hi ha a Roma una mena de gent bellugadissa
+Hi ha a Roma una mena de gent bellugadissa[^12]
 que corre amunt i avall, enfeinada en l'oci,
 que panteixa per no res i, fent molt, no fa res,
 feixuga per a si mateixa i odiosíssima per als altres.
@@ -566,11 +566,11 @@ Si és que puc, la vull esmenar
 amb una fauleta verídica: val la pena parar-hi atenció.
 
 Tiberi Cèsar, de camí cap a Nàpols,
-va arribar a la seva vila de Misè,
+va arribar a la seva vila de Misè[^13],
 que la mà de Lucul·le va alçar al cim de la muntanya
 i que mira de cara el mar de Sicília i, d'esquena, el Tirrè.
-Entre els esclaus de l'atri, tots ben cenyits,
-n'hi havia un que duia la túnica de lli de Pelúsion
+Entre els esclaus de l'atri[^14], tots ben cenyits,
+n'hi havia un que duia la túnica de lli de Pelúsion[^15]
 ajustada a les espatlles, amb els serrells penjant.
 Mentre l'amo es passejava pels jardins verds,
 es va posar a ruixar amb un poalet de fusta
@@ -582,7 +582,7 @@ El Cèsar va reconèixer l'home i va entendre la jugada.
 tot eixerit, content d'una propina segura.
 Llavors el príncep, amb tota la seva majestat, va fer aquesta broma:
 «No n'has tret gran cosa: has perdut el temps.
-Les bufetades, a casa meva, es venen molt més cares.» [^1]
+Les bufetades, a casa meva, es venen molt més cares.[^16]» 
 
 VI. L'àguila i la cornella
 
@@ -656,7 +656,7 @@ que, en les seves coses, l'amo és qui hi veu més.
 
 IX. L'autor
 
-Els atenesos van alçar una estàtua al geni d'Èsop:
+Els atenesos van alçar una estàtua al geni d'Èsop[^17]:
 van posar un esclau sobre un pedestal etern
 perquè tothom sabés que el camí de l'honor és obert
 i que la glòria no es dona al llinatge, sinó al mèrit.
@@ -683,7 +683,7 @@ LLIBRE TERCER DE LES FAULES ESÒPIQUES DE FEDRE, LLIBERT D'AUGUST
 Pròleg
 
 Si tens ganes de llegir els llibrets de Fedre,
-cal que et deslliuris, Èutic, dels afers,
+cal que et deslliuris, Èutic[^18], dels afers,
 perquè un esperit lliure senti la força del poema.
 «Però», dius, «el teu talent no val tant
 com perquè els meus deures en perdin ni un instant.»
@@ -698,7 +698,7 @@ de distendre l'esperit, de donar repòs al cos
 per complir amb més vigor la tasca de cada dia?
 Has de canviar de propòsit i de manera de viure
 si penses travessar el llindar de les Muses.
-Jo, a qui la mare va infantar al cim de Pièria,
+Jo, a qui la mare va infantar al cim de Pièria[^19],
 allà on la santa Mnemòsine, fecunda nou vegades,
 va donar a Júpiter Tonant el cor de les arts;
 jo, que vaig néixer gairebé dins l'escola mateixa,
@@ -708,21 +708,21 @@ tot i així em reben amb desdeny en el seu cercle.
 Què creus que li passarà a qui mira d'amuntegar
 grans riqueses a força de vetlles,
 i posa el dolç guany per davant del treball savi?
-Però ara, «passi el que passi», com va dir Sinó
+Però ara, «passi el que passi[^20]», com va dir Sinó
 quan el van dur davant del rei de Dardània,
 escriuré amb l'estil d'Èsop un tercer llibre
 i el dedicaré al teu honor i als teus mèrits.
 Si el llegeixes, me n'alegraré; i si no,
 almenys la posteritat tindrà amb què delectar-se.
 Ara explicaré breument per què es va inventar
-el gènere de les faules. La servitud sotmesa,
+el gènere de les faules. La servitud sotmesa[^21],
 com que no gosava dir el que volia,
 va traslladar a les fauletes els seus propis sentiments
 i va esquivar la calúmnia amb bromes inventades.
 Jo, d'aquell corriol, n'he fet un camí,
 i n'he imaginat més de les que ell ens va deixar,
 triant-ne algunes per a la meva desgràcia.
-I si l'acusador no hagués estat Sejà,
+I si l'acusador no hagués estat Sejà[^22],
 si el testimoni i el jutge haguessin estat uns altres,
 confessaria que em mereixo tants mals
 i no alleujaria el dolor amb aquests remeis.
@@ -733,14 +733,14 @@ a aquest, amb tot, li demano que em disculpi.
 Perquè no tinc la intenció d'assenyalar ningú en concret,
 sinó de mostrar la vida mateixa i els costums dels homes.
 Potser algú dirà que he promès una empresa feixuga.
-Si el frigi Èsop, si l'escita Anacarsis van poder
+Si el frigi Èsop, si l'escita Anacarsis[^23] van poder
 guanyar-se una fama eterna amb el seu talent,
 jo, que soc més a prop de la Grècia lletrada,
 per què, adormit en la mandra, hauria de deixar perdre la glòria de la meva pàtria,
 quan el poble traci compta déus entre els seus autors,
 quan Apol·lo és pare de Linos, i una Musa ho és d'Orfeu,
 que amb el cant movia les pedres i domava les feres
-i aturava l'ímpetu de l'Hebre amb un dolç encís?
+i aturava l'ímpetu de l'Hebre[^24] amb un dolç encís?
 Fora d'aquí, doncs, Enveja; no gemeguis en va,
 ara que ja se'm concedirà la glòria deguda.
 T'he convençut de llegir? Et demano
@@ -785,7 +785,7 @@ per més encertat que un endeví, però no se'n diu el perquè;
 la meva fauleta l'explicarà ara per primer cop.
 A un home que tenia bestiar, les ovelles li van parir
 anyells amb cap humà. Espantat pel prodigi,
-va córrer tot afligit a consultar els endevins.
+va córrer tot afligit a consultar els endevins[^25].
 Un li va respondre que el presagi apuntava al cap de l'amo
 i que calia desviar el perill amb una víctima.
 Un altre li va assegurar que la seva dona era adúltera
@@ -869,10 +869,10 @@ VIII. La germana al germà
 
 Fes cas d'aquest consell: examina't sovint.
 
-Un home tenia una filla lletgíssima i un fill d'una bellesa extraordinària. Un dia, jugant com fan les criatures, tots dos es van mirar per casualitat en un mirall que havien deixat a la cadira de la mare. Ell presumeix de bonic, i ella s'enfada. No suporta les fanfarronades del germà i s'ho pren tot (què altra cosa podia fer?) com un ultratge. Corre, doncs, a trobar el pare per tornar-li la pulla al germà i, plena de rancúnia, acusa el noi: ell, que ha nascut home, ha tocat una cosa de dones! El pare els abraça tots dos, els fa petons, reparteix entre l'un i l'altra la seva dolça tendresa, i diu:
+Un home tenia una filla lletgíssima i un fill d'una bellesa extraordinària. Un dia, jugant com fan les criatures, tots dos es van mirar per casualitat en un mirall[^27] que havien deixat a la cadira de la mare. Ell presumeix de bonic, i ella s'enfada. No suporta les fanfarronades del germà i s'ho pren tot (què altra cosa podia fer?) com un ultratge. Corre, doncs, a trobar el pare per tornar-li la pulla al germà i, plena de rancúnia, acusa el noi: ell, que ha nascut home, ha tocat una cosa de dones! El pare els abraça tots dos, els fa petons, reparteix entre l'un i l'altra la seva dolça tendresa, i diu:
 «Vull que us mireu al mirall cada dia. Tu, perquè no espatllis la bellesa amb els mals del vici; tu, perquè compensis aquesta cara amb bons costums.»
 
-IX. Sòcrates als amics
+IX. Sòcrates[^28] als amics
 
 El nom d'amic és corrent, però la lleialtat és rara.
 
@@ -892,7 +892,7 @@ Encès per la falsa acusació contra la seva dona, el marit va fingir un viatge 
 
 Quan van portar el llum, va veure alhora el fill i, al seu costat, l'esposa casta adormida, que en el primer son no havia sentit res. Llavors el pare es va fer justícia a si mateix: es va llançar sobre l'espasa que la credulitat havia desembeinat.
 
-Els acusadors van denunciar la dona i la van arrossegar fins a Roma, davant els centumvirs. Una sospita malintencionada aclaparava la innocent, perquè ara era ella qui posseïa els béns. Els advocats es van mantenir ferms en la defensa de la dona sense culpa. Aleshores els jutges van demanar al diví August que els ajudés a complir el seu jurament, perquè la confusió del cas els havia deixat desorientats. Ell va esvair les tenebres de la calúmnia, va trobar la font segura de la veritat i va dir:
+Els acusadors van denunciar la dona i la van arrossegar fins a Roma, davant els centumvirs[^29]. Una sospita malintencionada aclaparava la innocent, perquè ara era ella qui posseïa els béns. Els advocats es van mantenir ferms en la defensa de la dona sense culpa. Aleshores els jutges van demanar al diví August[^30] que els ajudés a complir el seu jurament, perquè la confusió del cas els havia deixat desorientats. Ell va esvair les tenebres de la calúmnia, va trobar la font segura de la veritat i va dir:
 «Que pagui la pena el llibert, que és la causa del mal. Aquesta dona, privada alhora del fill i del marit, mereix més compassió que condemna. Si el pare de família hagués examinat a fons les acusacions, si hagués destriat amb cura la mentida, no hauria arrasat de soca-rel la seva casa amb un crim funest.»
 
 Que l'orella no menyspreï res, però que no s'ho cregui tot de seguida. Perquè pequen fins i tot aquells de qui menys t'ho pensaries, i els qui no pequen són víctimes de l'engany. Això també pot ensenyar als senzills a no jutjar res segons l'opinió d'un altre. Perquè l'ambició dels mortals, sempre enfrontada, es decanta segons les simpaties o els odis de cadascú. Fia't només d'aquell que hagis conegut tu mateix.
@@ -905,7 +905,7 @@ Un eunuc pledejava amb un home indigne
 que, a més de paraules obscenes i d'insults insolents,
 li va retreure la mutilació del cos.
 «Mira», va dir, «només per això estic en desavantatge:
-perquè em falten els testimonis de la meva integritat.
+perquè em falten els testimonis de la meva integritat[^31].
 Però, neci, per què culpes la Fortuna?
 Només és vergonyós per a un home allò que ha merescut patir.»
 
@@ -947,7 +947,7 @@ va veure Isop jugant a nous. Es va aturar
 i se'n va riure com si fos un ximple.
 El vell, que era més aviat de riure's dels altres
 que no pas de deixar que se'n riguessin, se'n va adonar de seguida
-i va deixar un arc destibat al mig del camí.
+i va deixar un arc destibat[^32] al mig del camí.
 «Ei, savi», li va dir, «a veure si saps què vol dir això que he fet.»
 La gent hi acudeix. L'altre s'hi trenca el cap una bona estona,
 i no hi ha manera que entengui on és la clau de l'enigma.
@@ -1008,7 +1008,7 @@ XVII. Els arbres sota la tutela dels déus
 Antigament, els déus van triar quins arbres
 volien tenir sota la seva tutela.
 Júpiter triò el roure; Venus, la murtra; Febus, el llorer;
-Cíbele, el pi; i Hèrcules, l'alt pollancre.
+Cíbele, el pi; i Hèrcules, l'alt pollancre.[^33]
 Minerva, estranyada que en triessin d'estèrils,
 en va demanar el motiu, i Júpiter li ho explicà:
 «Perquè no sembli que venem l'honor a canvi del fruit.»
@@ -1032,7 +1032,7 @@ i desplegues una cua enjoiada de plomes pintades.»
 «De què em serveix», va dir, «una bellesa muda, si en el cant em vencen?»
 «Per voluntat dels fats, cadascun de vosaltres té la seva part:
 a tu, la bellesa; a l'àguila, la força; al rossinyol, el cant;
-al corb, l'auguri; a la cornella, els presagis de l'esquerra;
+al corb, l'auguri; a la cornella, els presagis de l'esquerra[^34];
 i cadascú està content amb els seus dons.
 No ambicionis allò que no se t'ha concedit,
 no fos cas que l'esperança, burlada, acabi en queixa.»
@@ -1047,7 +1047,7 @@ Llavors, com que fent voltes el trajecte se li havia fet llarg,
 va escurçar el camí: va tornar tot dret pel fòrum.
 I un xerraire de la gentada li va dir:
 «Èsop, què hi fas tu, amb un llum, en ple migdia?»
-«Busco un home», va dir. I se'n va anar a correcuita cap a casa.
+«Busco un home[^35]», va dir. I se'n va anar a correcuita cap a casa.
 Si aquell pesat s'hi va parar a pensar,
 segur que va entendre que el vell no l'havia pres per un home,
 perquè s'havia fet el graciós a deshora amb algú que tenia feina.
@@ -1088,7 +1088,7 @@ es veu oprimit per la insolència dels malvats.
 Em preguntes qui són? Ja sortiran a la llum, amb el temps.
 Mentre conservi el seny, recordaré ben bé
 la sentència que vaig llegir de petit:
-«Per a un plebeu, piular en públic és un sacrilegi.»
+«Per a un plebeu, piular[^36] en públic és un sacrilegi.»
 
 ## Llibre 4
 
@@ -1096,7 +1096,7 @@ V
 
 QUART LLIBRE DE LES FAULES ESÒPIQUES DE FEDRE, LLIBERT D'AUGUST
 
-Pròleg. El poeta a Particuló
+Pròleg. El poeta a Particuló[^37]
 
 Havia decidit posar terme a l'obra
 perquè als altres els quedés prou matèria,
@@ -1119,7 +1119,7 @@ copieu les meves paraules en els vostres papers
 i les jutgeu dignes d'una llarga memòria.
 L'aplaudiment dels incultes, no el desitjo.
 
-I. L'ase i els gals
+I. L'ase i els gals[^38]
 
 Qui neix desgraciat no sols passa
 una vida trista: fins i tot després de la mort
@@ -1208,13 +1208,13 @@ Quan la desgràcia aclapara un poble, sempre perilla la grandesa dels principals
 
 VII. Fedre
 
-Tu, que amb el nas arrufat em critiques els escrits i et fa fàstic llegir aquesta mena de facècies, aguanta el llibret amb una mica de paciència mentre jo t'aplaco aquest front sever i Èsop surt a escena calçat amb coturns nous:
+Tu, que amb el nas arrufat em critiques els escrits i et fa fàstic llegir aquesta mena de facècies, aguanta el llibret amb una mica de paciència mentre jo t'aplaco aquest front sever i Èsop surt a escena calçat amb coturns nous[^40]:
 
-«Ai, tant de bo que el pi tessali no hagués caigut mai sota la destral de doble tall al cim de la selva del Pelió! Tant de bo que Argos no hagués construït mai, amb l'art de Pales, la nau del camí temerari cap a una mort segura, la primera que va obrir els golfs inhòspits del Pont per a perdició de grecs i de bàrbars! Perquè plora el casal de l'altiu Eetes, i els reialmes de Elles jeuen enderrocats pel crim de Medea. Ella, que amagava el seu geni ferotge sota mil disfresses, allà es va obrir pas en la fugida escampant els membres del germà, i aquí va tacar les mans de les filles de Elles amb la sang del seu pare.»
+«Ai, tant de bo que el pi tessali no hagués caigut mai[^39] sota la destral de doble tall al cim de la selva del Pelió! Tant de bo que Argos no hagués construït mai, amb l'art de Pales, la nau del camí temerari cap a una mort segura, la primera que va obrir els golfs inhòspits del Pont per a perdició de grecs i de bàrbars! Perquè plora el casal de l'altiu Eetes, i els reialmes de Elles jeuen enderrocats pel crim de Medea. Ella, que amagava el seu geni ferotge sota mil disfresses, allà es va obrir pas en la fugida escampant els membres del germà, i aquí va tacar les mans de les filles de Elles amb la sang del seu pare.»
 
 Què te'n sembla? «Això també és insuls», diu, «i, a més, fals, perquè molt abans Minos ja havia domat amb la seva flota les mars egees i havia donat l'exemple d'un imperi just.»
 
-Què hi puc fer, doncs, amb tu, lector Cató, si no t'agraden ni les fauletes ni les faules? No siguis tan empipador amb les lletres, no sigui cas que elles t'empipin a tu encara més.
+Què hi puc fer, doncs, amb tu, lector Cató[^41], si no t'agraden ni les fauletes ni les faules? No siguis tan empipador amb les lletres, no sigui cas que elles t'empipin a tu encara més.
 
 Això va per aquells que, de tan necis, fan els fastigosos i, per semblar savis, li troben defectes al cel.
 
@@ -1245,7 +1245,7 @@ i el deixà allà baix, presoner al fons.
 
 X. Els vicis dels homes
 
-Júpiter ens carregà dues alforges:
+Júpiter ens carregà dues alforges[^42]:
 la plena dels nostres vicis ens la posà a l'esquena;
 la dels vicis dels altres, feixuga, ens la penjà al pit.
 Per això no podem veure els nostres defectes;
@@ -1293,7 +1293,7 @@ Tothom hi estarà d'acord, és clar;
 però la sinceritat sol acabar en ruïna
 [allà on la mentida val més que la veritat].
 
-Dos homes, l'un mentider i l'altre sincer, feien camí junts. Mentre caminaven, van arribar a la terra dels simis. Un d'aquella multitud de simis, el que semblava ser-ne el cap, els va veure i va manar que els detinguessin, per preguntar-los què deien d'ell els homes. Va fer que tots els altres simis es posessin drets davant seu en una llarga filera, a dreta i a esquerra, i que li preparessin un seient. Es va fer envoltar tal com havia vist fer una vegada a un emperador. Van fer portar els homes al mig. El cap va preguntar: «Qui soc jo?» El mentider va respondre: «Tu ets l'emperador.» Va tornar a preguntar: «I aquests que veus drets davant meu?» Va respondre: «Són els teus comtes, els primicers, els instructors de camp, els oficials militars.» I com que l'havia lloat amb mentides, a ell i al seu seguici, el simi va manar que el recompensessin; amb la seva adulació els havia enganyat a tots. El sincer, en canvi, pensava per dins: «Si aquest mentider, que tot ho falseja, n'ha tret aquest profit, quan jo digui la veritat encara em recompensaran més.» Llavors el simi principal li va dir: «Digues tu també qui soc jo, i qui són aquests que veus davant meu.» I ell, que sempre havia estimat la veritat i tenia el costum de dir-la, va respondre: «Tu ets ben bé un simi, i tots aquests, com tu, són simis i prou.» Al moment van manar que l'esquincessin a dentades i a urpades, perquè havia dit la veritat.
+Dos homes, l'un mentider i l'altre sincer, feien camí junts. Mentre caminaven, van arribar a la terra dels simis. Un d'aquella multitud de simis, el que semblava ser-ne el cap, els va veure i va manar que els detinguessin, per preguntar-los què deien d'ell els homes. Va fer que tots els altres simis es posessin drets davant seu en una llarga filera, a dreta i a esquerra, i que li preparessin un seient. Es va fer envoltar tal com havia vist fer una vegada a un emperador. Van fer portar els homes al mig. El cap va preguntar: «Qui soc jo?» El mentider va respondre: «Tu ets l'emperador.» Va tornar a preguntar: «I aquests que veus drets davant meu?» Va respondre: «Són els teus comtes, els primicers, els instructors de camp, els oficials militars[^43].» I com que l'havia lloat amb mentides, a ell i al seu seguici, el simi va manar que el recompensessin; amb la seva adulació els havia enganyat a tots. El sincer, en canvi, pensava per dins: «Si aquest mentider, que tot ho falseja, n'ha tret aquest profit, quan jo digui la veritat encara em recompensaran més.» Llavors el simi principal li va dir: «Digues tu també qui soc jo, i qui són aquests que veus davant meu.» I ell, que sempre havia estimat la veritat i tenia el costum de dir-la, va respondre: «Tu ets ben bé un simi, i tots aquests, com tu, són simis i prou.» Al moment van manar que l'esquincessin a dentades i a urpades, perquè havia dit la veritat.
 
 Els homes dolents, que estimen l'engany i la malícia, destrossen l'honestedat i la veritat.
 
@@ -1431,10 +1431,281 @@ tu, que escatimes l'encens als déus i el menjar a tu mateix;
 tu, que escoltes amb cara trista el so harmoniós de la cítara;
 tu, a qui fa patir la dolçor de les flautes;
 tu, a qui el preu de les viandes arrenca gemecs;
-tu, que, mentre afegeixes quadrants[^1] al patrimoni,
+tu, que, mentre afegeixes quadrants[^44] al patrimoni,
 importunes el cel amb perjuris mesquins;
 tu, que retalles fins a l'última despesa del teu enterrament
-perquè Libitina[^2] no tregui cap guany del que és teu.
+perquè Libitina[^45] no tregui cap guany del que és teu.
+
+XXII. Fedre
+
+Quin veredicte et prepares a dictar ara, Enveja?
+Pots dissimular, però ho veig ben clar.
+Tot el que cregui digne de memòria,
+dirà que és d'Èsop; si alguna cosa li fa menys gràcia,
+jurarà que me l'he inventat jo i apostarà el que sigui.
+Vull que la meva resposta el refuti ja d'entrada:
+tant si l'obra és una ximpleria com si mereix elogi,
+ell ho va idear, jo ho vaig acabar de polir.
+Però seguim l'ordre que m'havia traçat.
+
+XXIII. Sobre Simònides[^46]
+
+L'home savi porta sempre la riquesa dins seu.
+Simònides, que va compondre uns cants lírics admirables,
+per suportar millor la pobresa
+es va posar a voltar per les ciutats famoses d'Àsia,
+i cantava, a canvi d'una paga, les glòries dels vencedors.
+Quan amb aquest ofici es va fer ric,
+va voler tornar a la pàtria per mar.
+Havia nascut, diuen, a l'illa de Ceos.
+Va pujar a una nau, però una tempesta terrible
+la va desfer enmig del mar, vella com era.
+Uns van agafar els cinturons, altres els objectes de valor,
+per tenir de què viure. Un de més tafaner li va dir:
+«Simònides, tu no t'emportes res del que tens?»
+«Jo», va respondre, «duc amb mi tot el que és meu.»
+Aleshores pocs se'n van salvar, nedant,
+perquè la majoria, aclaparats pel pes, s'havien ofegat.
+Van arribar els pirates, es van endur el que cadascú havia pogut salvar
+i els van deixar nus. Per sort, allà a prop
+hi havia Clazòmenes, una ciutat antiga, on van anar a parar els nàufrags.
+Allà, un home molt donat a les lletres,
+que havia llegit sovint els versos de Simònides
+i n'era, sense conèixer-lo, un gran admirador,
+el va reconèixer pel seu parlar
+i se'l va endur a casa amb molta il·lusió;
+el va proveir de roba, de diners i de criats.
+Els altres, mentrestant, van amb la seva tauleta del naufragi[^47],
+demanant caritat. Simònides, en trobar-se'ls per casualitat:
+«Ja us ho vaig dir», els va recordar, «tot el que és meu, ho duc amb mi;
+el que vau arrabassar, s'ha perdut.»
+
+XXIV. La muntanya embarassada
+
+Una muntanya estava de part, amb uns gemecs esgarrifosos,
+i tot el món s'ho esperava amb candeletes.
+Però va infantar un ratolí. Això va per tu,
+que amenaces amb grans coses i després no en treus res de res.
+
+XXV. La formiga i la mosca
+
+[La faula ensenya que no cal escarrassar-se en coses que no donen cap profit.]
+Una formiga i una mosca es disputaven amb fúria
+qui valia més. La mosca va començar primera:
+«I et vols comparar amb mi, tu, a l'hora de lluir mèrits?
+Jo sóc a casa entre altars, vaig d'un temple a l'altre;
+en els sacrificis, tasto abans que ningú totes les entranyes;
+m'assec al cap del rei quan me'n ve de gust,
+i als llavis de les matrones en pispo els petons castos;
+no faig res de res i m'ho passo d'allò més bé.
+I tu, pagesana, què en tens, de semblant?»
+«Ben cert que és un honor, això de seure a taula amb els déus,
+però només per a qui hi és convidat, no per a qui hi fa nosa.
+Que freqüentes els altars? Si t'hi fan fora cada cop que hi vas!
+Et vantes dels reis i dels petons de les matrones?
+I encara presumeixes d'allò que la vergonya hauria d'amagar!
+No fas res? Per això, quan et cal, no tens res.
+Mentre jo amuntego gra amb afany per a l'hivern,
+et veig a tu vivint de fems vora la muralla.
+Quan el fred et mata, tota arraulida,
+a mi m'acull, sana i estalvia, una casa ben proveïda.
+A l'estiu m'empipes; quan arriba l'hivern, calles.
+Crec que ja t'he abaixat prou els fums.»
+Aquesta faula separa dues menes de gent:
+els qui es llueixen amb falsos elogis,
+i els qui tenen una virtut que els fa honor de debò.
+
+Ja he dit abans quant valen les lletres entre la gent.
+Ara explicaré, perquè en quedi memòria,
+quin honor els han concedit els déus.
+Aquell Simònides de qui he parlat,
+llogat per un preu convingut
+per escriure l'elogi d'un pugilista vencedor,
+es va retirar a treballar en secret.
+El tema era magre i li tallava l'embranzida.
+Va fer com fan els poetes, valent-se de la llicència:
+hi va intercalar els estels bessons, fills de Leda[^48],
+per donar a l'elogi el pes d'una glòria semblant.
+L'obra va agradar, però només en va cobrar la tercera part
+del pagament. Quan va reclamar la resta,
+l'atleta li va respondre: «Te la pagaran aquells de qui són les altres dues parts de l'elogi.
+Però perquè no notin que te n'has anat enutjat,
+promet-me que vindràs a sopar. Avui convido els parents,
+i tu ets dels meus.»
+Estafat i ofès pel greuge,
+per no enemistar-se'n marxant empipat,
+ho va prometre. Va tornar a l'hora dita i es va posar a taula.
+El convit resplendia d'alegria entre copes;
+la casa ressonava de festa, amb gran aparat,
+quan de sobte dos joves, coberts de pols,
+xops de suor, de talla sobrehumana,
+van encarregar a un criat que fes sortir Simònides:
+que no trigués, que l'esperaven.
+L'home, torbat, va avisar Simònides.
+Tot just havia tret un peu del triclini,
+que la volta es va esfondrar de cop i va aixafar tots els altres.
+A la porta no hi van trobar cap jove.
+Quan es va saber com havien anat les coses,
+tots van entendre que la presència dels déus
+havia donat la vida al poeta com a paga.
+
+Epíleg: el poeta a Particuló
+
+Encara em queden moltes coses per dir, i de coses diverses n'hi ha a balquena. Però l'enginy mesurat plau, i el desmesurat ofèn. Per això, venerable Particuló, tu que veuràs viure el teu nom en els meus escrits mentre les lletres llatines tinguin algun valor, si no el talent, aprova'n almenys la brevetat. I com més empipadors són els poetes, més mereix de ser recomanada.
+
+## Llibre 5
+
+Fedre, llibert d'August: Faules d'Èsop, llibre cinquè
+
+Pròleg: el mateix poeta
+
+Si en algun lloc hi intercalo el nom d'Èsop, a qui fa temps que vaig pagar tot el que li devia, has de saber que ho faig pel prestigi. Així fan certs artistes d'avui, que cobren més per les obres noves si hi han signat Praxíteles al marbre, Mis a l'argent gastat o Zeuxis al quadre[^49]. L'enveja mordaç afavoreix tant l'antiguitat postissa i tan poc el mèrit d'avui! Però passo ja a una faula d'aquesta mena.
+
+I. El rei Demetri i el poeta Menandre[^50]
+
+El rei Demetri, anomenat Falereu, ocupa Atenes amb un govern despietat. Com és costum de la gent, tothom s'hi precipita, a empentes i a qui arribi primer. «Visca!», aclamen. Els mateixos magnats besen la mà que els oprimeix, i gemeguen en silenci pel revés de la sort. Fins i tot els peresosos i els amics del repòs, perquè no se'ls retregui l'absència, s'hi arrosseguen els últims de tots. Entre ells hi havia Menandre, famós per les seves comèdies, que Demetri havia llegit sense conèixer-ne l'autor i n'admirava el talent. Amarat d'ungüents, amb la roba flotant, venia amb un caminar delicat i llanguit. Quan el tirà el veu a la cua de la comitiva: «Qui és aquest marieta que gosa contornejar-se davant meu?» Els qui eren més a prop responen: «És Menandre, l'escriptor.» I ell, canviant a l'acte: «Un home més ben plantat, no n'hi ha.»
+
+II. Dos soldats i el bandoler
+
+Dos soldats es van topar amb un bandoler.
+Un va fugir i l'altre es va plantar
+i es va defensar amb un braç ben ferm.
+Quan el bandoler ja era a terra, el company covard hi va acórrer,
+va desembeinar l'espasa i, llançant la capa enrere, va dir:
+«Deixa'm-lo a mi, que ara veurà amb qui s'ha ficat.»
+Llavors, el que havia lluitat li va respondre:
+«Tant de bo m'haguessis ajudat amb aquestes paraules fa un moment;
+si t'hagués cregut, m'hauria sentit més ferm.
+Ara torna l'espasa a la beina, i la llengua inútil amb ella.
+Pots enredar els que no et coneixen,
+però jo, que he vist amb quina empenta fuges,
+sé prou bé que no es pot fiar de la teva valentia.»
+Aquesta faula va per a qui és valent quan tot va bé
+i fuig quan la cosa es complica.
+
+III. El calb i la mosca
+
+Una mosca va picar el cap nu d'un calb.
+Ell, en intentar aixafar-la, es va clavar una bufetada de les grosses.
+I la mosca, rient-se'n, va dir: «Volies venjar amb la mort la picada
+d'un animaló de no res; i a tu mateix, què et faràs,
+que a sobre del mal hi has afegit la burla?»
+Ell va respondre: «Amb mi mateix em reconcilio de pressa,
+perquè sé que no tenia intenció de fer-me mal.
+Però tu, bestiola menyspreable i malèvola,
+que gaudeixes bevent sang humana,
+voldria veure't pagar-ho encara més car.»
+Aquesta faula ensenya que cal perdonar
+qui s'equivoca sense voler. Però qui fa mal amb mala intenció,
+per a mi, mereix qualsevol càstig.
+
+IV. L'ase i l'ordi del porcell
+
+Un home havia sacrificat un porc al sant Hèrcules, a qui havia fet una promesa a canvi de la seva salvació. Va manar que les sobres de l'ordi es donessin a l'ase. L'ase les va rebutjar i va dir:
+
+«Aquest menjar me'l prendria de gust, si aquell que s'hi va engreixar no hagués acabat degollat.»
+
+Escarmentat per aquesta faula, jo sempre he fugit del guany perillós. Però diràs: «Els qui van robar fortunes, les tenen.» Comptem-los, vinga, els qui van ser enxampats i van acabar malament: en trobaràs una munió més gran de castigats. A pocs, la temeritat els va bé; a molts, els va malament.
+
+V. El bufó i el pagès
+
+Els mortals solen deixar-se endur per una simpatia mal posada i, per entestar-se en el seu propi error, acaben penedint-se quan l'evidència els obliga a fer-ho.
+
+Un noble ric, que preparava uns jocs, va convidar tothom amb la promesa d'un premi: que cadascú mostrés la novetat més gran que pogués. Els artistes van acudir al certamen a buscar la glòria. Entre ells hi havia un bufó[^51], conegut per l'enginy i la gràcia dels ciutadans, que va dir que tenia un gènere d'espectacle que mai no s'havia vist en cap teatre. La notícia va córrer i va remoure tota la ciutat. Els seients, que poc abans estaven buits, ja no bastaven per a la gentada.
+
+Quan es va plantar a l'escena, sol, sense decorat ni ajudants, l'expectació mateixa va fer el silenci. Ell, de sobte, va amagar el cap dins la roba, a l'alçada del pit, i va imitar tan bé la veu d'un porcell que els espectadors van jurar que n'hi havia un sota el mantell i li van exigir que el sacsegés. Així ho va fer, i quan no es va trobar res, el van omplir d'elogis i el van acompanyar amb una ovació enorme.
+
+Un pagès ho va veure. «Pels déus, a mi no em guanyarà», va dir, i de seguida va anunciar que l'endemà ho faria ell, i millor.
+
+Va venir més gent encara. El favoritisme ja els havia guanyat el cor, i ja s'endevina que venien a fer-ne befa, no a mirar-ho. Tots dos van sortir. El bufó va grunyir primer, i va aixecar aplaudiments i crits. Aleshores el pagès, fent veure que amagava un porcell sota la roba (i ho feia de debò, però amb un porcell ben amagat, perquè el dia abans no havien trobat res), va pessigar l'orella del porcell autèntic, el que tenia dissimulat, i amb el dolor en va treure la veu natural.
+
+El poble va cridar que el bufó ho havia imitat molt més bé, i van exigir que fessin fora el pagès a empentes. Però ell va treure el porcell mateix de dins la roba i, amb el porcell a la vista, els va demostrar l'error vergonyós que havien comès:
+
+«Mireu, aquest us diu quina mena de jutges sou!»
+
+VI. Els dos calbs
+
+Un calb va trobar per casualitat una pinta en una cruïlla.
+Se li va acostar un altre, tan pelat com ell.
+«Ei! —diu—. Sigui el que sigui, a mitges!»
+L'altre li ensenya la troballa i afegeix de seguida:
+«Els déus ens han afavorit; però el destí, gelós,
+ens ha fet trobar carbó, com diuen, en lloc de tresor.»
+Qui ha estat enganyat per l'esperança, té tot el dret de queixar-se.
+
+VII. Príncep[^52], el flautista
+
+Quan un esperit buit es deixa endur per qualsevol bufada de vent
+i s'infla d'una vanitat insolent,
+la lleugeresa insensata acaba fent riure de seguida.
+Príncep, el flautista, era una mica més conegut que els altres:
+solia acompanyar Batil·le[^53] a l'escena.
+Un dia, en uns jocs que no recordo prou bé quins eren,
+mentre s'enlaira el pegma[^54], cau de sobte, d'un cop terrible,
+i es trenca la cama esquerra,
+quan hauria preferit perdre les dues flautes de la dreta[^55].
+L'agafen en braços, gemegant molt,
+i se l'enduen a casa. Passen uns quants mesos
+mentre la cura el torna a la salut.
+Com que el públic és delicat i capritxós,
+comença a trobar a faltar aquell
+que amb el seu bufar despertava el brio del ballarí.
+Un senyor de categoria preparava uns jocs.
+Quan Príncep començava a caminar ajudat d'un bastó,
+el convenç amb diners i amb precs
+perquè es deixi veure només el dia mateix dels jocs.
+Tan bon punt arriba, pel teatre
+corre un murmuri sobre el flautista:
+uns asseguren que és mort,
+altres que sortirà d'aquí a res.
+Baixada la cortina, rodats els trons,
+els déus parlen, com és costum.
+Llavors el cor, que acabava de tornar a escena,
+entona una cançó desconeguda, que deia així:
+ALEGRA'T, ROMA, QUE EL PRÍNCEP ÉS SA I ESTALVI.
+Tothom s'alça a aplaudir. El flautista
+llença petons: pensa que li donen l'enhorabona.
+Els cavallers s'adonen de l'error ximple
+i, amb grans riallades, demanen que es repeteixi la cançó.
+Es repeteix. El nostre heroi es tira a terra
+de cap a peus, enmig de l'escenari. Els cavallers aplaudeixen, burlant-se;
+el poble creu que demana perdó als del cor.
+Quan per fi tota la graderia veu clar l'afer,
+Príncep, amb la cama embenada amb una fascia blanca com la neu,
+i túniques blanques, i fins i tot sabates blanques,
+orgullós de l'honor de la casa imperial,
+és foragitat a empentes per tothom, cap al carrer.
+
+VIII. El Temps
+
+En veloç carrera, en equilibri sobre un ganivet d'afaitar[^56],
+calb, amb el front cabellut, el cos nu:
+si l'agafes, el tens; però un cop t'ha escapat,
+ni el mateix Júpiter no podria tornar-lo a atrapar.
+Això vol dir que l'ocasió dura poc.
+Perquè la peresa no entorpís l'acció,
+els antics van imaginar aquesta figura del Temps.
+
+IX. El brau i el vedell
+
+Un brau, lluitant amb les banyes dins una entrada estreta,
+quan amb prou feines podia entrar fins al pessebre,
+el vedell li explicava com s'havia de girar.
+«Calla —li diu—. Això ja ho sabia abans que tu naixessis.»
+Qui corregeix algú més savi, que es doni per al·ludit.
+
+X. El gos vell i el caçador
+
+Valent i veloç contra totes les feres,
+un gos que sempre havia complert amb el seu amo
+va començar a flaquejar, carregat d'anys.
+Un dia, llançat contra un senglar eriçat,
+li va agafar l'orella; però, amb les dents podrides,
+la gola va deixar escapar la presa. El caçador, amoïnat,
+esbroncava el gos. I el vell gos de Lacònia[^57] li respon:
+«No és l'ànim el que et falla, són les meves forces.
+Lloa el que vam ser, si ara condemnes el que som.»
+Tu mateix, Fileta[^58], veus de sobres per què ho he escrit.
 
 ---
 
