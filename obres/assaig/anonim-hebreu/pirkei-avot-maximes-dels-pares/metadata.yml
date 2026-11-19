@@ -1,0 +1,43 @@
+title: Màximes dels Pares (Pirqé Avot)
+author: Anònim (Mixnà)
+source_language: hebreu
+status: en_progres
+obra:
+  titol: Màximes dels Pares (Pirqé Avot)
+  titol_original: פִּרְקֵי אָבוֹת (מַסֶּכֶת אָבוֹת)
+  autor: Anònim (Mixnà)
+  autor_original: חֲכָמִים (מַסֶּכֶת אָבוֹת)
+  traductor: Biblioteca Arion
+  any_original: c. 200 dC
+  any_traduccio: 2026
+  llengua_original: hebreu
+  categoria: assaig
+  genere: filosofia
+  descripcio: Tractat de la Mixnà compost per dites ètiques dels savis d'Israel, de Moisès
+    a Hillel, Xammai i rabí Aqibà. Únic tractat mixnaic gairebé sense lleis, és una
+    de les obres fonamentals de l'ètica jueva i del gènere dels proverbis sapiencials.
+  font_original: https://www.sefaria.org/Pirkei_Avot
+seccions: 5
+estadistiques:
+  paraules_original: 3760
+  paraules_traduccio: 6185
+  notes: 60
+  termes_glossari: 18
+revisio:
+  estat: revisat
+  qualitat: 8.0
+  data_revisio: '2026-11-19'
+  nota: >-
+    Traducció completa (97 màxims, 5 capítols) amb 60 notes crítiques i glossari de
+    18 termes. Avaluació per chunks del pipeline: mitjana 8,0/10; check_completesa
+    sense omissions; pre_supervisio --no-llm sense errors crítics.
+
+avaluacio_final:
+  data: '2026-11-19'
+  model: claude-opus-4-7 (subscripció)
+  puntuacions:
+    fidelitat: 9.0
+    veu_autor: 7.0
+    fluidesa: 7.7
+    global: 7.75
+  aprovat: true

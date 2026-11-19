@@ -1,0 +1,411 @@
+{
+  "traduccions": {
+    "תורה": {
+      "original": "תּוֹרָה",
+      "traduccio": "Torà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "קבל / מסר": {
+      "original": "קִבֵּל / מָסַר",
+      "traduccio": "rebre / transmetre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "זקנים": {
+      "original": "זְקֵנִים",
+      "traduccio": "ancians",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "נביאים": {
+      "original": "נְבִיאִים",
+      "traduccio": "profetes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "דין": {
+      "original": "דִּין",
+      "traduccio": "judici; dret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "תלמידים": {
+      "original": "תַּלְמִידִים",
+      "traduccio": "deixebles",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "סיג לתורה": {
+      "original": "סְיָג לַתּוֹרָה",
+      "traduccio": "tanca per a la Torà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עולם": {
+      "original": "עוֹלָם",
+      "traduccio": "món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עבודה": {
+      "original": "עֲבוֹדָה",
+      "traduccio": "culte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "גמילות חסדים": {
+      "original": "גְּמִילוּת חֲסָדִים",
+      "traduccio": "pràctica de la benvolença",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "פרס": {
+      "original": "פְּרָס",
+      "traduccio": "recompensa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עבדים / רב": {
+      "original": "עֲבָדִים / רַב",
+      "traduccio": "servents / senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מורא שמים": {
+      "original": "מוֹרָא שָׁמַיִם",
+      "traduccio": "temor del Cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "בית ועד לחכמים": {
+      "original": "בֵּית וַעַד לַחֲכָמִים",
+      "traduccio": "casa de reunió per als savis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חכמים": {
+      "original": "חֲכָמִים",
+      "traduccio": "savis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ביתך פתוח לרוחה / עניים בני ביתך": {
+      "original": "בֵּיתְךָ פָתוּחַ לִרְוָחָה / עֲנִיִּים בְּנֵי בֵיתֶךָ",
+      "traduccio": "casa oberta de bat a bat / els pobres, gent de casa teva",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שיחה עם האשה": {
+      "original": "שִׂיחָה עִם הָאִשָּׁה",
+      "traduccio": "conversa amb la dona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "קל וחמר": {
+      "original": "קַל וָחֹמֶר",
+      "traduccio": "amb més raó (argument a fortiori)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "גיהנם": {
+      "original": "גֵּיהִנֹּם",
+      "traduccio": "Gehenna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רב": {
+      "original": "רַב",
+      "traduccio": "mestre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חבר": {
+      "original": "חָבֵר",
+      "traduccio": "company",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "לכף זכות": {
+      "original": "לְכַף זְכוּת",
+      "traduccio": "jutjar favorablement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שכן רע": {
+      "original": "שָׁכֵן רָע",
+      "traduccio": "mal veí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רשע": {
+      "original": "רָשָׁע",
+      "traduccio": "malvat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "פרענות": {
+      "original": "פֻּרְעָנוּת",
+      "traduccio": "càstig; calamitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עורכי הדינין": {
+      "original": "עוֹרְכֵי הַדַּיָּנִין",
+      "traduccio": "els qui preparen els arguments dels jutges (advocats)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "בעלי דינין": {
+      "original": "בַּעֲלֵי דִינִין",
+      "traduccio": "litigants",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "זכאין": {
+      "original": "זַכָּאִין",
+      "traduccio": "innocents",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עדים": {
+      "original": "עֵדִים",
+      "traduccio": "testimonis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מלאכה": {
+      "original": "מְלָאכָה",
+      "traduccio": "treball",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רבנות": {
+      "original": "רַבָּנוּת",
+      "traduccio": "domini; afany de poder",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רשות": {
+      "original": "רָשׁוּת",
+      "traduccio": "el poder (les autoritats)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "גלות": {
+      "original": "גָּלוּת",
+      "traduccio": "exili",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מים הרעים": {
+      "original": "מַיִם הָרָעִים",
+      "traduccio": "aigües dolentes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שם שמים מתחלל": {
+      "original": "שֵׁם שָׁמַיִם מִתְחַלֵּל",
+      "traduccio": "el Nom del Cel queda profanat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שלום": {
+      "original": "שָׁלוֹם",
+      "traduccio": "pau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "בריות": {
+      "original": "בְּרִיּוֹת",
+      "traduccio": "les criatures (els éssers humans)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "תגא": {
+      "original": "תָּגָא",
+      "traduccio": "corona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "קבע": {
+      "original": "קֶבַע",
+      "traduccio": "ocupació fixa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "סבר פנים יפות": {
+      "original": "סֵבֶר פָּנִים יָפוֹת",
+      "traduccio": "rostre amable",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ספק": {
+      "original": "סָפֵק",
+      "traduccio": "dubte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "לעשר אמדות": {
+      "original": "לְעַשֵּׂר אֹמָדוֹת",
+      "traduccio": "delmar a ull (per estimació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שתיקה": {
+      "original": "שְׁתִיקָה",
+      "traduccio": "silenci",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מדרש": {
+      "original": "מִדְרָשׁ",
+      "traduccio": "estudi (interpretació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מעשה": {
+      "original": "מַעֲשֶׂה",
+      "traduccio": "acció (pràctica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חטא": {
+      "original": "חֵטְא",
+      "traduccio": "pecat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "אמת": {
+      "original": "אֱמֶת",
+      "traduccio": "veritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "משפט": {
+      "original": "מִשְׁפָּט",
+      "traduccio": "judici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "צדיק": {
+      "original": "צַדִּיק",
+      "traduccio": "just",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "דרך ישרה": {
+      "original": "דֶּרֶךְ יְשָׁרָה",
+      "traduccio": "camí recte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "תפארת": {
+      "original": "תִּפְאֶרֶת",
+      "traduccio": "honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מצוה (קלה / חמורה)": {
+      "original": "מִצְוָה (קַלָּה / חֲמוּרָה)",
+      "traduccio": "precepte (lleu / greu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שכר / הפסד": {
+      "original": "שָׂכָר / הֶפְסֵד",
+      "traduccio": "recompensa / pèrdua",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עברה": {
+      "original": "עֲבֵרָה",
+      "traduccio": "transgressió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רבן": {
+      "original": "רַבָּן",
+      "traduccio": "Rabban",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim col·lectiu: sentències dels savis rabínics (tannaïm). La redacció final de la Mixnà s'atribueix tradicionalment a Rabí Judà ha-Nasí (Yehudà ha-Nasí, 'el Príncep', anomenat simplement 'Rabí') (Sentències atribuïdes a savis que van des del s. III-II aC (Simó el Just, Antígon de Sokhó) fins a principis del s. III dC. Rabí Judà ha-Nasí: c. 135 - c. 217 dC (dates aproximades)), Judea i Galilea (Terra d'Israel). La compilació de la Mixnà es va fer a Galilea (Bet Xearim i Séforis/Tsippori, segons la tradició). Els Pirqé Avot recullen màximes ètiques de més de seixanta savis jueus de l'època del Segon Temple i del període posterior a la seva destrucció. Rabí Judà ha-Nasí, patriarca de la comunitat jueva de la Terra d'Israel sota el domini romà, va dirigir la fixació escrita de la Mixnà cap al 200 dC. Alguns materials de l'obra (p. ex. el capítol 2, que comença amb sentències del mateix Rabí i del seu fill Rabban Gamaliel III) són probablement posteriors a ell o hi van ser afegits per deixebles seus.",
+    "context_historic": "Període del Segon Temple (període hel·lenístic i asmoneu, s. III-I aC) i període romà. Destrucció del Temple de Jerusalem l'any 70 dC i reorganització del judaisme entorn de l'estudi de la Torà a Iavné sota Rabban Iohanan ben Zakkai. Revolta de Bar Kokhbà (132-135 dC) i persecucions d'Adrià, durant les quals van morir savis com Rabí Aquiba i Rabí Hananià ben Teradion. Després es va restablir el patriarcat a Galilea. En aquest marc el judaisme rabínic va passar d'una tradició oral a una compilació escrita, i l'autoritat religiosa es va desplaçar del sacerdoci del Temple cap als savis i l'estudi.",
+    "context_obra": "פרקי אבות (Pirqé Avot, 'Capítols dels Pares'); a la Mixnà, tractat מסכת אבות (Masékhet Avot, 'Tractat dels Pares') (Compilació c. 200-250 dC. Els capítols I-V formen part de la Mixnà. El capítol VI (Qinyan Torà, 'L'adquisició de la Torà') és una baraita (material tanaític extern a la Mixnà) afegida posteriorment a l'ús litúrgic. Algunes sentències poden remuntar-se al s. III-II aC.) - Literatura sapiencial i ètica rabínica; col·lecció de sentències (gnomologi). És un tractat de la Mixnà, dins l'ordre Neziqín ('Danys').. No té cap dedicatari. És l'únic tractat de la Mixnà sense contingut halàquic (legal) com a tema principal. La seva posició a l'ordre Neziqín, després del tractat Eduyot, s'interpreta sovint com un codi ètic per als jutges i els savis. La cadena de transmissió inicial (Moisès, Josuè, els ancians, els profetes, els homes de la Gran Assemblea, les parelles de savis) serveix per legitimar l'autoritat de la Torà oral i dels savis rabínics com a hereus de la revelació del Sinaí, sobretot després de la pèrdua del Temple. Es va incorporar a la litúrgia: es llegeix el dissabte a la tarda, tradicionalment entre Péssah i Xavuot i, en molts ritus, durant tot l'estiu, cosa que explica l'afegit del capítol VI per completar sis dissabtes.",
+    "influencies": [
+      "Bíblia hebrea, especialment la literatura sapiencial (Proverbis, Eclesiastès)",
+      "Ben Sira (Eclesiàstic, c. 180 aC), saviesa jueva del Segon Temple",
+      "Tradició oral farisaica (Torà oral)",
+      "Possible ressò de formes gnòmiques hel·lenístiques, com les col·leccions de sentències de filòsofs i les 'successions' (diadokhai) d'escoles; la influència és debatuda (incert)",
+      "Profetes bíblics, sobretot la dimensió ètica de la justícia i la misericòrdia"
+    ],
+    "temes_principals": [
+      "La transmissió i l'autoritat de la Torà oral (cadena de tradició des del Sinaí)",
+      "L'estudi de la Torà com a valor suprem, unit a l'acció i al treball (derekh érets)",
+      "Ètica interpersonal: humilitat, hospitalitat, judici favorable a l'altre, pau i amor a les criatures",
+      "Responsabilitat moral, lliure albir i providència ('Tot està previst, però la llibertat és donada', III,15)",
+      "Recompensa i càstig, aquest món i el món a venir, servir Déu sense esperar recompensa (I,3)"
+    ]
+  },
+  "notes_pendents": []
+}

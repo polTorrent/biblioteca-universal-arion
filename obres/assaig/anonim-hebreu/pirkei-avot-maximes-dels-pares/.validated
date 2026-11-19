@@ -1,0 +1,51 @@
+data: 2026-11-19
+puntuacio: 7.75/10
+supervisor: Hermes (millora contínua) — AvaluadorDimensional claude-opus-4-7 (subscripció, cost 0)
+
+dimensions:
+  fidelitat: 9.0/10
+  veu_autor: 7.0/10
+  fluidesa: 7.7/10
+
+verificacions:
+  - Avaluació de l'OBRA SENCERA amb sistema/scripts/avalua_obra_sencera.py (max_chars =
+    max(original, traducció) + 1000, cap text retallat). Logs: /tmp/pirkei-aval.log
+    (7,5) i /tmp/pirkei-aval2.log (7,75, després de les esmenes)
+  - 5 capítols, 97 màxims presents a original.md i a traduccio.md (18/16/18/22/23), cap
+    capítol ni màxim perdut; ràtio 1,06 en caràcters sobre l'hebreu
+  - check_completesa.py: «Sense omissions confirmades», cap capítol amb desviació
+  - pre_supervisio.py --json --no-llm: «SUPERVISAR», 164,5% de completesa, cap error
+    crític; glossari.yml present (18 termes) i notes.md amb 60 notes numerades
+  - validador_final: pot_publicar true després d'actualitzar metadata i crear aquest
+    fitxer
+  - Cometes « » balancejades (72/72), cap [ERROR:], cap caràcter hebreu residual, cap
+    bloc de metadades del refinador
+
+correccions_aplicades:
+  - Represa de l'execució interrompuda per límit de sessió de Claude (429 a les 05:34;
+    els chunks 11-14, que són tot el capítol 5, es van traduir a les 08:00 després del
+    reset). Estat rearmat a mà (pendents 11-14, fase traducció) i refusió completa
+  - Esmenes de fidelitat (avaluació 1 → 2): 1:13 restituïda la concisió aramea («qui no
+    afegeix, minva… qui es val de la corona, s'esvaeix», sense glossa «de la Torà en
+    profit propi»); 2:4 recuperada la doble lectura de «no diguis una cosa que no s'hagi
+    de sentir»; 2:16 «fidel és el teu amo, que et pagarà el jornal de la teva feina»;
+    3:4 «és reu de mort» (com 3:7-3:8); 4:5 «Qui es val de la corona, s'esvaeix» i
+    «treu la seva vida del món»; 4:22 «Rei suprem de reis», «donar raó i comptes» i «Ell»
+    amb majúscula a tota l'enumeració; 5:13-5:14 restituït el patró binari de la
+    misericòrdia i de l'estudi; 5:17 «perdurarà» (com 4:11)
+  - Coherència de veu: «Ell solia dir» a totes les aparicions (2:2, 3:10, 3:14, 4:3,
+    4:8), 1:2 «se sosté» (com 1:18), 2:16 «acabar la feina» (lligat a 2:15), 4:2
+    «precepte lleu» (com 2:1)
+  - Normativa: «pietós» → «piadós» (6 llocs), «vés» → «ves», «perquè. Ell» → «perquè
+    Ell»
+  - glossari.yml creat amb 18 termes tècnics (Torà, Mixnà, Xekhinà, Gehenna, Xeol,
+    halakhà, aggadà, midot, yètser ha-raʿ, teshuvà, baraita, tannà, qeri, ʿòmer,
+    ḥal·là, xəʾor, massèkhet, ʿEdèn)
+
+millores_recomanades:
+  - La veu de l'autor (7,0) encara pot pujar: l'avaluador demana treure les cometes de
+    2:9-2:15 i 4:5-4:14 perquè tot el tractat tingui la mateixa veu sentenciosa (les
+    cometes s'han de reservar per a les citacions bíbliques i el discurs directe)
+  - Normalitzar la grafia dels noms propis (Abtalió/Avtalion, Ximon, Ixmael, Elazar,
+    Eliezer) i unificar «Rei dels reis dels reis» / «Rei suprem de reis»
+  - No hi ha introduccio.md (estudi introductori); és opcional al validador

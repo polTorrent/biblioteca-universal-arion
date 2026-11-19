@@ -1,0 +1,71 @@
+{
+  "sessio_id": "anònim-(mixnà)-màximes-dels-pares-(-2026-11-19",
+  "obra": {
+    "autor": "Anònim (Mixnà)",
+    "titol": "Màximes dels Pares (Pirqé Avot)",
+    "llengua": "hebreu"
+  },
+  "timestamps": {
+    "inici": "2026-11-19T05:02:33.391529",
+    "ultima_activitat": "2026-11-19T08:19:20.327991"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 14,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "3b6032f56ff3",
+      "0e59563c591c",
+      "45c86e487f41",
+      "b23c73e1e2f3",
+      "e906caeede3c",
+      "936f830e8386",
+      "bbe659c789b6",
+      "c5bbd0aa42c1",
+      "480bb165cc8d",
+      "8591155e6f54",
+      "96f75aa3e56d",
+      "1aa3a21020db",
+      "70d3866e8eaa",
+      "0cd978d85222"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 18.76
+  },
+  "errors": [
+    "[05:34:26] Error chunk 11: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"0d7fe438-d8d6-4346-92fb-8c1f46aabd82\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 8am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":508,\"uuid\":\"566e57b8-72e3-4437-825d-24f1ce89b457\",\"queued_turn_count\":0,\"result_index\":0}\n",
+    "[05:34:28] Error chunk 12: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"68eee681-1226-4862-8148-e46591bbf36d\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 8am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":423,\"uuid\":\"e04805b0-2c42-4717-8949-2f66102ce7f5\",\"queued_turn_count\":0,\"result_index\":0}\n",
+    "[05:34:30] Error chunk 13: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"16a0ce35-2334-414c-9763-fabcb8dc4332\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 8am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":450,\"uuid\":\"98e27eeb-6fdd-4069-afa2-bd9334d5f9a5\",\"queued_turn_count\":0,\"result_index\":0}\n",
+    "[05:34:31] Error chunk 14: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"9e5d254c-d2ec-4ab1-b4a0-09460ae69d13\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 8am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":394,\"uuid\":\"ae053e97-7cb9-4e9a-a4c0-dae4399e0023\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ],
+  "warnings": [
+    "[05:34:33] Error anotació: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"0b3bb418-c15f-4f22-a367-ac451812df8f\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 8am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":458,\"uuid\":\"dad35911-9beb-491c-b4a2-3c7bc535537c\",\"queued_turn_count\":0,\"result_index\":0}\n"
+  ]
+}
