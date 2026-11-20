@@ -315,17 +315,25 @@ class ValidadorFinal:
             return items
 
         # --- Check 1: Ratio de longitud ---
+        # Un caràcter CJK equival a 2-3 caràcters llatins i el xinès clàssic és molt
+        # més dens que el català, de manera que els originals xinesos/japonesos donen
+        # ratios molt alts (5-6x) sense cap inflació real (Laozi 5,2x, Analectes 4,5x).
+        # Per això, quan l'original és CJK, el límit superior s'amplia.
+        caracters_cjk = sum(1 for c in original if '\u3400' <= c <= '\u9fff')
+        es_cjk = caracters_cjk >= 0.15 * len(original)
+        maxim = 8.0 if es_cjk else 5.0
         ratio = len(traduccio) / len(original) if original else 0
 
         items.append(ItemValidacio(
             categoria="integritat",
             item="ratio_longitud",
-            descripcio="Proporció original/traducció dins rang normal (0.4-2.5x)",
+            descripcio=("Proporció original/traducció dins rang normal "
+                        f"(0.15-{maxim:.1f}x, original {'CJK' if es_cjk else 'alfabètic'})"),
             obligatori=True,
-            ok=0.15 <= ratio <= 5.0,
+            ok=0.15 <= ratio <= maxim,
             error=(f"Ratio sospitós: {ratio:.2f}x "
                    f"(orig={len(original)}, trad={len(traduccio)})")
-                   if not (0.15 <= ratio <= 5.0) else None,
+                   if not (0.15 <= ratio <= maxim) else None,
             suggeriment="Possible al·lucinació o omissió massiva. Revisar manualment.",
         ))
 
