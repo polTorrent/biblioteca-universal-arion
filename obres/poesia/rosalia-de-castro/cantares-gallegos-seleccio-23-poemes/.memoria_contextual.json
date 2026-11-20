@@ -1,0 +1,319 @@
+{
+  "traduccions": {
+    "soidades": {
+      "original": "soidades",
+      "traduccio": "enyorances (soidade)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "consolo / alivio": {
+      "original": "consolo / alivio",
+      "traduccio": "consol / alleujament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pena / pesares": {
+      "original": "pena / pesares",
+      "traduccio": "pena / pesars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maldesir": {
+      "original": "maldesir",
+      "traduccio": "retret / malparlar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lengua gallega": {
+      "original": "lengua gallega",
+      "traduccio": "llengua gallega",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ricos / probes": {
+      "original": "ricos / probes",
+      "traduccio": "rics / pobres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "terra (galicia encantada)": {
+      "original": "terra (Galicia encantada)",
+      "traduccio": "terra (Galícia encantada)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dios santo premita": {
+      "original": "Dios santo premita",
+      "traduccio": "Déu sant vulgui / tant de bo Déu sant permeti",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dios diante": {
+      "original": "Dios diante",
+      "traduccio": "Déu per davant / en nom de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virxen": {
+      "original": "Virxen",
+      "traduccio": "Verge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "anxeles": {
+      "original": "anxeles",
+      "traduccio": "àngels",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "demo": {
+      "original": "demo",
+      "traduccio": "dimoni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "groria": {
+      "original": "groria",
+      "traduccio": "glòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gaiteira / gaita": {
+      "original": "gaiteira / gaita",
+      "traduccio": "gaitera / gaita",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pandeira": {
+      "original": "pandeira",
+      "traduccio": "pandero",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alborada": {
+      "original": "alborada",
+      "traduccio": "albada / alba",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "zonchos": {
+      "original": "zonchos",
+      "traduccio": "castanyes bullides (amb pell)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bolinos do pote": {
+      "original": "boliños do pote",
+      "traduccio": "bolets (pilotes) de l'olla",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "proya": {
+      "original": "proya",
+      "traduccio": "coca de llar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lar / pedra do lar": {
+      "original": "lar / pedra do lar",
+      "traduccio": "llar / pedra de la llar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "papinas con leite": {
+      "original": "papiñas con leite",
+      "traduccio": "farinetes amb llet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sopinas con vino": {
+      "original": "sopiñas con viño",
+      "traduccio": "sopes de vi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "torrexas con mel": {
+      "original": "torrexas con mel",
+      "traduccio": "torrades amb mel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patacas asadas": {
+      "original": "patacas asadas",
+      "traduccio": "patates rostides",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "feira / festina": {
+      "original": "feira / festiña",
+      "traduccio": "fira / gresca, festa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mantelo": {
+      "original": "mantelo",
+      "traduccio": "mantell (davantal de llana)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "refaixo": {
+      "original": "refaixo",
+      "traduccio": "faldilla de llana (refaixo)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cofia": {
+      "original": "cofia",
+      "traduccio": "còfia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "panos con freco": {
+      "original": "panos con freco",
+      "traduccio": "mocadors amb serrell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dengues de grana": {
+      "original": "dengues de grana",
+      "traduccio": "esclavines de grana (dengues)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grana / colorado": {
+      "original": "grana / colorado",
+      "traduccio": "grana / vermell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mandiles": {
+      "original": "mandiles",
+      "traduccio": "davantals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "xustillos": {
+      "original": "xustillos",
+      "traduccio": "cossets / gipons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sintas / adresos": {
+      "original": "sintas / adresos",
+      "traduccio": "cintes / adreços (joies)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veigas": {
+      "original": "veigas",
+      "traduccio": "valls / planes fèrtils",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "millos": {
+      "original": "millos",
+      "traduccio": "blat de moro (moresc)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "menina / rapaza / mozos-mozas": {
+      "original": "meniña / rapaza / mozos-mozas",
+      "traduccio": "nena / noia, mossa / fadrins-fadrines",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "María Rosalía Rita de Castro (coneguda com a Rosalía de Castro; casada amb Manuel Martínez Murguía) (24 de febrer de 1837 - 15 de juliol de 1885), Santiago de Compostela (Galícia). Va morir a la casa de A Matanza, a Padrón (província de la Corunya). Filla il·legítima de María Teresa de la Cruz de Castro y Abadía, d'una família fidalga, i del sacerdot José Martínez Viojo. Va passar la infància a Ortoño i Padrón, es va formar a Santiago en l'ambient del Liceo de la Juventud i el 1858 es va casar amb l'historiador Manuel Murguía, figura clau del galleguisme. Va viure entre Madrid, Simancas, la Corunya, Santiago i Padrón, i va morir d'un càncer d'úter. És considerada la gran figura del Rexurdimento gallec i una de les veus fonamentals de la poesia hispànica del segle XIX.",
+    "context_historic": "Segle XIX espanyol: regnat d'Isabel II, revolució de 1868 (la Gloriosa), Sexenni Democràtic i Restauració borbònica. Galícia patia endarreriment econòmic, minifundisme, pressió dels foros, fams (1853-1854) i una emigració massiva cap a Castella (segadors) i cap a Amèrica. El provincialisme gallec, amb l'alçament de 1846 i l'afusellament dels anomenats Màrtirs de Carral, va donar pas a un galleguisme cultural. El gallec, sense prestigi literari des de la baixa edat mitjana (els anomenats 'Séculos Escuros'), es reivindicava com a llengua literària: els Xogos Florais de la Corunya (1861) i l'antologia 'Álbum de la Caridad' (1862) en són fites prèvies.",
+    "context_obra": "Cantares gallegos (Composició aproximada entre 1857 i 1863; publicada a Vigo el 1863 a la impremta de Juan Compañel. La data de 17 de maig de 1863 (data de la dedicatòria i del pròleg) és la que es commemora com a Día das Letras Galegas. Segona edició: Madrid, 1872.) - Poesia lírica i narrativa d'arrel popular (poemari); costumisme romàntic. Està dedicat a la novel·lista Fernán Caballero (Cecilia Böhl de Faber), a qui Rosalía admirava per la recuperació de la tradició popular andalusa. El pròleg, escrit en castellà, explica la intenció de l'autora: dignificar el gallec i la cultura gallega, defensar Galícia contra els estereotips i el menyspreu que patia a la resta d'Espanya (sobretot a Castella) i mostrar la bellesa del paisatge, dels costums i de l'ànima del poble gallec. L'autora reconeix les seves limitacions i hi cita Trueba com a model. Manuel Murguía va promoure la publicació. Va escriure el llibre en bona part fora de Galícia, i l'enyorança hi és molt present.",
+    "influencies": [
+      "Tradició oral i lírica popular gallega (cantigas, alalás, muiñeiras, coples de pandeireta)",
+      "Antonio de Trueba, 'El libro de los cantares' (1851), model explícitament esmentat al pròleg",
+      "Romanticisme europeu i espanyol (Espronceda, Byron, Heine segons alguns crítics)",
+      "Manuel Murguía i l'ideari galleguista i provincialista",
+      "Lírica galaicoportuguesa medieval (influència més ambiental que directa, discutida per la crítica)",
+      "Paral·lelisme amb Gustavo Adolfo Bécquer (contemporani, relació d'influència recíproca incerta)"
+    ],
+    "temes_principals": [
+      "Reivindicació de Galícia i de la llengua gallega enfront del menyspreu castellà",
+      "Costumisme: festes, romeries, gastronomia, treball rural, amors camperols",
+      "Enyorança (saudade/morriña) i dolor de l'emigració",
+      "Paisatge gallec com a espai idealitzat i afectiu",
+      "Denúncia social: misèria, explotació dels segadors gallecs a Castella, abandonament de la dona",
+      "Religiositat popular i creences tradicionals (romeries, santuaris, superstició)"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: La 'meniña gaiteira' (veu poètica cantora; figura de l'alter ego de l'autora)",
+    "[H] Personatge històric: Fernán Caballero (Cecilia Böhl de Faber), dedicatària",
+    "[H] Personatge històric: Antonio de Trueba (citat al pròleg)",
+    "[H] Personatge històric: Sant Jaume (Santiago apòstol) i la tradició jacobea",
+    "[H] Personatge històric: La Virxe da Barca (santuari de Muxía) i altres advocacions marianes",
+    "[H] Personatge històric: Sant Andreu de Teixido (romeria)",
+    "[H] Personatge històric: Gaiteiros, segadors, emigrants, mozas i rapaces com a tipus populars",
+    "[H] Personatge històric: Personatges de la tradició oral: meigas, bruxas, la Santa Compaña (cal verificar-ne la presència a cada poema de la selecció)",
+    "[C] Referència cultural: Romeries i santuaris gallecs: Virxe da Barca (Muxía), Sant Andreu de Teixido ('vai de morto quen non foi de vivo'), O Corpiño, entre d'altres",
+    "[C] Referència cultural: Emigració de segadors gallecs a Castella i explotació que patien (poema 'Castellanos de Castilla')",
+    "[C] Referència cultural: Emigració a Amèrica (Cuba, Buenos Aires) i abandonament de les dones i famílies",
+    "[C] Referència cultural: Gastronomia popular: boliños do pote, proia (pa cuit a la llar), papiñas, torrexas, sopas de vi, castanyes, patates",
+    "[C] Referència cultural: La llar i la cuina rural: lareira, pote, pedra do lar",
+    "[C] Referència cultural: Música i dansa: gaita, pandeiro, pandeireta, muiñeira, alalá, foliada",
+    "[C] Referència cultural: Treball rural col·lectiu: fiadeiros (vetllades de filar), esfolladas, malladas, sega, vendima",
+    "[C] Referència cultural: Fires i mercats",
+    "[C] Referència cultural: Toponímia gallega: Padrón, Iria, el riu Sar, Santiago, Muxía, Vigo, Pontevedra",
+    "[C] Referència cultural: Estereotips sobre els gallecs a Castella i Madrid (traginers, criats, segadors)",
+    "[C] Referència cultural: Context del Rexurdimento i de la diglòssia gallec-castellà",
+    "[T] Terme tècnic: Rexurdimento (renaixença literària gallega del segle XIX)",
+    "[T] Terme tècnic: Séculos Escuros (període de decadència del gallec escrit, segles XVI-XVIII)",
+    "[T] Terme tècnic: Saudade / soidade / morriña (enyorança característica gallega)",
+    "[T] Terme tècnic: Glosa / cantar popular (estructura de desenvolupament d'una copla tradicional)",
+    "[T] Terme tècnic: Gaita gallega (verso de gaita gallega: metre d'arrel dactílica, de 10-11 síl·labes)",
+    "[T] Terme tècnic: Muiñeira, alalá, foliada (formes musicals i ballables populars)",
+    "[T] Terme tècnic: Romaría (romeria, festa religiosa i popular)",
+    "[T] Terme tècnic: Meniña, rapaza, mozo, rapaz (tractaments afectius i de classe d'edat)",
+    "[T] Terme tècnic: Diminutius afectius en -iño/-iña",
+    "[T] Terme tècnic: Gallec prenormatiu: grafies vacil·lants i apòstrofs ('ch'', 'd'', 'qu''), 'ei' per 'hei' (verb haver), 'as' per 'has'",
+    "[T] Terme tècnic: Foros (règim de propietat de la terra a Galícia)",
+    "[T] Terme tècnic: Provincialismo / galleguismo"
+  ]
+}

@@ -1,0 +1,33 @@
+obra:
+  titol: 'Cantares gallegos (selecció: 23 poemes)'
+  titol_original: Cantares gallegos
+  autor: Rosalía de Castro
+  autor_original: Rosalía de Castro
+  traductor: Biblioteca Arion
+  any_original: 1863
+  any_traduccio: 2026
+  llengua_original: gallec
+  categoria: poesia
+  genere: poesia
+  descripcio: >
+    Selecció de 23 composicions de Cantares gallegos (1863), el llibre fundacional
+    del Rexurdimento gallec i primera obra escrita íntegrament en gallec per una
+    dona. Rosalía de Castro hi dona veu a una jove cantaire popular per recórrer
+    festes, romeries i costums de Galícia, amb poemes de denúncia social
+    («Castellanos de Castilla») i de comiat de la terra («Adios rios, adios fontes»).
+    Formes populars —muiñeiras, alboradas, coplas octosíl·labes i romanços— i un
+    treball insistent del diminutiu afectiu gallec.
+  font_original: https://gl.wikisource.org/wiki/Cantares_gallegos
+  font: 'Wikisource en gallec, edició príncep de 1863'
+  nota_edicio: >
+    Text segons l'edició príncep (Vigo, Joan Compañel, 1863) transcrita a Wikisource.
+    S'han conservat l'ortografia i la morfologia dialectals de l'original. Els
+    números de composició són els de la present selecció, no els del volum.
+seccions: 23
+estadistiques:
+  paraules_original: 9375
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
