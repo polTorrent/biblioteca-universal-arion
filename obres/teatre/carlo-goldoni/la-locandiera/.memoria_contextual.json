@@ -1,0 +1,268 @@
+{
+  "traduccions": {
+    "locanda": {
+      "original": "locanda",
+      "traduccio": "hostal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "locandiera": {
+      "original": "locandiera",
+      "traduccio": "hostalera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "padrona / padroncina": {
+      "original": "padrona / padroncina",
+      "traduccio": "mestressa / mestresseta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cameriere": {
+      "original": "cameriere",
+      "traduccio": "cambrer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "marchese / marchesato": {
+      "original": "marchese / marchesato",
+      "traduccio": "marquès / marquesat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "conte / contea": {
+      "original": "conte / contea",
+      "traduccio": "comte / comtat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cavaliere": {
+      "original": "cavaliere",
+      "traduccio": "cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nobilta": {
+      "original": "nobiltà",
+      "traduccio": "noblesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grado": {
+      "original": "grado",
+      "traduccio": "rang",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "titoli": {
+      "original": "titoli",
+      "traduccio": "títols",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "protezione / protettore": {
+      "original": "protezione / protettore",
+      "traduccio": "protecció / protector",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "illustrissimo": {
+      "original": "illustrissimo",
+      "traduccio": "il·lustríssim (senyor)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "eccellenza": {
+      "original": "Eccellenza",
+      "traduccio": "Excel·lència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "son chi sono": {
+      "original": "son chi sono",
+      "traduccio": "sóc qui sóc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rispetto": {
+      "original": "rispetto",
+      "traduccio": "respecte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "stima / far stima / stimare": {
+      "original": "stima / far stima / stimare",
+      "traduccio": "estima / fer cas / apreciar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "superbo": {
+      "original": "superbo",
+      "traduccio": "superb, orgullós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "il cielo la benedica": {
+      "original": "il cielo la benedica",
+      "traduccio": "el cel el beneeixi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "zecchino": {
+      "original": "zecchino",
+      "traduccio": "sequí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paoletto (paolo)": {
+      "original": "paoletto (paolo)",
+      "traduccio": "paul (moneda)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scudo": {
+      "original": "scudo",
+      "traduccio": "escut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "quattrini": {
+      "original": "quattrini",
+      "traduccio": "quartos, diners",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "regalare / regali": {
+      "original": "regalare / regali",
+      "traduccio": "obsequiar / obsequis, regals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maritarsi / sposare": {
+      "original": "maritarsi / sposare",
+      "traduccio": "maridar-se / casar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "creanza / impertinente": {
+      "original": "creanza / impertinente",
+      "traduccio": "criança, bones maneres / impertinent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "spiantato / rifinito": {
+      "original": "spiantato / rifinito",
+      "traduccio": "pelat, arruïnat / escurat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "asino": {
+      "original": "asino",
+      "traduccio": "ase",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a rotta di collo": {
+      "original": "a rotta di collo",
+      "traduccio": "a tort i a dret, a la desesperada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tu / voi / lei (forme di cortesia)": {
+      "original": "tu / voi / Lei (forme di cortesia)",
+      "traduccio": "tu / vós / vostè (o vostra senyoria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "da se / piano / parte": {
+      "original": "da sè / piano / parte",
+      "traduccio": "a part / en veu baixa / se'n va",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Carlo Osvaldo Goldoni (25 de febrer de 1707 - 6 de febrer de 1793), Venècia (República de Venècia); mort a París. Fill d'una família burgesa venețiana, va estudiar dret a Pavia i Mòdena i va exercir d'advocat a Venècia i Pisa abans de dedicar-se plenament al teatre. Va escriure per a les companyies de Girolamo Medebach (Teatro Sant'Angelo, 1748-1753) i després per al Teatro San Luca dels Vendramin, i va dur a terme la 'reforma' de la comèdia italiana. El 1762 es va traslladar a París per treballar a la Comédie-Italienne, on va romandre fins a la mort, i hi va redactar en francès les seves memòries (Mémoires, 1787).",
+    "context_historic": "Segle XVIII, època de la Il·lustració. La República de Venècia vivia una decadència política i econòmica però continuava sent un centre teatral i cultural molt actiu, amb nombrosos teatres de propietat patrícia. La burgesia mercantil guanyava pes social davant una aristocràcia sovint empobrida, i circulaven pràctiques com la compra de títols nobiliaris. La Toscana, on transcorre l'obra, havia passat el 1737 dels Mèdici a la casa de Lorena. Al teatre, la commedia dell'arte, basada en màscares i improvisació, mostrava signes d'esgotament.",
+    "context_obra": "La locandiera (1752; estrenada al Teatro Sant'Angelo de Venècia durant la temporada de carnaval de 1752-1753 (normalment datada a principis de 1753; la data exacta de l'estrena és incerta). Primera edició impresa a Florència (ed. Paperini), 1753.) - Comèdia en prosa en tres actes (comèdia de caràcter i de costums). Escrita per a la companyia de Girolamo Medebach i entre les darreres obres que Goldoni li va lliurar abans de passar al Teatro San Luca. El paper de Mirandolina es va escriure per a l'actriu Maddalena Raffi Marliani, que fins llavors feia papers de criada (servetta). L'edició florentina va dedicada a Giulio Rucellai, aristòcrata i alt funcionari florentí. Va precedida d'un pròleg 'L'autore a chi legge' en què Goldoni presenta l'obra com una lliçó moral per prevenir els homes contra les arts de seducció femenines. S'emmarca en el projecte de reforma teatral que l'autor havia exposat a Il teatro comico (1750).",
+    "influencies": [
+      "Commedia dell'arte (màscares, lazzi, estructura de companyia)",
+      "Molière",
+      "Comèdia llatina (Plautus, Terenci)",
+      "Pensament il·lustrat i racionalisme del segle XVIII",
+      "Observació directa de la societat venețiana ('Mondo' i 'Teatro', segons la seva pròpia formulació)"
+    ],
+    "temes_principals": [
+      "La seducció i el poder de la intel·ligència femenina (Mirandolina enfront de la misogínia del Cavaller)",
+      "La crisi de l'aristocràcia: noblesa empobrida (el Marquès) davant la noblesa comprada amb diners (el Comte)",
+      "L'ascens de la burgesia, el valor del treball i l'interès econòmic",
+      "La distinció entre aparença i realitat, el teatre dins el teatre (les còmiques que es fan passar per dames)",
+      "El matrimoni com a elecció prudent dins de la pròpia classe social"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Mirandolina, fondista",
+    "[H] Personatge històric: El Cavaller de Ripafratta",
+    "[H] Personatge històric: El Marquès de Forlipopoli",
+    "[H] Personatge històric: El Comte d'Albafiorita",
+    "[H] Personatge històric: Fabrizio, cambrer de la fonda",
+    "[H] Personatge històric: Ortensia i Dejanira, còmiques (actrius) que es fan passar per dames",
+    "[H] Personatge històric: El criat del Cavaller",
+    "[H] Personatge històric: El criat del Comte",
+    "[H] Personatge històric: El pare difunt de Mirandolina (esmentat, no apareix)",
+    "[C] Referència cultural: Forlipopoli: deformació de Forlimpopoli (Romanya), títol amb ressò còmic i decadent",
+    "[C] Referència cultural: Ripafratta: localitat i castell prop de Pisa",
+    "[C] Referència cultural: Albafiorita: nom inventat, d'aire fastuós, propi d'un nou ric",
+    "[C] Referència cultural: Compra de títols nobiliaris ('contea comprata') a la societat del segle XVIII",
+    "[C] Referència cultural: La 'protezione' aristocràtica com a forma de patronatge sense contrapartida econòmica",
+    "[C] Referència cultural: Monedes: zecchini, paoli, doble (circulació monetària italiana i toscana del segle XVIII)",
+    "[C] Referència cultural: Regals de luxe: arracades de diamants, mocadors de seda, vi de Xipre i vi de Borgonya",
+    "[C] Referència cultural: Les companyies de comèdia i la mala reputació social de les actrius",
+    "[C] Referència cultural: El cavalier servente o cicisbeo i els rituals de galanteria",
+    "[C] Referència cultural: Florència sota la regència dels Lorena",
+    "[C] Referència cultural: La reforma goldoniana enfront de la commedia dell'arte",
+    "[T] Terme tècnic: locanda / locandiera (fonda, hostal / fondista, hostalera)",
+    "[T] Terme tècnic: cameriere (cambrer, criat de la fonda)",
+    "[T] Terme tècnic: cavaliere (cavaller, títol nobiliari menor)",
+    "[T] Terme tècnic: marchese, conte (marquès, comte)",
+    "[T] Terme tècnic: comica / comiche (actrius de comèdia)",
+    "[T] Terme tècnic: protezione (protecció, patronatge)",
+    "[T] Terme tècnic: riforma goldoniana",
+    "[T] Terme tècnic: commedia di carattere (comèdia de caràcter)",
+    "[T] Terme tècnic: servetta (paper teatral de criada)",
+    "[T] Terme tècnic: scena (divisió escènica italiana)",
+    "[T] Terme tècnic: lazzi (gags de la commedia dell'arte)"
+  ]
+}
