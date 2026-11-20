@@ -647,6 +647,82 @@ CAVALLER. I ells s'enamoren.
 
 MIRANDOLINA. Miri quina feblesa! Enamorar-se de seguida d'una dona!
 
+Cavaller. Això no ho he pogut entendre mai.
+
+Mirandolina. Quina fortalesa! Quina virilitat!
+
+Cavaller. Febleses! Misèries humanes!
+
+Mirandolina. Així és com pensen de debò els homes. Senyor cavaller, doni'm la mà.
+
+Cavaller. Per què voleu que us doni la mà?
+
+Mirandolina. Faci el favor; tingui la bondat; miri, que les tinc netes.
+
+Cavaller. Aquí teniu la mà.
+
+Mirandolina. És la primera vegada que tinc l'honor de tenir agafat de la mà un home que pensa de veritat com un home.
+
+Cavaller. Vaja, prou. (retira la mà)
+
+Mirandolina. Ho veu? Si hagués agafat de la mà un d'aquells dos senyors tan grollers, de seguida s'hauria cregut que em moro per ell. S'hauria desmaiat. No els consentiria ni la més petita llibertat, ni per tot l'or del món. No saben viure. Oh, beneït el tracte franc! Sense lligams, sense malícia, sense tantes ximpleries ridícules. Il·lustríssim, perdoni la meva impertinència. Allà on el pugui servir, mani'm amb autoritat, i tindré per vostè unes atencions que no he tingut mai per ningú d'aquest món.
+
+Cavaller. Per quin motiu teniu tanta predilecció per mi?
+
+Mirandolina. Perquè, a més del seu mèrit i de la seva condició, almenys estic segura que amb vostè puc tractar amb llibertat, sense por que vulgui fer mal ús de les meves atencions. Em tindrà com una criada, sense turmentar-me amb pretensions ridícules ni amb carantoines afectades.
+
+Cavaller. (Què dimonis té aquesta d'estrany, que no ho entenc!) (a part)
+
+Mirandolina. (El sàtir s'anirà amansint a poc a poc.)
+
+Cavaller. Au, si heu d'atendre les vostres coses, no us quedeu per mi.
+
+Mirandolina. Sí, senyor, me'n vaig a ocupar-me de les feines de la casa. Aquests són els meus amors, els meus passatemps. Si mana res, li enviaré el cambrer.
+
+Cavaller. Bé... Si de tant en tant hi veniu també vós, us veuré.
+
+Mirandolina. Jo, la veritat, no entro mai a les cambres dels forasters, però a la seva hi vindré de tant en tant.
+
+Cavaller. A la meva... Per què?
+
+Mirandolina. Perquè, il·lustríssim senyor, vostè m'agrada moltíssim.
+
+Cavaller. Jo us agrado?
+
+Mirandolina. M'agrada perquè no és efeminat, perquè no és d'aquells que s'enamoren. (Que em tallin el coll si abans de demà no l'he enamorat.) (a part, i se'n va).
+
+ESCENA XVI.
+
+El Cavaller, sol.
+
+Eh! Jo ja sé què em faig. Amb les dones? Ben lluny. Aquesta seria de les que podrien fer-me caure més que cap altra. Aquella sinceritat, aquella desimboltura en el parlar, és cosa poc corrent.
+
+Té un no sé què d'extraordinari; però no per això em deixaria enamorar. Per passar una estona distret, m'estimaria més quedar-me amb aquesta que amb una altra. Però per festejar? Per perdre la llibertat? No hi ha perill. Bojos, bojos els qui s'enamoren de les dones. (se'n va)
+
+ESCENA XVII.
+
+Una altra cambra de l'hostal.
+
+Ortensia, Dejanira, Fabrizio.
+
+Fabrizio. Aquí estaran ben servides, il·lustríssimes. Mirin aquesta altra cambra. Aquella per dormir, i aquesta per menjar, per rebre, per fer-ne l'ús que vulguin.
+
+Ortensia. Està bé, està bé. Sou l'amo o el cambrer?
+
+Fabrizio. Cambrer, a les ordres de vostra senyoria il·lustríssima.
+
+Dejanira. (Ens tracta d'il·lustríssimes.) (baix a Ortensia, rient)
+
+Ortensia. (Cal seguir-li la broma.) Cambrer?
+
+Fabrizio. Il·lustríssima.
+
+Ortensia. Digueu a l'amo que vingui, que vull parlar amb ell del tracte.
+
+Fabrizio. Vindrà la mestressa; de seguida la serveixo. (Qui dimonis deuen ser aquestes dues senyores, tan soles? Per l'aire i pel vestit, semblen dames.) (a part, i se'n va)
+
+ESCENA XVIII.
+
 Dejanira i Ortensia.
 
 Dejanira. Ens tracta d'il·lustríssimes. Ens ha pres per dues dames.
@@ -2304,6 +2380,710 @@ Notes de l'autor
 Notes de l'editor
 
 ↑ Pap. Bett. etc.: *mammalucco*.
+
+↑ Pap. Bett. etc.: *il Borgogna* [el borgonya].
+
+↑ Pap. Pasq. etc. porten per error: *Filipopoli*.
+
+↑ Pap. Bett. etc. hi afegeixen: *ed. è andato verso la cucina?* [i ha anat cap a la cuina?]
+
+↑ A les edicions Pap. Bett. etc. segueix: «*Ort.* Ho diré, senyor... Dejanira, comenceu vós. *Cav.* (Oh, quina llauna!) *a part.* *Deja.* Els nostres marits, etc.».
+
+↑ Pap. Bett. etc.: *l'ho a caro* [m'és grat].
+
+↑ Pap. Bett. etc.: *Mirandolina?*
+
+↑ Pap. Bett. etc. hi afegeixen: *Ma perchè, Mirandolina?* [Però per què, Mirandolina?]
+
+## ACTE TERCER
+
+ESCENA PRIMERA.
+
+*Cambra de Mirandolina, amb una tauleta i roba blanca per planxar.*
+
+*Mirandolina, després Fabrizio.*
+
+**Mirandolina.** Au, l'hora de la diversió ja ha passat. Ara vull mirar pels meus afers. Abans que aquesta roba s'eixugui del tot, la vull planxar. Ei, Fabrizio.
+
+**Fabrizio.** Senyora.
+
+**Mirandolina.** Feu-me un favor. Porteu-me la planxa calenta.
+
+**Fabrizio.** Sí, senyora. *(seriós, fent el gest d'anar-se'n)*
+
+**Mirandolina.** Perdoneu que us doni aquesta molèstia.
+
+**Fabrizio.** No és res, senyora. Mentre mengi el vostre pa, estic obligat a servir-vos. *(fa per anar-se'n)*
+
+**Mirandolina.** Espereu; escolteu: no esteu obligat a servir-me en aquestes coses; però sé que per mi ho feu de gust, i jo... prou, no dic res més.
+
+**Fabrizio.** Per vós aniria a buscar aigua amb un cistell. Però veig que tot és temps perdut.
+
+**Mirandolina.** Per què temps perdut? Que potser sóc una desagraïda?
+
+**Fabrizio.** Vós no us digneu a mirar els pobres homes. Us agrada massa la noblesa.
+
+**Mirandolina.** Ai, pobre boig! Si us ho pogués dir tot! Vinga, vinga, aneu-me a buscar la planxa.
+
+**Fabrizio.** Però si ho he vist amb aquests ulls...
+
+**Mirandolina.** Anem, menys xerrameca. Porteu-me la planxa.
+
+**Fabrizio.** Ja vaig, ja vaig, us serviré, però per poc temps. *(anant-se'n)*
+
+**Mirandolina.** Amb aquests homes, com més se'ls estima, pitjor. *(fent veure que parla per a si, però perquè la sentin)*
+
+**Fabrizio.** Què heu dit? * (amb tendresa, tornant enrere)*
+
+**Mirandolina.** Vinga, me la porteu, aquesta planxa?
+
+**Fabrizio.** Sí, ja us la porto. (No hi entenc res. Ara m'enlaira, ara m'enfonsa. No hi entenc res.) *(a part, surt)*.
+
+ESCENA II.
+
+*Mirandolina, després el Criat del Cavaller.*
+
+**Mirandolina.** Pobre beneit! M'haurà de servir per molt que li cogui. Em fa riure fer que els homes facin el que jo vull. I aquell estimat senyor Cavaller, que era tan enemic de les dones? Ara, si volgués, podria fer-li fer qualsevol bestiesa.
+
+**Criat.** Senyora Mirandolina.
+
+**Mirandolina.** Què passa, amic?
+
+**Criat.** El meu amo la saluda i m'envia a saber com es troba.
+
+**Mirandolina.** Digueu-li que em trobo perfectament.
+
+**Criat.** Diu que begui una mica d'aquest esperit de melissa, que li farà molt de bé. *(li dóna una ampolleta d'or)*
+
+**Mirandolina.** És d'or, aquesta ampolleta?
+
+**Criat.** Sí, senyora, d'or, n'estic ben segur.
+
+**Mirandolina.** Per què no em va donar l'esperit de melissa quan em va venir aquell desmai tan horrible?
+
+**Criat.** Aleshores no la tenia, aquesta ampolleta.
+
+**Mirandolina.** I ara com l'ha aconseguida?
+
+**Criat.** Escolteu. En confiança. Fa un moment m'ha fet anar a buscar un orfebre, l'ha comprada i l'ha pagada dotze sequins; i després m'ha enviat a l'apotecari a comprar l'esperit.
+
+**Mirandolina.** Ah, ah, ah. *(riu)*
+
+**Criat.** Rieu?
+
+**Mirandolina.** Ric perquè m'envia el remei quan ja m'he curat del mal.
+
+**Criat.** Ja servirà per a una altra vegada.
+
+**Mirandolina.** Vinga, en beuré una mica per prevenir. *(beu)* Teniu, doneu-li les gràcies. *(li vol tornar l'ampolleta)*
+
+**Criat.** Oh! L'ampolleta és vostra.
+
+**Mirandolina.** Com que és meva?
+
+**Criat.** Sí. L'amo l'ha comprada expressament.
+
+**Mirandolina.** Expressament per a mi?
+
+Criat. És per a vós; però ni piu.
+
+Mirandolina. Torneu-li el seu flascó, i digueu-li que l'hi agraeixo.
+
+Criat. Au, va!
+
+Mirandolina. Us dic que l'hi torneu, que no el vull.
+
+Criat. Li voleu fer aquest desaire?
+
+Mirandolina. Menys raons. Feu la vostra feina. Teniu.
+
+Criat. No cal dir res més. L'hi tornaré. (Quina dona! Refusa dotze sequins! Una com aquesta no l'havia trobada mai, i em costarà de trobar-ne cap altra.) (Surt.)
+
+ESCENA III
+
+Mirandolina, després Fabrizio.
+
+Mirandolina. Uh, està cuit, recuit i ben torrat! Però com que el que he fet amb ell no ho he fet per interès, vull que confessi la força de les dones, sense que pugui dir que som interessades i venals.
+
+Fabrizio. Aquí teniu la planxa. (Seriós, amb la planxa a la mà.)
+
+Mirandolina. És ben calenta?
+
+Fabrizio. Sí, senyora, és calenta; tant de bo em cremés jo.
+
+Mirandolina. Què hi ha de nou?
+
+Fabrizio. Aquest senyor Cavaller us envia missatges, us envia regals. El criat m'ho ha dit.
+
+Mirandolina. Sí, senyor, m'ha enviat un flasconet d'or, i jo l'hi he tornat.
+
+Fabrizio. L'hi heu tornat?
+
+Mirandolina. Sí, pregunteu-ho al mateix criat.
+
+Fabrizio. I per què l'hi heu tornat?
+
+Mirandolina. Perquè... Fabrizio... que no digui... Au, no en parlem més.
+
+Fabrizio. Estimada Mirandolina, disculpeu-me.
+
+Mirandolina. Vinga, aneu-vos-en, deixeu-me planxar.
+
+Fabrizio. Jo no us impedeixo de fer...
+
+Mirandolina. Aneu a preparar-me una altra planxa, i quan sigui calenta, porteu-me-la.
+
+Fabrizio. Sí, ja hi vaig. Creieu-me, que si parlo...
+
+Mirandolina. No digueu res més. Em feu venir ràbia.
+
+Fabrizio. Ja callo. (És un caparró ben estrany, però me l'estimo.) (A part, i surt.)
+
+Mirandolina. Bona, aquesta! Em guanyo un mèrit davant de Fabrizio per haver refusat el flascó d'or del Cavaller. Això és saber viure, saber fer, saber treure profit de tot, amb bona gràcia, amb polidesa, amb una mica de desimboltura. En qüestió d'astúcia, no vull que diguin que deixo malament el meu sexe. (Va planxant.)
+
+ESCENA IV
+
+El Cavaller i la mateixa.
+
+Cavaller. (Aquí la tinc. No hi volia venir, i el diable m'hi ha arrossegat.) (A part, al fons.)
+
+Mirandolina. (Ja és aquí, ja és aquí.) (El veu de cua d'ull, i planxa.)
+
+Cavaller. Mirandolina?
+
+Mirandolina. Oh, senyor Cavaller! Servidora humilíssima. (Planxant.)
+
+Cavaller. Com esteu?
+
+Mirandolina. Molt bé, per servir-lo. (Planxant sense mirar-lo.)
+
+Cavaller. Tinc motius per queixar-me de vós.
+
+Mirandolina. Per què, senyor? (Mirant-lo una mica.)
+
+Cavaller. Perquè heu refusat un flasconet de res que us he enviat.
+
+Mirandolina. Què volia que en fes? (Planxant.)
+
+Cavaller. Que el féssiu servir quan calgués.
+
+Mirandolina. Gràcies a Déu, no sóc gens propensa als desmais. Avui m'ha passat el que no m'havia passat mai. (Planxant.)
+
+Cavaller. Estimada Mirandolina... no voldria haver estat jo la causa d'aquell funest accident.
+
+Mirandolina. Doncs em temo que precisament n'ha estat vostè la causa. (Planxant.)
+
+Cavaller. Jo? De veres? (Apassionat.)
+
+Mirandolina. Em va fer beure aquell maleït vi de Borgonya, i em va fer mal. (Planxant amb ràbia.)
+
+Cavaller. Com? És possible? (Queda mortificat.)
+
+Mirandolina. És així, sens dubte. A la seva cambra no hi torno a posar els peus mai més. (Planxant.)
+
+Cavaller. Ja us entenc. A la meva cambra no hi vindreu més? Entenc el misteri. Sí, l'entenc. Però veniu-hi, estimada, que en quedareu contenta. (Amorós.)
+
+Mirandolina. Aquesta planxa no és prou calenta. Eh, Fabrizio! Si l'altra planxa ja és calenta, porteu-la. (cridant cap a dins)
+
+Cavaliere. Feu-me aquest favor: preneu aquesta ampolleta.
+
+Mirandolina. La veritat, senyor cavaller, jo no accepto regals. (amb menyspreu, planxant)
+
+Cavaliere. Doncs bé que n'heu acceptat del comte d'Albafiorita.
+
+Mirandolina. Per força. Per no fer-li un desaire. (planxant)
+
+Cavaliere. I a mi em voldríeu fer aquest greuge? Em voldríeu fer un desaire?
+
+Mirandolina. Què li importa a vostè que una dona li faci un desaire? Si les dones no les pot ni veure.
+
+Cavaliere. Ai, Mirandolina! Ara ja no ho puc dir.
+
+Mirandolina. Senyor cavaller, a quina hora entra la lluna nova?
+
+Cavaliere. El meu canvi no té res de llunàtic. És un prodigi de la vostra bellesa, de la vostra gràcia.
+
+Mirandolina. Ah, ah, ah! (riu fort, i planxa)
+
+Cavaliere. Rieu?
+
+Mirandolina. Que no vol que rigui? Es burla de mi, i no vol que rigui?
+
+Cavaliere. Ai, la murrieta! Que em burlo de vós, eh? Vinga, preneu aquesta ampolleta.
+
+Mirandolina. Gràcies, gràcies. (planxant)
+
+Cavaliere. Preneu-la, o em fareu enfadar.
+
+Mirandolina. Fabrizio, la planxa! (cridant fort, amb afectació)
+
+Cavaliere. La preneu o no la preneu? (alterat)
+
+Mirandolina. Quina pressa, quina pressa! (Pren l'ampolleta i, amb menyspreu, la llança dins la panera de la roba)
+
+Cavaliere. Així la llanceu?
+
+Mirandolina. Fabrizio! (crida fort, com abans)
+
+ESCENA V
+
+Fabrizio amb la planxa, i els anteriors.
+
+Fabrizio. Sóc aquí. (veient el Cavaliere, s'engelosiex)
+
+Mirandolina. Està ben calenta? (pren la planxa)
+
+Fabrizio. Sí, senyora. (sec)
+
+Mirandolina. Què teniu, que us veig tan trasbalsat? (a Fabrizio, amb tendresa)
+
+Fabrizio. Res, mestressa, res.
+
+Mirandolina. Que no us trobeu bé? (com abans)
+
+Fabrizio. Doneu-me l'altra planxa, si voleu que la posi al foc.
+
+Mirandolina. De veritat, em temo que no us trobeu bé. (com abans)
+
+Cavaliere. Vinga, doneu-li la planxa, i que se'n vagi.
+
+Mirandolina. Me l'estimo, sap? És el meu cambrer de confiança. (al Cavaliere)
+
+Cavaliere. (No puc més.) (a part, neguitós)
+
+Mirandolina. Teniu, rei, escalfeu-la. (dóna la planxa a Fabrizio)
+
+Fabrizio. Senyora mestressa... (amb tendresa)
+
+Mirandolina. Vinga, vinga, de pressa. (el fa fora)
+
+Fabrizio. (Quina vida és aquesta? Sento que no puc més.) (a part, i se'n va)
+
+ESCENA VI
+
+El Cavaliere i Mirandolina.
+
+Cavaliere. Quantes finors, senyora, amb el seu cambrer!
+
+Mirandolina. I amb això, què vol dir?
+
+Cavaliere. Es veu que n'esteu encaterinada.
+
+Mirandolina. Jo, enamorada d'un cambrer? Bon compliment que em fa, senyor! No tinc pas tan mal gust, jo. Si mai volgués estimar, no llençaria el temps tan malament. (planxant)
+
+Cavaliere. Vós mereixeríeu l'amor d'un rei.
+
+Mirandolina. Del rei d'espases o del rei de copes? (planxant)
+
+Cavaliere. Parlem seriosament, Mirandolina, i deixem-nos de bromes.
+
+Mirandolina. Parli, parli, que l'escolto. (planxant)
+
+Cavaliere. No podríeu deixar de planxar una estona?
+
+Mirandolina. Oh, perdoni! Haig d'enllestir aquesta roba per a demà.
+
+Cavaliere. Així, us importa més aquesta roba que no pas jo?
+
+Mirandolina. És clar. (planxant)
+
+Cavaliere. I encara us hi reafirmeu?
+
+Mirandolina. I tant. Perquè aquesta roba l'he de fer servir, i de vostè no en puc treure cap profit. (planxant)
+
+Cavaliere. Al contrari, podeu disposar de mi com a mestressa,
+
+Mirandolina. Ah, si vostè no pot veure les dones.
+
+Cavaller. No em turmenteu més. Ja us heu venjat prou. Us aprecio a vós, i aprecio les dones que són com vós, si és que n'hi ha. Us aprecio, us estimo i us demano pietat.
+
+Mirandolina. Sí, senyor, ja els ho direm. (planxant de pressa, deixa caure un maniguet)
+
+Cavaller. (Cull el maniguet de terra i l'hi dona) Creieu-me...
+
+Mirandolina. No s'incomodi.
+
+Cavaller. Vós mereixeu ser servida.
+
+Mirandolina. Ah, ah, ah. (riu fort)
+
+Cavaller. Rieu?
+
+Mirandolina. Ric perquè em pren el pèl.
+
+Cavaller. Mirandolina, ja no puc més.
+
+Mirandolina. Que es troba malament?
+
+Cavaller. Sí, em sento defallir.
+
+Mirandolina. Tingui la seva aigua de melissa. (li llança el flascó amb menyspreu)
+
+Cavaller. No em tracteu amb tanta aspror. Creieu-me, us estimo, us ho juro. (vol agafar-li la mà, i ella el crema amb la planxa) Ai!
+
+Mirandolina. Perdoni: no ho he fet expressament.
+
+Cavaller. Paciència! Això no és res. M'heu fet una cremada més grossa.
+
+Mirandolina. On, senyor?
+
+Cavaller. Al cor.
+
+Mirandolina. Fabrizio! (crida rient)
+
+Cavaller. Per caritat, no crideu aquell.
+
+Mirandolina. Però si necessito l'altra planxa.
+
+Cavaller. Espereu... (però no...) cridaré el meu criat.
+
+Mirandolina. Eh! Fabrizio... (vol cridar Fabrizio)
+
+Cavaller. Juro pel cel que, si ve aquell, li esberlo el cap.
+
+Mirandolina. Oh, aquesta sí que és bona! Que no em podré servir de la meva gent?
+
+Cavaller. Crideu-ne un altre; aquell no el puc ni veure.
+
+Mirandolina. Em sembla que vostè va una mica massa lluny, senyor Cavaller. (s'aparta de la tauleta amb la planxa a la mà)
+
+Cavaller. Disculpeu-me... estic fora de mi.
+
+Mirandolina. Ja hi aniré jo, a la cuina, i així estarà content.
+
+Cavaller. No, estimada, quedeu-vos.
+
+Mirandolina. Aquesta sí que és curiosa. (passejant)
+
+Cavaller. Disculpeu-me. (la segueix)
+
+Mirandolina. Que no puc cridar qui vull? (passeja)
+
+Cavaller. Ho confesso. N'estic gelós, d'aquell. (la segueix)
+
+Mirandolina. (Em ve darrere com un gosset.) (a part, passejant)
+
+Cavaller. És la primera vegada que sé què és l'amor.
+
+Mirandolina. A mi no m'ha manat mai ningú. (caminant)
+
+Cavaller. No pretenc manar-vos: us ho prego. (la segueix)
+
+Mirandolina. Què vol de mi? (girant-se, altiva)
+
+Cavaller. Amor, compassió, pietat.
+
+Mirandolina. Un home que aquest matí no podia veure les dones, avui demana amor i pietat? No en faig cas, no pot ser, no me'l crec. (Rebenta, peta! Així aprendràs a menysprear les dones.)
+
+(A part, i se'n va.)
+
+ESCENA VII
+
+El Cavaller, sol.
+
+Oh, maleït el moment que vaig començar a mirar-me aquesta dona! He caigut al llaç, i ja no hi ha remei.
+
+(I)
+
+ESCENA VIII
+
+El Marquès i l'anterior.
+
+Marquès. Cavaller, m'heu insultat.
+
+Cavaller. Disculpeu-me, ha estat un accident.
+
+Marquès. No m'ho esperava de vós.
+
+Cavaller. Al capdavall, el gerro no us ha tocat.
+
+Marquès. Una goteta d'aigua m'ha tacat el vestit.
+
+Cavaller. Torno a dir-vos: disculpeu-me.
+
+Marquès. Això és una impertinència.
+
+Cavaller. No ho he fet expressament. Disculpeu-me per tercera vegada.
+
+Marquès. Vull una satisfacció.
+
+Cavaller. Si no em voleu disculpar, si voleu una satisfacció, aquí em teniu: no us tinc cap por.
+
+Marquès. Em temo que aquesta taca no voldrà marxar; això és el que m'enfurisma. (canviant de to)
+
+Cavaller. Quan un cavaller us demana perdó, què més voleu? (indignat)
+
+Marquès. Si no ho heu fet amb malícia, deixem-ho córrer.
+
+Cavaller. Us dic que estic disposat a donar-vos qualsevol satisfacció.
+
+MARQUÈS. Vinga, no en parlem més.
+
+CAVALLER. Cavaller malnat.
+
+MARQUÈS. Ah, aquesta sí que és bona! A mi ja se m'ha passat la ràbia, i ara us l'agafeu vós.
+
+CAVALLER. Justament ara m'heu trobat de bona lluna.
+
+MARQUÈS. Us compadeixo: ja sé quin mal teniu.
+
+CAVALLER. Jo no em fico en els vostres afers.
+
+MARQUÈS. Senyor enemic de les dones, hi heu caigut, eh?
+
+CAVALLER. Jo? Com?
+
+MARQUÈS. Sí, esteu enamorat...
+
+CAVALLER. Que el diable us emporti!
+
+MARQUÈS. De què serveix amagar-ho?...
+
+CAVALLER. Deixeu-me estar, que, pel cel us ho juro, us en faré penedir. (Se'n va.)
+
+ESCENA IX
+
+El MARQUÈS, sol.
+
+Està enamorat, se n'avergonyeix, i no voldria que se sabés. Però potser no vol que se sàpiga perquè em té por; deu tenir recança de declarar-se el meu rival. Em sap molt i molt de greu aquesta taca; si sabés com treure-la! Aquestes dones solen tenir terra per treure taques. (Remena per la tauleta i pel cistell.) Que bonica, aquesta ampolleta! Serà d'or o de princisbec? Bah, deu ser de princisbec: si fos d'or, no la deixarien aquí. Si hi hagués aigua de la reina, aniria bé per treure aquesta taca. (L'obre, l'olora i la tasta.) És esperit de melissa. Tant se val, també farà el fet. Ho vull provar.
+
+ESCENA X
+
+DEJANIRA i el MARQUÈS.
+
+DEJANIRA. Senyor Marquès, què fa aquí tot sol? Que no ens fa mai l'honor d'una visita?
+
+MARQUÈS. Oh, senyora Comtessa! Ara mateix venia a presentar-li els meus respectes.
+
+DEJANIRA. Què estava fent?
+
+MARQUÈS. Us ho diré. Jo sóc amantíssim de la netedat. Volia treure aquesta taqueta.
+
+DEJANIRA. Amb què, senyor?
+
+MARQUÈS. Amb aquest esperit de melissa.
+
+DEJANIRA. Oh, perdoni, l'esperit de melissa no serveix; al contrari, faria la taca encara més grossa.
+
+MARQUÈS. Doncs, com ho he de fer?
+
+DEJANIRA. Jo tinc un secret per treure les taques.
+
+MARQUÈS. Em fareu un favor si me l'ensenyeu.
+
+DEJANIRA. De bon grat. Per un escut em comprometo a fer desaparèixer aquesta taca, que ni es veurà on era.
+
+MARQUÈS. Hi cal un escut?
+
+DEJANIRA. Sí, senyor. Li sembla una gran despesa?
+
+MARQUÈS. Més val provar l'esperit de melissa.
+
+DEJANIRA. Permeti: és bo, aquest esperit?
+
+MARQUÈS. Preciós, ensumeu. (Li dóna l'ampolleta.)
+
+DEJANIRA. Oh, jo en sé fer de millor. (Tastant-lo.)
+
+MARQUÈS. Que sabeu fer esperits?
+
+DEJANIRA. Sí, senyor, m'entretinc amb tot.
+
+MARQUÈS. Bravo, damisel·la, bravo. Així m'agrada.
+
+DEJANIRA. Deu ser d'or, aquesta ampolleta?
+
+MARQUÈS. I ara! És or segur. (No distingeix l'or del princisbec.) (A part.)
+
+DEJANIRA. És seva, senyor Marquès?
+
+MARQUÈS. És meva, i vostra si així ho voleu.
+
+DEJANIRA. Li estic molt agraïda per la gentilesa. (Se la guarda.)
+
+MARQUÈS. Eh! Ja sé que feu broma.
+
+DEJANIRA. Com? No me l'ha oferta?
+
+MARQUÈS. No és cosa digna d'una dama com vós. És una fruslleria. Us obsequiaré amb alguna cosa millor, si en teniu ganes.
+
+DEJANIRA. Oh, no digui això. Ja és massa i tot. Li dono les gràcies, senyor Marquès.
+
+MARQUÈS. Escolteu. En confiança: no és d'or. És princisbec.
+
+DEJANIRA. Tant millor. L'aprecio més que si fos d'or. I a més, tot el que ve de les seves mans és preciós.
+
+MARQUÈS. Prou. No sé què dir: quedeu-vos-la, si us en digneu. (Paciència! Me la farà pagar la Mirandolina. Què deu valer? Un felip?) (A part.)
+
+DEJANIRA. El senyor Marquès és un cavaller generós.
+
+MARQUÈS. Em fa vergonya regalar aquestes fruslleries. Voldria que aquella ampolleta fos d'or.
+
+DEJANIRA. De veritat que sembla or de debò. (La treu i l'observa.) Tothom s'hi enganyaria.
+
+MARQUÈS. És veritat: qui no té pràctica de l'or s'enganya; però jo el conec de seguida.
+
+Dejanira. Fins i tot pel pes sembla d'or.
+
+Marquès. I, tanmateix, no ho és.
+
+Dejanira. La vull ensenyar a la meva companya.
+
+Marquès. Escolteu, senyora comtessa, no l'ensenyeu a la Mirandolina. És una xerraire. No sé si m'enteneu.
+
+Dejanira. Us entenc perfectament. Només l'ensenyaré a l'Ortensia.
+
+Marquès. A la baronessa?
+
+Dejanira. Sí, sí, a la baronessa. (Se'n va rient.)
+
+ESCENA XI
+
+El Marquès; després, el Servidor del Cavaller.
+
+Marquès. Em sembla que se'n riu, perquè m'ha pres l'ampolleta amb molta traça. Ni que fos d'or! Encara sort que amb poca cosa ho arreglaré. Si la Mirandolina vol la seva ampolleta, ja l'hi pagaré quan tingui diners.
+
+Servidor. (Busca per la tauleta.) On diantre deu ser, aquesta ampolleta?
+
+Marquès. Què busqueu, bon home?
+
+Servidor. Busco una ampolleta d'esperit de melissa. La senyora Mirandolina la voldria. Diu que l'ha deixada aquí, però no la trobo.
+
+Marquès. Era una ampolleta de similor?
+
+Servidor. No, senyor; era d'or.
+
+Marquès. D'or?
+
+Servidor. I tant que era d'or. Jo mateix la vaig veure comprar per dotze sequins. (Busca.)
+
+Marquès. (Ai, pobre de mi!) (A part.) Però com se li acut deixar així una ampolleta d'or?
+
+Servidor. Se l'ha descuidada, però jo no la trobo.
+
+Marquès. Encara em sembla impossible que fos d'or.
+
+Servidor. Era d'or, li dic. Que potser l'ha vista vostra excel·lència?
+
+Marquès. Jo?... No he vist res.
+
+Servidor. Prou. Li diré que no la trobo. Pitjor per a ella. Se l'hauria d'haver posada a la butxaca. (Se'n va.)
+
+ESCENA XII
+
+El Marquès; després, el Comte.
+
+Marquès. Oh, pobre marquès de Forlipopoli! He regalat una ampolleta d'or que en val dotze sequins, i l'he regalada com si fos de similor. Com m'he de governar en un cas de tanta importància? Si recupero l'ampolleta de la comtessa, quedo en ridícul davant seu; si la Mirandolina arriba a descobrir que l'he tinguda jo, perilla el meu decòrum. Sóc cavaller. L'he de pagar. Però no tinc diners.
+
+Comte. Què me'n dieu, senyor marquès, de la gran novetat?
+
+Marquès. De quina novetat?
+
+Comte. El cavaller salvatge, el menyspreador de les dones, està enamorat de la Mirandolina.
+
+Marquès. M'alegro. Que reconegui, mal que li pesi, el mèrit d'aquesta dona; que vegi que jo no m'encaterino de qui no s'ho val; i que pateixi i rebenti, en càstig de la seva impertinència.
+
+Comte. I si la Mirandolina li correspon?
+
+Marquès. Això no pot ser. No em farà aquest greuge. Sap qui sóc. Sap què he fet per ella.
+
+Comte. Jo he fet per ella molt més que vós. Però tot ha estat en va. La Mirandolina afalaga el cavaller de Ripafratta, li ha tingut unes atencions que no ha tingut ni amb vós ni amb mi. I es veu que, amb les dones, com més hi fas, menys hi guanyes, i que elles, mentre es riuen de qui les adora, corren darrere de qui les menysprea.
+
+Marquès. Si això fos cert... però no pot ser.
+
+Comte. Per què no pot ser?
+
+Marquès. Que voldríeu comparar el cavaller amb mi?
+
+Comte. No l'heu vista vós mateix asseguda a la seva taula? Amb nosaltres, ha tingut mai una confiança semblant? A ell, roba blanca de la millor. Servit a taula abans que ningú. Els plats, els hi fa ella amb les seves pròpies mans. Els criats ho veuen tot, i en parlen. En Fabrizio es consumeix de gelosia. I aquell desmai, fos de veres o fingit, no és un senyal ben clar d'amor?
+
+Marquès. Com! A ell li fan guisadets suculents, i a mi carnassa de bou i sopa d'arròs covat? Sí, és ben cert: això és un ultratge al meu rang, a la meva condició.
+
+Comte. I jo, que m'he gastat tant per ella?
+
+Marquès. I jo, que no parava de fer-li obsequis? Fins i tot li vaig fer tastar aquell vi de Xipre meu, tan preuat. El Cavaller no deu haver fet per aquesta dona ni una mínima part del que hem fet nosaltres.
+
+Comte. No ho dubteu: ell també li ha fet obsequis.
+
+Marquès. Sí? Què li ha regalat?
+
+Comte. Una ampolleta d'or amb esperit de melissa.
+
+Marquès. (Ai las!) (a part) Com ho heu sabut?
+
+Comte. El seu criat ho ha dit al meu.
+
+Marquès. (Cada cop pitjor. Em ficaré en un bon embolic amb el Cavaller.)
+
+Comte. Ja veig que aquesta dona és una ingrata, i estic decidit a deixar-la. Me'n vull anar ara mateix d'aquest hostal indigne.
+
+Marquès. Sí, feu bé, aneu-vos-en.
+
+Comte. I vós, que sou un cavaller de tanta reputació, hauríeu de venir amb mi.
+
+Marquès. Però... on hauria d'anar?
+
+Comte. Ja us trobaré jo un allotjament. Deixeu-ho a les meves mans.
+
+Marquès. Aquest allotjament... seria, per exemple...
+
+Comte. Anirem a casa d'un paisà meu. No gastarem res.
+
+Marquès. Prou, sou tan amic meu que no us puc dir que no.
+
+Comte. Anem, i venjem-nos d'aquesta dona desagraïda.
+
+Marquès. Sí, anem. (Però, i l'ampolleta, què se n'ha fet? Sóc cavaller, no puc fer una mala acció.) (a part)
+
+Comte. No us en desdigueu, senyor Marquès: anem-nos-en d'aquí. Feu-me aquest favor, i després maneu-me en tot el que pugui, que us serviré.
+
+Marquès. Us ho diré. En confiança, però que no ho sàpiga ningú. El meu administrador de vegades em retarda les remeses...
+
+Comte. Potser li deveu alguna cosa?
+
+Marquès. Sí, dotze sequins.
+
+Comte. Dotze sequins? Deu fer mesos que no pagueu.
+
+Marquès. Doncs sí, li dec dotze sequins. No puc marxar d'aquí sense pagar-la. Si em féssiu el favor...
+
+Comte. De bon grat. Aquí teniu dotze sequins. (treu la bossa)
+
+Marquès. Espereu. Ara que hi penso, són tretze. (Vull tornar el seu sequí també al Cavaller.)
+
+Comte. Dotze o tretze, a mi tant me fa. Teniu.
+
+Marquès. Us els tornaré tan aviat com pugui.
+
+Comte. Feu-ne l'ús que vulgueu. Diners no me'n falten, i per venjar-me d'aquesta dona gastaria mil dobles.
+
+Marquès. Sí, de debò que és una ingrata. He gastat tant per ella, i em tracta així.
+
+Comte. Li vull arruïnar l'hostal. També he fet marxar aquelles dues comediantes.
+
+Marquès. On són, les comediantes?
+
+Comte. Eren aquí: l'Hortènsia i la Dejanira.
+
+Marquès. Com! No són dames?
+
+Comte. No. Són dues còmiques. Han arribat els seus companys de companyia, i la farsa s'ha acabat.
+
+Marquès. (La meva ampolleta!) (a part) On s'allotgen?
+
+Comte. En una casa a prop del teatre.
+
+Marquès. (Corro a recuperar la meva ampolleta.) (se'n va)
+
+Comte. D'aquesta dona me'n vull venjar així. Pel que fa al Cavaller, que ha sabut fingir per trair-me, ja me'n retrà comptes d'una altra manera. (se'n va)
+
+ESCENA XIII
+
+Cambra amb tres portes.
+
+Mirandolina, sola.
+
+Oh, pobra de mi! En quin mal embolic m'he ficat! Si el Cavaller m'atrapa, estic ben arreglada. S'ha endimoniat que fa por. No voldria pas que el diable el temptés de venir fins aquí. Tancaré aquesta porta. (tanca la porta per on ha entrat) Ara gairebé començo a penedir-me del que he fet. És ben cert que m'he divertit molt fent-me empaitar fins a aquest punt per un orgullós, per un menyspreador de les dones. Però ara que el sàtir està fet una fúria, veig en perill la meva reputació i fins i tot la meva vida. Aquí cal que prengui una decisió de les grosses. Estic sola, no
 
 ---
 
