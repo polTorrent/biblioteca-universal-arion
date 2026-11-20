@@ -1,0 +1,33 @@
+obra:
+  titol: "El retablo de las maravillas — El retaule de les meravelles"
+  titol_original: "El retablo de las maravillas"
+  autor: Miguel de Cervantes
+  autor_original: Miguel de Cervantes Saavedra
+  traductor: Biblioteca Arion
+  any_original: 1615
+  any_traduccio: 2026
+  llengua_original: castellà
+  categoria: teatre
+  genere: teatre
+  descripcio: >
+    Entremès en prosa estrenat cap al 1600 i publicat el 1615. Chanfalla i la
+    Chirinos, dos còmics de fira, munten un retaule fingit que només poden
+    veure els cristians vells sense cap gota de sang jueva ni morisca: qui no
+    hi veu les figures es delata davant del poble. Sobre aquesta premissa,
+    Cervantes bastí una sàtira ferotge de la vanitat, la superstició i
+    l'obsessió per la neteja de sang a l'Espanya dels Àustries, amb un final
+    d'aldarulls en què la mentida col·lectiva esclata en violència. Peça
+    breu, viva i d'una oralitat feridora, és un dels entremesos més
+    representats i més admirables del teatre barroc castellà.
+  simbol_portada: "a small portable puppet stage with painted wooden figures"
+  font_original: "https://es.wikisource.org/wiki/El_retablo_de_las_maravillas"
+seccions: 1
+estadistiques:
+  paraules_original: 3440
+  paraules_traduccio: 3601
+  notes: 33
+  termes_glossari: 10
+revisio:
+  estat: revisat
+  qualitat: 8.5
+  data_revisio: "2026-11-20"

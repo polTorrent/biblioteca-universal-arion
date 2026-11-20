@@ -1,0 +1,12 @@
+data: 2026-11-20
+puntuacio: 8.5/10
+supervisor: Pipeline V2 (avaluació per chunk, quota Claude) + pre_supervisió estructural
+dimensions:
+  global_pipeline: 8.5/10 (chunk_1 9.0 · chunk_2 8.0)
+  chunks_aprovats: 2/2 (0 refinats)
+  pre_supervisio: "SUPERVISAR — 0 errors reals, ratio 103,3%"
+observacions:
+  - Entremès en prosa, un sol acte, text complet de 1615 (Wikisource castellà)
+  - 33 notes crítiques generades; glossari de 10 termes redactat amb el context de l'obra
+  - Correctors normatius aplicats pel pipeline (7,2 → 9,0 i 8,3 → 8,7)
+  - Verificació manual de passatges mitjans i finals contra l'original: fidelitat i oralitat mantingudes

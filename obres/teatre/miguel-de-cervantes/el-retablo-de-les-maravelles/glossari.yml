@@ -1,0 +1,46 @@
+---
+# Glossari de termes clau — El retaule de les meravelles (Cervantes)
+# Vocabulari de la neteja de sang, l'honor villà i la faràndula de fira al segle XVII
+# Nota: glossari de reconstrucció (2026-11-20). Prové de la memòria contextual de
+# la sessió de traducció; les notes s'han redactat amb el context de l'obra.
+
+termes:
+  - original: retablo (retablo de las maravillas)
+    traduccio: retaule (retaule de les meravelles)
+    nota: "Aquí no és l'estructura pictòrica d'altar, sinó un teatret portàtil de figures. El de Chanfalla és fingit: ningú no hi veu res, i tothom fingeix que hi veu les meravelles anunciades."
+
+  - original: cristiano viejo / limpio de judío y morisco
+    traduccio: cristià vell / net de jueu i de morisc
+    nota: "Condició de qui no té ascendència jueva ni mora. És la claveguera de l'entremès: el retaule només el poden veure els cristians vells, i qui no el veu es delata."
+
+  - original: hidalgo de solar conocido
+    traduccio: fidalg de solar conegut
+    nota: "Noble d'origen acreditat i antic. Chanfalla l'aplica al Rabellejo per defensar-ne la dignitat, i el governador n'aprova la importància amb ironia."
+
+  - original: lugar
+    traduccio: poble / llogaret
+    nota: "En la parla del segle XVII, nucli de població menor, sotmès a un senyor o a la corona. Els còmics de fira arriben al «lugar» a explotar-ne la vanitat."
+
+  - original: vuesa merced
+    traduccio: vostra mercè
+    nota: "Tractament de respecte, amb el verb en tercera persona. El rabeletxo i l'alcalde el fan servir davant l'autor del retaule, que és un saltimbanqui."
+
+  - original: abrenuncio
+    traduccio: abrenuncio
+    nota: "Exclamació culta, manllevada del llatí litúrgic («abrenuntio»): renegar, apartar-se d'alguna cosa. Benito Repollo la fa servir per dir que, com a músic, el rabeletxo és inadmissible."
+
+  - original: rabelejo / Rabelín
+    traduccio: Rabellejo / Rabelín
+    nota: "Diminutiu despectiu de «rabel» (instrument de corda fregada, mena de violí rústic). Designa alhora el músic i el seu instrument; el nom propi és un diminutiu ridiculitzant. La traducció manté la forma castellana del malnom per no perdre'n el to."
+
+  - original: alcalde / gobernador
+    traduccio: alcalde / governador
+    nota: "Autoritats del poble davant les quals es munta el retaule. L'alcalde representa la Ignorància; el governador, la vanitat de qui ha de mantenir el posat de cristià vell."
+
+  - original: regidor
+    traduccio: regidor
+    nota: "Càrrec municipal que acompanya l'alcalde. La presència dels regidors converteix la funció en un acte públic d'honor, on ningú no gosa confessar-se cec."
+
+  - original: manta
+    traduccio: manta
+    nota: "Peça de roba penjada a manera de teló. La Chirinos la descolla per fer creure que el retaule s'ha acabat quan la gent fuig esvalotada."

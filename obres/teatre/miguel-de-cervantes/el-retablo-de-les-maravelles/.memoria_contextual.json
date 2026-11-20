@@ -1,0 +1,225 @@
+{
+  "traduccions": {
+    "retablo": {
+      "original": "retablo",
+      "traduccio": "retaule",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "entremes": {
+      "original": "entremés",
+      "traduccio": "entremès",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "autor de comedias": {
+      "original": "autor de comedias",
+      "traduccio": "autor de comèdies (director de companyia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "compania de partes": {
+      "original": "compañía de partes",
+      "traduccio": "companyia a parts",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a carga cerrada / carga / tercio": {
+      "original": "a carga cerrada / carga / tercio",
+      "traduccio": "a ulls clucs / càrrega / terç (mitja càrrega)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "embuste": {
+      "original": "embuste",
+      "traduccio": "engany / ensarronada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "llovista": {
+      "original": "llovista",
+      "traduccio": "el de la pluja (el fals plujador)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gobernador": {
+      "original": "gobernador",
+      "traduccio": "governador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alcalde": {
+      "original": "alcalde",
+      "traduccio": "alcalde",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "regidor": {
+      "original": "regidor",
+      "traduccio": "regidor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "escribano": {
+      "original": "escribano",
+      "traduccio": "escrivà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "la corte": {
+      "original": "la Corte",
+      "traduccio": "la Cort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cofrades / cofradia": {
+      "original": "cofrades / cofradía",
+      "traduccio": "confrares / confraria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hospitales": {
+      "original": "hospitales",
+      "traduccio": "hospitals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "confeso": {
+      "original": "confeso",
+      "traduccio": "convers",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "legitimo matrimonio": {
+      "original": "legítimo matrimonio",
+      "traduccio": "matrimoni legítim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "limpieza de sangre (implicit)": {
+      "original": "limpieza de sangre (implícit)",
+      "traduccio": "netedat de sang",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "memoria, entendimiento, voluntad (potencias)": {
+      "original": "memoria, entendimiento, voluntad (potencias)",
+      "traduccio": "memòria, enteniment, voluntat (les potències de l'ànima)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "peripatetico": {
+      "original": "peripatético",
+      "traduccio": "peripatètic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ciceroniana (ciceronianca)": {
+      "original": "ciceroniana (ciceronianca)",
+      "traduccio": "ciceroniana («ciceronianca»)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sentencia": {
+      "original": "sentencia",
+      "traduccio": "sentència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paralelos, rumbos, astros y estrellas": {
+      "original": "paralelos, rumbos, astros y estrellas",
+      "traduccio": "paral·lels, rumbs, astres i estels",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "puntos, caracteres y observaciones": {
+      "original": "puntos, caracteres y observaciones",
+      "traduccio": "punts, caràcters i observacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vuesa merced": {
+      "original": "vuesa merced",
+      "traduccio": "vostra mercè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "onza": {
+      "original": "onza",
+      "traduccio": "unça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rabel": {
+      "original": "rabel",
+      "traduccio": "rabeu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "de molde": {
+      "original": "de molde",
+      "traduccio": "com si fos d'estampa / ben segur",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "refranes («como el pan de la boca»; «la encina da bellotas...»)": {
+      "original": "refranes («como el pan de la boca»; «la encina da bellotas...»)",
+      "traduccio": "refranys",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Miguel de Cervantes Saavedra (1547 (probablement 29 de setembre; batejat el 9 d'octubre) - 22 d'abril de 1616 (enterrat el 23)), Alcalá de Henares (Castella, Corona de Castella); va morir a Madrid. Novel·lista, dramaturg i poeta, autor de Don Quijote de la Mancha (1605 i 1615). Va ser soldat i va ser ferit a la batalla de Lepant (1571), on va perdre l'ús de la mà esquerra. Va estar captiu a Alger (1575-1580) i després va treballar com a comissari de proveïments per a l'Armada i com a recaptador d'impostos, feina que li va comportar empresonaments. La seva consagració literària va arribar tard, amb el Quixot i les Novelas ejemplares (1613).",
+    "context_historic": "Segle d'Or espanyol, sota els regnats de Felip II, Felip III i el valimiento del duc de Lerma. És una època de Contrareforma, d'hegemonia i començament de decadència de la Monarquia Hispànica. La societat estava obsessionada amb l'honra i amb els estatuts de limpieza de sangre, que discriminaven conversos i moriscos (aquests darrers van ser expulsats entre 1609 i 1614). En aquest període el teatre comercial dels corrals de comedias va triomfar amb la fórmula de la comedia nueva de Lope de Vega, que va arraconar Cervantes com a dramaturg.",
+    "context_obra": "Entremés del retablo de las maravillas (inclòs a Ocho comedias y ocho entremeses nuevos, nunca representados, Madrid, 1615) (Data exacta de composició incerta. Habitualment se situa entre c. 1600 i 1612, i alguns crítics la proposen posterior a 1609. Va ser publicada el 1615, en vida de l'autor (Madrid, viuda de Alonso Martín, a costa de Juan de Villarroel). ATENCIÓ: la capçalera de la mostra diu 'publicació pòstuma', però és un error. El volum va aparèixer el 1615, abans de la mort de Cervantes (abril de 1616). Cal corregir-ho a l'original.md o a la metadata.) - Teatre breu còmic: entremès, en prosa, en un sol acte. Era una peça destinada a representar-se en els entreactes de les comèdies.. Cervantes no va aconseguir que les companyies representessin les seves peces, desplaçat per la moda de Lope de Vega. Per això les va vendre a l'editor Juan de Villarroel i les va publicar 'nunca representados'. El pròleg 'al lector' fa una història del teatre espanyol i elogia Lope de Rueda. El volum està dedicat a Pedro Fernández de Castro, VII comte de Lemos, protector de Cervantes. L'argument reelabora el conte tradicional de la roba invisible per als qui no són fills legítims, que es troba a El conde Lucanor, exemple XXXII (antecedent també de 'El vestit nou de l'emperador' d'Andersen). Cervantes hi afegeix la condició de no ser de llinatge convers, i així l'adapta a la Castella de la limpieza de sangre.",
+    "influencies": [
+      "Lope de Rueda (pasos i teatre còmic primitiu, que Cervantes va admirar i cita al pròleg de les Ocho comedias)",
+      "Tradició folklòrica i exemplar medieval: Don Juan Manuel, El conde Lucanor (exemple XXXII)",
+      "Erasmisme i humanisme renaixentista (via, entre d'altres, el seu mestre Juan López de Hoyos)",
+      "Novel·la picaresca (Lazarillo de Tormes, Guzmán de Alfarache)",
+      "Literatura italiana renaixentista (Ariosto, novella italiana)",
+      "Preceptiva aristotèlica i neoaristotèlica (López Pinciano)",
+      "Cultura popular: refranys, cançons, contes tradicionals"
+    ],
+    "temes_principals": [
+      "Crítica de l'obsessió per la limpieza de sangre i la condició de 'cristiano viejo'",
+      "L'honra i les aparences: la por social que porta a fingir que es veu allò inexistent",
+      "L'engany i l'autoengany col·lectiu (la pressió del grup)",
+      "La il·legitimitat i la bastardia com a estigma social",
+      "La teatralitat i el poder de la ficció (metateatre: un espectacle dins l'espectacle)",
+      "Sàtira de les autoritats rurals ignorants (alcalde, regidor, escrivà)"
+    ]
+  },
+  "notes_pendents": []
+}
