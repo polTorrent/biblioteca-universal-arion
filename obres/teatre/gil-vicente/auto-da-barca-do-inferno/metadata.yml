@@ -1,0 +1,35 @@
+obra:
+  titol: "Auto da Barca do Inferno — L'auto de la barca de l'infern"
+  titol_original: "Auto da Barca do Inferno"
+  autor: Gil Vicente
+  autor_original: Gil Vicente
+  traductor: Biblioteca Arion
+  any_original: 1517
+  any_traduccio: 2026
+  llengua_original: portuguès
+  categoria: teatre
+  genere: teatre
+  descripcio: >
+    Auto de moralitat estrenat a Lisboa el 1517 davant la cort de D. Manuel I.
+    En un port imaginari, dues barques esperen les ànimes acabades de morir: la
+    de l'infern, amb un diable burleta i el seu company, i la del cel, amb un
+    àngel. Desfilen davant els arrais un fidalgo superb i el seu patge, un
+    usurer, un manyà, el boig Joane, un frare amb la seva amistançada, una
+    alcavota, un jueu, un corregidor i un procurador, un penjat i, finalment,
+    quatre cavallers morts en la guerra contra els moros. Amb una sàtira social
+    ferotge i un humor escènic que no ha perdut gens de punxa, Gil Vicente
+    reparteix condemnes amb una lucidesa que converteix aquest auto en una de les
+    fites del teatre ibèric del segle XVI i en la primera peça de la seva
+    «trilogia de les barques».
+  simbol_portada: "a small wooden ferry boat with a lantern at the prow, on dark water"
+  font_original: "https://pt.wikisource.org/wiki/Auto_da_Barca_do_Inferno"
+seccions: 11
+estadistiques:
+  paraules_original: 4806
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  qualitat: 0
+  data_revisio: "2026-11-20"

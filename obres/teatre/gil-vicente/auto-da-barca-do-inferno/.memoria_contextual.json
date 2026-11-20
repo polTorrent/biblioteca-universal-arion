@@ -1,0 +1,468 @@
+{
+  "traduccions": {
+    "auto de moralidade": {
+      "original": "auto de moralidade",
+      "traduccio": "acte de moralitat (auto)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paraiso / ceu": {
+      "original": "paraíso / Céu",
+      "traduccio": "paradís / Cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "inferno": {
+      "original": "inferno",
+      "traduccio": "infern",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "anjo": {
+      "original": "anjo",
+      "traduccio": "àngel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "diabo": {
+      "original": "diabo",
+      "traduccio": "diable",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rezar por (alguem)": {
+      "original": "rezar por (alguém)",
+      "traduccio": "pregar per (algú); sufragis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "espirar / expirar": {
+      "original": "espirar / expirar",
+      "traduccio": "expirar, morir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "louvores": {
+      "original": "louvores",
+      "traduccio": "lloances",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "escolher (segundo la escolhestes)": {
+      "original": "escolher (segundo lá escolhestes)",
+      "traduccio": "triar, escollir; lliure albir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tirania": {
+      "original": "tirania",
+      "traduccio": "tirania",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "viver a seu prazer": {
+      "original": "viver a seu prazer",
+      "traduccio": "viure a pler, viure a gust",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "guarida / guarecer": {
+      "original": "guarida / guarecer",
+      "traduccio": "refugi, empara / salvar-se, guarir-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fantesia": {
+      "original": "fantesia",
+      "traduccio": "presumpció, vanitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fidalgo": {
+      "original": "fidalgo",
+      "traduccio": "fidalgo (gentilhome, noble)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fidalgo de solar": {
+      "original": "fidalgo de solar",
+      "traduccio": "noble de casal antic, de llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "senhoria": {
+      "original": "senhoria",
+      "traduccio": "senyoria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "senhorio": {
+      "original": "senhorio",
+      "traduccio": "senyoriu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "povo": {
+      "original": "povo",
+      "traduccio": "poble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "serenissima / muito catolica / poderoso principe / mui alto rei": {
+      "original": "sereníssima / muito católica / poderoso príncipe / mui alto rei",
+      "traduccio": "sereníssima / molt catòlica / poderós príncep / molt alt rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dom / dona (d.)": {
+      "original": "dom / dona (D.)",
+      "traduccio": "don / dona (en Joan, na…)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "corregedor": {
+      "original": "corregedor",
+      "traduccio": "corregidor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "procurador": {
+      "original": "procurador",
+      "traduccio": "procurador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cortesia": {
+      "original": "cortesia",
+      "traduccio": "cortesia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "onzeneiro": {
+      "original": "onzeneiro",
+      "traduccio": "usurer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alcoviteira": {
+      "original": "alcoviteira",
+      "traduccio": "alcavota",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "parvo": {
+      "original": "parvo",
+      "traduccio": "beneit, babau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moca": {
+      "original": "moça",
+      "traduccio": "mossa (amistançada)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pajem": {
+      "original": "pajem",
+      "traduccio": "patge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rabo": {
+      "original": "rabo",
+      "traduccio": "cua (del mantell)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cadeira de espaldas": {
+      "original": "cadeira de espaldas",
+      "traduccio": "cadira de respatller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cortico": {
+      "original": "cortiço",
+      "traduccio": "rusc (de suro); barraca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sem-sabor": {
+      "original": "sem-sabor",
+      "traduccio": "desgavellada, sense gràcia, insípida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jericocins": {
+      "original": "jericocins",
+      "traduccio": "rucades (?)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grou": {
+      "original": "grou",
+      "traduccio": "grua (ocell); babau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "salvanor": {
+      "original": "salvanor",
+      "traduccio": "amb perdó, salvant l'honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arama / muitierama": {
+      "original": "aramá / muitieramá",
+      "traduccio": "en mal'hora / en molt mal'hora",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "asinha": {
+      "original": "asinha",
+      "traduccio": "aviat, de pressa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sus": {
+      "original": "sus",
+      "traduccio": "au!, som-hi!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "houla / hou / hu-u": {
+      "original": "houlá / hou / hu-u",
+      "traduccio": "ehà! / ei! / uuu!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pardeus": {
+      "original": "pardeus",
+      "traduccio": "per Déu!, pardiez",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aviado estou": {
+      "original": "aviado estou",
+      "traduccio": "estic arreglat!, estic apanyat!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arrais": {
+      "original": "arrais",
+      "traduccio": "patró (de barca)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barca / batel / navio": {
+      "original": "barca / batel / navio",
+      "traduccio": "barca / batell / nau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mare": {
+      "original": "maré",
+      "traduccio": "marea",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caro (a re)": {
+      "original": "caro (a ré)",
+      "traduccio": "car (de l'antena) a popa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "palanco": {
+      "original": "palanco",
+      "traduccio": "palanquí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "leito": {
+      "original": "leito",
+      "traduccio": "coberta, fons (de la barca)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "poja": {
+      "original": "poja",
+      "traduccio": "escota de poja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "drica": {
+      "original": "driça",
+      "traduccio": "drissa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cacar / icar": {
+      "original": "caçar / içar",
+      "traduccio": "cassar / hissar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caravela": {
+      "original": "caravela",
+      "traduccio": "caravel·la",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verga alta": {
+      "original": "verga alta",
+      "traduccio": "verga alta, antena hissada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ancora a pique": {
+      "original": "âncora a pique",
+      "traduccio": "àncora a pic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prancha (e atavio)": {
+      "original": "prancha (e atavio)",
+      "traduccio": "planxa (i aparell)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cais": {
+      "original": "cais",
+      "traduccio": "moll",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fretar": {
+      "original": "fretar",
+      "traduccio": "noliejar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ribeira": {
+      "original": "ribeira",
+      "traduccio": "riba, ribera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Gil Vicente (c. 1465 – c. 1536 (dates aproximades; la mort se situa sovint entre 1536 i 1540, i la darrera obra datada, Floresta de Enganos, és de 1536)), Portugal; el lloc exacte de naixement és incert (s'han proposat Guimarães, Barcelos, Lisboa i la Beira, sense prova concloent). Considerat el pare del teatre portuguès, fou dramaturg i organitzador d'espectacles a la cort d'Avís durant els regnats de Manuel I i Joan III, entre 1502 (Auto da Visitação o Monólogo do Vaqueiro) i 1536. Va escriure en portuguès, en castellà i en textos bilingües. Es discuteix des de fa segles si és el mateix Gil Vicente que fou orfebre i autor de la Custòdia de Belém (1506); la identificació continua sent incerta.",
+    "context_historic": "És l'època de l'expansió ultramarina portuguesa (arribada de Vasco da Gama a l'Índia el 1498, campanyes al nord d'Àfrica) i de l'esplendor de la cort manuelina. La cultura era de transició entre l'Edat Mitjana i el Renaixement. Després de l'expulsió o conversió forçada dels jueus (1496-1497) i en els anys previs a la Inquisició portuguesa (1536), creixien les tensions religioses. Arribava l'humanisme i el debat sobre la reforma de l'Església, contemporani de Luter i d'Erasme. La cort era bilingüe, i el castellà hi tenia un gran prestigi literari.",
+    "context_obra": "Auto da Barca do Inferno (a la Copilaçam de 1562 hi figura com a 'Auto de Moralidade'; també és coneguda com a Auto da Embarcação do Inferno) (c. 1517 (data tradicional de la representació; existeix una edició solta del segle XVI, anterior a la Copilaçam de 1562)) - Teatre: auto de moralitat (teatre al·legòric i satíric en vers). Segons la rúbrica, el va compondre per contemplació de la reina D. Leonor (Elionor de Viseu, vídua de Joan II i germana de Manuel I, gran protectora de Gil Vicente). Es va representar per manament seu davant el rei Manuel I. És la primera peça de l'anomenada 'Trilogia das Barcas', juntament amb l'Auto da Barca do Purgatório (1518) i l'Auto da Barca da Glória (1519, en castellà). Té una finalitat devota i moralitzadora: recordar el judici particular després de la mort i satiritzar els vicis dels diversos estats socials.",
+    "influencies": [
+      "Juan del Encina i Lucas Fernández (teatre pastoril castellà; parla rústica sayaguesa)",
+      "Teatre religiós medieval: misteris, moralitats i autos sacramentals",
+      "Tradició iconogràfica i literària de les danses de la mort",
+      "Literatura satírica medieval sobre els estats socials (estats del món)",
+      "Tradició clàssica de la barca de Caront, mediada per la cultura medieval",
+      "Possible afinitat amb l'erasmisme i la crítica de l'Església (debatut per la crítica)",
+      "Lírica tradicional i cançoner peninsular (Cancioneiro Geral de Garcia de Resende)"
+    ],
+    "temes_principals": [
+      "El judici de l'ànima després de la mort i la salvació o condemna",
+      "Sàtira social dels estats i oficis: noblesa, usura, clergat, justícia, artesans, alcavoteria",
+      "Crítica de la corrupció eclesiàstica i de la falsa religiositat (confiança en misses, butlles i ritus sense virtut)",
+      "La humilitat i la simplicitat com a camí de salvació (el Parvo)",
+      "La croada i la mort per la fe (els cavallers morts a l'Àfrica)",
+      "La vanitat de les riqueses i del poder terrenal"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Diabo (Diable) i el seu Companheiro, barquers de l'Infern",
+    "[H] Personatge històric: Anjo (Àngel), barquer de la Glòria",
+    "[H] Personatge històric: Fidalgo (D. Anrique), amb el patge que porta la cadira i el mant",
+    "[H] Personatge històric: Onzeneiro (usurer), amb la bossa",
+    "[H] Personatge històric: Parvo (Joane), el simple",
+    "[H] Personatge històric: Sapateiro (Joanantão), amb les formes de sabater",
+    "[H] Personatge històric: Frade (fra Babriel) i la seva amant Florença",
+    "[H] Personatge històric: Brízida Vaz, alcavota i fetillera",
+    "[H] Personatge històric: Judeu (Semifará), amb un boc a l'esquena",
+    "[H] Personatge històric: Corregedor i Procurador (homes de lleis)",
+    "[H] Personatge històric: Enforcado (penjat), que esmenta Garcia Moniz",
+    "[H] Personatge històric: Quatro Cavaleiros (cavallers de l'Orde de Crist morts en lluita contra els moros)",
+    "[H] Personatge històric: Caront (referent clàssic implícit de la figura del barquer)",
+    "[H] Personatge històric: D. Leonor i D. Manuel I (destinataris de la rúbrica)",
+    "[C] Referència cultural: La barca de Caront i la travessia del riu de la mort (tradició grecollatina cristianitzada)",
+    "[C] Referència cultural: El judici particular de l'ànima en la teologia catòlica",
+    "[C] Referència cultural: Les danses de la mort i la sàtira d'estats medieval",
+    "[C] Referència cultural: Butlles, indulgències i misses per als difunts",
+    "[C] Referència cultural: L'usura (onzena: interès d'un onze per cent) i la seva condemna eclesiàstica",
+    "[C] Referència cultural: La situació dels jueus i cristians nous a Portugal després de 1496-1497",
+    "[C] Referència cultural: Les campanyes portugueses al nord d'Àfrica i l'ideal de croada",
+    "[C] Referència cultural: Els atributs simbòlics de cada personatge (cadira, bossa, formes, boc, processos judicials, la soga)",
+    "[C] Referència cultural: El llatí macarrònic jurídic i eclesiàstic com a recurs satíric",
+    "[C] Referència cultural: Expressions nàutiques i crits de barquers ('à barca, à barca')",
+    "[C] Referència cultural: Pràctiques d'alcavoteria i fetilleria (els 'virgos postiços' de Brízida Vaz)",
+    "[C] Referència cultural: La justícia penal de l'època (forca, càrrecs de corregedor)",
+    "[T] Terme tècnic: auto (peça dramàtica breu, religiosa o profana)",
+    "[T] Terme tècnic: moralidade (moralitat, gènere al·legòric medieval)",
+    "[T] Terme tècnic: redondilha maior (vers de set síl·labes mètriques portugueses, equivalent a l'octosíl·lab català)",
+    "[T] Terme tècnic: onzeneiro / onzena (usurer / usura)",
+    "[T] Terme tècnic: fidalgo (noble, gentilhome)",
+    "[T] Terme tècnic: parvo (simple, ximple; figura del 'boig savi')",
+    "[T] Terme tècnic: alcoviteira (alcavota)",
+    "[T] Terme tècnic: corregedor (magistrat reial amb jurisdicció territorial)",
+    "[T] Terme tècnic: procurador (advocat o representant en causes judicials)",
+    "[T] Terme tècnic: batel / barca (embarcació)",
+    "[T] Terme tècnic: latim macarrónico",
+    "[T] Terme tècnic: Copilaçam (compilació de 1562)",
+    "[T] Terme tècnic: Trilogia das Barcas"
+  ]
+}
