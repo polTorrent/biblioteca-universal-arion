@@ -11,7 +11,9 @@ obra:
     psicològic.'
   estadistiques:
     paragrafs_original: 94
+    paragrafs_traduccio: 96
     paraules_original: 6478
+    paraules_traduccio: 6611
   font_original: https://projekt-gutenberg.org/authors/ludwig-tieck/books/der-blonde-eckbert/chapter/1
   genere: narrativa
   llengua_original: alemany
@@ -20,4 +22,8 @@ obra:
   titol_original: Der blonde Eckbert
   traductor: Biblioteca Arion (IA + comunitat)
 revisio:
-  estat: en_progres
+  data_revisio: '2026-11-20'
+  estat: publicat
+  qualitat: 7.8
+  supervisio: pre_supervisio --no-llm OK (completesa 101,6%, 0 errors reals); pipeline 7,8/10
+
