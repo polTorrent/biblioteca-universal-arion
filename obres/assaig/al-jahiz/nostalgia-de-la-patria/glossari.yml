@@ -1,0 +1,161 @@
+# Glossari de termes
+# Termes d'adab i vocabulari de la nostàlgia en al-Jahiz. Transliteració segons
+# l'ús dels diccionaris clàssics (Wehr, Lane). Cap terme no és un calc: la
+# traducció consignada és la que fa servir el text.
+
+termes:
+  - original: "حنين"
+    transliteracio: "ḥanīn"
+    traduccio: "enyorança"
+    definicio: "Desig punyent de tornar a un lloc o a una persona; lament del camell per l'abeurador propi, imatge que al-Jahiz pren com a model de la nostàlgia humana"
+    context: "حنينها إلى أوطانها"
+
+  - original: "وطن"
+    transliteracio: "waṭan"
+    traduccio: "pàtria / terra natal"
+    definicio: "Lloc de naixement i de residència; en aquest text, la terra a la qual hom pertany per llet, aliment i sepultura dels avantpassats"
+    context: "الحنين إلى الأوطان"
+
+  - original: "غربة"
+    transliteracio: "ghurba"
+    traduccio: "estrangeria / exili"
+    definicio: "Estat de qui viu fora del seu país; al-Jahiz la presenta com a font de menysteniment i de solitud"
+    context: "الغربة كربة والقلة ذلة"
+
+  - original: "اغتراب"
+    transliteracio: "ightirāb"
+    traduccio: "anar-se'n lluny de la terra"
+    definicio: "Allunyament voluntari o forçós del lloc propi, sobretot per causes polítiques o militars"
+    context: "اغترب من بلد إلى آخر"
+
+  - original: "أدب"
+    transliteracio: "adab"
+    traduccio: "lletres"
+    definicio: "Conjunt de saber literari, bon gust i normes de conducta que defineixen l'home culte; gènere literari de la prosa àrab clàssica"
+    context: "صنف من الأدب"
+
+  - original: "أخبار"
+    transliteracio: "akhbār"
+    traduccio: "anècdotes / notícies"
+    definicio: "Relats breus sobre persones i fets, sovint amb valor exemplar; matèria primera de la prosa d'adab"
+    context: "أخبار العرب في حنينها"
+
+  - original: "شوق"
+    transliteracio: "shawq"
+    traduccio: "anhel"
+    definicio: "Desig intens; parella conceptual de ḥanīn, però amb més càrrega de mancança activa"
+    context: "شوقها إلى تُرَبها"
+
+  - original: "صبابة"
+    transliteracio: "ṣabāba"
+    traduccio: "passió enyoradissa"
+    definicio: "Amor que consumeix, lligat a l'enyorament de la joventut i del lloc on hom es crià"
+    context: "أولى البلدان بصبابتك إليه"
+
+  - original: "فطرة"
+    transliteracio: "fiṭra"
+    traduccio: "natura innata"
+    definicio: "Disposició original amb què l'home és creat; al-Jahiz la fa servir per dir que l'amor a la terra és natural i no adquirit"
+    context: "فطرة الرجل معجونة بحب الوطن"
+
+  - original: "رقة القلب"
+    transliteracio: "riqqat al-qalb"
+    traduccio: "tendresa de cor"
+    definicio: "Sensibilitat i delicadesa del cor, presentada com a arrel de la nostàlgia dins d'una cadena de virtuts"
+    context: "الحنين من رقة القلب"
+
+  - original: "رحمة"
+    transliteracio: "raḥma"
+    traduccio: "compassió"
+    definicio: "Pietat que inclina a fer bé; en la cadena d'al-Jahiz, procedeix de la cura i duu a la noblesa de caràcter"
+    context: "والرعاية من الرحمة"
+
+  - original: "كرم"
+    transliteracio: "karam"
+    traduccio: "noblesa"
+    definicio: "Generositat i dignitat de caràcter; aquí, qualitat de la feta natural ben cultivada"
+    context: "الرحمة من كرم الفطرة"
+
+  - original: "محتد"
+    transliteracio: "maḥtad"
+    traduccio: "llinatge"
+    definicio: "Origen familiar i ascendència; el text lliga la inclinació pel lloc natal amb la noblesa del llinatge"
+    context: "ميلك إلى مولدك من كرم محتدك"
+
+  - original: "رزق"
+    transliteracio: "rizq"
+    traduccio: "provisió"
+    definicio: "Sustentació que Déu atorga a la criatura; el pas contraposa el conformisme amb el lloc propi al neguit pel sosteniment"
+    context: "ما اشتكى عبدٌ الرزق"
+
+  - original: "قناعة"
+    transliteracio: "qanāʿa"
+    traduccio: "contentament"
+    definicio: "Satisfacció amb el que es té; virtut que al-Jahiz atribueix al beduí enganxat a la seva terra"
+    context: "بأوطانهم أقنع منهم بأرزاقهم"
+
+  - original: "أعراب"
+    transliteracio: "aʿrāb"
+    traduccio: "beduïns"
+    definicio: "Àrabs nòmades del desert, per oposició als sedentaris; al text encarnen la fidelitat extrema al lloc propi"
+    context: "وترى الأعرابَ تحنُّ إلى البلد الجدب"
+
+  - original: "حضري"
+    transliteracio: "ḥaḍarī"
+    traduccio: "sedentari"
+    definicio: "Habitant de ciutat, oposat al nòmada; el text li atribueix el mateix enyorament malgrat la comoditat"
+    context: "وترى الحضري يُولد بأرض وباء"
+
+  - original: "عجم"
+    transliteracio: "ʿajam"
+    traduccio: "no-àrabs"
+    definicio: "Pobles estrangers, sobretot perses; el text hi cerca dites sapiencials sobre l'amor al bressol"
+    context: "وقالت العجم"
+
+  - original: "تربة"
+    transliteracio: "turba"
+    traduccio: "terra"
+    definicio: "Pols i sòl d'un indret; els àrabs se'n penjaven un grapat i el flairat per guarir l'enyorament"
+    context: "شمة من تربة بلخ"
+
+  - original: "مسقط الرأس"
+    transliteracio: "masqaṭ al-raʾs"
+    traduccio: "lloc de naixement"
+    definicio: "Punt exacte on hom ha nascut; mesura concreta de la pertinença en tota la tradició proverbial citada"
+    context: "إلى مسقط رأسها توَّاقة"
+
+  - original: "جناب"
+    transliteracio: "janāb"
+    traduccio: "indret / entorn"
+    definicio: "Rodalia d'un lloc habitat, amb el seu pastura i la seva aigua; sovint en la parella «més fèrtil que el seu entorn»"
+    context: "وأخصب من جنابه"
+
+  - original: "حِمى"
+    transliteracio: "ḥimā"
+    traduccio: "terreny protegit"
+    definicio: "Zona vedada al pasturatge comú per decisió del cap de la tribu; símbol de la llar on ningú no et discuteix"
+    context: "وَارْعَ حمًى أكنَّك فناؤه"
+
+  - original: "عقاقير"
+    transliteracio: "ʿaqāqīr"
+    traduccio: "drogues medicinals"
+    definicio: "Plantes i substàncies de la farmacopea antiga; Hipòcrates mana guarir cada malalt amb les del seu país"
+    context: "يُداوَى كلُّ عليل بعقاقير أرضه"
+
+  - original: "ظئر"
+    transliteracio: "ẓiʾr"
+    traduccio: "dida"
+    definicio: "Mare de llet; la terra es diu «dida» de l'home perquè el nodreix igual que la nodrissa"
+    context: "أرض الرجل ظئره"
+
+  - original: "ثغر"
+    transliteracio: "thaghr"
+    traduccio: "marca fronterera"
+    definicio: "Ciutat o districte de frontera exposat a l'enemic; el poeta enyora el seu thaghr com a pàtria"
+    context: "إِذَا مَا ذَكَرْتُ الثَّغْرَ"
+
+  - original: "تمائم"
+    transliteracio: "tamāʾim"
+    traduccio: "amulets"
+    definicio: "Cordills amb versos o penjolls que es duien al coll per protegir els infants; metàfora del vincle amb la terra"
+    context: "عُقُودُ التَّمَائِمِ"

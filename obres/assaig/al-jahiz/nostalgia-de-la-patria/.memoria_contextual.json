@@ -1,0 +1,369 @@
+{
+  "traduccions": {
+    "حنين": {
+      "original": "حنين",
+      "traduccio": "enyorança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "غربة / اغتراب": {
+      "original": "غربة / اغتراب",
+      "traduccio": "estrangeria (ghurba); anar-se'n lluny de la terra (ightirāb)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "شوق": {
+      "original": "شوق",
+      "traduccio": "anhel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "نزاع": {
+      "original": "نزاع",
+      "traduccio": "estirada (cap a)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "صبابة": {
+      "original": "صبابة",
+      "traduccio": "passió enyoradissa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "طبيعة": {
+      "original": "طبيعة",
+      "traduccio": "naturalesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حكمة": {
+      "original": "حكمة",
+      "traduccio": "saviesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ادب": {
+      "original": "أدب",
+      "traduccio": "lletres (cultura literària i bons modals)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "علم": {
+      "original": "علم",
+      "traduccio": "coneixement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رشد": {
+      "original": "رشد",
+      "traduccio": "seny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رشدة": {
+      "original": "رِشدة",
+      "traduccio": "legitimitat de naixement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "محتد": {
+      "original": "محتد",
+      "traduccio": "llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "كرم": {
+      "original": "كرم",
+      "traduccio": "noblesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رقة القلب": {
+      "original": "رقة القلب",
+      "traduccio": "tendresa de cor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رعاية": {
+      "original": "رعاية",
+      "traduccio": "cura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "فطرة": {
+      "original": "فطرة",
+      "traduccio": "natura innata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رحمة": {
+      "original": "رحمة",
+      "traduccio": "compassió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رزق": {
+      "original": "رزق",
+      "traduccio": "provisió (sustentació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "قناعة": {
+      "original": "قناعة",
+      "traduccio": "contentament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "تمايم": {
+      "original": "تمائم",
+      "traduccio": "amulets",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "وطن": {
+      "original": "وطن",
+      "traduccio": "terra natal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مصر": {
+      "original": "مصر",
+      "traduccio": "ciutat important (gran ciutat de guarnició)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "اعراب": {
+      "original": "أعراب",
+      "traduccio": "beduïns",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حضري": {
+      "original": "حضري",
+      "traduccio": "sedentari (de ciutat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عجم": {
+      "original": "عجم",
+      "traduccio": "no-àrabs (perses)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عشاير": {
+      "original": "عشائر",
+      "traduccio": "clans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "سادات": {
+      "original": "سادات",
+      "traduccio": "caps (senyors)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "سلطان": {
+      "original": "سلطان",
+      "traduccio": "poder",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ملوك": {
+      "original": "ملوك",
+      "traduccio": "reis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "راغب / راهب": {
+      "original": "راغب / راهب",
+      "traduccio": "qui espera (d'ell) / qui el tem",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ثغر": {
+      "original": "ثغر",
+      "traduccio": "frontera (marca fronterera)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ريف": {
+      "original": "ريف",
+      "traduccio": "terra conreada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "بيد": {
+      "original": "بيد",
+      "traduccio": "deserts",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "اعطان": {
+      "original": "أعطان",
+      "traduccio": "abeuradors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رضاع": {
+      "original": "رضاع",
+      "traduccio": "lactància",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ظير": {
+      "original": "ظئر",
+      "traduccio": "dida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مهد": {
+      "original": "مهد",
+      "traduccio": "bressol",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "قنيصة": {
+      "original": "قنيصة",
+      "traduccio": "presa de caça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عقاقير": {
+      "original": "عقاقير",
+      "traduccio": "drogues medicinals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "تربة": {
+      "original": "تربة",
+      "traduccio": "terra (sòl natal)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مسقط الراس": {
+      "original": "مسقط الرأس",
+      "traduccio": "lloc de naixement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "جناب": {
+      "original": "جناب",
+      "traduccio": "indret (entorn)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حمى": {
+      "original": "حِمى",
+      "traduccio": "terreny protegit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "وباء": {
+      "original": "وباء",
+      "traduccio": "epidèmia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "موتان": {
+      "original": "مَوَتان",
+      "traduccio": "mortaldat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "طاعون": {
+      "original": "طاعون",
+      "traduccio": "pesta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حصبة": {
+      "original": "حصبة",
+      "traduccio": "xarampió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "موم": {
+      "original": "موم",
+      "traduccio": "pleuresia (mūm)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "برغوث": {
+      "original": "برغوث",
+      "traduccio": "puça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Abu Uthman Amr ibn Bahr ibn Mahbub al-Kinani al-Layti al-Basri, conegut com al-Jahiz (al-Jāḥiẓ, «l'ull sortit») (c. 776 - 868/869 d.C. (c. 159 - 255 AH); la data de naixement és aproximada), Basra (actual Iraq). Al-Jahiz fou un dels grans prosistes i polígrafs de la literatura àrab clàssica, nascut a Basra en una família humil d'origen presumiblement africà (el seu avi era, segons la tradició, un esclau de la tribu dels Kinana). Es va formar a Basra amb els mutazilites i els filòlegs de l'escola basrenca, i va viure després a Bagdad i Samarra, vinculat a la cort abbàssida (califes al-Mamun, al-Mutasim i al-Mutawakkil). Va escriure centenars d'obres sobre zoologia, retòrica, teologia, política i adab; la tradició diu que va morir a Basra, a causa de la caiguda de llibres de la seva biblioteca, tot i que aquesta anècdota és probablement llegendària.",
+    "context_historic": "Califat abbàssida, en el seu apogeu cultural (segles VIII-IX): època del moviment de traducció de textos grecs, siríacs i persans a Bagdad (Bayt al-Hikma), de l'auge del mutazilisme com a doctrina oficial durant la mihna (833-848) i de la creixent influència dels funcionaris persans i de l'exèrcit turc. Les ciutats de Basra, Kufa i Bagdad eren centres intel·lectuals rivals. El debat sobre la identitat (shu'ubiyya, arabisme enfront de les reivindicacions dels pobles no àrabs) travessa la producció de l'època.",
+    "context_obra": "al-Hanīn ilā l-awṭān (الحنين إلى الأوطان), «La enyorança de les terres natals». Aquest és el títol de la tradició manuscrita i editorial; la fórmula «Nostàlgia de la pàtria» n'és una adaptació. (Incerta; s'atribueix a al-Jahiz, probablement de la maduresa (primera meitat del segle IX d.C., època abbàssida). Part de la crítica en discuteix l'autoria (vegeu recepció).) - Adab (prosa antològica i d'erudició): compilació temàtica de poemes, proverbis, anècdotes i sentències sobre el tema de l'enyorança del lloc d'origen.. Incert. El prefaci de la mostra (que comença amb una reflexió sobre la necessitat de reunir allò que és dispers, ordenant les notícies i les tradicions de cada branca del saber) presenta l'obra com una recopilació motivada pel desig de reunir un tema que els autors anteriors havien tractat de manera dispersa. No es pot afirmar amb seguretat un dedicatari concret sense consultar el pròleg complet i l'aparat crític de l'edició.",
+    "influencies": [
+      "Filologia i gramàtica de l'escola de Basra",
+      "Teologia mutazilita (en particular al-Nazzam, el seu mestre)",
+      "Poesia i prosa preislàmica i omeia",
+      "Filosofia i ciències gregues transmeses per traducció (Aristòtil, especialment en zoologia)",
+      "Tradició persana de l'adab (prosa de cort, literatura de consells)"
+    ],
+    "temes_principals": [
+      "L'enyorança de la terra natal i l'amor al lloc d'origen",
+      "El desarrelament, l'exili i el viatge",
+      "La naturalesa humana i animal com a prova de l'afecte pel lloc nadiu",
+      "La poesia com a expressió de l'enyorança (beduïna i urbana)",
+      "La saviesa dels pobles (àrabs, persans, indis, grecs) sobre la pàtria"
+    ]
+  },
+  "notes_pendents": []
+}

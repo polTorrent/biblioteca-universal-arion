@@ -1,0 +1,42 @@
+{
+ "sessio_id": "al-jahiz-nostàlgia-de-la-pàtr-2026-11-20",
+ "obra": {
+  "autor": "Al-Jahiz",
+  "titol": "Nostàlgia de la pàtria",
+  "llengua": "àrab"
+ },
+ "timestamps": {
+  "inici": "2026-11-20T06:02:37.490632",
+  "ultima_activitat": "2026-11-20T06:20:09.298654"
+ },
+ "fase_actual": "completat",
+ "fases_completades": [
+  "investigacio",
+  "glossari",
+  "chunking",
+  "traduccio",
+  "anotacio",
+  "fusio"
+ ],
+ "chunks": {
+  "total": 2,
+  "completats": [
+   "chunk_1",
+   "chunk_2"
+  ],
+  "en_curs": null,
+  "pendents": [],
+  "empremtes": [
+   "d4b95a0bbb48",
+   "5a25000b07f0"
+  ]
+ },
+ "metriques": {
+  "qualitat_mitjana": 7.0,
+  "temps_total_min": 17.53
+ },
+ "errors": [],
+ "warnings": [
+  "chunk_1: l'avaluador de chunk va retornar None (float(None)); avaluació refeta sobre l'obra sencera: 7,36/10"
+ ]
+}
