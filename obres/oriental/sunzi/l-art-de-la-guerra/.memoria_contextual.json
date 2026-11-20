@@ -1,0 +1,427 @@
+{
+  "traduccions": {
+    "道": {
+      "original": "道",
+      "traduccio": "el Camí (Tao)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天": {
+      "original": "天",
+      "traduccio": "el Cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "地": {
+      "original": "地",
+      "traduccio": "el Terreny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "陰陽": {
+      "original": "陰陽",
+      "traduccio": "el yin i el yang",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "五行": {
+      "original": "五行",
+      "traduccio": "les cinc fases (cinc agents)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "四時": {
+      "original": "四時",
+      "traduccio": "les quatre estacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "勢": {
+      "original": "勢",
+      "traduccio": "el potencial (força de la situació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "形": {
+      "original": "形",
+      "traduccio": "la disposició (forma)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "無形": {
+      "original": "無形",
+      "traduccio": "sense forma (l'informe)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "奇正": {
+      "original": "奇正",
+      "traduccio": "l'extraordinari i l'ordinari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "虛實": {
+      "original": "虛實",
+      "traduccio": "el buit i el ple",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "計": {
+      "original": "計",
+      "traduccio": "els càlculs (l'avaluació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "詭道": {
+      "original": "詭道",
+      "traduccio": "el camí de l'engany",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "智、信、仁、勇、嚴": {
+      "original": "智、信、仁、勇、嚴",
+      "traduccio": "saviesa, fidelitat, humanitat, coratge, rigor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "五危": {
+      "original": "五危",
+      "traduccio": "els cinc perills (del general)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "權": {
+      "original": "權",
+      "traduccio": "l'equilibri (adaptació circumstancial)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "氣": {
+      "original": "氣",
+      "traduccio": "l'alè (moral, ànim)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "節": {
+      "original": "節",
+      "traduccio": "el ritme (el moment just)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "九變": {
+      "original": "九變",
+      "traduccio": "les nou variacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "利害": {
+      "original": "利害",
+      "traduccio": "l'avantatge i el perjudici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "全": {
+      "original": "全",
+      "traduccio": "(preservar) íntegre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "九地 / 九天": {
+      "original": "九地 / 九天",
+      "traduccio": "les profunditats de la terra / les altures del cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "國": {
+      "original": "國",
+      "traduccio": "l'estat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "君 / 主": {
+      "original": "君 / 主",
+      "traduccio": "el sobirà / el senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "將": {
+      "original": "將",
+      "traduccio": "el general",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "民": {
+      "original": "民",
+      "traduccio": "el poble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "百姓": {
+      "original": "百姓",
+      "traduccio": "la gent comuna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "公家": {
+      "original": "公家",
+      "traduccio": "la hisenda pública",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "諸侯": {
+      "original": "諸侯",
+      "traduccio": "els senyors feudals (els prínceps)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天下": {
+      "original": "天下",
+      "traduccio": "el món (tot sota el cel)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "法": {
+      "original": "法",
+      "traduccio": "la norma (organització, disciplina)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "賞罰": {
+      "original": "賞罰",
+      "traduccio": "les recompenses i els càstigs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "丘役": {
+      "original": "丘役",
+      "traduccio": "les prestacions del districte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "謀攻 / 伐謀": {
+      "original": "謀攻 / 伐謀",
+      "traduccio": "l'atac estratègic / atacar els plans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "交": {
+      "original": "交",
+      "traduccio": "les aliances",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "兵": {
+      "original": "兵",
+      "traduccio": "la guerra (les armes, les tropes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "三軍": {
+      "original": "三軍",
+      "traduccio": "les tres armades (l'exèrcit sencer)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "軍、旅、卒、伍": {
+      "original": "軍、旅、卒、伍",
+      "traduccio": "cos d'exèrcit, brigada, companyia, esquadra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "輜重": {
+      "original": "輜重",
+      "traduccio": "els bagatges (la impedimenta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "圮地、衢地、絕地、圍地、死地": {
+      "original": "圮地、衢地、絕地、圍地、死地",
+      "traduccio": "terreny enfonsat, terreny de cruïlla, terreny aïllat, terreny encerclat, terreny de mort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "廟算": {
+      "original": "廟算",
+      "traduccio": "els càlculs al temple",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "神": {
+      "original": "神",
+      "traduccio": "diví (el diví, el meravellós)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "司命": {
+      "original": "司命",
+      "traduccio": "l'àrbitre del destí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "千金": {
+      "original": "千金",
+      "traduccio": "mil peces d'or",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鍾": {
+      "original": "鍾",
+      "traduccio": "zhong (mesura de gra)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "石": {
+      "original": "石",
+      "traduccio": "dan (mesura de pes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鎰 / 銖": {
+      "original": "鎰 / 銖",
+      "traduccio": "yi / zhu (pesos)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "度、量、數、稱": {
+      "original": "度、量、數、稱",
+      "traduccio": "mesura, quantitat, nombre, comparació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "仞": {
+      "original": "仞",
+      "traduccio": "braça (ren)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "里": {
+      "original": "里",
+      "traduccio": "li (llegua xinesa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "乘 / 駟": {
+      "original": "乘 / 駟",
+      "traduccio": "carro (tir de quatre cavalls)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "五聲、五色、五味": {
+      "original": "五聲、五色、五味",
+      "traduccio": "les cinc notes, els cinc colors, els cinc gustos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "秋毫": {
+      "original": "秋毫",
+      "traduccio": "el pèl de tardor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "金鼓、旌旗": {
+      "original": "金鼓、旌旗",
+      "traduccio": "els gongs i tambors, els estendards i banderes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "膠漆": {
+      "original": "膠漆",
+      "traduccio": "cola i laca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "萁稈": {
+      "original": "萁稈",
+      "traduccio": "farratge (tiges i palla)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鄉導": {
+      "original": "鄉導",
+      "traduccio": "els guies locals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Sun Wu (孫武), conegut amb el títol honorífic de Sunzi (孫子, 'Mestre Sun'); nom de cortesia tradicional Changqing (長卿) (incert; la tradició el situa vers 544 - 496 a.C., però aquestes dates no estan documentades i la seva historicitat és debatuda), Estat de Qi (齊), a l'actual Shandong, segons el Shiji de Sima Qian; va servir a l'estat de Wu (吳), a la regió del baix Yangzi. Segons la biografia del Shiji (cap. 65), Sun Wu era natural de Qi i va presentar el seu tractat al rei Helü de Wu, que el va posar a prova fent-li entrenar les concubines de palau. Hi va fer executar les dues favorites que comandaven els grups perquè les ordres s'obeïssin. La tradició li atribueix un paper en les victòries de Wu contra l'estat de Chu (506 a.C.), tot i que el Zuozhuan no l'esmenta. Molts estudiosos moderns consideren que és una figura semillegendària i que el text és una compilació posterior atribuïda a ell.",
+    "context_historic": "Final del període de les Primaveres i Tardors (770-476 a.C.) i transició cap als Regnes Combatents (475-221 a.C.). L'autoritat de la dinastia Zhou era nominal i els estats rivals (Wu, Yue, Chu, Qi, Jin…) competien per l'hegemonia. Les antigues guerres aristocràtiques de carros van donar pas a exèrcits massius d'infanteria, a generals professionals i a una administració estatal centralitzada. Va ser també l'època de les Cent Escoles de pensament (confucianisme, moisme, taoisme, legisme), que van florir a partir de la crisi política.",
+    "context_obra": "孫子兵法 (Sunzi bingfa, 'Mètode militar del Mestre Sun'); també anomenat 孫子 (Sunzi) o 孫武兵法. El Hanshu (Yiwenzhi) el registra com a 吳孫子兵法 ('Mètode militar del Mestre Sun de Wu') (Data incerta. La tradició la situa cap a finals del s. VI a.C. La majoria d'estudiosos moderns la daten entre el s. V i mitjan s. IV a.C., amb un nucli possiblement més antic i capes de compilació posteriors. El manuscrit més antic conservat són les tires de bambú de Yinqueshan (銀雀山, Linyi, Shandong), descobertes el 1972 en una tomba de la dinastia Han Occidental (s. II a.C.)) - Tractat d'estratègia militar (兵書, bingshu, 'llibre militar'); prosa didàctica i filosòfica. Segons el Shiji, Sun Wu va presentar els tretze capítols al rei Helü de Wu (r. 514-496 a.C.) per obtenir un càrrec de comandament. La crítica moderna hi veu més aviat un text sorgit del medi dels estrategs professionals que servien les corts dels estats en guerra, transmès i reelaborat per una escola. El text actual de tretze capítols prové en gran part de l'edició comentada de Cao Cao (曹操, 155-220 d.C.). El Hanshu esmenta una versió de 82 seccions (篇) amb 9 rotlles d'il·lustracions, cosa que indica materials addicionals que avui s'han perdut.",
+    "influencies": [
+      "Tradició militar Zhou i textos militars anteriors, avui perduts, citats al mateix tractat (p. ex. el 軍政, 'Govern militar', cap. 7)",
+      "Pensament cosmològic de l'yin-yang i dels cicles naturals",
+      "Afinitats amb el pensament taoista (Daodejing): valoració de la no-confrontació, l'adaptabilitat i la imatge de l'aigua; la relació de dependència entre els dos textos és debatuda",
+      "Ètica de governança compartida amb el confucianisme: el general ha de ser benèvol (仁) i el sobirà ha de tenir el 'camí' (道)",
+      "Context sociopolític dels estats rivals de la Xina preimperial"
+    ],
+    "temes_principals": [
+      "La guerra com a afer vital de l'estat, que exigeix càlcul i planificació prèvia (計, 廟算)",
+      "La victòria sense combat i l'estratègia indirecta: és millor vèncer els plans de l'enemic que no pas destruir-ne l'exèrcit (不戰而屈人之兵)",
+      "L'engany com a essència de la guerra (兵者，詭道也)",
+      "El coneixement d'un mateix i de l'enemic (知彼知己，百戰不殆) i l'ús d'espies",
+      "L'adaptabilitat, el potencial estratègic (勢) i la configuració (形): aprofitar les circumstàncies, el terreny i la dinàmica entre el que és ple i el que és buit (虛實)",
+      "El cost econòmic de la guerra i la conveniència de campanyes breus",
+      "La relació entre el sobirà i el general, i les qualitats del comandament"
+    ]
+  },
+  "notes_pendents": []
+}

@@ -1,0 +1,228 @@
+termes:
+- id: dao
+  xinès: 道
+  pinyin: dào
+  traduccio: el Camí
+  definicio: En aquest text, el sentit ètic i polític que fa que el poble comparteixi la voluntat del
+    sobirà; el primer dels cinc factors de l'art militar. És la condició que fa legítima la guerra davant
+    la població.
+- id: tian
+  xinès: 天
+  pinyin: tiān
+  traduccio: el Cel
+  definicio: 'El segon dels cinc factors. Designa les condicions naturals i còsmiques de la campanya:
+    el yin i el yang, el fred i la calor, l''ordre de les estacions. Qui domina el calendari tria el moment
+    de la guerra.'
+- id: di
+  xinès: 地
+  pinyin: dì
+  traduccio: el Terreny
+  definicio: El tercer dels cinc factors. El relleu i les distàncies (alt i baix, lluny i prop, abrupte
+    i planer, ample i estret, lloc de mort i lloc de vida), que determinen la maniobra. Donarà lloc a
+    tot un capítol (X) sobre les configuracions del sòl.
+- id: yinyang
+  xinès: 陰陽
+  pinyin: yīn yáng
+  traduccio: el yin i el yang
+  definicio: Les dues polaritats complementàries de la cosmologia xinesa (foscor i llum, fred i calor,
+    repòs i moviment). Aquí funcionen com a indicadors meteorològics i estacionals que el general ha de
+    saber llegir.
+- id: wuxing
+  xinès: 五行
+  pinyin: wǔxíng
+  traduccio: les cinc fases
+  definicio: Les cinc fases o agents (fusta, foc, terra, metall, aigua) en què la tradició xinesa classifica
+    els processos naturals. El text les esmenta com a esquema del cicle estacional.
+- id: sishi
+  xinès: 四時
+  pinyin: sìshí
+  traduccio: les quatre estacions
+  definicio: El cicle anual de l'any agrícola i militar. La seva successió és part de l'ordre del Cel
+    que el general ha de respectar per triar el moment de la mobilització.
+- id: shi
+  xinès: 勢
+  pinyin: shì
+  traduccio: el potencial
+  definicio: 'La força acumulada per la situació, equivalent a l''energia d''una pedra rodolant per un
+    pendent. És un concepte central del capítol V: el bon general crea potencial i el deixa esclatar en
+    el moment just, com l''aigua que arrossega les pedres.'
+- id: xing
+  xinès: 形
+  pinyin: xíng
+  traduccio: la disposició
+  definicio: La configuració visible i mesurable de les tropes abans del combat. El capítol IV oposa aquesta
+    disposició prèvia a la victòria, que depèn d'aprofitar els errors de l'enemic.
+- id: wuxing_sense
+  xinès: 無形
+  pinyin: wúxíng
+  traduccio: sense forma
+  definicio: La condició del bon estrateg, que es fa invisible perquè l'enemic no pugui mesurar-lo ni
+    contrarestar-lo. No vol dir absència de disposició, sinó disposició indetectable.
+- id: qizheng
+  xinès: 奇正
+  pinyin: qí zhèng
+  traduccio: l'extraordinari i l'ordinari
+  definicio: 'Parell clàssic de la tàctica xinesa: l''atac directe i regular (正) davant del moviment indirecte
+    i sorprenent (奇). La seva combinació és inesgotable, com el cel i la terra.'
+- id: xushi
+  xinès: 虛實
+  pinyin: xū shí
+  traduccio: el buit i el ple
+  definicio: La distribució de forces de l'enemic, on és feble (buit) i on és fort (ple). L'art consisteix
+    a colpir el buit i defugir el ple, i a fer que l'enemic no sàpiga on som.
+- id: ji
+  xinès: 計
+  pinyin: jì
+  traduccio: els càlculs
+  definicio: 'L''avaluació prèvia dels factors de la guerra, feta al temple abans de la mobilització.
+    El nombre de càlculs fa el pronòstic: molts donen la victòria, cap la condemna.'
+- id: guidao
+  xinès: 詭道
+  pinyin: guǐdào
+  traduccio: el camí de l'engany
+  definicio: La naturalesa de la guerra com a joc de simulació. Enuncia la sèrie de paradoxes («si ets
+    capaç, mostra't incapaç») que obren el text i funden la seva estratègia indirecta.
+- id: wuwei
+  xinès: 五危
+  pinyin: wǔ wēi
+  traduccio: els cinc perills
+  definicio: Els cinc defectes de caràcter que poden perdre un general (temeritat, afany de conservar
+    la vida, irascibilitat, escrúpol d'honor i compassió excessiva), exposats al capítol VIII.
+- id: quan
+  xinès: 權
+  pinyin: quán
+  traduccio: l'equilibri
+  definicio: La capacitat de ponderar i adaptar-se a les circumstàncies; allò que permet regir la situació
+    en lloc de ser-ne regit. Apareix en la definició del potencial.
+- id: qi
+  xinès: 氣
+  pinyin: qì
+  traduccio: l'alè
+  definicio: L'energia vital i, en el pla militar, la moral de combat de les tropes. El general ha de
+    saber quan l'alè de l'enemic és viu i quan decau.
+- id: jie
+  xinès: 節
+  pinyin: jié
+  traduccio: el ritme
+  definicio: El moment just i la cadència de l'acció, com el cop d'un falcó que es llança sobre la presa.
+    El potencial només val si s'allibera amb un ritme precís.
+- id: jiubian
+  xinès: 九變
+  pinyin: jiǔ biàn
+  traduccio: les nou variacions
+  definicio: Les nou circumstàncies en què el general ha de desviar-se de la norma. El capítol VIII les
+    llista i afegeix els cinc perills que cal evitar.
+- id: lihai
+  xinès: 利害
+  pinyin: lì hài
+  traduccio: l'avantatge i el perjudici
+  definicio: 'Parell que regeix la maniobra: cal conèixer tots dos per convertir el perjudici en esquer
+    i l''avantatge en profit.'
+- id: guo
+  xinès: 國
+  pinyin: guó
+  traduccio: l'estat
+  definicio: La comunitat política que la guerra posa en joc. El text reitera que la victòria ha de preservar
+    l'estat íntegre, i que una campanya llarga el buida.
+- id: jiang
+  xinès: 將
+  pinyin: jiàng
+  traduccio: el general
+  definicio: El comandant. Ha de reunir saviesa, fidelitat, humanitat, coratge i rigor, i és l'àrbitre
+    del destí del poble. El capítol X l'adverteix dels sis errors del comandament.
+- id: min
+  xinès: 民
+  pinyin: mín
+  traduccio: el poble
+  definicio: La població, que és la base material i moral de l'exèrcit. El Camí consisteix a fer que comparteixi
+    la voluntat del sobirà.
+- id: baixing
+  xinès: 百姓
+  pinyin: bǎixìng
+  traduccio: la gent comuna
+  definicio: Les famílies que sostenen l'estat amb treball i tributs. El transport llunyà i la inflació
+    de preus les arruïnen, i amb elles l'exèrcit.
+- id: gongjia
+  xinès: 公家
+  pinyin: gōngjiā
+  traduccio: la hisenda pública
+  definicio: Els recursos del príncep. La guerra prolongada en consumeix sis parts de cada deu, entre
+    carros, cavalls, cuirasses i màquines.
+- id: zhuhou
+  xinès: 諸侯
+  pinyin: zhūhóu
+  traduccio: els senyors feudals
+  definicio: Els prínceps dels estats veïns. Aprofiten l'esgotament d'un estat per alçar-se contra ell;
+    per això cal no allargar la guerra.
+- id: tianxia
+  xinès: 天下
+  pinyin: tiānxià
+  traduccio: el món
+  definicio: '«Tot sota el cel»: l''ordre polític conegut, l''objecte de la disputa entre els estats.
+    El text vol que es disputi sense esgotar les forces.'
+- id: fa
+  xinès: 法
+  pinyin: fǎ
+  traduccio: la norma
+  definicio: 'El cinquè dels cinc factors. Compren l''organització de les tropes, la jerarquia dels oficials
+    i la gestió dels recursos: la disciplina que fa possible l''exèrcit.'
+- id: jiao
+  xinès: 交
+  pinyin: jiāo
+  traduccio: les aliances
+  definicio: Els pactes amb els estats veïns. Atacar-les és el segon graó de l'art, després d'atacar els
+    plans de l'enemic.
+- id: bing
+  xinès: 兵
+  pinyin: bīng
+  traduccio: la guerra
+  definicio: 'Polisèmic: les armes, les tropes i l''operació militar. «La guerra és l''afer més greu de
+    l''estat» obre el text amb aquest terme.'
+- id: shen
+  xinès: 神
+  pinyin: shén
+  traduccio: diví
+  definicio: Allò que depassa el càlcul humà corrent i sembla meravellós, com la combinació inesgotable
+    de l'ordinari i l'extraordinari. El capítol VI reclama una habilitat «gairebé divina».
+- id: siming
+  xinès: 司命
+  pinyin: sīmìng
+  traduccio: l'àrbitre del destí
+  definicio: 'Qui té a les mans la sort dels homes. El text atribueix aquest paper al general que coneix
+    la guerra: el poble i l''estat en depenen.'
+- id: qianjin
+  xinès: 千金
+  pinyin: qiānjīn
+  traduccio: mil peces d'or
+  definicio: Expressió de gran valor monetari; designa el cost diari d'un exèrcit de cent mil homes, amb
+    provisions, materials i manteniment.
+- id: zhong
+  xinès: 鍾
+  pinyin: zhōng
+  traduccio: zhong
+  definicio: Mesura de capacitat per al gra (aproximadament 64 litres en la metrologia tradicional). El
+    text en compara el rendiment amb el del transport propi.
+- id: dan
+  xinès: 石
+  pinyin: dàn
+  traduccio: dan
+  definicio: Mesura de capacitat o de pes per al farratge. S'usa en la mateixa comparació de rendiment
+    que el zhong.
+- id: li
+  xinès: 里
+  pinyin: lǐ
+  traduccio: li
+  definicio: Mesura de longitud xinesa (uns 500 metres en l'ús clàssic). «Mil li» indica una distància
+    de proveïment enorme.
+- id: chengsi
+  xinès: 乘 / 駟
+  pinyin: chéng / sì
+  traduccio: carro
+  definicio: El carro de guerra tirat per quatre cavalls, unitat bàsica de l'exèrcit xinès antic. Mil
+    carros de cada mena mesuren la magnitud d'una mobilització.
+- id: qigan
+  xinès: 萁稈
+  pinyin: qígǎn
+  traduccio: farratge
+  definicio: Tiges i palla per alimentar els animals. Pres a l'enemic val vint vegades més que transportat
+    de casa.

@@ -1,0 +1,26 @@
+data: 2026-11-20
+puntuacio: 8.0/10
+supervisor: Hermes (agent de millora contínua, revisió automàtica + verificació manual)
+
+dimensions:
+  catala: 8.0/10
+  fidelitat: 8.5/10
+  glossari: 8.0/10
+  format: 7.5/10
+  metadata: 9.0/10
+
+correccions_aplicades:
+  - Glossari de 37 termes generat a partir de la memòria contextual del pipeline, amb definicions
+  - Estudi introductori en tres seccions (obra i autor, context, criteris de traducció)
+  - Metadata completada (estadístiques reals, estat, avaluació final) i portada generada
+
+millores_recomanades:
+  - El recompte de paràgrafs dispara (15 a l'original enfront de 74 a la traducció) perquè el xinès
+    clàssic agrupa frases en paràgrafs llargs; no cal acció, però el validador ho marca
+  - Revisió humana de la terminologia militar (carros, mesures) abans de la publicació definitiva
+
+observacions:
+  - 13 capítols complets, 48 notes crítiques; verificació manual de passatges dels capítols III i XI
+    contra l'original sense omissions ni addicions
+  - Llindar superat (8,0 de mitjana del pipeline); validador final al 97,1 % i cap error crític
+  - Ràtio de longitud 5,71x, normal en un original CJK (Laozi 5,17x, Analectes 4,47x)

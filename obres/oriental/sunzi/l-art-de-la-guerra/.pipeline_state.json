@@ -1,0 +1,42 @@
+{
+  "sessio_id": "sunzi-(孫子,-sun-tzu)-lart-de-la-guerra-2026-11-20",
+  "obra": {
+    "autor": "Sunzi (孫子, Sun Tzu)",
+    "titol": "L'art de la guerra",
+    "llengua": "xinès clàssic"
+  },
+  "timestamps": {
+    "inici": "2026-11-20T01:03:34.621975",
+    "ultima_activitat": "2026-11-20T01:31:12.504788"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 3,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "baadc95830e0",
+      "f716d52100a8",
+      "03860be2a361"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 27.63
+  },
+  "errors": [],
+  "warnings": []
+}
