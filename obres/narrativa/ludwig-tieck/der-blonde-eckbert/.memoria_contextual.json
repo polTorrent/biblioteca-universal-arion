@@ -1,0 +1,229 @@
+{
+  "traduccions": {
+    "maßigkeit": {
+      "original": "Mäßigkeit",
+      "traduccio": "temperança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sparsamkeit": {
+      "original": "Sparsamkeit",
+      "traduccio": "frugalitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "melancholie": {
+      "original": "Melancholie",
+      "traduccio": "malenconia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "verschlossenheit": {
+      "original": "Verschlossenheit",
+      "traduccio": "reserva",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "seele": {
+      "original": "Seele",
+      "traduccio": "ànima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "trieb": {
+      "original": "Trieb",
+      "traduccio": "impuls",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "einsamkeit": {
+      "original": "Einsamkeit",
+      "traduccio": "solitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "freundschaft": {
+      "original": "Freundschaft",
+      "traduccio": "amistat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "geheimnis": {
+      "original": "Geheimnis",
+      "traduccio": "secret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "edel denken / art zu denken": {
+      "original": "edel denken / Art zu denken",
+      "traduccio": "pensar noblement / manera de pensar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ritter": {
+      "original": "Ritter",
+      "traduccio": "cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fehde": {
+      "original": "Fehde",
+      "traduccio": "guerra privada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "burg / schloss": {
+      "original": "Burg / Schloss",
+      "traduccio": "castell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ringmauer": {
+      "original": "Ringmauer",
+      "traduccio": "muralla",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "knecht (pl. knechte)": {
+      "original": "Knecht (pl. Knechte)",
+      "traduccio": "criat / servent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hirte": {
+      "original": "Hirte",
+      "traduccio": "pastor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "haushaltung": {
+      "original": "Haushaltung",
+      "traduccio": "economia domèstica",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kamin": {
+      "original": "Kamin",
+      "traduccio": "xemeneia (llar de foc)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gemach": {
+      "original": "Gemach",
+      "traduccio": "cambra / estança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "abendmahlzeit / abendessen": {
+      "original": "Abendmahlzeit / Abendessen",
+      "traduccio": "sopar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vermogen": {
+      "original": "Vermögen",
+      "traduccio": "fortuna / patrimoni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "weib": {
+      "original": "Weib",
+      "traduccio": "muller / esposa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ihr / euch (tractament de respecte)": {
+      "original": "Ihr / Euch (tractament de respecte)",
+      "traduccio": "vós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "marchen": {
+      "original": "Märchen",
+      "traduccio": "conte meravellós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "krauter und steine sammeln": {
+      "original": "Kräuter und Steine sammeln",
+      "traduccio": "collir herbes i recollir pedres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Johann Ludwig Tieck (31 de maig de 1773 - 28 d'abril de 1853), Berlín (Prússia). Escriptor, poeta, novel·lista, dramaturg, traductor i editor, nascut a Berlín en una família d'artesans (el pare era corder). Va estudiar a Halle, Göttingen i Erlangen, i es va vincular al cercle dels primers romàntics de Jena (germans Schlegel, Novalis, Wackenroder). Va ser una figura central del Romanticisme alemany, va col·laborar en la traducció de Shakespeare (l'edició Schlegel-Tieck) i va acabar els seus dies a Berlín, com a dramaturg i lector de la cort prussiana a Dresden i després a Berlín.",
+    "context_historic": "Època de la Il·lustració tardana, la Revolució Francesa (1789) i les guerres napoleòniques, amb el declivi del Sacre Imperi Romanogermànic (dissolt el 1806). A Alemanya coincideixen el classicisme de Weimar (Goethe, Schiller), el Sturm und Drang i el naixement del Romanticisme (Frühromantik, Jena, c. 1797-1802). A Berlín dominava la Il·lustració racionalista de Friedrich Nicolai, contra la qual Tieck reacciona; la seva obra primerenca s'escriu en aquest context de tensió entre raó il·lustrada i sensibilitat romàntica.",
+    "context_obra": "Der blonde Eckbert (Eckbert el ros). Publicat com a «Der blonde Eckbert. Eine Erzählung» dins de Volksmärchen, herausgegeben von Peter Lebrecht, vol. I, Berlín, 1797. Reeditat amb modificacions a Phantasus (1812-1816). (Escrit el 1796 i publicat el 1797 (vol. I dels Volksmärchen, Berlín: Nicolai). La font de la mostra indica «Unger», cosa que cal verificar: segons la bibliografia habitual, els Volksmärchen van aparèixer a l'editorial de Nicolai (incert quant a l'editor exacte; convé comprovar-ho en una edició crítica). Més tard, inclòs a Phantasus (1812).) - Conte artístic (Kunstmärchen) romàntic; narració breu amb elements gòtics i de terror psicològic. Considerat un dels primers exemples del Kunstmärchen romàntic alemany.. Tieck va publicar els Volksmärchen sota el pseudònim «Peter Lebrecht», adreçats en part com a sàtira contra el racionalisme de Nicolai i la Il·lustració de Berlín, i en part com a experiment amb la tradició popular. El volum incloïa, a més d'Eckbert, adaptacions de contes antics (Blaubart, Der gestiefelte Kater, Die schöne Magelone, etc., en el context de la col·lecció) i obres originals. El pseudònim «Peter Lebrecht» permetia a Tieck distanciar-se irònicament de la moda del conte popular. Cal confirmar el detall del contingut exacte de cada volum (incert).",
+    "influencies": [
+      "Shakespeare",
+      "Cervantes",
+      "Goethe",
+      "Wilhelm Heinrich Wackenroder (amistat i col·laboració)",
+      "Novalis i els germans August Wilhelm i Friedrich Schlegel",
+      "Contes populars i tradició del Volksbuch (llibres populars) alemanys",
+      "Jakob Böhme i el misticisme alemany (en l'etapa posterior)",
+      "Johann Karl August Musäus (Volksmärchen der Deutschen, 1782-1786)"
+    ],
+    "temes_principals": [
+      "La culpa, la transgressió i el càstig inexorable (robatori, assassinat de l'amic)",
+      "La identitat inestable i la bogeria (confusió entre realitat i al·lucinació)",
+      "La solitud i la natura com a espai de refugi i d'amenaça (Waldeinsamkeit)",
+      "La ruptura entre la vida idíl·lica i l'ordre social; la desconfiança envers l'amic",
+      "L'incest involuntari i el destí (revelació final que Bertha és germana d'Eckbert)",
+      "La confessió i la comunicació com a font de destrucció"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Eckbert (el cavaller ros)",
+    "[H] Personatge històric: Bertha (la seva esposa)",
+    "[H] Personatge històric: Walther (l'amic, també anomenat Hugo)",
+    "[H] Personatge històric: La vella (Märchenfrau, la guardiana de l'ocell)",
+    "[H] Personatge històric: Strohmian (nom de gos o d'esperit; cal verificar-ho)",
+    "[H] Personatge històric: L'ocell (que canta un cant sobre la solitud del bosc)",
+    "[H] Personatge històric: El gos (Strohmian)",
+    "[C] Referència cultural: El Harz (serralada de l'Alemanya central) com a escenari de llegendes i bruixeria",
+    "[C] Referència cultural: La tradició del Volksmärchen i el Kunstmärchen",
+    "[C] Referència cultural: La polèmica contra Friedrich Nicolai i la Il·lustració berlinesa",
+    "[C] Referència cultural: Waldeinsamkeit (solitud del bosc) com a motiu romàntic",
+    "[C] Referència cultural: El motiu de la perla i les joies com a símbol de riquesa corruptora",
+    "[C] Referència cultural: La figura del cavaller medieval com a recreació romàntica",
+    "[C] Referència cultural: El concepte de Märchen en el context de Musäus i els germans Grimm",
+    "[C] Referència cultural: La relació amb Phantasus (1812-1816), recopilació on es reedita el conte",
+    "[T] Terme tècnic: Märchen / Kunstmärchen",
+    "[T] Terme tècnic: Waldeinsamkeit",
+    "[T] Terme tècnic: Volksmärchen",
+    "[T] Terme tècnic: Ritter (cavaller)",
+    "[T] Terme tècnic: Das Unheimliche (concepte freudià aplicable)",
+    "[T] Terme tècnic: Schauerroman / literatura gòtica",
+    "[T] Terme tècnic: Ironia romàntica",
+    "[T] Terme tècnic: Frühromantik"
+  ]
+}

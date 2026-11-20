@@ -1,0 +1,23 @@
+obra:
+  any_original: 1797
+  any_traduccio: 2026
+  autor: Ludwig Tieck
+  autor_original: Johann Ludwig Tieck
+  categoria: narrativa
+  descripcio: 'Novel·la curta fundacional del romanticisme negre alemany: el cavaller
+    Eckbert i la seva dona Bertha viuen reclosos en un castell del Harz fins que un
+    secret de joventut, revelat a l''amic Walther, desferma la culpa, la sospita i
+    un desenllaç circular. Text clau per a entendre la Novelle romàntica i el fantàstic
+    psicològic.'
+  estadistiques:
+    paragrafs_original: 94
+    paraules_original: 6478
+  font_original: https://projekt-gutenberg.org/authors/ludwig-tieck/books/der-blonde-eckbert/chapter/1
+  genere: narrativa
+  llengua_original: alemany
+  simbol_portada: a lonely knight's castle in the Harz mountains under a pale moon
+  titol: Eckbert el ros
+  titol_original: Der blonde Eckbert
+  traductor: Biblioteca Arion (IA + comunitat)
+revisio:
+  estat: en_progres
