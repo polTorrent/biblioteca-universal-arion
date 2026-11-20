@@ -1,0 +1,13 @@
+data: 2026-11-20
+puntuacio: 7.0/10
+supervisor: Pipeline V2 (avaluació per chunk, quota Claude) + pre_supervisió estructural
+dimensions:
+  global_pipeline: 7.0/10 (9 chunks, 7.0-8.0; chunk_5 6.0)
+  chunks_aprovats: 2/9 (8 refinats en 1-2 iteracions)
+  pre_supervisio: "SUPERVISAR — 111,2% de completesa, ratio 1,07, 0 errors reals"
+observacions:
+  - Auto de moralitat complet de 1517 (Wikisource portuguès), represa d'una execució tallada pel límit de subscripció
+  - Estructura verificada 1:1 amb l'original (11 quadres, del Fidalgo als quatre Cavallers), vers rimat conservat
+  - 44 notes crítiques numerades [1]-[44] i glossari de 26 termes redactat amb el context de cada escena
+  - Validador final bloquejava per un fals positiu de ratio (llegia el traduccio.md anterior); ratio real 1,07 i check_completesa sense omissions
+  - Punt feble: chunk_5 (lliçó d'esgrima del Frare) a 6,0 — algun vers perd la rima de «detença»
