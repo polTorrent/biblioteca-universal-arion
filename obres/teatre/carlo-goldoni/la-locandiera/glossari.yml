@@ -1,0 +1,151 @@
+termes:
+  - original: "locanda"
+    transliteracio: "locanda"
+    traduccio: "hostal"
+    nota: >
+      Establiment urbà que donava allotjament i menjar a viatgers de pas i a hostes de llarga estada. Era d'un rang mitjà, per sota de l'«albergo» de luxe i per sobre de l'«osteria» popular. La de Mirandolina, a Florència, acull nobles forasters, i per això té un to respectable que «hostal» conserva millor que «fonda» o «taverna».
+  - original: "locandiera"
+    transliteracio: "locandiera"
+    traduccio: "hostalera"
+    nota: >
+      Dona que regenta l'hostal pel seu compte; Mirandolina l'ha heretat del pare. Una dona sola al capdavant d'un negoci era una figura poc corrent i socialment ambigua. Goldoni la presenta com a empresària astuta i independent, i aquest matís cal preservar-lo.
+  - original: "padrona / padroncina"
+    transliteracio: "padrona / padroncina"
+    traduccio: "mestressa / mestresseta"
+    nota: >
+      «Padrona» designa la titular de la casa i del negoci, a qui els criats deuen obediència. El diminutiu «padroncina» barreja deferència i familiaritat afectuosa per la seva joventut. Cal mantenir la relació jeràrquica alhora que la proximitat domèstica.
+  - original: "cameriere"
+    transliteracio: "cameriere"
+    traduccio: "cambrer"
+    nota: >
+      Criat assalariat de l'hostal que serveix les cambres i la taula dels hostes; és l'ofici de Fabrizio. No és un cambrer de bar modern sinó un servent domèstic de confiança, i per això està subordinat però en tracte quotidià amb la mestressa.
+  - original: "marchese / marchesato"
+    transliteracio: "marchese / marchesato"
+    traduccio: "marquès / marquesat"
+    nota: >
+      Títol nobiliari d'antic llinatge feudal, superior al de comte en la jerarquia tradicional. El Marquès de Forlipopoli té un títol de sang però és completament arruïnat, i la sàtira de Goldoni contraposa aquesta noblesa d'orgull sense diners a la noblesa comprada.
+  - original: "conte / contea"
+    transliteracio: "conte / contea"
+    traduccio: "comte / comtat"
+    nota: >
+      Títol nobiliari que el Comte d'Albafiorita ha comprat recentment amb la fortuna de mercader de la família. La venda de feus i títols era una pràctica habitual a la Itàlia del XVIII. El Marquès l'hi retreu constantment, i l'oposició entre «comprar la contea» i la noblesa heretada és un eix còmic de l'obra.
+  - original: "cavaliere"
+    transliteracio: "cavaliere"
+    traduccio: "cavaller"
+    nota: >
+      Gentilhome de condició noble però sense títol feudal major; podia pertànyer a un orde cavalleresc, com el toscà de Sant Esteve. Al Cavaller de Ripafratta, «cavaller» és un rang i no un elogi de cortesia, de manera que no s'ha de confondre amb el sentit modern d'«home galant», que és precisament el que ell refusa ser.
+  - original: "nobiltà"
+    transliteracio: "nobiltà"
+    traduccio: "noblesa"
+    nota: >
+      Estament privilegiat per naixement o per concessió, que en temps de Goldoni estava en crisi davant la burgesia mercantil enriquida. L'obra posa en escena aquesta tensió entre la noblesa de sang empobrida i la noblesa de diners.
+  - original: "grado"
+    transliteracio: "grado"
+    traduccio: "rang"
+    nota: >
+      Posició que ocupa cadascú dins la jerarquia social i nobiliària, i que determina precedències, tractaments i conductes adequades. Invocar el propi «grado» és una manera de reclamar deferència, i «rang» en preserva el valor estamental millor que «grau».
+  - original: "titoli"
+    transliteracio: "titoli"
+    traduccio: "títols"
+    nota: >
+      Dignitats nobiliàries (marquès, comte…) i també les fórmules honorífiques que les acompanyen. Al segle XVIII es podien adquirir per compra, i d'aquí ve el debat còmic sobre si un títol comprat val tant com un d'heretat.
+  - original: "protezione / protettore"
+    transliteracio: "protezione / protettore"
+    traduccio: "protecció / protector"
+    nota: >
+      Mecenatge o patrocini d'un poderós sobre una persona de condició inferior, a canvi de lleialtat o favors. El Marquès ofereix a Mirandolina la seva «protecció», que és tota la riquesa que li queda, i sovint s'hi endevina un eufemisme galant. Cal mantenir aquest doble sentit social i amorós.
+  - original: "illustrissimo"
+    transliteracio: "illustrissimo"
+    traduccio: "il·lustríssim (senyor)"
+    nota: >
+      Fórmula honorífica habitual per adreçar-se a nobles i persones de condició (sovint «Vossignoria illustrissima»). Al segle XVIII s'havia banalitzat fins a esdevenir gairebé obligatòria envers qualsevol cavaller. A la boca de criats i de l'hostalera marca deferència, de vegades amb una punta d'ironia.
+  - original: "Eccellenza"
+    transliteracio: "Eccellenza"
+    traduccio: "Excel·lència"
+    nota: >
+      Tractament reservat als rangs més alts: grans titulats, patricis i ministres, i a Venècia els membres del patriciat. Superava en dignitat l'«illustrissimo», i el seu ús és un afalac calculat o una reivindicació de rang que cal mantenir tal qual.
+  - original: "son chi sono"
+    transliteracio: "son chi sono"
+    traduccio: "sóc qui sóc"
+    nota: >
+      Tornada del Marquès, que hi resumeix tota la seva vanitat de llinatge: com que no té diners, no té cap altre argument que la seva pròpia identitat nobiliària. És una frase lema de caràcter i s'ha de traduir sempre de la mateixa manera perquè es reconegui com a tic còmic.
+  - original: "rispetto"
+    transliteracio: "rispetto"
+    traduccio: "respecte"
+    nota: >
+      Deferència deguda a algú segons el seu rang, més que no pas una consideració moral. Els nobles l'exigeixen com un dret estamental, i Mirandolina en fa servir les fórmules com a eina de seducció i de distància.
+  - original: "stima / far stima / stimare"
+    transliteracio: "stima / far stima / stimare"
+    traduccio: "estima / fer cas / apreciar"
+    nota: >
+      «Stima» és la valoració o consideració que es té d'algú; «far stima» és fer-ne cas, tenir-lo en compte; «stimare» oscil·la entre apreciar i fer cabal. Al llenguatge galant del XVIII era un eufemisme d'inclinació amorosa, i per això convé triar l'equivalent segons el context sense perdre l'ambigüitat.
+  - original: "superbo"
+    transliteracio: "superbo"
+    traduccio: "superb, orgullós"
+    nota: >
+      Altiu, ple d'orgull, amb la connotació moral de pecat capital més que d'«excel·lent». Es diu sobretot del Cavaller i del seu menyspreu per les dones, que Mirandolina es proposa domar.
+  - original: "il cielo la benedica"
+    transliteracio: "il cielo la benedica"
+    traduccio: "el cel el beneeixi"
+    nota: >
+      Fórmula pietosa d'agraïment o de benvolença, pròpia del registre popular i servil, adreçada amb el «Lei» de cortesia. Cal conservar-ne el to devot i convencional, i ajustar el pronom al gènere de la persona a qui es parla.
+  - original: "zecchino"
+    transliteracio: "zecchino"
+    traduccio: "sequí"
+    nota: >
+      Moneda d'or d'alta puresa, d'origen venecià i acceptada a tot Itàlia; a Toscana també corria el «zecchino gigliato». Equivalia a molts paoli, i oferir-ne o donar-ne com a propina és senyal d'esplendidesa, com fa el Comte.
+  - original: "paoletto (paolo)"
+    transliteracio: "paoletto (paolo)"
+    traduccio: "paul (moneda)"
+    nota: >
+      El «paolo» era una petita moneda d'argent pontifícia, encunyada també a Toscana, que valia una desena part de l'escut. El diminutiu «paoletto» n'accentua la poca vàlua, i les propines mesquines del Marquès en paoli contrasten amb els sequins del Comte.
+  - original: "scudo"
+    transliteracio: "scudo"
+    traduccio: "escut"
+    nota: >
+      Moneda d'argent de valor mitjà-alt, equivalent a uns deu paoli a Toscana. Servia d'unitat corrent per expressar preus i deutes de certa entitat.
+  - original: "quattrini"
+    transliteracio: "quattrini"
+    traduccio: "quartos, diners"
+    nota: >
+      Originalment era una moneda de coure de valor ínfim, però en plural designa col·loquialment els diners en general. La recurrència del terme subratlla el pes de la riquesa per sobre del rang, i «quartos» en conserva el to familiar.
+  - original: "regalare / regali"
+    transliteracio: "regalare / regali"
+    traduccio: "obsequiar / obsequis, regals"
+    nota: >
+      Els obsequis dels pretendents a Mirandolina (joies, vins, mocadors) són una forma de cort galant i alhora una competència de prestigi entre nobles. El Comte hi exhibeix la seva riquesa i el Marquès hi mostra la seva misèria.
+  - original: "maritarsi / sposare"
+    transliteracio: "maritarsi / sposare"
+    traduccio: "maridar-se / casar-se"
+    nota: >
+      El matrimoni era sobretot un contracte social i econòmic, i el pare de Mirandolina li va recomanar en morir de casar-se amb Fabrizio, del seu mateix estament. El desenllaç confirma aquest ordre: l'hostalera no es casa amb cap noble sinó amb un igual.
+  - original: "creanza / impertinente"
+    transliteracio: "creanza / impertinente"
+    traduccio: "criança, bones maneres / impertinent"
+    nota: >
+      «Creanza» és la bona educació apresa, el saber estar segons el codi de cortesia; «impertinente» és qui en transgredeix els límits, sovint en relació amb el rang. «Criança», en el sentit clàssic català de bona educació, en preserva el sabor d'època.
+  - original: "spiantato / rifinito"
+    transliteracio: "spiantato / rifinito"
+    traduccio: "pelat, arruïnat / escurat"
+    nota: >
+      Termes col·loquials per a qui ha perdut el patrimoni («spiantato», literalment arrencat d'arrel) o ha quedat sense un ral («rifinito», esgotat). Es diuen sobretot del Marquès, i el seu registre burleta contrasta amb les pretensions aristocràtiques del personatge.
+  - original: "asino"
+    transliteracio: "asino"
+    traduccio: "ase"
+    nota: >
+      Insult corrent per a una persona ignorant o maldestra, sovint adreçat de superior a inferior. Pertany al registre baix i col·loquial, i convé no suavitzar-lo.
+  - original: "a rotta di collo"
+    transliteracio: "a rotta di collo"
+    traduccio: "a tort i a dret, a la desesperada"
+    nota: >
+      Locució que significa literalment «a risc de trencar-se el coll», és a dir, precipitadament, sense mirar res, o amb una intensitat desmesurada. Pertany al registre col·loquial i viu del diàleg goldonià.
+  - original: "tu / voi / Lei (forme di cortesia)"
+    transliteracio: "tu / voi / Lei (forme di cortesia)"
+    traduccio: "tu / vós / vostè (o vostra senyoria)"
+    nota: >
+      A la Itàlia i la Venècia del segle XVIII hi havia una escala de tres graus. El «tu» es reservava a la intimitat, als infants i als inferiors tractats amb familiaritat o menyspreu. El «voi» (venecià «vu») era el tractament comú entre iguals de condició mitjana i el que els senyors adreçaven a criats i menestrals amb una certa consideració. El «Lei» («Ela» en venecià), sorgit de «Vossignoria», era la forma deferent envers els superiors i entre nobles en situació formal. Mirandolina i els criats tracten els nobles de «Lei» i n'obtenen un «voi», i els canvis de pronom (per exemple, del «Lei» al «voi» o al «tu») marquen ascensos o trencaments de distància que la traducció ha de reproduir amb la sèrie tu / vós / vostè (o vostra senyoria).
+  - original: "da sè / piano / parte"
+    transliteracio: "da sè / piano / parte"
+    traduccio: "a part / en veu baixa / se'n va"
+    nota: >
+      Són acotacions escèniques convencionals del teatre italià. «Da sè» indica un apart que només sent el públic, «piano» una rèplica dita en veu baixa a un altre personatge, i «parte» la sortida d'escena del personatge. S'han de traduir de manera uniforme i breu, com a fórmules tècniques.

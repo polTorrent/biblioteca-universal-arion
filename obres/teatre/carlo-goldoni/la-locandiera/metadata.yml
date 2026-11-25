@@ -25,9 +25,12 @@ obra:
 seccions: 5
 estadistiques:
   paraules_original: 20580
-  paraules_traduccio: 0
+  paraules_traduccio: 20935
   notes: 0
-  termes_glossari: 0
+  termes_glossari: 30
 revisio:
-  estat: en_progres
-  qualitat: 0
+  estat: revisat
+  qualitat: 8.0
+  data_revisio: "2026-11-25"
+  avaluacio: dimensional-v2, 37/37 chunks aprovats, mitjana 8.1
+  pendent: notes crítiques (anotador superat per timeout)
