@@ -17,12 +17,14 @@ obra:
     testimoni, retrata amb concisió i moralisme la corrupció de la noblesa i
     l'ambició que mena Catilina a la ruïna. Primera obra conservada de l'autor,
     escrita cap al 41 aC; text llatí segons l'edició d'A. W. Ahlberg (1919).
+  simbol_portada: "burning torch"
 seccions: 61
 estadistiques:
   paraules_original: 10834
-  notes: 0
-  termes_glossari: 0
+  notes: 73
+  termes_glossari: 22
 revisio:
-  estat: en_progres
-  qualitat: null
-  data_revisio: null
+  estat: revisat
+  qualitat: 7.6
+  data_revisio: 2026-11-25
+  avaluacio: "mitjana dimensional 7.9/10; 5 errors estructurals inicials resolts"

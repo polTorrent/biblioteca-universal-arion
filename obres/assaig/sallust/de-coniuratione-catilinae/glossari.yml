@@ -1,0 +1,152 @@
+# Glossari de La conjuració de Catilina (Sal·lusti)
+# Lèxic moral i polític de la crisi de la República. Les definicions
+# segueixen l'ús sal·lustià, no el llatí clàssic general.
+
+termes:
+  - id: "animus"
+    llati: "animus"
+    traduccio: "esperit"
+    definicio: >
+      Principi racional i volitiu de l'home, seu del consell i de l'ambició.
+      En l'exordi del Bellum Catilinae forma antítesi amb corpus: l'esperit ha
+      de manar i el cos obeir (cf. Plató, Fedó 79e-80a). És l'ànima en tant que
+      subjecte moral.
+  - id: "virtus"
+    llati: "virtus"
+    traduccio: "virtut"
+    definicio: >
+      Valor personal, però també excel·lència moral en sentit ampli. Sal·lusti
+      la reserva als antics com a fonament de la grandesa de Roma i la fa
+      desaparèixer del retrat dels seus contemporanis.
+  - id: "ingenium"
+    llati: "ingenium"
+    traduccio: "enginy"
+    definicio: >
+      Capacitat natural de l'esperit, talent. Aplicat a Catilina, és l'energia
+      innata que el fa capaç de tot, per al bé i per al mal, sense disciplina
+      que la governi.
+  - id: "avaritia"
+    llati: "avaritia"
+    traduccio: "cobdícia"
+    definicio: >
+      Afany desmesurat de riqueses, juntament amb l'ambitio, el vici dominant
+      de l'època sal·lustiana i la causa moral de la ruïna pública.
+  - id: "ambitio"
+    llati: "ambitio"
+    traduccio: "ambició"
+    definicio: >
+      Desig d'honors i de preeminència. Sal·lusti la tracta com a vici arrelat
+      en la naturalesa humana: menys greu que la cobdícia, però igualment
+      corruptora de la vida política.
+  - id: "superbia"
+    llati: "superbia"
+    traduccio: "supèrbia"
+    definicio: >
+      Orgull altiu i menyspreador, propi de la noblesa degradada. És la marca
+      de l'aristocràcia que Sal·lusti retrata, en contrast amb la humilitat
+      dels antics.
+  - id: "audacia"
+    llati: "audacia"
+    traduccio: "audàcia (temeritat)"
+    definicio: >
+      Gosadia que no fa cas del perill ni de la mesura; aplicada a Catilina,
+      és la temeritat de qui no té res a perdre.
+  - id: "socordia"
+    llati: "socordia"
+    traduccio: "indolència"
+    definicio: >
+      Peresa d'esperit, negligència culpable. Apareix en parella amb desidia
+      per designar la deixadesa dels joves nobles que abandonen la virtut dels
+      avantpassats.
+  - id: "pudor"
+    llati: "pudor"
+    traduccio: "pudor"
+    definicio: >
+      Sentiment del que és honest i vergonya del que no ho és; fre moral de la
+      conducta. Els conspiradors l'han perdut del tot.
+  - id: "invidia"
+    llati: "invidia"
+    traduccio: "enveja"
+    definicio: >
+      Malvolença davant la prosperitat o la virtut alienes. Sal·lusti la
+      descriu com un vici tan propi dels poderosos com dels vulgars, i en fa
+      la clau de la impopularitat dels bons.
+  - id: "largitio"
+    llati: "largitio"
+    traduccio: "suborn (dàdiva)"
+    definicio: >
+      Distribució interessada de diners i favors per comprar voluntats. Amb la
+      pecunia, instrument de la corrupció electoral i judicial.
+  - id: "honos"
+    llati: "honos"
+    traduccio: "càrrec, honor"
+    definicio: >
+      Magistratura i distinció pública. La locució honoris cupido, 'afany
+      d'honors', designa la passió que mou els homes de bé i, mal encaminada,
+      també Catilina.
+  - id: "imperium"
+    llati: "imperium"
+    traduccio: "poder, domini"
+    definicio: >
+      Potestat de manar, tant la del magistrat com la de l'amo sobre l'esclau.
+      Sal·lusti l'oposa a servitium en l'antítesi de l'exordi sobre el cos i
+      l'esperit.
+  - id: "res publica"
+    llati: "res publica"
+    traduccio: "república, la cosa pública"
+    definicio: >
+      L'Estat romà com a bé comú. La seva degradació és el tema declarat de la
+      monografia: la conjuració n'és el símptoma, no la causa.
+  - id: "partes"
+    llati: "partes"
+    traduccio: "faccions, bàndols"
+    definicio: >
+      Grups polítics enfrontats, els optimats i els populars. Sal·lusti els
+      fa responsable de la divisió que arruïna la civitas.
+  - id: "lubido dominandi"
+    llati: "lubido dominandi"
+    traduccio: "afany de dominació"
+    definicio: >
+      Desig desenfrenat de manar per si mateix, que esclata quan les armes
+      cedeixen el lloc als tribunals i a la intriga; Sila n'és el paradigma.
+  - id: "facinus"
+    llati: "facinus"
+    traduccio: "crim, atemptat"
+    definicio: >
+      Acció criminal d'envergadura. En la narració, qualifica la conjuració
+      com a atemptat contra l'Estat; contrasta amb factum i res gestae, que
+      designen la gesta.
+  - id: "otium"
+    llati: "otium"
+    traduccio: "lleure, retir"
+    definicio: >
+      Temps lliure de la política i de les armes. En l'exordi és el que permet
+      Sal·lusti escriure; en els joves nobles, però, es converteix en oci
+      dissipat.
+  - id: "memoria"
+    llati: "memoria"
+    traduccio: "memòria, record"
+    definicio: >
+      Record dels fets preservat per l'escriptura. És l'objectiu declarat de
+      l'autor: rescatar del silenci allò que deixa de ser recordat, atès que
+      riquesa i bellesa passen i la memòria dels fets resta.
+  - id: "pecunia"
+    llati: "pecunia"
+    traduccio: "diners"
+    definicio: >
+      La riquesa com a mitjà. Sal·lusti la presenta com el ressort de la
+      conjuració: els deutes de Catilina i dels seus són motor i matèria primera
+      de la revolta.
+  - id: "mansuetudo"
+    llati: "mansuetudo"
+    traduccio: "mansuetud"
+    definicio: >
+      Mansuetud envers el vençut o el culpable. El debat al Senat sobre la mort
+      dels conjurats l'enfronta a la severitas del partit dels conservadors.
+      Traduïda puntualment per «clemència» quan el context ho demana.
+  - id: "severitas"
+    llati: "severitas"
+    traduccio: "severitat"
+    definicio: >
+      Rigor inflexible en el càstig. Cató la defensa davant la clemència de
+      Cèsar; Sal·lusti contraposa els dos discursos com a retrats morals.

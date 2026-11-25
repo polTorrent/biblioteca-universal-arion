@@ -7,13 +7,16 @@
   },
   "timestamps": {
     "inici": "2026-11-25T17:01:54.792406",
-    "ultima_activitat": "2026-11-25T17:56:12.346563"
+    "ultima_activitat": "2026-11-25T22:36:09.643757"
   },
-  "fase_actual": "traduccio",
+  "fase_actual": "anotacio",
   "fases_completades": [
     "investigacio",
     "glossari",
-    "chunking"
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
   ],
   "chunks": {
     "total": 23,
@@ -35,16 +38,15 @@
       "chunk_15",
       "chunk_16",
       "chunk_17",
-      "chunk_18"
-    ],
-    "en_curs": null,
-    "pendents": [
+      "chunk_18",
       "chunk_19",
       "chunk_20",
       "chunk_21",
       "chunk_22",
       "chunk_23"
     ],
+    "en_curs": null,
+    "pendents": [],
     "empremtes": [
       "fae67d111725",
       "96cc43afd572",
@@ -72,8 +74,8 @@
     ]
   },
   "metriques": {
-    "qualitat_mitjana": 7.93,
-    "temps_total_min": 54.29
+    "qualitat_mitjana": 7.86,
+    "temps_total_min": 35.15
   },
   "errors": [],
   "warnings": []
