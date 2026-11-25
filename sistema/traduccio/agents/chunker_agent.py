@@ -10,7 +10,11 @@ from pydantic import BaseModel, Field
 from agents.base_agent import AgentConfig, BaseAgent
 
 # Llengües suportades
-SupportedLanguage = Literal["llatí", "grec", "anglès", "alemany", "francès", "japonès", "xinès"]
+# Tipus de llengües suportades. És només documental: el camp accepta qualsevol
+# llengua (el catàleg en té moltes fora d'aquesta llista — gallec, sànscrit,
+# àrab, islandès…). Amb el Literal, qualsevol llengua no llistada feia petar la
+# validació i el pipeline queia al chunking determinista.
+SupportedLanguage = str
 
 if TYPE_CHECKING:
     from utils.logger import AgentLogger
