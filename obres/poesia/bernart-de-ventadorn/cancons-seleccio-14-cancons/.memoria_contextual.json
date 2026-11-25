@@ -1,0 +1,364 @@
+{
+  "traduccions": {
+    "joi / joya": {
+      "original": "joi / joya",
+      "traduccio": "joi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fin'amor / fin' amors": {
+      "original": "fin'amor / fin' amors",
+      "traduccio": "fina amor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pretz": {
+      "original": "pretz",
+      "traduccio": "prestigi (pretz)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mezura / desmezura (·s desmezura)": {
+      "original": "mezura / desmezura (·s desmezura)",
+      "traduccio": "mesura / desmesura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cor / cors": {
+      "original": "cor / cors",
+      "traduccio": "cor / cos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "esperitz": {
+      "original": "esperitz",
+      "traduccio": "esperit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sen / saber": {
+      "original": "sen / saber",
+      "traduccio": "seny / saber",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dezirer / deziron": {
+      "original": "dezirer / deziron",
+      "traduccio": "desig / desitjós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "doussor": {
+      "original": "doussor",
+      "traduccio": "dolçor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "benanansa / pezansa": {
+      "original": "benanansa / pezansa",
+      "traduccio": "benaurança / pesar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aventura": {
+      "original": "aventura",
+      "traduccio": "ventura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "desnatura (·m desnatura)": {
+      "original": "desnatura (·m desnatura)",
+      "traduccio": "em desnatura / em capgira la natura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "enveya": {
+      "original": "enveya",
+      "traduccio": "enveja",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cossire (cossirar)": {
+      "original": "cossire (cossirar)",
+      "traduccio": "cabòria / pensar-hi amb neguit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "semblansa / semblan": {
+      "original": "semblansa / semblan",
+      "traduccio": "semblant / aparença",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "miralh": {
+      "original": "miralh",
+      "traduccio": "mirall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sospir (sospir de preon)": {
+      "original": "sospir (sospir de preon)",
+      "traduccio": "sospir (sospirs del fons de l'ànima)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "enoi": {
+      "original": "enoi",
+      "traduccio": "enuig",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "domna / midons": {
+      "original": "domna / midons",
+      "traduccio": "dama / midons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "onor": {
+      "original": "onor",
+      "traduccio": "honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ricor": {
+      "original": "ricor",
+      "traduccio": "riquesa / poder",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "merce / merces": {
+      "original": "merce / merces",
+      "traduccio": "mercè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fiansa": {
+      "original": "fiansa",
+      "traduccio": "confiança / fiança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coman": {
+      "original": "coman",
+      "traduccio": "comanament / voluntat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dreihz": {
+      "original": "dreihz",
+      "traduccio": "dret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "retener (rete)": {
+      "original": "retener (rete)",
+      "traduccio": "retenir (acollir al seu servei)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chaptener / deschaptener": {
+      "original": "chaptener / deschaptener",
+      "traduccio": "defensar / desemparar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jonher las mas": {
+      "original": "jonher las mas",
+      "traduccio": "juntar les mans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "issilh": {
+      "original": "issilh",
+      "traduccio": "exili",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chaitiu / chaitius": {
+      "original": "chaitiu / chaitius",
+      "traduccio": "dissortat (captiu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "messatgers": {
+      "original": "messatgers",
+      "traduccio": "missatger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "la gensor": {
+      "original": "la gensor",
+      "traduccio": "la més gentil",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chantador / amaire / amador": {
+      "original": "chantador / amaire / amador",
+      "traduccio": "cantor (trobador) / amador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "deus / domnedeus": {
+      "original": "Deus / Domnedeus",
+      "traduccio": "Déu / el Senyor Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "adorar (ador)": {
+      "original": "adorar (ador)",
+      "traduccio": "adorar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "martire": {
+      "original": "martire",
+      "traduccio": "martiri",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "azirar (azir)": {
+      "original": "azirar (azir)",
+      "traduccio": "avorrir / odiar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chamiza / vestidura": {
+      "original": "chamiza / vestidura",
+      "traduccio": "camisa / vestit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "biza": {
+      "original": "biza",
+      "traduccio": "bisa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "frejura / gels / neus": {
+      "original": "frejura / gels / neus",
+      "traduccio": "fred (hivern) / gel / neu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "esponda": {
+      "original": "esponda",
+      "traduccio": "vora del llit (espona)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "naus en l'onda / balansa": {
+      "original": "naus en l'onda / balansa",
+      "traduccio": "la nau a l'onada / en balança (indecís)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lauzeta": {
+      "original": "lauzeta",
+      "traduccio": "alosa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ironda": {
+      "original": "ironda",
+      "traduccio": "oreneta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fols en pon": {
+      "original": "fols en pon",
+      "traduccio": "el boig al pont",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "contra mon": {
+      "original": "contra mon",
+      "traduccio": "muntanya amunt",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fon": {
+      "original": "fon",
+      "traduccio": "font",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fres": {
+      "original": "fres",
+      "traduccio": "fre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Bernart de Ventadorn (forma occitana; en francès Bernard de Ventadour, en llatí medieval Bernardus de Ventadorn) (c. 1130/1140 - c. 1190/1200 (dates aproximades i incertes; activitat poètica documentada aproximadament entre 1147 i 1180)), Castell de Ventadorn, vescomtat de Ventadorn, Llemosí (actual municipi de Moustier-Ventadour, departament de Corresa, França). Segons la seva vida occitana (atribuïda a Uc de Sant Circ, que diu basar-se en el testimoni del vescomte Eble V de Ventadorn), era fill d'un servidor del castell de Ventadorn, un fornícer o un soldat segons les versions, i es formà a la cort del vescomte Eble. La mateixa vida explica que es va enamorar de la vescomtessa (identificada tradicionalment amb Margarida de Turena, esposa d'Eble III), en va ser allunyat i passà a la cort d'Elionor d'Aquitània, i després a la de Ramon V de Tolosa. Es diu que va morir com a monjo a l'abadia cistercenca de Dalon (Llemosí); aquestes dades biogràfiques són en bona part novel·lesques i s'han de tractar amb prudència.",
+    "context_historic": "Segle XII, època d'esplendor de la lírica trobadoresca a les corts feudals d'Occitània. És el període dels grans dominis angevins i aquitans: Elionor d'Aquitània, néta del primer trobador conegut (Guilhem IX), es casà amb Lluís VII de França (1137) i després amb Enric II Plantagenet (1152), cosa que va propiciar la circulació de la cultura cortesa entre Occitània, el nord de França i Anglaterra. Les corts senyorials (Ventadorn, Tolosa, Poitiers, Narbona) actuaven com a centres de mecenatge poètic i musical. És una època anterior a la croada albigesa (1209-1229), que posteriorment malmetria aquest món cortès.",
+    "context_obra": "Cansos (selecció de catorze cançons de Bernart de Ventadorn); el corpus complet, catalogat com a BdT 70 (Pillet-Carstens), comprèn aproximadament 41-45 peces, majoritàriament cansos. Peça inicial de la mostra: 'Tant ai mo cor ple de joya' (BdT 70,44) (c. 1147-1180 (datació individual de cada cançó molt incerta; algunes es relacionen hipotèticament amb l'estada a la cort d'Elionor d'Aquitània, c. 1152-1155)) - Lírica trobadoresca: canso (cançó d'amor cortès), poesia cantada amb melodia; algunes peces amb elements de tensó o de comiat. Autoria i atribució d'algunes cançons discutides en els cançoners.. Cançons compostes per ser cantades a les corts senyorials (Ventadorn, cort angevina d'Elionor d'Aquitània, Tolosa de Ramon V) davant d'un públic aristocràtic, sovint adreçades a una dama ocultada sota un senhal. Es transmeten en els grans cançoners trobadorescos (manuscrits C, R, G, W, entre d'altres), compilats sobretot als segles XIII-XIV. Les vides i razos que les contextualitzen són posteriors i en gran part ficcionals. Cal verificar la selecció concreta de les catorze cançons i l'edició de base del text de la mostra (la grafia 'mo cor', 'chamiza', 'biza' apunta a una edició crítica tipus Appel o Lazar).",
+    "influencies": [
+      "Guilhem IX d'Aquitània (primer trobador conegut)",
+      "Ebles II de Ventadorn, 'lo Cantador' (escola de Ventadorn, sense obra conservada)",
+      "Jaufre Rudel i Marcabru (generació trobadoresca anterior)",
+      "Tradició ovidiana (Ars amatoria, Metamorfosis: mite de Narcís)",
+      "Llegenda de Tristany i Isolda (matèria de Bretanya)",
+      "Diàleg poètic amb contemporanis: Raimbaut d'Aurenga, Peire d'Alvernhe, Chrétien de Troyes (relació intertextual discutida)"
+    ],
+    "temes_principals": [
+      "La fin'amor: l'amor cortès com a servei vassallàtic a la dama (midons)",
+      "El joi: l'eufòria amorosa que transforma la percepció del món (el gel sembla flor, la neu verdor)",
+      "La relació entre amor i cant: només qui estima de debò pot cantar bé",
+      "La tensió entre mezura (mesura, autocontrol) i desmezura (excés, follia amorosa)",
+      "El sofriment amorós, la incertesa i el desesperament davant la dama distant o els lauzengiers",
+      "Natura i estacions com a mirall o contrast de l'estat anímic (exordi primaveral i hivernal)"
+    ]
+  },
+  "notes_pendents": []
+}

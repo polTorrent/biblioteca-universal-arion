@@ -1,0 +1,31 @@
+data: 2026-11-25
+puntuacio: 7.0/10
+supervisor: Pipeline V2 (avaluació automàtica) + revisió de l'agent
+
+dimensions:
+  fidelitat: 7.5/10
+  catala: 7.0/10
+  glossari: 7.5/10
+  format: 7.0/10
+  metadata: 7.5/10
+
+verificacions:
+  - pre_supervisio --no-llm: 0 errors reals, completesa 113 %, cap problema
+    estructural
+  - check_completesa: ràtio per capítol 1,06-1,20, cap omissió confirmada
+  - 16 marques [T] resoltes contra glossari.yml (13 termes); cap marca crua al HTML
+  - Mostreig manual contra l'original occità (Appel): sense addicions ni talls
+
+millores_recomanades:
+  - Tornada d'«Ja que m'ho pregueu, senyor» incompleta en la font: revisar si cal
+    més nota o una edició alternativa
+  - Revisar tornades i passatges de lectura dubtosa (p. ex. «si ella mai no
+    t'estimaria») en una segona passada humana
+  - Ampliar glossari amb topònims i senhals si es fa edició crítica completa
+
+observacions:
+  - Primera obra en occità del catàleg; inclou catorze cançons de transmissió
+    segura d'un dels trobadors centrals del trobar leu
+  - Notes erudites (32) sobre personatges, tècnica trobadoresca i variants textuals
+  - Puntuació justa al llindar (7,0): publicable, però no excel·lent; el refinament
+    del pipeline va tocar els 14 fragments

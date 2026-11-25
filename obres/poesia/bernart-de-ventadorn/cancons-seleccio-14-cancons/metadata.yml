@@ -1,0 +1,35 @@
+obra:
+  titol: Cançons (selecció de catorze)
+  titol_original: Cançons (selecció de catorze)
+  autor: Bernart de Ventadorn
+  autor_original: Bernart de Ventadorn
+  traductor: Biblioteca Arion
+  any_original: c. 1145-1180
+  any_traduccio: 2026
+  llengua_original: occità
+  categoria: poesia
+  genere: poesia
+  descripcio: >
+    Selecció de catorze cançons del trobador occità Bernart de Ventadorn
+    (c. 1145-1180), el més cèlebre dels trobadors del trobar leu i mestre reconegut
+    del cant d'amor: la joia i el desengany amorós, la primavera com a desvetllador
+    del cant, el mirall de Narcís, la mort per amor i la retirada del món. Inclou
+    peces canòniques com «Can vei la lauzeta mover», «Tant ai mo cor ple de joya»
+    i «Non es meravelha s'eu chan».
+  font_original: http://trobar.org/troubadours/bernart_de_ventadorn/
+  font_original_alt: https://fr.wikisource.org/wiki/Can_vei_la_lauzeta_mover
+  nota_font: >
+    Text occità pres de les edicions crítiques reproduïdes a trobar.org
+    (Ambrosi, Appel), amb la puntuació i el punt volat restaurats; els versos
+    inicials de cada peça fan de títol, com a la font.
+  simbol_portada: "skylark"
+seccions: 14
+estadistiques:
+  paraules_original: 4567
+  paraules_traduccio: 5176
+  notes: 32
+  termes_glossari: 13
+revisio:
+  estat: complet
+  qualitat: 7.0
+  data_revisio: '2026-11-25'

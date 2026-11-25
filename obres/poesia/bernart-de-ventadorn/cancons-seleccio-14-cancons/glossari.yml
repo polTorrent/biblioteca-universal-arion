@@ -1,0 +1,112 @@
+# Glossari de les cançons de Bernart de Ventadorn.
+# Termes del lèxic cortès i del vocabulari tècnic del trobar, més els senhals
+# que apareixen a la selecció. Les formes occitanes es donen en grafia de les
+# edicions crítiques; les traduccions són les que usa el text català.
+termes:
+  - id: "finamor"
+    original: "fin' amors"
+    transliteracio: "fin'amor"
+    traduccio: "amor"
+    definicio: |
+      Amor cortès en la seva forma depurada: desig i servei a una dama de
+      condició superior, amb mesura, cortesia i fidelitat. És el concepte
+      central de la poesia de Bernart i oposat, a «Poc pot valer el cant», a
+      l'«amor comuna» de les mercaderes venals.
+
+  - id: "joi"
+    original: "joi"
+    transliteracio: "joi"
+    traduccio: "joi"
+    definicio: |
+      Paraula clau del trobar: goig amorós, exaltació vital que neix de
+      l'amor i es manifesta en el cant. Es conserva en català per la seva
+      càrrega tècnica, com a la lírica catalana medieval (Ausiàs March).
+
+  - id: "midons"
+    original: "midons"
+    transliteracio: "midons"
+    traduccio: "midons"
+    definicio: |
+      Literalment «meu senyor» (mi + domnus, masculí): tractament feudal que
+      el trobador adreça a la dama, convertida en senyora a qui es deu servei.
+
+  - id: "pretz"
+    original: "pretz"
+    transliteracio: "pretz"
+    traduccio: "prestigi"
+    definicio: |
+      Valor, mèrit, estimació pública que es guanya amb la cortesia i el
+      capteniment noble; en el vocabulari cortès, el preu moral de la persona.
+
+  - id: "mezura"
+    original: "mezura"
+    transliteracio: "mezura"
+    traduccio: "mesura"
+    definicio: |
+      Mesura, seny, contenció en el parlar i el captenir-se. La seva manca
+      («desmezura») és el defecte que el trobador retreu als vils.
+
+  - id: "lausengers"
+    original: "lausengiers"
+    transliteracio: "lausengers"
+    traduccio: "lausengers"
+    definicio: |
+      Malparlers, aduladors, xafarders de cort: els qui amb la llengua
+      destorben els amants i divulguen llur secret. Figura obligada del
+      cançoner cortès.
+
+  - id: "semblant"
+    original: "semblan"
+    transliteracio: "semblant"
+    traduccio: "semblant"
+    definicio: |
+      Aspecte, posat, gest del rostre, i per extensió la bona acollida de la
+      dama. El «bell semblant» és la mercè mínima que l'amant demana.
+
+  - id: "ventura"
+    original: "ventura"
+    transliteracio: "ventura"
+    traduccio: "ventura"
+    definicio: |
+      Sort, destí, bon averany; aquí, la sort d'haver estat triat per amor.
+
+  - id: "drudaria"
+    original: "drudaria"
+    transliteracio: "drudaria"
+    traduccio: "drudaria"
+    definicio: |
+      Servei amorós i galanteig propi del drut (amant fidel); la relació
+      cortesa que obliga l'amant sense consumar-se.
+
+  - id: "tornada"
+    original: "tornada"
+    transliteracio: "tornada"
+    traduccio: "tornada"
+    definicio: |
+      Estrofa breu final que tanca la cançó, sovint amb un senhal o una
+      tramesa; la part del text més exposada a pèrdues en la transmissió.
+
+  - id: "senhal"
+    original: "senhal"
+    transliteracio: "senhal"
+    traduccio: "senhal"
+    definicio: |
+      Nom encobert amb què el trobador anomena la dama o el protector per no
+      revelar-ne la identitat (aquí, «Mon Escuder», «Mon Aziman», «Bel Vezer»).
+
+  - id: "coblas-capfinidas"
+    original: "coblas capfinidas"
+    transliteracio: "coblas capfinidas"
+    traduccio: "cobles capfinides"
+    definicio: |
+      Tècnica d'encadenament en què cada estrofa reprèn el mot final de
+      l'anterior; Bernart la combina amb rims derivatius a «Bell m'és quan
+      veig la brolla».
+
+  - id: "trobar-leu"
+    original: "trobar leu"
+    transliteracio: "trobar leu"
+    traduccio: "trobar leu"
+    definicio: |
+      Estil planer, clar i intel·ligible, oposat al trobar clus o hermètic.
+      És el registre propi de Bernart de Ventadorn.
