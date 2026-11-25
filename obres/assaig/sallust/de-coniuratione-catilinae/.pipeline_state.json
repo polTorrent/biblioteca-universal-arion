@@ -1,0 +1,80 @@
+{
+  "sessio_id": "sal·lusti-la-conjuració-de-cat-2026-11-25",
+  "obra": {
+    "autor": "Sal·lusti",
+    "titol": "La conjuració de Catilina",
+    "llengua": "llatí"
+  },
+  "timestamps": {
+    "inici": "2026-11-25T17:01:54.792406",
+    "ultima_activitat": "2026-11-25T17:56:12.346563"
+  },
+  "fase_actual": "traduccio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking"
+  ],
+  "chunks": {
+    "total": 23,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17",
+      "chunk_18"
+    ],
+    "en_curs": null,
+    "pendents": [
+      "chunk_19",
+      "chunk_20",
+      "chunk_21",
+      "chunk_22",
+      "chunk_23"
+    ],
+    "empremtes": [
+      "fae67d111725",
+      "96cc43afd572",
+      "117f190ca51d",
+      "320c91cc65c3",
+      "06cb61d511ea",
+      "b06f06305963",
+      "552ef08971ea",
+      "3229c2ef7cae",
+      "2795afc6a3bf",
+      "b010b0fce033",
+      "b8152663f87e",
+      "652c592949f8",
+      "bf89d2ad8deb",
+      "f329eb1666fb",
+      "833743e3a63c",
+      "0b5a657ce3f5",
+      "b5f336a5dbcc",
+      "0cd0892b85b0",
+      "c21782f932a6",
+      "8b9fab3ee100",
+      "b6f3ce59a26b",
+      "a4df83cc6b78",
+      "999074382d28"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.93,
+    "temps_total_min": 54.29
+  },
+  "errors": [],
+  "warnings": []
+}

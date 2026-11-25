@@ -1,0 +1,401 @@
+{
+  "traduccions": {
+    "animus": {
+      "original": "animus",
+      "traduccio": "esperit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "corpus": {
+      "original": "corpus",
+      "traduccio": "cos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "anima": {
+      "original": "anima",
+      "traduccio": "ànima (alè vital)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ingenium": {
+      "original": "ingenium",
+      "traduccio": "enginy",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virtus": {
+      "original": "virtus",
+      "traduccio": "virtut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gloria": {
+      "original": "gloria",
+      "traduccio": "glòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "natura": {
+      "original": "natura",
+      "traduccio": "natura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fortuna": {
+      "original": "fortuna",
+      "traduccio": "fortuna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mores": {
+      "original": "mores",
+      "traduccio": "costums",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mortales": {
+      "original": "mortales",
+      "traduccio": "mortals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "desidia / socordia": {
+      "original": "desidia / socordia",
+      "traduccio": "desídia / indolència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "continentia / aequitas": {
+      "original": "continentia / aequitas",
+      "traduccio": "continència / equitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pudor / abstinentia": {
+      "original": "pudor / abstinentia",
+      "traduccio": "pudor / integritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "avaritia": {
+      "original": "avaritia",
+      "traduccio": "cobdícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "superbia": {
+      "original": "superbia",
+      "traduccio": "supèrbia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "audacia": {
+      "original": "audacia",
+      "traduccio": "audàcia (temeritat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "divitiae et forma": {
+      "original": "divitiae et forma",
+      "traduccio": "riqueses i bellesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperium": {
+      "original": "imperium",
+      "traduccio": "poder / domini (imperi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "res publica": {
+      "original": "res publica",
+      "traduccio": "república / la cosa pública",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex": {
+      "original": "rex",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ambitio": {
+      "original": "ambitio",
+      "traduccio": "ambició",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "largitio": {
+      "original": "largitio",
+      "traduccio": "suborn (dàdiva)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "honos (honoris cupido)": {
+      "original": "honos (honoris cupido)",
+      "traduccio": "càrrec, honor (afany d'honors)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "partes": {
+      "original": "partes",
+      "traduccio": "faccions (bàndols)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coniuratio": {
+      "original": "coniuratio",
+      "traduccio": "conjura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lubido (libido) dominandi": {
+      "original": "lubido (libido) dominandi",
+      "traduccio": "afany de dominació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "facinus / scelus": {
+      "original": "facinus / scelus",
+      "traduccio": "fet (gesta) / crim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fama / invidia / malevolentia": {
+      "original": "fama / invidia / malevolentia",
+      "traduccio": "fama (mala fama) / enveja / malvolença",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "res militaris": {
+      "original": "res militaris",
+      "traduccio": "art de la guerra (afers militars)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bellum / pax": {
+      "original": "bellum / pax",
+      "traduccio": "guerra / pau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperator": {
+      "original": "imperator",
+      "traduccio": "general (comandant)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "consultum / factum": {
+      "original": "consultum / factum",
+      "traduccio": "deliberació / acció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "di (dei)": {
+      "original": "di (dei)",
+      "traduccio": "déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "otium": {
+      "original": "otium",
+      "traduccio": "lleure (retir)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "negotium": {
+      "original": "negotium",
+      "traduccio": "ocupació (activitat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servilia officia (agrum colere, venari)": {
+      "original": "servilia officia (agrum colere, venari)",
+      "traduccio": "ocupacions servils (conrear el camp, caçar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arare, navigare, aedificare": {
+      "original": "arare, navigare, aedificare",
+      "traduccio": "llaurar, navegar, construir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "venter et somnus": {
+      "original": "venter et somnus",
+      "traduccio": "el ventre i la son",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "res gestae": {
+      "original": "res gestae",
+      "traduccio": "fets (gestes), història",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scriptor / auctor rerum": {
+      "original": "scriptor / auctor rerum",
+      "traduccio": "qui escriu els fets / qui els protagonitza",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "facta dictis exaequanda": {
+      "original": "facta dictis exaequanda",
+      "traduccio": "cal igualar les paraules als fets",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "memoria": {
+      "original": "memoria",
+      "traduccio": "memòria (record)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "carptim": {
+      "original": "carptim",
+      "traduccio": "per parts (de manera selectiva)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pecora / beluae": {
+      "original": "pecora / beluae",
+      "traduccio": "bestiar / bèsties",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Gai Sal·lusti Crisp (Gaius Sallustius Crispus) (86 a.C. - c. 35/34 a.C. (la data de mort és aproximada)), Amiternum, territori sabí (Itàlia central, prop de l'actual L'Aquila). Home nou (novus homo) d'origen sabí, va ser tribú de la plebs el 52 a.C. i va ser expulsat del senat pels censors el 50 a.C. Partidari de Juli Cèsar durant la guerra civil, en va obtenir la pretura (46 a.C.) i el govern de la nova província d'Àfrica (Africa Nova, 46-45 a.C.), d'on va tornar molt enriquit i acusat de concussió. Després de la mort de Cèsar (44 a.C.) es va retirar de la vida pública als seus jardins de Roma (Horti Sallustiani) i es va dedicar a escriure història.",
+    "context_historic": "Darrera fase de la República romana: guerres civils, dictadura de Sul·la (82-79 a.C.), rivalitat entre optimates i populars, primer triumvirat (Cèsar, Pompeu, Cras), guerra civil entre Cèsar i Pompeu (49-45 a.C.), assassinat de Cèsar (44 a.C.) i segon triumvirat (Octavi, Antoni, Lèpid), amb les proscripcions del 43 a.C. Sal·lusti escriu en plena crisi institucional i interpreta la decadència de Roma com a conseqüència de la corrupció moral (ambitio, avaritia, luxuria) que va seguir a la destrucció de Cartago (146 a.C.).",
+    "context_obra": "De Catilinae coniuratione (també transmès com Bellum Catilinae o Catilina) (c. 42-41 a.C. (data aproximada; és la primera monografia de Sal·lusti, poc després de la mort de Cèsar)) - Historiografia: monografia històrica (gènere que Sal·lusti introdueix a Roma). Escrita després de la retirada de l'autor de la política, a qui no va dedicada a ningú en concret. Al proemi Sal·lusti justifica l'escriptura de la història com a activitat digna i útil per a la memòria i la glòria, i explica que tria la conjuració de Catilina (63 a.C.) per la novetat del crim i del perill (sceleris atque periculi novitate). L'obra pot llegir-se també com una reflexió sobre la decadència moral de Roma i, segons molts estudiosos, com una presentació favorable o matisada de Cèsar respecte de les sospites de complicitat amb la conjuració.",
+    "influencies": [
+      "Tucídides (model principal: concisió, discursos, anàlisi causal i psicològica)",
+      "Cató el Vell (arcaismes, moralisme, tradició dels Origines)",
+      "Plató (ressons de la Carta VII en el proemi autobiogràfic, cc. 3-4)",
+      "Tradició analística i historiogràfica romana",
+      "Pensament filosòfic hel·lenístic sobre l'ànima i el cos (possiblement Posidoni; influència discutida)",
+      "Retòrica i oratòria tardorepublicana"
+    ],
+    "temes_principals": [
+      "La decadència moral de Roma: ambitio, avaritia i luxuria després de la caiguda de Cartago",
+      "La virtus i l'ingenium com a font de glòria duradora (dualitat ànima/cos)",
+      "La conjuració de Catilina i la crisi de la República",
+      "El contrast entre Cèsar i Cató com a models de virtus (synkrisis, cc. 53-54)",
+      "La corrupció de la nobilitas i les tensions socials (deutes, veterans de Sul·la, plebs urbana)"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Luci Sergi Catilina (Lucius Sergius Catilina)",
+    "[H] Personatge històric: Marc Tul·li Ciceró (cònsol el 63 a.C.)",
+    "[H] Personatge històric: Gai Antoni Híbrida (col·lega consular de Ciceró)",
+    "[H] Personatge històric: Gai Juli Cèsar",
+    "[H] Personatge històric: Marc Porci Cató (Cató d'Útica o el Jove)",
+    "[H] Personatge històric: Publi Corneli Lèntul Sura",
+    "[H] Personatge històric: Gai Corneli Cetege",
+    "[H] Personatge històric: Gai Manli (Manlius), cap militar a Etrúria (Fèsules)",
+    "[H] Personatge històric: Semprònia",
+    "[H] Personatge històric: Fúlvia (informadora)",
+    "[H] Personatge històric: Quint Curi",
+    "[H] Personatge històric: Aurèlia Orestil·la",
+    "[H] Personatge històric: Marc Licini Cras",
+    "[H] Personatge històric: Gneu Pompeu Magne",
+    "[H] Personatge històric: Luci Corneli Sul·la (el dictador)",
+    "[H] Personatge històric: Publi Autroni Pet i Publi Corneli Sul·la (implicats en la 'primera conjuració')",
+    "[H] Personatge històric: Gneu Calpurni Pisó",
+    "[H] Personatge històric: Dècim Juni Silà (cònsol designat)",
+    "[H] Personatge històric: Quint Lutaci Càtul",
+    "[H] Personatge històric: Tit Volturci",
+    "[H] Personatge històric: Publi Umbrè",
+    "[H] Personatge històric: Luci Estatili, Publi Gabini Capitó, Marc Cepari (conjurats)",
+    "[H] Personatge històric: Quint Metel Cèler",
+    "[H] Personatge històric: Marc Petrei (llegat que venç a Pistòria)",
+    "[H] Personatge històric: Eneas i els troians, i els aborígens (llegenda de la fundació de Roma, c. 6)",
+    "[H] Personatge històric: Cir, els atenencs i els lacedemonis (c. 2)",
+    "[H] Personatge històric: Els al·lòbroges (poble gal)",
+    "[C] Referència cultural: Senatus consultum ultimum: 'darent operam consules ne quid res publica detrimenti caperet' (c. 29)",
+    "[C] Referència cultural: Destrucció de Cartago (146 a.C.) i la teoria del metus hostilis com a inici de la decadència",
+    "[C] Referència cultural: Dictadura i proscripcions de Sul·la; colònies de veterans sul·lans arruïnats",
+    "[C] Referència cultural: Les Catilinàries de Ciceró: la primera es pronuncia el 8 de novembre del 63 a.C. i Sal·lusti l'esmenta al c. 31",
+    "[C] Referència cultural: Lex Porcia i dret de provocatio: discussió de la pena de mort per a ciutadans al discurs de Cèsar",
+    "[C] Referència cultural: Tullianum: presó on van ser escanyats els conjurats",
+    "[C] Referència cultural: Comicis consulars i carrera dels honors (cursus honorum)",
+    "[C] Referència cultural: Tabulae novae: abolició de deutes, una de les promeses de Catilina",
+    "[C] Referència cultural: Saturnals: data prevista per a l'incendi de Roma",
+    "[C] Referència cultural: Profecia sibil·lina dels tres Cornelis que havien de regnar a Roma (Lèntul)",
+    "[C] Referència cultural: Àguila de plata de Màrius conservada per Catilina",
+    "[C] Referència cultural: Batalla de Pistòria (Pistoria, Etrúria, principis del 62 a.C.)",
+    "[C] Referència cultural: Ambaixada dels al·lòbroges i cartes interceptades al pont Milvi",
+    "[C] Referència cultural: Concepte de novus homo, aplicat a Ciceró i al mateix Sal·lusti",
+    "[T] Terme tècnic: virtus",
+    "[T] Terme tècnic: ingenium",
+    "[T] Terme tècnic: gloria",
+    "[T] Terme tècnic: animus / corpus",
+    "[T] Terme tècnic: ambitio",
+    "[T] Terme tècnic: avaritia",
+    "[T] Terme tècnic: luxuria",
+    "[T] Terme tècnic: lubido (libido)",
+    "[T] Terme tècnic: ignavia / socordia",
+    "[T] Terme tècnic: otium / negotium",
+    "[T] Terme tècnic: res publica",
+    "[T] Terme tècnic: mos maiorum",
+    "[T] Terme tècnic: nobilitas / novus homo",
+    "[T] Terme tècnic: factio",
+    "[T] Terme tècnic: imperium",
+    "[T] Terme tècnic: fides",
+    "[T] Terme tècnic: coniuratio",
+    "[T] Terme tècnic: senatus consultum ultimum",
+    "[T] Terme tècnic: provocatio",
+    "[T] Terme tècnic: hostis (declaració d'enemic públic)",
+    "[T] Terme tècnic: consul designatus",
+    "[T] Terme tècnic: comitia",
+    "[T] Terme tècnic: fortuna",
+    "[T] Terme tècnic: metus hostilis"
+  ]
+}
