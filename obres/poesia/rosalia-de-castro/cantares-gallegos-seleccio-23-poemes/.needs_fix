@@ -1,0 +1,24 @@
+# .needs_fix — Cantares gallegos (selecció: 23 poemes)
+
+Data: 2026-11-25
+Estat: BAIXA (es publica; queden dos punts concrets)
+
+## Context
+Sessió interrompuda el 2026-11-20 (límit de subscripció) amb 14/17 chunks fets:
+faltaven les composicions 21, 22 i 23. Represa el 2026-11-25: les tres s'han
+traduït, la completesa està verificada (23/23 seccions, cap omissió, ràtio
+paraules 106 %) i no hi ha cap `[ERROR:]`. Puntuació global 7.3/10.
+
+## Punts pendents
+1. **Falta `glossari.yml`** (fase marcada com a feta però el fitxer no existeix).
+   Poesia amb diminutius i lèxic dialectal gallec: cal glossari, com a mínim dels
+   termes afectius i dels topònims de les composicions 1-23.
+2. **Chunks 15 i 16 amb 7.0/10** (per sota del llindar 7.5 del pipeline): la
+   composició 15 i la 16 necessiten una passada de refinament de la veu poètica.
+3. El chunker cau al fallback determinista perquè el literal `gallec` no és a
+   `ChunkingRequest.source_language` (llatí, grec, anglès, alemany, francès,
+   japonès, xinès). No trenca res, però convé afegir-lo a l'enum.
+
+## Proposta
+Propera execució: generar el glossari i repassar les composicions 15 i 16;
+aleshores avaluar per a `.validated`.

@@ -25,9 +25,12 @@ obra:
     números de composició són els de la present selecció, no els del volum.
 seccions: 23
 estadistiques:
-  paraules_original: 9375
-  paraules_traduccio: 0
-  notes: 0
+  paraules_original: 9430
+  paraules_traduccio: 10029
+  notes: 44
   termes_glossari: 0
 revisio:
   estat: en_progres
+  qualitat: 7.3
+  data_revisio: '2026-11-25'
+  pagerank: null

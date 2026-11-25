@@ -7,20 +7,20 @@ Traduït del gallec per Biblioteca Arion
 
 ## 1.
 
-Has de cantar,
-que et daré castanyes;
+Has de cantar,[1]
+que et daré castanyes;[2]
 has de cantar,
 que te'n daré tantes.
 
 «Has de cantar,
-nineta gaitera,
+nineta gaitera,[3]
 has de cantar,
 que em moro de pena.
 
 Canta, nineta,
 a vora la font,
 canta, i et daré
-pilotes de l'olla.
+pilotes de l'olla.[4]
 
 Canta, nineta,
 amb compàs suau,
@@ -49,12 +49,12 @@ canta, si vols,
 i et daré un mantell.
 
 Canta, si vols,
-en la llengua que parlo,
+en la llengua que parlo,[5]
 i et daré un mantell,
-i et daré un *refaixo*.
+i et daré un *refaixo*.[6]
 
 Al so de la gaita,
-al so del pandero,
+al so del pandero,[7]
 et prego que cantis,
 noia morena.
 
@@ -157,7 +157,7 @@ commou si plora.
 
 Com ella, cap altra
 que canti tan dolça
-enyorances amargues,
+enyorances amargues,[8]
 sospirs enamorats.
 
 Misteris de la tarda,
@@ -270,7 +270,7 @@ Beneït qui t'ha parit!
 Beneït, amén, qui et cria!
 
 —Déu vos guard, la meva vella,
-i vos guard santa Marina,
+i vos guard santa Marina,[9]
 que a fe sou ben falaguera,
 falaguera i ben complida.
 
@@ -375,7 +375,7 @@ que ja d'aquí no sortiria
 sense dur escrits sagrats
 i medalla beneïda
 a un costat del meu cosset,
-vora una negra figa,
+vora una negra figa,[10]
 que em guardessin de les bruixes
 i de les harpies malignes.
 
@@ -427,12 +427,12 @@ ballant amb les companyes
 que xerren dins la cuina,
 t'he de contar rondalles,
 t'he de cantar cançonetes,
-t'he de tocar les petxines,
+t'he de tocar les petxines,[11]
 la meva caputxineta.
 
 ## 4.
 
-Canten els galls cap al dia,
+Canten els galls cap al dia,[12]
 lleva't, bé meu, i vés-te'n.
 —Com me n'he d'anar, estimada,
 com me n'he d'anar i deixar-te?
@@ -513,9 +513,9 @@ Adéu, carona de rosa!
 
 ## 5.
 
-5.  (6.)
+5.  (6.)[13]
 
-«La Mare de Déu de la Barca
+«La Mare de Déu de la Barca[14]
 té la teulada de pedra;
 ben bé la podria tenir d'or
 la meva Verge, si volgués.»
@@ -545,7 +545,7 @@ que l'aire dels monts oreja,
 i elles, poncelles novelles
 amb rosada d'alba fresca.
 
-Les de Muros, tan finetes
+Les de Muros,[15] tan finetes
 que un pensaria que es trenquen,
 amb aquells rostres de verge,
 amb aquells ulls com d'ametlla,
@@ -556,7 +556,7 @@ que l'aurora sembla que els presta,
 car són així de suaus
 com l'aurora quan comença;
 descendents de les airoses
-filles de pagana Grècia,
+filles de pagana Grècia,[16]
 elles de negre es vesteixen,
 tan primetes i lleugeres:
 refaixo[T] i mantell negre,
@@ -569,7 +569,7 @@ Filles de reines diries,
 semblen estàtues gregues
 si a un raig de sol ponent
 en repòs se les contempla.
-Rics mocadors de Manila,
+Rics mocadors de Manila,[17]
 blancs i color de cirera,
 es creuen sobre el seu si
 amb pudorosa modèstia;
@@ -713,7 +713,7 @@ Hi arribà miraculosa
 dins una barca de pedra;
 allí, com Déu ho volgué,
 sempre té qui la venera.
-La pedra, balla que balla,
+La pedra, balla que balla,[18]
 li serveix de sentinella,
 i mentre dormen els homes
 ella li ret reverència
@@ -739,7 +739,7 @@ alegre com unes Pasqües,
 salta i revincla amb elles.
 Plouen llavors les ofrenes
 que li porten els romeus
-en caravel·les ben fetes,
+en caravel·les ben fetes,[19]
 a la Verge beneïda,
 als peus de la santa Reina,
 i per això allà li canten
@@ -819,7 +819,7 @@ els marca el compàs.
 No hi ha raconet
 que m'agradi tant
 com aquell molí
-dels castanyars;
+dels castanyars;[20]
 on hi ha noietes,
 on hi ha xavals
 que d'allò més bé
@@ -840,7 +840,7 @@ vaig tornar per l'aire.
 ## 7.
 
 Un rodanxó i bell gaiter,
-tot de drap de Sedan vestit,
+tot de drap de Sedan[21] vestit,
 com si fos un príncep complit,
 afectuós i falaguer,
 entre els fadrins era el primer
@@ -848,7 +848,7 @@ i a ciutat no tenia par;
 tenia el costum de cantar
 a trenc d'alba, a la matinada:
 amb la meva gaita estimada
-les noietes he d'enganyar.
+les noietes he d'enganyar.[22]
 
 Per dins la vila sempre entrava
 amb un posat de senyoriu,
@@ -938,7 +938,7 @@ com el que ha fet la flor.»
 
 ## 9.
 
-Campanes de Bastabales,
+Campanes de Bastabales,[23]
 quan us sento tocar,
 em moro d'enyorança.
 
@@ -1069,7 +1069,7 @@ em moro d'enyorança.
 Et vaig veure una nit clara,
 nit dolça de Sant Joan,
 posant les herbes fresques
-a la font a asserenar.
+a la font a asserenar.[24]
 I estaves tan bonica
 com la rosa al roser
 quan de rosada fresca
@@ -1142,7 +1142,7 @@ fang s'hi fa.»
 
 ## 11.
 
-Sant Antoni beneït,
+Sant Antoni beneït,[25]
 doneu-me un home,
 tant se val si em mata,
 tant se val si m'escorxa.
@@ -1288,7 +1288,7 @@ jo la calçaria.
 
 ## 13.
 
-Adéu, rius; adéu, fonts;
+Adéu, rius; adéu, fonts;[26]
 adéu, rierols petits;
 adéu, vista dels meus ulls:
 no sé quan ens tornarem a veure.
@@ -1326,7 +1326,7 @@ Qui pogués no haver-ho de deixar!...
 · · ·
 
 Però sóc pobre, ai de mi!
-La meva terra no és meva,
+La meva terra no és meva,[27]
 que fins li deixen en préstec
 la vora per on camina
 qui va néixer dissortat.
@@ -1354,7 +1354,7 @@ Caseta meva! La meva llar!
 
 ## 14.
 
-Prou que vaig veure el mussol
+Prou que vaig veure el mussol[28]
 dalt d'aquell penyal posat:
 No et tinc gens de por, mussol,
 mussol, no et tinc gens de por!
@@ -1440,7 +1440,7 @@ mussol, no et tinc gens de por!
 
 ## 15.
 
-Airets, airets, aires,
+Airets, airets, aires,[29]
 airets de la meva terra,
 airets, airets, aires,
 airets, porteu-me cap a ella.
@@ -1470,7 +1470,7 @@ Antany vaig ser encarnada
 com el color de cirera;
 avui sóc descolorida
 com els ciris de l'església,
-com si *meiga* xucladora
+com si *meiga* xucladora[30]
 em begués la sang sencera;
 i em vaig quedant pansideta
 com la rosa que hiverna.
@@ -1505,7 +1505,7 @@ xurre-xurre de panderes,
 tambor del tamborinaire,
 gaiteta, gaita gallega,
 ja no m'alegres dient:
-«*Muiñeira*! *Muiñeira*!»
+«*Muiñeira*! *Muiñeira*!»[31]
 Ai, qui fos un ocellet
 amb ales lleus i lleugeres!
 Ai, que aviat volaria,
@@ -1556,7 +1556,7 @@ airets, porteu-me cap a ella!»
 
 Al senyor Camilo Álvarez
 i Castro, xantre de la catedral
-de Salamanca.
+de Salamanca.[32]
 
 Rosseta com sol daurat,
 galana com fresca rosa,
@@ -1611,7 +1611,7 @@ refilen joiosament;
 li fa festetes el vent
 amb els oretjos germanets.
 Els pastorets, pobrets,
-li canten dolç a... la...lala...,
+li canten dolç a... la...lala...,[33]
 que llengua d'amors parla.
 
 Ella, honesta, va escoltant,
@@ -1676,7 +1676,7 @@ com una trista oveleta
 que tremola, de dol queixosa.
 Va dolguda, va plorosa,
 mentre li canten amb burla:
-—De muntanya! De muntanya!
+—De muntanya! De muntanya![34]
 
 I ella, que d'això s'estranya,
 ferida en allò que més sent,
@@ -1709,7 +1709,7 @@ si les vull treure de mi.
 I ai, què seria de les floretes
 veient-te lluny de si
 anar per la verda riba,
-per la riba del Carril!
+per la riba del Carril![35]
 
 Passa, passa, calladet,
 amb el teu tranquil fluir,
@@ -1783,7 +1783,7 @@ les aigües revoltes del riu
 i els bramuls de la tempesta.
 Tot eren ombres al cel,
 tot era dol a la terra,
-i semblava que la Santa Companya
+i semblava que la Santa Companya[36]
 ballava entre les arbredes
 amb les bruixes xucladores
 i amb les fetilleres esparracades.
@@ -1884,7 +1884,7 @@ per dins la boirina espessa.
 
 ## 19.
 
-Castellans de Castella,
+Castellans de Castella,[37]
 tracteu bé la gent gallega;
 quan hi van, van com a roses,
 quan tornen, tornen com negres.
@@ -2025,7 +2025,7 @@ Que menut que plou, que plou,
 que plou menut, menudet,
 que menut que plou, que plou,
 per la banda de Laiño,
-per la banda de Lestrobe.
+per la banda de Lestrobe.[38]
 
 Com el trist núvol blanc
 entela el sol que, inquiet, lluu;
@@ -2105,7 +2105,7 @@ sol i ombres ens va mostrant,
 i, en repòs, va contemplant
 muntanyes, aigües, verdures.
 
-I Padrón, rebrot ben verd,
+I Padrón,[39] rebrot ben verd,
 fada blanca al peu d'un riu,
 fruit en flor que jo estimava,
 de lluny miro com es perd
@@ -2123,7 +2123,7 @@ que neix d'una arbreda ombrívola,
 sota un tendal d'alegria,
 a l'escalf d'un sol amant.
 
-Sol d'Itàlia, sol d'amor!...
+Sol d'Itàlia, sol d'amor!...[40]
 Tu il·lumines millors terres,
 tu, més roses, més verdor,
 millor cel, més dolç color
@@ -2188,6 +2188,369 @@ amb les nenes que volia,
 l'hortet on jo m'esplaiava,
 els rosers que jo cuidava
 i la fonteta on bevia.
+
+Veig la via solitària
+que un sol serè banya en pau;
+cap mà adversa no la torba;
+sempre igual, mai no varia:
+vega plana en camp suau.
+
+I també veig, endolada,
+d'Arretén la casa noble,[41]
+on la meva mare fou nada!
+Com viudeta abandonada
+que cau trista al peu d'un roure.
+
+Allí jau, ombra esvaïda,
+veu sense so, cos sense ànima,
+amazona mal ferida
+que, en sentir que perd la vida,
+s'adorm en la sorda calma.
+
+Casa Gran l'anomenaven
+en un temps més venturós,
+quan els pobres l'imploraven
+i ben tips s'hi escalfaven
+al seu foc tan amorós.
+
+Casa Gran, quan, com un sant,
+un cavaller venerable (1)[42]
+amb tranquil i noble encant
+sota els plecs del seu mantell
+aixoplugava el captaire.
+
+Quan els cants a la capella
+de la casa ressonaven
+amb fervor i fe senzilla,
+ric fruit de la llavor bella
+que els barons sants hi sembraven.
+
+Ara tot, silenciós,
+causa allà por i paüra;
+un esperit temorós
+ronda les sales: repòs
+hi féu niu amb la tristura.
+
+Rialles, cants, harmonia,
+músiques, contentament,
+festes, danses, alegria,
+són ara la veu sombria,
+sorda i freda, del fort vent.
+
+Dins el gran pati herbes creixen
+vigoroses, sense cura,
+i els esbarzers que floreixen
+al seu temps els ofereixen,
+als menuts, fruita madura.
+
+I entre aquell silenci mut
+on ningú no ve a torbar,
+entre aquell «Ja fui!» tan cru,
+es veu sencer un noble escut
+que de dir «no sóc» s'està.
+
+Mostra els timbres clars, ufà,
+amb un casc superb, airós...
+Mes darrere un so tan va
+rau el pobre orgull humà,
+humiliat i polsós.
+
+Rere la closa visera
+hi ha dos ulls feridors
+que ens miren de tal manera
+que ens diuen: tot és quimera
+en aquest món de dolors.
+
+Casa Gran! Oh trista casa!
+Jo que, sola, d'aquí et miro,
+bruna, fosca, trista massa,
+Casa Gran! Ah, passa, passa...
+tu ja no ets més que un sospir.
+
+Els avis meus, ai!, moriren,
+els altres t'abandonaren,
+les teves glòries periren,
+i els qui més et volgueren
+també de tu s'apartaren.
+
+Mes rere mes, pedra a pedra,
+tu t'aniràs esfondrant,
+cenyida per cintes d'heura,
+mentre una altra, forta, medra,
+que així el món va rodant.
+
+· · ·
+· · ·
+· · ·
+· · ·
+
+Quina llum! Quin colorit
+que pels espais es dilata!
+Lluu el sol descolorit
+i l'arc iris, ja sorgit,
+llarga cinta es desenllaça.
+
+Com plou, i plou menudet,
+com menudet plou i plou,
+com plou, i plou menudet,
+per la banda de Laiño,
+per la banda de Lestrobe.
+
+_________
+
+(1) Les virtuts veritablement evangèliques d'aquest cavaller, tan estimat pels qui el conegueren, m'inspiraren un llibre que no trigaré a publicar amb el títol d'Historia de mi abuelo. Hi reto un tribut d'admiració i amor a aquell home, que sempre tingué per saviesa més alta fer el bé a ulls clucs i amb mà amorosa.
+
+## 21.
+
+Santa Margarida meva,
+amb qui t'he de comparar?
+Com tu no n'he vist cap altra,
+ni a la terra ni a la mar.
+
+Com tu, santa beneïda,
+tan garrida i tan preciosa,
+mai no ha brillat cap estrella
+ni s'ha badat mai cap rosa.
+
+Ni l'estel ni el diamant,
+ni lluneta transparent,
+més dolça llum no han vessat
+que el teu rostre resplendent.
+
+Ni les flors de l'ametller,
+ni la rosa purpurina,
+ni les neus de la muntanya,
+ni el fulgor de la matina.
+
+ni el sol alegre i daurat,
+ni el corrent de l'aigua pura,
+santa Margarida meva,
+se t'assemblen en formosura.
+
+Amb qui t'he de comparar,
+oh santa Margarida,
+si fores àngel d'amor
+i pels àngels escollida?
+
+Sols la Verge és més formosa
+que tu, beneïda santa,
+i el teu rostre peregrí
+el temut dimoni espanta.
+
+De tu visc enamorada,
+en tu penso amb fervor,
+que jo prou sé que t'agrada
+aquest pur i sant amor.
+
+Qui pogués!... qui pogués!...
+Amb tu viure ben segura,
+deu que vessa mel a dolls,
+pura font de dolçura!
+
+Prop de tu, lluny del món,
+tan feliç m'aixoplugaria
+que mai més als plaers vans
+la mirada tornaria.
+
+Que a la muntanya on tu habites
+tan bon aire s'hi respira,
+que qui més del món s'aparta
+allà sols per Déu sospira.
+
+Santa Margarida meva,
+Margarida meva santa,
+teniu la casa a la muntanya
+on l'ocellet canta.
+
+## 22.
+
+ALBADA. (1)[43]
+
+Fuig la nit fos-
+ca—Va fu-
+gint—Vine, auro-
+ra—Vine o-
+brint—Amb el teu ros-
+tre—Que som-
+rient—L'ombra espanta!!!
+
+Canta!...
+Ocellet, can-
+ta—De branqueta en bran-
+ca—Que el sol ja s'aixe-
+ca—Per la muntanya ver-
+da—Per la verda mun-
+tanya—Alegrant les her-
+bes—Alegrant les fon-
+tes!...
+
+Canta, ocellet alegre,
+Canta!
+Canta perquè el panís creixi,
+Canta!
+Canta perquè la llum t'escolti,
+Canta!
+Canta, que ha fugit la nit.
+
+Nit obscura
+aviat ve,
+i molt que dura
+amb el seu mantell
+d'amargura,
+amb bruixeries
+i temors,
+agorera
+de dolors,
+recer
+de pesars,
+encobridora
+de tot mal.
+Surt!!...
+
+Que l'aurora
+el cel acolora
+amb clarors
+que enamoren,
+amb un rostre
+d'or i plata
+tenyit
+d'escarlata,
+amb vestits
+de diamant
+que li broda
+el sol amant
+entre les ones
+de cristall.
+
+Surt!...
+Senyora contra tot mal,
+que el sol
+ja brilla
+a les petxines de l'arenal.
+Que la llum
+del dia
+vesteix la terra d'alegria,
+que el sol
+fon amb amor la gebrada freda que hi havia.
+
+Blanca auro-
+ra—Ve arri-
+bant—I a les por-
+tes—Va tru-
+cant—Dels que dor-
+men—Espe-
+rant—El teu fulgor!...
+
+Color...
+d'alba formosa
+els estén
+pels vidres,
+amorosa,
+on el sol
+també s'atura
+quan allà
+a la mar s'ajeu:
+de foguera
+flamarada viva,
+després lleu,
+fugissera,
+trista i vaga
+resplendor.
+
+Cantor
+dels aires,
+ocellet alegre,
+canta,
+canta perquè el panís creixi,
+cantor
+de l'aurora,
+alegre enamorat,
+digues a les noies
+que ja surt el sol daurat.
+
+Que el gaiter,
+ben rentat,
+ben vestit,
+ben pentinat,
+de la gaita
+acompanyat,
+ja és a la porta!...
+Ja!...
+
+Ben sonora,
+com repica,
+repica
+que repica
+l'albada
+ben estimada
+de les noies
+cantaires,
+balladores,
+gresqueres,
+de les belles
+i alegres,
+de les que saben
+ben festejar.
+
+Amunt!
+Totes, noies del llogaret,
+que el sol
+i l'aurora ja us vénen a despertar:
+Amunt!
+Amunt, jovenalla esbojarrada!
+Que cri-
+darem—cantarem l'ala... là!!!...
+
+(1) La dificultat més gran que vaig trobar per escriure aquesta albada va ser el meu desig que sortís del tot ajustada a la música. Ho vaig aconseguir, però va ser a costa de la poesia; no podia ser d'altra manera quan es topa amb una tonada tan estranya i tan difícil d'acomodar-hi cap lletra.
+
+## 23.
+
+Cantar, cantar, he cantat,[44]
+la gràcia no era molta,
+que mai (i ben greu me'n sap)
+vaig ser nena graciosa.
+Vaig cantar com mal sabia
+donant-hi una i altra volta,
+com fan aquells que no saben
+dir dretament una cosa.
+Però després, mica en mica,
+i ara amb una veu més forta,
+vaig anar llançant cançons
+tal com qui no vol la cosa.
+Bé voldria, és veritat,
+que em sortissin més formoses,
+bé voldria que hi ballessin
+el sol junt amb les colomes,
+l'aigua manseta amb la llum
+i el vent manyac amb la rosa.
+Que s'hi veiessin ben clares
+l'escuma de verdes ones,
+del cel les blanques estrelles,
+i a terra, plantes formoses.
+Les boires de color fosc
+que allà a les muntanyes volen,
+els xiscles del trist mussol,
+les campanetes que doblen,
+la primavera que riu
+i els petits ocells que volen,
+canta que cantaràs, mentre
+els cors que estan tristos ploren.
+Tot això i més jo voldria
+dir-ho amb llengua graciosa;
+però on la gràcia em falta
+de sentiment tinc de sobra,
+tot i que tampoc no basta
+per esplicar certes coses,
+que a voltes per fora un canta
+mentre que per dins un plora.
+No m'he esplicat com voldria,
+que en tinc, de traça, ben poca;
+si per cantar no tinc gràcia,
+l'amor de pàtria em sufoca.
+Cantar, cantar, he cantat,
+la gràcia no era molta,
+però què hi faré, desditxada,
+si no he nascut graciosa!
 
 ---
 
