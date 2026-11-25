@@ -1,0 +1,195 @@
+# Glossari d'«El més desgraciat» (Den Ulykkeligste), de Søren Kierkegaard.
+# Termes clau del discurs: el neologisme que designa la confraria, el vocabulari
+# de la infelicitat i de la consolació, i la terminologia hegeliana que l'autor
+# discuteix. Les formes daneses es donen en l'ortografia de l'edició de 1878.
+termes:
+  - id: "symparanekromenoi"
+    original: "Συμπαρανεκρωμένοι"
+    transliteracio: "Symparanekromenoi"
+    traduccio: "Symparanekromenoi"
+    definicio: |
+      Neologisme grec forjat per Kierkegaard sobre σύν («amb»), παρά («al
+      costat de») i νεκρόω («fer morir»): «els qui han estat morts plegats»,
+      els mig morts que encara viuen. És el nom de la confraria fictícia a qui
+      el pseudònim «A» adreça els seus discursos dels divendres. Es conserva la
+      forma grega transliterada per la seva càrrega conceptual, com a la
+      bibliografia kierkegaardiana.
+
+  - id: "ulykkelig"
+    original: "ulykkelig / den Ulykkeligste"
+    transliteracio: "ulykkelig"
+    traduccio: "desgraciat / el més desgraciat"
+    definicio: |
+      «Infeliç», «desgraciat», en el sentit fort de qui no pot assolir la
+      felicitat perquè no és present a si mateix. El superlatiu «den
+      Ulykkeligste» és el títol honorífic que es disputa al llarg del discurs i
+      que acaba atorgat a la figura anònima de l'home que no pot ni esperar ni
+      recordar.
+
+  - id: "ulykkelig-bevidsthed"
+    original: "den ulykkelige Bevidsthed"
+    transliteracio: "den ulykkelige Bevidsthed"
+    traduccio: "la consciència desgraciada"
+    definicio: |
+      Concepte hegelià (unglückliches Bewusstsein): la consciència escindida
+      entre el més enllà i el món, que cerca la seva essència fora de si. En la
+      Fenomenologia de l'esperit apareix a l'apartat del estoïcisme,
+      l'escepticisme i la consciència desgraciada; Kierkegaard se'n serveix com
+      a punt de partença i el desplaça del pla religiós al pla psicològic.
+
+  - id: "apforismenoi"
+    original: "ἀφωρισμένοι"
+    transliteracio: "aphorismenoi"
+    traduccio: "separats, posats a part"
+    definicio: |
+      Participi perfet passiu d'ἀφορίζω («separar, demarcar»): els qui han estat
+      apartats del comú. Kierkegaard el fa seguir del llatí «segregati» per
+      subratllar, amb el doble manlleu, l'estatus sectari de la confraria.
+
+  - id: "segregati"
+    original: "segregati"
+    transliteracio: "segregati"
+    traduccio: "segregats"
+    definicio: |
+      Llatinisme del text, que glossa ἀφωρισμένοι: trets del ramat, separats de
+      la comunitat dels vius.
+
+  - id: "aphoristisk"
+    original: "aphoristisk / Aphorisme"
+    transliteracio: "aphoristisk"
+    traduccio: "aforístic / aforisme"
+    definicio: |
+      De «aforisme». El discurs defineix la confraria com a «aforismes en la
+      vida»: existències soltes, sense encadenament, que viuen aforísticament
+      encara que no pensin ni parlin per aforismes. És el gènere literari del
+      recull on s'insereix la peça.
+
+  - id: "peroration"
+    original: "Peroration"
+    transliteracio: "peroratio"
+    traduccio: "peroració"
+    definicio: |
+      Part final del discurs en la retòrica clàssica, on es recapitula i
+      s'apel·la als afectes de l'auditori. El subtítol presenta el text com a
+      cloenda del cicle de discursos de la confraria.
+
+  - id: "sorg"
+    original: "Sorg"
+    transliteracio: "sorg"
+    traduccio: "dol, aflicció, pena"
+    definicio: |
+      Tant el dol per la pèrdua com l'aflicció com a estat. És la matèria del
+      discurs i l'element de les figures que hi desfilen (Níobe, Antígona, Job).
+
+  - id: "sind"
+    original: "Sind"
+    transliteracio: "sind"
+    traduccio: "ànim, fur intern"
+    definicio: |
+      «Esperit», «ànim», «disposició interior». Aquí en la locució «i sit stille
+      Sind» («en el seu fur intern»): l'interior recollit on es cova la
+      secreta promesa d'ésser el més desgraciat.
+
+  - id: "sjel"
+    original: "Sjæl"
+    transliteracio: "sjæl"
+    traduccio: "ànima"
+    definicio: |
+      Ànima, en el doble sentit de seu de l'amor (s'hi estima «amb tota
+      l'ànima») i de seu del sofriment (l'ànima queda trencada, paralítica).
+
+  - id: "usselhed"
+    original: "Usselhed"
+    transliteracio: "usselhed"
+    traduccio: "misèria"
+    definicio: |
+      Mesquinesa, insignificança, vilesa de la vida. És l'objecte de les
+      consideracions amb què la confraria s'edifica.
+
+  - id: "daare"
+    original: "Daarernes Lykke"
+    transliteracio: "daarernes lykke"
+    traduccio: "la felicitat dels necis"
+    definicio: |
+      La felicitat del neci (daare): la que no s'ha guanyat ni es pot sostenir,
+      oposada a la felicitat del desgraciat, que no s'ha de témer perquè ja no
+      es pot perdre.
+
+  - id: "andagt"
+    original: "Andagt"
+    transliteracio: "andagt"
+    traduccio: "devoció, recolliment"
+    definicio: |
+      Recolliment devot; en el text, «assaigs de devoció aforística i
+      fortuïta», que és com el discurs caracteritza l'activitat de la
+      confraria.
+
+  - id: "opbyggelse"
+    original: "opbygges / Opbyggelse"
+    transliteracio: "opbyggelse"
+    traduccio: "edificar-se / edificació"
+    definicio: |
+      Edificar en sentit espiritual (el danès opbygge, calc de l'alemany
+      erbauen). Remet al gènere dels «discursos edificants», que Kierkegaard
+      conreà en paral·lel a les obres pseudònimes.
+
+  - id: "korsriddere"
+    original: "Korsriddere"
+    transliteracio: "korsriddere"
+    traduccio: "croats"
+    definicio: |
+      Cavallers de la creu. La confraria, diu l'autor, ha d'emprendre el
+      pelegrinatge «com els croats», però cap a la tomba buida d'Occident i no
+      al Sant Sepulcre.
+
+  - id: "den-hellige-grav"
+    original: "den hellige Grav"
+    transliteracio: "den hellige grav"
+    traduccio: "el Sant Sepulcre"
+    definicio: |
+      El sepulcre de Jerusalem. El discurs n'oposa la buidor de la tomba
+      anglesa, amb el joc evangèlic del sepulcre buit de la Resurrecció.
+
+  - id: "hob"
+    original: "Hob"
+    transliteracio: "hob"
+    traduccio: "la munió, la turba"
+    definicio: |
+      La gentada indistinta. La munió dels qui es creuen desgraciats s'esvaeix
+      tan bon punt el discurs exclou els qui només temen la mort.
+
+  - id: "estol"
+    original: "Flok"
+    transliteracio: "flok"
+    traduccio: "estol"
+    definicio: |
+      Colla, partida, estol. Els desgraciats es reparteixen en estols i només el
+      representant de cadascun té la paraula.
+
+  - id: "accessit"
+    original: "accessit"
+    transliteracio: "accessit"
+    traduccio: "accessit"
+    definicio: |
+      Llatinisme dels certàmens escolars: menció honorífica immediatament
+      posterior al premi. S'atorga, en lloc de la tomba, a la noia que ni pot
+      plorar ni pot esperar.
+
+  - id: "tempus"
+    original: "tempus"
+    transliteracio: "tempus"
+    traduccio: "temps (verbal)"
+    definicio: |
+      Manlleu llatí de la gramàtica. El discurs distingeix, amb la ciència del
+      llenguatge, un *tempus* present en el temps passat i un altre de present
+      en el futur, i encara el *plus quam perfectum* i el *futurum exactum*, que
+      no tenen res de present. Els conserva en llatí i en cursiva perquè són
+      categories tècniques.
+
+  - id: "epitaphium"
+    original: "Epitaphium"
+    transliteracio: "epitaphium"
+    traduccio: "epitafi"
+    definicio: |
+      Inscripció sepulcral. La de la tomba anglesa («el més desgraciat») és
+      l'únic contingut del sepulcre i el motor de tot el discurs.

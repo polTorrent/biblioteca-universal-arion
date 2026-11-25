@@ -1,0 +1,43 @@
+obra:
+  titol: El més desgraciat
+  titol_original: Den Ulykkeligste
+  autor: Søren Kierkegaard
+  autor_original: Søren Aabye Kierkegaard
+  traductor: Biblioteca Arion
+  any_original: 1843
+  any_traduccio: 2026
+  llengua_original: danès
+  categoria: filosofia
+  genere: filosofia
+  descripcio: >
+    Peroració de la primera part d'«O bé — o bé» (1843), presentada com una
+    arenga entusiasta als «συμπαρανεκρωμένοι», els mig morts que encara viuen.
+    Davant d'una tomba anglesa on només hi ha una inscripció —«el més
+    desgraciat»— i cap cadàver, Kierkegaard convoca un concurs per decidir qui
+    mereix aquest títol: descarta els qui només temen la mort, analitza les
+    figures de la infelicitat (l'esperançat, el qui recorda i la seva
+    combinació, que és la desesperació), i acaba reconeixent el més desgraciat
+    en la figura anònima que ni pot esperar ni pot recordar, incapaç de morir
+    perquè mai no ha viscut. Un dels textos més cèlebres i més foscos del
+    Kierkegaard literari, on l'eloqüència de l'autor arriba al seu punt màxim.
+  font_original: https://da.wikisource.org/wiki/Enten_—_Eller._Første_Deel/5
+  font_original_alt: https://da.wikisource.org/wiki/Index:Enten-Eller_Første_Deel.djvu
+  nota_font: >
+    Text danès pres de la transcripció revisada de la segona edició (Kjøbenhavn,
+    C. A. Reitzels Forlag, 1878) a la Wikisource danesa, pàgines 219-226 del
+    volum; s'han desplegat les plantilles de la font i s'ha restituït la
+    puntuació tipogràfica. És la peça «Den Ulykkeligste», dins la secció
+    «Stemninger» de la primera part.
+  simbol_portada: "empty grave"
+seccions: 1
+
+estadistiques:
+  paraules_original: 4367
+  paraules_traduccio: 4753
+  notes: 25
+  termes_glossari: 20
+
+revisio:
+  estat: revisat
+  qualitat: 8.0
+  data_revisio: '2026-11-25'

@@ -1,0 +1,242 @@
+{
+  "traduccions": {
+    "συμπαρανεκρωμενοι": {
+      "original": "Συμπαρανεκρωμένοι",
+      "traduccio": "Symparanekromenoi (els Companys en la Mort)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αφωρισμενοι": {
+      "original": "ἀφωρισμένοι",
+      "traduccio": "separats, posats a part",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "segregati": {
+      "original": "segregati",
+      "traduccio": "segregats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aphoristisk / aphorisme": {
+      "original": "aphoristisk / Aphorisme",
+      "traduccio": "aforístic / aforisme",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "medlyder": {
+      "original": "Medlyder",
+      "traduccio": "consonants (lit. 'co-sonants')",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ulykke / den ulykkeligste": {
+      "original": "Ulykke / den Ulykkeligste",
+      "traduccio": "desgràcia, dissort / el més desgraciat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lykke / lykkelig": {
+      "original": "Lykke / lykkelig",
+      "traduccio": "felicitat, sort / feliç, afortunat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sorg": {
+      "original": "Sorg",
+      "traduccio": "dolor, aflicció, pena",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sjæl": {
+      "original": "Sjæl",
+      "traduccio": "ànima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sind": {
+      "original": "Sind",
+      "traduccio": "ànim, fur intern",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "usselhed": {
+      "original": "Usselhed",
+      "traduccio": "misèria, mesquinesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "daarernes lykke": {
+      "original": "Daarernes Lykke",
+      "traduccio": "la felicitat dels necis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "andagt": {
+      "original": "Andagt",
+      "traduccio": "devoció, recolliment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "opbygges (opbyggelse)": {
+      "original": "opbygges (Opbyggelse)",
+      "traduccio": "edificar-se (edificació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "korsriddere": {
+      "original": "Korsriddere",
+      "traduccio": "croats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "den hellige grav": {
+      "original": "den hellige Grav",
+      "traduccio": "el Sant Sepulcre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "templets dør / de ydmygt bedendes bænk": {
+      "original": "Templets Dør / de ydmygt Bedendes Bænk",
+      "traduccio": "la porta del temple / el banc dels qui preguen humilment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mange ere de, som troe sig kaldede, faa ere de udvalgte": {
+      "original": "Mange ere de, som troe sig kaldede, Faa ere de Udvalgte",
+      "traduccio": "Molts són els qui es creuen cridats, pocs són els escollits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "de troende": {
+      "original": "de Troende",
+      "traduccio": "els creients, els fidels",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "samfund": {
+      "original": "Samfund",
+      "traduccio": "comunió, tracte, comunitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hob": {
+      "original": "Hob",
+      "traduccio": "la munió, la turba",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "peroration": {
+      "original": "Peroration",
+      "traduccio": "peroració",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fredagsmøderne": {
+      "original": "Fredagsmøderne",
+      "traduccio": "les reunions dels divendres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "selskab / selskabs hellige skikke": {
+      "original": "Selskab / Selskabs hellige Skikke",
+      "traduccio": "societat / els sagrats costums de la nostra societat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "epitaphium": {
+      "original": "Epitaphium",
+      "traduccio": "epitafi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grav": {
+      "original": "Grav",
+      "traduccio": "tomba",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "liig": {
+      "original": "Liig",
+      "traduccio": "cadàver, cos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sagn": {
+      "original": "Sagn",
+      "traduccio": "llegenda, tradició popular",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ubudne gjæster": {
+      "original": "ubudne Gjæster",
+      "traduccio": "convidats no convidats, intrusos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "trolove sig med": {
+      "original": "trolove sig med",
+      "traduccio": "prometre's amb, esposar-se amb",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Søren Aabye Kierkegaard (5 de maig de 1813 - 11 de novembre de 1855), Copenhaguen, Dinamarca. Filòsof, teòleg i escriptor danès. Era fill d'un ric comerciant pietista, Michael Pedersen Kierkegaard, i va estudiar teologia a la Universitat de Copenhaguen, on el 1841 es va doctorar amb la tesi 'Sobre el concepte d'ironia'. Va trencar el compromís amb Regine Olsen el 1841 i després va desenvolupar una obra molt prolífica, en bona part pseudònima, que el fa considerar precursor de l'existencialisme. Els últims anys els va dedicar a una polèmica violenta contra l'Església oficial danesa.",
+    "context_historic": "Edat d'Or danesa (Guldalderen), un període de gran florida cultural a Copenhaguen amb figures com J. L. Heiberg, H. C. Andersen, N. F. S. Grundtvig, H. L. Martensen i el teòleg J. P. Mynster. Políticament, Dinamarca passa de la monarquia absoluta a la constitució de 1849 i viu la crisi de Slesvig-Holstein. En la vida intel·lectual domina la recepció de Hegel, sobretot a través de Heiberg i Martensen, al costat del romanticisme alemany i del luteranisme d'Estat.",
+    "context_obra": "Den Ulykkeligste. En begeistret Tiltale til ΣΥΜΠΑΡΑΝΕΚΡΩΜΕΝΟΙ. Peroration i Fredagsmøderne (dins d'Enten – Eller. Et Livs-Fragment, udgivet af Victor Eremita, Første Deel) (Redactat c. 1841-1842, en bona part durant l'estada a Berlín (octubre 1841 - març 1842) i acabat a Copenhaguen. Publicat el 20 de febrer de 1843.) - Assaig filosòfic-literari en forma de discurs retòric (peroració). És una de les peces estètiques de la primera part d'Enten-Eller.. Forma part dels papers de 'A', l'esteta anònim, que l'editor fictici Victor Eremita diu haver trobat en un secreter. És el tercer i últim dels textos adreçats als Symparanekromenoi, una societat fictícia de 'companys de mort' que es reuneix els divendres. Els altres dos són 'Det antike Tragiskes Reflex i det moderne Tragiske' i 'Skyggerids'. El text simula un discurs de cloenda (peroració) pronunciat davant aquesta confraria melancòlica. La redacció coincideix amb la crisi posterior a la ruptura amb Regine Olsen (agost-octubre de 1841), tot i que no s'ha de llegir com a autobiografia directa. No porta cap dedicatòria.",
+    "influencies": [
+      "Sòcrates i la ironia socràtica (a través de Plató)",
+      "G. W. F. Hegel (Fenomenologia de l'Esperit, estètica), sovint en polèmica",
+      "Romanticisme alemany: F. Schlegel, L. Tieck, Novalis",
+      "J. G. Hamann",
+      "F. W. J. Schelling (lliçons de Berlín, 1841-42)",
+      "Luteranisme i pietisme moravià (Brødremenigheden)",
+      "J. L. Heiberg i l'estètica hegeliana danesa",
+      "Poul Martin Møller, el seu professor",
+      "Tragèdia grega i Aristòtil (Poètica)",
+      "Mozart (Don Giovanni) i Goethe (Faust)"
+    ],
+    "temes_principals": [
+      "La desgràcia i la consciència desgraciada (diàleg paròdic amb l'unglückliches Bewusstsein de Hegel)",
+      "Absència de si mateix: viure en el record (passat) o en l'esperança (futur) en lloc del present",
+      "La combinació dialèctica de record i esperança com a grau màxim de desgràcia",
+      "La mort, la tomba i el cenotafi buit",
+      "La paradoxa final: el més desgraciat com a, potser, el més feliç",
+      "La melancolia estètica i la impossibilitat de morir o de viure plenament"
+    ]
+  },
+  "notes_pendents": []
+}

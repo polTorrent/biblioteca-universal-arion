@@ -1,0 +1,72 @@
+{
+  "sessio_id": "søren-kierkegaard-el-més-desgraciat-2026-11-25",
+  "obra": {
+    "autor": "Søren Kierkegaard",
+    "titol": "El més desgraciat",
+    "llengua": "danès"
+  },
+  "timestamps": {
+    "inici": "2026-11-25T13:02:33.095053",
+    "ultima_activitat": "2026-11-25T13:39:59.175952"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 18,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17",
+      "chunk_18"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "e09a5901beda",
+      "41c66c68a97b",
+      "42572c3c745c",
+      "f3f63684c8d2",
+      "543aa0248baf",
+      "5dd81f906cb1",
+      "10d3673eae29",
+      "db39ea23d971",
+      "f6608eca6a0c",
+      "15fd2ef3e66a",
+      "72aeb951951e",
+      "536d9ca2599d",
+      "c430c02374ab",
+      "200aa90153da",
+      "18dabcfbe713",
+      "0668cddd8cad",
+      "de96c7b5f554",
+      "7b258bd103a4"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 37.43
+  },
+  "errors": [],
+  "warnings": []
+}

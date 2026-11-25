@@ -1,0 +1,33 @@
+data: 2026-11-25
+puntuacio: 8.0/10
+supervisor: Pipeline V2 (avaluació automàtica) + revisió de l'agent
+
+dimensions:
+  fidelitat: 8.0/10
+  catala: 8.5/10
+  glossari: 8.0/10
+  format: 7.5/10
+  metadata: 8.0/10
+
+verificacions:
+  - pre_supervisio --no-llm: 0 errors reals, completesa 108 %, cap problema
+    estructural
+  - check_completesa: ràtio 1,079, cap omissió confirmada
+  - validador final: 0 errors crítics, 88,2 %, publicable
+  - Mostreig manual contra l'original danès (ed. 1878): cap addició ni tall;
+    16/18 fragments aprovats pel pipeline, mitjana 8,0
+  - Unificada la forma del neologisme: grec a la primera aparició, transliteració
+    la resta; «Saa lev da vel» restituït com a «Viu bé, doncs»; separats els
+    paràgrafs que la fusió havia ajuntat
+
+millores_recomanades:
+  - Segona passada humana sobre els paràgrafs llargs (el text danès també els
+    té, però convindria dividir-los per llegir-los)
+  - Revisar el to d'alguns superlatives («el més feliç de tots») a la lletania
+    de la mort, on el català forçaria una gradació més natural
+
+observacions:
+  - Primera obra en danès del catàleg; peça completa i autònoma d'«O bé — o bé»
+  - 25 notes erudites (Hegel, Job, Antígona, el fill pròdig, el màrtir renegat)
+    i glossari de 21 termes amb els manlleus grecs i llatins anotats
+  - Traducció de 4.753 paraules sobre un original de 4.367 (r 1,08)
