@@ -1,0 +1,398 @@
+{
+  "traduccions": {
+    "נשמה": {
+      "original": "נשמה",
+      "traduccio": "ànima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ירידה לצורך עלייה": {
+      "original": "ירידה לצורך עלייה",
+      "traduccio": "descens per a l'ascens",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "צווישן צוויי וועלטן": {
+      "original": "צווישן צוויי וועלטן",
+      "traduccio": "entre dos mons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "זכות": {
+      "original": "זכות",
+      "traduccio": "mèrit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "דיבוק": {
+      "original": "דיבוק",
+      "traduccio": "dibuk",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שול": {
+      "original": "שול",
+      "traduccio": "sinagoga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ווייבערשע שול": {
+      "original": "ווייבּערשע שול",
+      "traduccio": "galeria de les dones",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "בימה": {
+      "original": "בּימה",
+      "traduccio": "bimà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ארון קודש": {
+      "original": "אָרון קודש",
+      "traduccio": "arca santa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "עמוד": {
+      "original": "עמוד",
+      "traduccio": "faristol de l'oficiant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "נר תמיד": {
+      "original": "נר תּמיד",
+      "traduccio": "llum perpetu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "יארצייטליכט": {
+      "original": "יאָרצייטליכט",
+      "traduccio": "espelma d'aniversari de mort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חדר מיוחד": {
+      "original": "חדר מיוחד",
+      "traduccio": "cambra reservada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ספרים": {
+      "original": "ספרים",
+      "traduccio": "llibres sagrats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "גמרא": {
+      "original": "גמרא",
+      "traduccio": "Guemarà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "נגון": {
+      "original": "נגון",
+      "traduccio": "melodia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "טלית": {
+      "original": "טלית",
+      "traduccio": "mantell de pregària",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "תפילין": {
+      "original": "תּפילין",
+      "traduccio": "filactèries",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ישיבה-בחור": {
+      "original": "ישיבה-בּחור",
+      "traduccio": "estudiant de ieixivà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חסיד": {
+      "original": "חסיד",
+      "traduccio": "hassid",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רבי": {
+      "original": "רבּי",
+      "traduccio": "rebe; mestre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "רב": {
+      "original": "רב",
+      "traduccio": "rabí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "גבאי": {
+      "original": "גבּאי",
+      "traduccio": "gabbai",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שמש": {
+      "original": "שמש",
+      "traduccio": "xammaix",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "זכותו יגן עלינו": {
+      "original": "זכותו יגן עלינו",
+      "traduccio": "que el seu mèrit ens protegeixi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "זכרונו לברכה": {
+      "original": "זכרונו לברכה",
+      "traduccio": "beneïda sigui la seva memòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "האנטפאס": {
+      "original": "האַנטפאַס",
+      "traduccio": "rentamans ritual",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "דיין": {
+      "original": "דיין",
+      "traduccio": "jutge rabínic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חי וקים": {
+      "original": "חי וקים",
+      "traduccio": "viu i perdura",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מלך ישראל": {
+      "original": "מלך ישראל",
+      "traduccio": "rei d'Israel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מאנארך / דרך המלכות": {
+      "original": "מאָנאַרך / דרך המלכות",
+      "traduccio": "monarca; camí reial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "בטלן": {
+      "original": "בּטלן",
+      "traduccio": "batlen",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "משולח": {
+      "original": "משולח",
+      "traduccio": "missatger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ר׳": {
+      "original": "ר׳",
+      "traduccio": "Reb",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חתן": {
+      "original": "חתן",
+      "traduccio": "promès",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חתונה-אורח": {
+      "original": "חתונה-אורח",
+      "traduccio": "convidat al casament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חברתע": {
+      "original": "חברתּע",
+      "traduccio": "amiga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ניאניע": {
+      "original": "ניאַניע",
+      "traduccio": "dida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "באיארנטע יידענע": {
+      "original": "בּאַיאָרנטע יידענע",
+      "traduccio": "dona d'edat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ארימע ווייבער": {
+      "original": "אָרימע ווייבּער",
+      "traduccio": "dones pobres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "שטענדער": {
+      "original": "שטענדער",
+      "traduccio": "faristol d'estudi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "חלבנע ליכט": {
+      "original": "חלבנע ליכט",
+      "traduccio": "espelmes de sèu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "כלי-זמרים": {
+      "original": "כלי-זמרים",
+      "traduccio": "músics klezmer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "קאפעליע": {
+      "original": "קאַפּעליע",
+      "traduccio": "orquestra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מעשה": {
+      "original": "מעשה",
+      "traduccio": "història",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "מעת-לעת": {
+      "original": "מעת-לעת",
+      "traduccio": "jornada sencera de vint-i-quatre hores",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Shloyme Zanvl Rappoport (Shlomo Zanvil Rapoport), conegut amb el pseudònim S. An-ski (en yiddish ש. אַנ־סקי; en rus С. А. Ан-ский, Semion Akimòvitx An-ski). La forma «X. An-ski» de la capçalera sembla un error de transcripció de la inicial «S.» (ש.). (1863 – 8 de novembre de 1920 (alguns autors donen el 27 d'octubre de 1863 com a data de naixement; la data exacta és incerta)), Txaixniki (Chashniki), gubèrnia de Vítebsk, Imperi Rus (actual Bielorússia). Va morir a Otwock, prop de Varsòvia (Polònia).. Escriptor, folklorista i activista polític jueu, es va formar en el món tradicional i després es va acostar a la Haskalà (Il·lustració jueva) i al populisme rus (narodnitxestvo). Va viure al món obrer i camperol rus i a l'exili de París (c. 1894-1905), on va ser secretari del teòric populista Piotr Lavrov, i va militar en el Partit Socialista Revolucionari (SR). Va escriure l'himne del Bund, «Di shvue» (El jurament), i entre 1912 i 1914 va dirigir l'Expedició Etnogràfica Jueva pels shtetlekh de Volínia i Podòlia, finançada pel baró Vladímir Günzburg, que va recollir milers de documents, cançons, fotografies i objectes.",
+    "context_historic": "Darreres dècades de l'Imperi Rus: Zona de Residència (Txertà osedlosti) per als jueus, pogroms (1881-1882, 1903-1906), emigració massiva i efervescència política (Bund, sionisme, socialisme revolucionari, populisme). Floriment de la literatura i el teatre moderns en yiddish i hebreu, i interès nou de la intel·lectualitat jueva pel folklore, el hassidisme i la cultura popular com a fonament d'una identitat nacional secular. Durant la Primera Guerra Mundial An-ski va organitzar l'ajuda als jueus de Galítsia expulsats o víctimes de l'exèrcit rus (testimoni recollit a «Khurbn Galitsye», La destrucció de Galítsia). Després de la Revolució de 1917 va ser diputat de la Duma constituent per l'SR, va fugir de la Rússia bolxevic el 1918 i es va establir a Vílnius i finalment a Varsòvia, on va participar en la fundació de la Societat Etnogràfica Jueva.",
+    "context_obra": "צווישן צוויי וועלטן (דער דיבוק) — Tsvishn tsvey veltn (Der dibuk). Dramatishe legende in fir aktn (Llegenda dramàtica en quatre actes). (Escrita c. 1912-1916, a partir dels materials de l'expedició etnogràfica de 1912-1914. La primera versió es va redactar en rus (c. 1914) i es va presentar a Stanislavski i al Teatre d'Art de Moscou. La versió en hebreu de Haim Nahman Bialik va aparèixer a la revista Ha-Tekufà el 1918. El text yiddish que s'ha conservat va ser reconstruït per An-ski després que es perdés la versió yiddish original, i es va publicar a Vílnius (Vilner farlag) el 1919. La menció «primera edició 1914» de la capçalera no és verificable i és probablement inexacta: el 1914 l'obra existia com a manuscrit en rus i no consta cap edició impresa yiddish.) - Teatre: drama (llegenda dramàtica) en quatre actes, de caràcter místic, folklòric i simbolista.. Neix de l'Expedició Etnogràfica Jueva (1912-1914), durant la qual An-ski va recollir llegendes sobre posseïments per dibbukim, exorcismes de tsadikim i pactes trencats entre famílies. Va voler fer un drama nacional jueu a partir del folklore popular. L'edició de Vílnius de 1919 està dedicada «a la memòria de l'amic A. Veyter, mort tràgicament i santament» (A. Vayter, pseudònim d'Ayzik-Meyer Devenishski, escriptor i activista del Bund assassinat a Vílnius l'abril de 1919 durant l'entrada de les tropes poloneses). An-ski no va veure l'estrena: la Trupe de Vilna (Vilner trupe) la va estrenar a Varsòvia el 9 de desembre de 1920, al final dels trenta dies de dol (shloshim) per la seva mort.",
+    "influencies": [
+      "Populisme rus (narodniki): Piotr Lavrov, Gleb Uspenski",
+      "Haskalà (Il·lustració jueva)",
+      "Hassidisme i el seu folklore (llegendes del Baal Xem Tov i dels tsadikim)",
+      "Càbala i tradició mística jueva (Zohar, càbala luriana)",
+      "Folklore i etnografia popular jueva d'Europa oriental",
+      "I. L. Peretz i el neoromanticisme de la literatura yiddish",
+      "Teatre simbolista i neoromàntic europeu (amb ressons de Maeterlinck, segons part de la crítica)"
+    ],
+    "temes_principals": [
+      "L'amor predestinat i el jurament trencat: el pacte entre els pares de Khonen i Leah, incomplert per l'avarícia de Sender",
+      "La frontera entre el món dels vius i el dels morts («entre dos mons»): transmigració i possessió de l'ànima (dibbuk)",
+      "La temptació de la càbala pràctica i el perill de buscar el diví per camins prohibits",
+      "La justícia divina i humana: el judici rabínic (din Torà) entre un vivent i un mort",
+      "Tensió entre tradició i rebel·lia, riquesa i pobresa, autoritat religiosa i desig individual"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Khonen (Khanan): jove estudiant de ieixivà dedicat a la càbala",
+    "[H] Personatge històric: Leah (Leye): filla de Sender",
+    "[H] Personatge històric: Sender de Brinits: pare de Leah, ric",
+    "[H] Personatge històric: Nisn ben Rivke: pare de Khonen, mort; apareix com a esperit en el judici",
+    "[H] Personatge històric: Reb Azriel de Miropolye: tsadik hassídic que fa l'exorcisme",
+    "[H] Personatge històric: Reb Shimshn: rabí de la ciutat de Miropolye",
+    "[H] Personatge històric: El Missatger (Meshulekh): figura misteriosa, missatger del més enllà",
+    "[H] Personatge històric: Menashe: el promès de Leah; Nakhmen: el pare de Menashe",
+    "[H] Personatge històric: Frade: dida de Leah; Gitl i Basye: amigues de Leah",
+    "[H] Personatge històric: Henekh i altres homes d'estudi (batlonim) de la casa d'estudi",
+    "[H] Personatge històric: Mikhl: gabbai (assistent) de Reb Azriel",
+    "[H] Personatge històric: Figures evocades: el Baal Xem Tov (Israel ben Eliezer), Isaac Luria (l'Ari), Ximon bar Iokhai, el rei David, el rei Salomó, el Maguid de Mezritx i altres tsadikim hassídics",
+    "[C] Referència cultural: Dibbuk: esperit d'un mort que s'adhereix al cos d'un vivent, segons el folklore jueu asquenazita",
+    "[C] Referència cultural: Hassidisme: el moviment, els tsadikim i rebbes, les corts hassídiques i els relats de miracles; tensió amb els mitnagdim (opositors)",
+    "[C] Referència cultural: Càbala pràctica i especulativa: Zohar, Sèfer Raziel, combinació dels noms divins, gematria",
+    "[C] Referència cultural: Transmigració de les ànimes (guilgul) i doctrina luriana de la reparació (tikkun)",
+    "[C] Referència cultural: Shekhinà (presència divina) i Sitra Akhra («l'altre costat», el mal)",
+    "[C] Referència cultural: El Càntic dels Càntics (Shir ha-Shirim) i la seva lectura mística",
+    "[C] Referència cultural: Ritus de la boda jueva tradicional: baldaquí (khupe), badkhn (animador de bodes), dansa amb els pobres, dejuni dels nuvis, visita al cementiri per convidar els morts de la família",
+    "[C] Referència cultural: Casa d'estudi (bes-medresh), estudi del Talmud i ieixivà; costum d'acollir l'estudiant pobre (dies de menjar a cases particulars, «esn teg»)",
+    "[C] Referència cultural: Tribunal rabínic (bes-din), judici segons la Torà (din Torà) i excomunió (kherem), amb el toc del xofar i les espelmes negres",
+    "[C] Referència cultural: Quòrum de deu homes (minyan) necessari per a certs rituals",
+    "[C] Referència cultural: Sàbat, havdalà i el cicle festiu jueu",
+    "[C] Referència cultural: Món del shtetl de la Zona de Residència de l'Imperi Rus (Volínia, Podòlia)",
+    "[C] Referència cultural: Dedicatòria a A. Vayter i violència de 1919 a Vílnius",
+    "[C] Referència cultural: Expedició Etnogràfica Jueva d'An-ski (1912-1914)",
+    "[C] Referència cultural: Producció de Habima i Vakhtàngov (1922) i estrena de la Trupe de Vilna (1920)",
+    "[T] Terme tècnic: dibbuk (דיבוק, «adherència»)",
+    "[T] Terme tècnic: tsadik / rebbe (צדיק)",
+    "[T] Terme tècnic: kabole / càbala (קבלה)",
+    "[T] Terme tècnic: guilgul (גלגול, transmigració)",
+    "[T] Terme tècnic: tikkun (תיקון, reparació)",
+    "[T] Terme tècnic: Shekhinà (שכינה)",
+    "[T] Terme tècnic: Sitra Akhra (סטרא אחרא)",
+    "[T] Terme tècnic: gematria (גימטריא)",
+    "[T] Terme tècnic: khupe (חופה, baldaquí nupcial)",
+    "[T] Terme tècnic: kherem (חרם, excomunió)",
+    "[T] Terme tècnic: din Torà (דין תורה) i bes-din (בית דין)",
+    "[T] Terme tècnic: minyan (מנין)",
+    "[T] Terme tècnic: bes-medresh (בית מדרש)",
+    "[T] Terme tècnic: batlen / batlonim (בטלן, estudiants o ociosos de la casa d'estudi)",
+    "[T] Terme tècnic: meshulekh (משולח, missatger)",
+    "[T] Terme tècnic: badkhn (בדחן)",
+    "[T] Terme tècnic: kvitl (קוויטל, petició escrita al rebbe)",
+    "[T] Terme tècnic: tkhines (תחינות, pregàries en yiddish per a dones)",
+    "[T] Terme tècnic: shloshim (trenta dies de dol)",
+    "[T] Terme tècnic: Ortografia yiddish prenormativa (anterior a la YIVO de 1936) i hebraismes no fonetitzats, segons l'edició de 1919"
+  ]
+}

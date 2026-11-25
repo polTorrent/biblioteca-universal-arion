@@ -1,0 +1,34 @@
+obra:
+  titol: Entre dos mons (El dibbuk)
+  titol_original: צווישן צוויי וועלטן (דער דיבוק)
+  autor: X. An-ski
+  autor_original: X. An-ski (Shloyme Zanvl Rappoport)
+  traductor: Biblioteca Arion
+  any_original: 1914
+  any_traduccio: 2026
+  llengua_original: yiddish
+  categoria: teatre
+  genere: teatre
+  descripcio: 'Llegenda dramàtica en quatre actes, obra central del teatre yiddish.
+    Khonen, un estudiant de la yeshivà pobra i visionari, mor en saber que la seva
+    estimada Lea és promesa a un altre home; el seu esperit s''hi enganxa com a dibbuk
+    i només se''l pot fer sortir sotmetent-lo a judici. An-ski hi va abocar la seva
+    recerca etnogràfica sobre el folklore hassídic: la possessió, el món dels morts,
+    la misèria i l''èxtasi de les comunitats de Galítsia.'
+  font_original: https://yi.wikisource.org/wiki/%D7%A6%D7%95%D7%95%D7%99%D7%A9%D7%9F_%D7%A6%D7%95%D7%95%D7%99%D7%99_%D7%95%D7%95%D7%A2%D7%9C%D7%98%D7%9F_(%D7%93%D7%A2%D7%A8_%D7%93%D7%99%D7%91%D7%95%D7%A7)
+  simbol_portada: an old dark wooden synagogue interior lit by candles
+seccions: 4
+estadistiques:
+  paraules_original: 17559
+  paraules_traduccio: 3982
+  notes: 0
+  actes: 4
+revisio:
+  estat: incomplet
+  qualitat: 0
+  data: '2026-11-26'
+  model: claude-opus
+  nota: Obra nova, mode creació. Original yiddish complet (edició de Vilnius 1919)
+    descarregat de Wikisource yi i netejat de plantilles de maquetació; 4 actes verificats.
+    Primera execució interrompuda pel límit de sessió de la subscripció als 17/76 chunks
+    (avaluació 8-9); pendent de reprendre després del reset de les 03:00.
