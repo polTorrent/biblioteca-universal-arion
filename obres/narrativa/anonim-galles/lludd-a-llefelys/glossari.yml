@@ -1,0 +1,198 @@
+# Glossari de Cyfranc Lludd a Llefelys.
+# Noms propis del cicle mitològic gal·lès i termes de la llengua i de les
+# institucions medievals que cal retenir per seguir el relat.
+
+termes:
+  - original: "Lludd"
+    transliteracio: "Lludd"
+    traduccio: "Lludd"
+    notes: |
+      Fill gran de Beli Mawr i rei de l'Illa de Bretanya. És el protagonista
+      del relat: renova les muralles de Londres, combat les tres opressions i
+      venç l'home màgic que espolia els seus festins. El seu nom, amb el de
+      Caswallon i Nynyaw, apareix a les Tríades com a llinatge dels caps de
+      l'illa. A la nota [3] se'n documenta la tradició.
+
+  - original: "Llefelys"
+    transliteracio: "Llefelys"
+    traduccio: "Llefelys"
+    notes: |
+      Germà de Lludd, rei de França per matrimoni i conseller savi. No apareix
+      a la Historia Regum Britanniae de Geoffrey de Monmouth: és una figura
+      pròpia de la tradició gal·lesa. Etimologia incerta.
+
+  - original: "Beli Mawr"
+    transliteracio: "Beli Mawr"
+    traduccio: "Beli el Gran"
+    notes: |
+      Pare de Lludd, Llefelys, Caswallon i Nynyaw. 'Mawr' vol dir «el Gran».
+      El nom és l'equivalent gal·lès del cèltic Belenos, divinitat de la llum,
+      que la tradició històrica converteix en rei antecessor.
+
+  - original: "Manogan"
+    transliteracio: "Manogan"
+    traduccio: "Manogan"
+    notes: |
+      Pare de Beli Mawr. Només apareix en la fórmula genealògica que obre el
+      relat, d'acord amb el costum medieval d'ancorar l'acció en un llinatge.
+
+  - original: "Caswallon"
+    transliteracio: "Caswallon"
+    traduccio: "Caswallon"
+    notes: |
+      Germà de Lludd. Fora d'aquest relat és el rei que, segons Geoffrey de
+      Monmouth, usurpa el tron de la Bretanya quan Juli Cèsar envaeix l'illa
+      (identificat amb el Cassivellaunus de Juli Cèsar).
+
+  - original: "Nynyaw"
+    transliteracio: "Nynyaw"
+    traduccio: "Nynyaw"
+    notes: |
+      Germà de Lludd, esmentat només a l'enumeració inicial del llinatge.
+
+  - original: "Ynys Prydain"
+    transliteracio: "Ynys Prydain"
+    traduccio: "l'Illa de Bretanya"
+    notes: |
+      Designació gal·lesa de l'illa de la Gran Bretanya, no de la Bretanya
+      armoricana. En la literatura medieval és el marc de les Tríades i dels
+      relats del Mabinogi.
+
+  - original: "Coraniaid"
+    transliteracio: "Coraniaid"
+    traduccio: "els Coraniaid"
+    notes: |
+      Poble invasor de caràcter màgic, primer de les tres opressions: ho senten
+      tot, fins i tot els mots que porta el vent. Etimologia discutida (cf.
+      'cor', 'nan'; o la tribu dels Coritani). Només l'aigua on s'han aixafat
+      insectes enverinats els pot destruir.
+
+  - original: "gormes"
+    transliteracio: "gormes"
+    traduccio: "plaga, opressió"
+    notes: |
+      'Opressió, invasió, calamitat'. El relat reprèn la tríada de les 'Tair
+      Gormes' (les Tres Opressions de l'Illa de Bretanya), documentada a les
+      Tríades, i en substitueix dues per meravelles.
+
+  - original: "Calan Mai"
+    transliteracio: "Calan Mai"
+    traduccio: "Cap de Maig"
+    notes: |
+      Calendes de maig, l'1 de maig, una de les grans festes estacionals
+      cèltiques (cf. l'irlandès Beltaine). La vigília és un moment liminar
+      propici als fets sobrenaturals.
+
+  - original: "Caerludd / Caer Llundain"
+    transliteracio: "Caerludd"
+    traduccio: "Caerludd, Caer Llundain"
+    notes: |
+      'Fortalesa de Lludd'. Etimologia llegendària de Londres presa de
+      Geoffrey de Monmouth: el nom es corrompé en Kaerlundein i els estrangers
+      en feren Lundres. La grafia del relat té interès perquè el text encara
+      distingeix el nom britònic del nom estranger.
+
+  - original: "Lwndrys / Llundain"
+    transliteracio: "Lwndrys"
+    traduccio: "Lwndrys, Llundain"
+    notes: |
+      'Lwndrys' és la forma gal·lesa del frances Londres, la dels
+      anglonormands; 'Llundain' és la forma moderna. El relat explica així
+      l'origen del topònim corrent.
+
+  - original: "cyfranc"
+    transliteracio: "cyfranc"
+    traduccio: "trobada, relat"
+    notes: |
+      Terme que designa els relats construïts sobre un encontre o una
+      entrevista, i que dona títol a l'obra ('Cyfranc Lludd a Llefelys').
+
+  - original: "cyfoeth"
+    transliteracio: "cyfoeth"
+    traduccio: "domini, regne"
+    notes: |
+      'Domini, territori sotmès a un senyor'. El relat l'empra com a sinònim
+      del regne de Lludd.
+
+  - original: "cyngor"
+    transliteracio: "cyngor"
+    traduccio: "consell"
+    notes: |
+      Doble sentit polític i tècnic: l'aconsellament dels prohoms i el remei
+      o la mesura que cal prendre. El relat fa avançar l'acció per consells.
+
+  - original: "gwŷr da"
+    transliteracio: "gwŷr da"
+    traduccio: "prohoms"
+    notes: |
+      Literalment 'homes bons': els notables que el rei convoca i sense els
+      quals no pren decisions. Fórmula habitual en la prosa narrativa gal·lesa
+      medieval.
+
+  - original: "cenedl"
+    transliteracio: "cenedl"
+    traduccio: "poble, nació, llinatge"
+    notes: |
+      'Nació, gent, parentela'. El relat l'usa per al poble propi i per al
+      dels invasors.
+
+  - original: "pryfaid"
+    transliteracio: "pryfaid"
+    traduccio: "insectes"
+    notes: |
+      'Pryfaid' és plural d'insecte, bestiola. Són els insectes que Llefelys
+      dona a Lludd: aixafats en aigua, enverinen l'aigua i maten els
+      Coraniaid sense fer mal als britons.
+
+  - original: "medd"
+    transliteracio: "medd"
+    traduccio: "hidromel"
+    notes: |
+      Beguda fermentada de mel i aigua, la beguda de prestigi de la societat
+      cèltica. Serveix d'esquer perquè els dos dracs hi caiguin i s'hi
+      adormin.
+
+  - original: "pali"
+    transliteracio: "pali"
+    traduccio: "brocat, drap de seda"
+    notes: |
+      Teixit de seda ric, sovint brocat d'or, importat. El relat cobreix amb
+      un drap de 'pali' la tina d'hidromel i els dracs queden atrapats al
+      seu plec.
+
+  - original: "Eryri"
+    transliteracio: "Eryri"
+    traduccio: "Eryri"
+    notes: |
+      Massís muntanyós del nord de Gal·les, actual Snowdonia. Lludd hi enterra
+      els dracs al lloc més segur del seu domini.
+
+  - original: "Dinas Emrys"
+    transliteracio: "Dinas Emrys"
+    traduccio: "Dinas Emrys"
+    notes: |
+      Turó fortificat d'Eryri on Lludd enterra els dracs en un cofre de pedra.
+      El nom ve d'Emrys (Ambrosius) i la tradició artúrica hi situa el
+      combat dels dos dracs i la profecia de Merlí. Abans es deia Dinas
+      Ffaraon Dande.
+
+  - original: "Rhydychen"
+    transliteracio: "Rhydychen"
+    traduccio: "Rhydychen"
+    notes: |
+      'El gual dels bous': nom gal·lès d'Oxford. Segons el relat, és el punt
+      central de l'illa, on Lludd fa obrir el clot per als dracs.
+
+  - original: "llynges"
+    transliteracio: "llynges"
+    traduccio: "flota"
+    notes: |
+      'Estol de naus, flota de guerra'. Apareix dues vegades, en la travessia
+      de Lludd cap a França i en la contra-travessia de Llefelys.
+
+  - original: "gweilgi"
+    transliteracio: "gweilgi"
+    traduccio: "alta mar"
+    notes: |
+      'Mar oberta, abisme marí'. Lludd deixa les naus a la 'gweilgi' i se'n
+      va a trobar el germà amb una sola nau.

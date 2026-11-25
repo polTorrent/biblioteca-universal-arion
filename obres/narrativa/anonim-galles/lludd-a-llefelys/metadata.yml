@@ -1,0 +1,28 @@
+obra:
+  titol: "Lludd a Llefelys — Com es van treure les tres opressions de l'Illa de Bretanya"
+  titol_original: "Cyfranc Lludd a Llefelys"
+  autor: "Anònim (Mabinogion, tradició gal·lesa)"
+  autor_original: "Anonim (Mabinogion, Welsh tradition)"
+  traductor: "Biblioteca Arion"
+  any_original: "s. XII–XIII (conservat al Llyfr Coch Hergest, s. XIV)"
+  any_traduccio: 2026
+  llengua_original: "gal·lès"
+  font_original:
+    - url: "https://cy.wikisource.org/wiki/Mabinogion_J_M_Edwards_Cyf_2/Lludd_a_Llefelys"
+      descripcio: "Text gal·lès complet (edició modernitzada de John Morgan Edwards a partir del Llyfr Coch Hergest), Wicidestun"
+  descripcio: "Relat del cicle mitològic gal·lès, un dels texts que acompanyen els Quatre Brancs del Mabinogi. Lludd, fill de Beli Mawr i rei de l'Illa de Bretanya, veu com tres opressions colpegen el regne: els Coraniaid, que ho senten tot; un crit terrible cada vigília de Calan Mai; i el pillatge de tots els banquets reials. Amb el consell del seu germà Llefelys, rei de França, les combat una per una: l'aigua on han estat aixafats els insectes, la lluita dels dos dragons enterrats en una caixa de pedra a Dinas Emrys i la victòria sobre el lladre màgic dels festins. El text, breu i d'una gran força imaginativa, explica l'origen llegendari de Londres (Caerludd) i del mont de Dinas Emrys."
+  categoria: "narrativa"
+  genere: "relat mitològic (cyfranc)"
+  simbol_portada: "dragon"
+seccions: 1
+estadistiques:
+  paraules_original: 1884
+  paraules_traduccio: 1929
+  notes: 19
+  termes_glossari: 25
+revisio:
+  estat: "revisat"
+  qualitat: 8.0
+  data_revisio: "2026-11-25"
+  model: "claude-opus"
+  pendent: "pre-supervisió i validació"

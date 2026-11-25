@@ -1,0 +1,50 @@
+{
+  "sessio_id": "anònim-(mabinogion,--lludd-a-llefelys-—-c-2026-11-25",
+  "obra": {
+    "autor": "Anònim (Mabinogion, tradició gal·lesa)",
+    "titol": "Lludd a Llefelys — Com es van treure les tres opressions de l'Illa de Bretanya",
+    "llengua": "gal·lès"
+  },
+  "timestamps": {
+    "inici": "2026-11-25T23:03:39.430085",
+    "ultima_activitat": "2026-11-25T23:24:09.284272"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 7,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "0803b6680860",
+      "d027007b14ec",
+      "7f07fddaf6c4",
+      "e9086a424685",
+      "d26030a73ddc",
+      "6f1efdc6bcd4",
+      "e68f0bc21c07"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 20.5
+  },
+  "errors": [],
+  "warnings": []
+}

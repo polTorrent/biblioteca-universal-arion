@@ -1,0 +1,273 @@
+{
+  "traduccions": {
+    "cyfranc": {
+      "original": "cyfranc",
+      "traduccio": "relat, episodi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "teyrnas": {
+      "original": "teyrnas",
+      "traduccio": "regne",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brenin": {
+      "original": "brenin",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cyfoeth": {
+      "original": "cyfoeth",
+      "traduccio": "domini, territori",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "golud": {
+      "original": "golud",
+      "traduccio": "riquesa, béns",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gwyr da": {
+      "original": "gwŷr da",
+      "traduccio": "prohoms",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cyngor": {
+      "original": "cyngor",
+      "traduccio": "consell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cynghorwyr": {
+      "original": "cynghorwyr",
+      "traduccio": "consellers",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tywysogion": {
+      "original": "tywysogion",
+      "traduccio": "prínceps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "etifedd": {
+      "original": "etifedd",
+      "traduccio": "hereu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coron y deyrnas": {
+      "original": "coron y deyrnas",
+      "traduccio": "la corona del regne",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cenhadau": {
+      "original": "cenhadau",
+      "traduccio": "missatgers",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "marchogion arfog": {
+      "original": "marchogion arfog",
+      "traduccio": "cavallers armats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cenedl": {
+      "original": "cenedl",
+      "traduccio": "nació, gent, llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dinaswyr": {
+      "original": "dinaswyr",
+      "traduccio": "ciutadans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "call a doeth": {
+      "original": "call a doeth",
+      "traduccio": "assenyat i savi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gwybod": {
+      "original": "gwybod",
+      "traduccio": "coneixement, saber",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ystyr": {
+      "original": "ystyr",
+      "traduccio": "naturalesa, sentit, causa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "anrhydedd": {
+      "original": "anrhydedd",
+      "traduccio": "honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "urddas": {
+      "original": "urddas",
+      "traduccio": "dignitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "teilyngdod": {
+      "original": "teilyngdod",
+      "traduccio": "mèrit, prestigi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "brawdol gariad": {
+      "original": "brawdol gariad",
+      "traduccio": "amor fraternal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gormes": {
+      "original": "gormes",
+      "traduccio": "plaga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "calan mai": {
+      "original": "Calan Mai",
+      "traduccio": "calendes de maig (1 de maig)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gwaedd": {
+      "original": "gwaedd",
+      "traduccio": "crit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "diffrwyth": {
+      "original": "diffrwyth",
+      "traduccio": "estèril, infructuós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aelwyd": {
+      "original": "aelwyd",
+      "traduccio": "llar (foc de la casa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "llys": {
+      "original": "llys",
+      "traduccio": "cort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gwledd ac arlwy": {
+      "original": "gwledd ac arlwy",
+      "traduccio": "festí i provisions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hael a helaeth": {
+      "original": "hael a helaeth",
+      "traduccio": "generós i abundós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caer": {
+      "original": "caer",
+      "traduccio": "fortalesa, ciutat emmurallada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "muriau a thyrau": {
+      "original": "muriau a thyrau",
+      "traduccio": "muralles i torres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "llynges": {
+      "original": "llynges",
+      "traduccio": "flota, estol",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gweilgi": {
+      "original": "gweilgi",
+      "traduccio": "alta mar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mab / fab": {
+      "original": "mab / fab",
+      "traduccio": "fill de",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (tradició narrativa gal·lesa medieval; text recollit en el conjunt conegut modernament com a Mabinogion) (incert; redacció probable s. XII-XIII d.C.), Gal·les (lloc concret incert). L'autor és desconegut. El text és obra d'un redactor culte gal·lès, probablement vinculat a cercles monàstics o cortesans, que coneixia la historiografia llatina (Geoffrey de Monmouth) i la tradició oral dels cyfarwyddiaid, els narradors professionals. El mateix text al·ludeix a aquesta tradició ('ac yn ol traddodiad', en l'original medieval 'herwyd y kyuarwyd', 'segons el narrador o la tradició').",
+    "context_historic": "Gal·les dels segles XII-XIII: període dels prínceps de Gwynedd (Llywelyn ab Iorwerth, Llywelyn ap Gruffudd) i de pressió anglonormanda creixent fins a la conquesta d'Eduard I (1282-1283). Hi va haver un gran interès per la història mítica dels britons, estimulat per la Historia Regum Britanniae de Geoffrey de Monmouth (c. 1136) i les seves versions gal·leses (Brut y Brenhinedd). La literatura en gal·lès mitjà convivia amb la poesia dels Gogynfeirdd (poetes dels prínceps) i amb la sistematització del saber tradicional en tríades (Trioedd Ynys Prydain).",
+    "context_obra": "Cyfranc Lludd a Llefelys (gal·lès mitjà: 'Kyfranc Llud a Llefelys'); 'cyfranc' significa 'trobada, aventura, relat'. El títol descriptiu 'Com es van treure les tres opressions de l'Illa de Bretanya' no és el títol medieval, sinó una glossa del contingut. (Probablement finals del s. XII o primera meitat del s. XIII (posterior a Geoffrey de Monmouth, c. 1136). Testimonis: una versió inserida en manuscrits del Brut y Brenhinedd (p. ex. Llanstephan 1, s. XIII); versió independent al Llyfr Gwyn Rhydderch (Llibre Blanc de Rhydderch, c. 1350, fragmentari) i al Llyfr Coch Hergest (Llibre Vermell d'Hergest, c. 1382-1410, Jesus College, Oxford, MS 111). Nota: la mostra proporcionada està en ortografia gal·lesa modernitzada (no és el text medieval diplomàtic). L'edició concreta és incerta i convindria identificar-la.) - Relat en prosa del gal·lès mitjà (chwedl / cyfranc); narració pseudohistòrica i etiològica amb elements meravellosos. Sol classificar-se entre les 'altres històries' del Mabinogion, al costat de Breuddwyd Macsen Wledig.. No té dedicatòria coneguda. Sembla una ampliació gal·lesa de l'episodi breu de Geoffrey sobre el rei Lud, enriquida amb material tradicional autòcton (les tres gormes de les Tríades i la llegenda dels dracs de Dinas Emrys). Probablement va circular primer com a interpolació dins del Brut y Brenhinedd, amb la funció d'omplir el regnat de Lludd amb un relat propi, i després es va copiar com a text autònom. El terme 'Mabinogion' aplicat al conjunt és modern: el va popularitzar Lady Charlotte Guest, que el va traduir a l'anglès (1838-1849).",
+    "influencies": [
+      "Geoffrey de Monmouth, Historia Regum Britanniae (c. 1136): Lud, fill d'Heli, constructor de les muralles de Londres",
+      "Historia Brittonum (atribuïda a Nenni, s. IX): episodi dels dos dracs, Vortigern i Ambrosi (Emrys)",
+      "Tradició oral dels cyfarwyddiaid (narradors professionals gal·lesos)",
+      "Trioedd Ynys Prydain (Tríades de l'Illa de Bretanya): les 'tres opressions' (tair gormes)",
+      "Mitologia cèltica insular: Nudd/Lludd Llaw Ereint, emparentat amb el déu britànic Nodens i l'irlandès Nuada Airgetlám",
+      "Brut y Brenhinedd (versions gal·leses de Geoffrey)"
+    ],
+    "temes_principals": [
+      "La sobirania i la prosperitat del regne: el rei com a garant de la integritat de l'Illa de Bretanya",
+      "La fraternitat i la cooperació entre germans (Lludd, rei de Bretanya, i Llefelys, rei de França)",
+      "Les tres opressions (gormes) com a amenaces externes i sobrenaturals: invasors, plaga sonora i robatori màgic",
+      "La saviesa i l'astúcia per sobre de la força: Llefelys com a conseller savi",
+      "L'etiologia de llocs: Caer Lludd/Londres, Porth Ludd (Ludgate), Dinas Emrys, el centre de l'illa a Oxford",
+      "El conflicte entre el drac roig (britànic) i el drac blanc (estranger), al·legoria de britons i saxons"
+    ]
+  },
+  "notes_pendents": []
+}
