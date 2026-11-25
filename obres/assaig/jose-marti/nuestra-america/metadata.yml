@@ -40,9 +40,10 @@ estadistiques:
   notes: 32
   termes_glossari: 14
 revisio:
-  estat: "revisat"
+  estat: "validat"
   qualitat: 7.6
   data_revisio: "2026-11-13"
+  data_validacio: "2026-11-25"
   model: "claude-sonnet-4-6 (subscripció, cost €0)"
 llicencia:
   tipus: "CC BY-SA 4.0"

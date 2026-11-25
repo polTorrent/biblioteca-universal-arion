@@ -1,0 +1,27 @@
+data: 2026-11-25
+puntuacio: 7.6/10
+supervisor: Hermes (job de millora contínua, pre_supervisio --no-llm)
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 7.5/10
+  catala: 7.5/10
+  glossari: 8.0/10
+  format: 8.0/10
+
+correccions_aplicades:
+  - Cap: obra donada per acabada pel pipeline el 2026-11-13 (2 fases de represa) i només pendent de validació
+
+verificacions:
+  - Traducció íntegra: 13 paràgrafs, final idèntic al de l'original (acaba a «la semilla de la América nueva»)
+  - 32 marques [N] a traduccio.md i 32 notes amb títol a notes.md
+  - Glossari de 14 termes; cap error real de pipeline ni [ERROR:] a la traducció
+  - Ràtio traducció/original 96,8% (3.659/3.778 paraules)
+  - pre_supervisio --json --no-llm: «SUPERVISAR — traducció 97,4% completada», 0 errors reals, cap problema crític
+
+millores_recomanades:
+  - Repàs humà del lèxic cubà de l'original (petimetre, xarreteres, levites) si es vol un registre més explicatiu al glossari
+
+observacions:
+  - Assaig fundacional del pensament llatinoamericà; prosa catalana viva i sostinguda, pròxima al to polèmic de Martí
+  - Model de traducció claude-sonnet-4-6 (subscripció, cost 0)
