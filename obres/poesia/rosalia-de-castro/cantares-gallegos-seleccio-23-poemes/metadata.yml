@@ -26,11 +26,18 @@ obra:
 seccions: 23
 estadistiques:
   paraules_original: 9430
-  paraules_traduccio: 10029
+  paraules_traduccio: 10042
   notes: 44
-  termes_glossari: 0
+  termes_glossari: 39
 revisio:
-  estat: en_progres
-  qualitat: 7.3
+  estat: complet
+  qualitat: 7.5
   data_revisio: '2026-11-25'
   pagerank: null
+  nota: >
+    Revisió 2026-11-25: glossari erudit de 39 termes (diminutius afectius, lèxic
+    dialectal, topònims i realia) i segona passada de les composicions 15 i 16,
+    que el pipeline havia deixat a 7.0. Reavaluades per separat amb l'avaluador
+    dimensional: 15 = 8.1/10 (aprovada), 16 = 7.2/10 (fidelitat 8.0, encara fluixa
+    de mètrica). Mitjana de l'obra 7.5/10. Cap text ni nota perduts (23/23
+    composicions, 44/44 notes, ràtio 106 %).

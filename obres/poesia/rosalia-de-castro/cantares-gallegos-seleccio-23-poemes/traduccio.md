@@ -1452,11 +1452,11 @@ em cobreix una ombra espessa.
 Em cobreix un núvol dens,
 tot ell prenyat de tempestes,
 tot ell prenyat d'enyorances,
-que amb verí la vida em sembra.
+que em verina l'existència.
 Porteu-me, porteu-me, airets,
 com una fulleta seca,
 que seca també m'ha feta
-aquesta febre que crema.
+aquesta calor que crema.
 Ai, si aviat no em porteu,
 airets de la meva terra,
 si no em porteu, airets meus,
@@ -1477,7 +1477,7 @@ com la rosa que hiverna.
 Em vaig quedant sense forces,
 em vaig quedant ben morena,
 com una moreta mora,
-i filla de mora mena.
+filla de casta agarena.
 
 Porteu-me, porteu-me, airets,
 porteu-me cap on m'espera
@@ -1582,25 +1582,25 @@ ningú els veia sense amar
 aquell cor net de falsia
 que per ells es traslluïa.
 
-Duia en el front la seva ànima,
+Duia en el front la seva alma,
 als dolços llavis, rialla:
-aigüeta que el vent ventalla,
+aigüeta que el vent arrissa,
 reposava al fons en calma.
 Tal com una airosa palma
-es vinclava amb gran soltesa,
-tan primeta, la cintura.
+es vinclava amb gran soltura
+la seva prima cintura.
 
 Amb la brisa temperada
-que entre els salzes corria,
-ella, corrent, seguia
-una riba encantada,
-on, mansa i sossegada,
+que entre els salzes discorria,
+ella, tot corrent, seguia
+una ribera encantada,
+on, ben mansa i sossegada,
 brollava una fresca font
-vora el pendís del mont.
+just vora el vessant del mont.
 
 Franca, pura, sense enganys,
 canta, canta, riallera,
-vora la verda romeguera,
+a la verda romeguera,
 rentant els seus draps tan blancs;
 al so dels murmuris vans
 que neixen amb l'alba neta,
@@ -1609,66 +1609,66 @@ renta, renta a la fonteta.
 Vora d'ella els ocellets
 refilen joiosament;
 li fa festetes el vent
-amb els oretjos germanets.
-Els pastorets, pobrets,
+amb sos germans, els airets.
+I els pastorets, pobrets,
 li canten dolç a... la...lala...,[33]
-que llengua d'amors parla.
+que la llengua d'amors parla.
 
 Ella, honesta, va escoltant,
-però amb sospirs respon,
+però amb sospirs ella respon,
 que allà guarda, no sé on,
 enyorances de no sé quan.
-Els drapets va rentant
-i a estendre'ls va cuitosa
-a una prada verdosa.
+Els drapets els va rentant
+i a estendre'ls se'n va cuitosa
+dins d'una prada verdosa.
 
-Després, al rec que hi passa,
+Després, dins el rec que passa,
 vessa una llàgrima serena,
 filla de l'amagada pena
-que el seu pitet traspassa.
-Perquè d'amors s'abrasa
+que el seu pitet li traspassa.
+Car d'amors tota s'abrasa
 aquella que és fresca rosa,
 tan amorosa com formosa.
 
 Les companyes van arribant,
 cada qual més ben plantada;
 gerres de terrissa vidrada
-entre els còdols van posant;
+entre els còdols les van posant;
 cau l'aigüeta murmurant,
 s'alcen blanques escumetes
 i canten... canten les noietes.
 
 Les estrelles van fugint,
 l'espessa boira s'esclareix,
-l'arbret que floreix
-d'entre la boirina va sortint.
+i l'arbret que ara floreix
+per entre ella va sortint.
 I el sol, clar i resplendint,
 va pujant pel firmament,
 net, rialler i content.
 
 Tot respira dolçament
-flaire de primavera,
+flaire de la primavera,
 i allà dalt, a la blava esfera,
 un foc de glòria s'encén.
-Però la noia no para esment
+Mes la noia no para esment
 sinó al dolor —ai, dissortat!—
-que porta al pit clavat.
+que porta en el pit clavat.
 
 Li són estranys els cantars,
-li fan venir ganes de plorar,
+li fan ganes de plorar,
 i, amb els ulls de llàgrimes plens,
 pensa en les natives llars;
 que no hi ha més tristos pesars
 ni més negra malenconia
 que la que entre estranys es cria.
 
-Ocellets, verda prada,
+Ocellets i verda prada,
 blanca lluna, sol ardent,
 tot consol és impotent
 en dissort tan desolada.
-Tota joia és torbada
+Tota alegria és torbada
 per la peneta sense fons
-que li omple el cor pregon.
+que li omple el cor tan pregon.
 
 Per això la noia formosa
 fuig de l'alegre fonteta,
@@ -1681,10 +1681,10 @@ mentre li canten amb burla:
 I ella, que d'això s'estranya,
 ferida en allò que més sent,
 que la maltractin no consent,
-i així respon, esquiva, amb acarnissament:
+i així els respon, amb sanya:
 —Per més que soc de muntanya,
 per més que soc muntanyesa,
-per més que ho soc, no em pesa.
+per més que ho sigui, no em pesa.
 
 ## 17.
 
