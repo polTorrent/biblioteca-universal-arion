@@ -386,9 +386,22 @@ _TERMINADOR = re.compile(r'[.!?…:»"\'\\)\]]\s*$')
 # cap tall. (Cas real: vierfache-wurzel, chunk 120 acaba a «…der Satz vom
 # Grunde selbst, d.h.» i el 121 continua amb «der Zusammenhang, den er…».) El
 # punt de l'abreviatura enganyava el guard i bloquejava publicar l'obra sencera.
+#
+# Les obres de teatre (i les edicions OCR) fan servir etiquetes de personatge
+# abreujades al final de rèplica («… Uh, nostro Signore! F. Tim.»): una inicial
+# amb punt, de vegades seguida d'un cognom escurçat, també és una abreviatura i
+# el diàleg continua al chunk següent. (Cas real: la-mandragola, chunk 17 acaba
+# a «Uh! nofiro Signore. F. Tim.» i el 18 reprèn l'escena amb «Se voi vi
+# volessi confessare…».)
 _ABREUJA_FINAL = re.compile(
     r'(?:^|[\s(])(?:d\.\s?h|z\.\s?B|u\.\s?s\.\s?w|usw|bzw|vgl|s\.\s?o|s\.\s?u'
     r'|d\.\s?i|cfr|ca|Abs|Kap|Nr|Bd|Aufl)\.\s*$'
+)
+
+# Etiquetes de personatge escurçades («F. Tim.», «N.», «Lig.»): inicial amb punt
+# i, si de cas, cognom escurçat darrere. Mateix criteri que les abreviatures.
+_ETIQUETA_FINAL = re.compile(
+    r'(?:^|[\s(])(?:[A-Z]\.(?:\s?[A-Z][\w\'’]{0,4}\.)?|[A-Z][a-z]{1,2}\.)\s*$'
 )
 
 
@@ -418,9 +431,10 @@ def detectar_truncament(original: str, traduccio: str) -> str | None:
         return None
 
     if acaba_amb_terminador(o, fort=True) and not acaba_amb_terminador(t):
-        if _ABREUJA_FINAL.search(o):
-            # El punt és d'una abreviatura: la frase continua al chunk següent,
-            # així que una traducció que acaba penjada és correcta.
+        if _ABREUJA_FINAL.search(o) or _ETIQUETA_FINAL.search(o):
+            # El punt és d'una abreviatura o d'una etiqueta de personatge: la
+            # frase continua al chunk següent, així que una traducció que acaba
+            # penjada és correcta.
             return None
         return (
             "chunk tallat: l'original tanca amb puntuació final i la traducció "

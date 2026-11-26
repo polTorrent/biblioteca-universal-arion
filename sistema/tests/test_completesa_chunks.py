@@ -104,6 +104,24 @@ def test_abreviatura_no_amaga_un_tall_de_debo():
     assert detectar_truncament("Siehe oben, §7.", "Vegeu més amunt, §7,") is not None
 
 
+def test_no_detecta_tall_quan_loriginal_tanca_en_etiqueta_de_personatge():
+    """Les etiquetes de personatge escurçades (teatre, edicions OCR) duen punt
+    propi i no tanquen rèplica: el chunker hi sol tallar just després.
+
+    Cas real de la-mandragola (chunk 17): l'original acaba «… Uh! nofiro
+    Signore. F. Tim.» i el chunk següent reprèn l'escena («Se voi vi volessi
+    confessare…»). La traducció acaba en l'etiqueta, sense punt, i és correcta.
+    """
+    original = (
+        "Io mi difcofiava quanto io pOteva; ma egli era si importu-\n"
+        "no. Uh! nofiro Signore. F. Tim."
+    )
+    traduccio = "Jo me n'allunyava com podia; però era tan insistent... Ai, Senyor meu!\n\nFRA TIMOTEO"
+    assert detectar_truncament(original, traduccio) is None
+    # Una paraula curta corrent en minúscules tampoc no és cap etiqueta:
+    assert detectar_truncament("Vés a Roma.", "Ves a") is not None
+
+
 # ── 2. GUARDES DE DESAR / CARREGAR ──────────────────────────────────────────
 
 class _EstatFals:
