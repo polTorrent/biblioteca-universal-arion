@@ -20,7 +20,7 @@ obra:
 seccions: 4
 estadistiques:
   paraules_original: 17559
-  paraules_traduccio: 3982
+  paraules_traduccio: 16285
   notes: 0
   actes: 4
 revisio:
@@ -30,5 +30,6 @@ revisio:
   model: claude-opus
   nota: Obra nova, mode creació. Original yiddish complet (edició de Vilnius 1919)
     descarregat de Wikisource yi i netejat de plantilles de maquetació; 4 actes verificats.
-    Primera execució interrompuda pel límit de sessió de la subscripció als 17/76 chunks
-    (avaluació 8-9); pendent de reprendre després del reset de les 03:00.
+    Traducció represa després del reset de les 03:00 i avançada fins al chunk 67/76
+    (avaluació 8-9); els chunks 68-76 i l'anotació van tornar a caure pel límit de
+    sessió (reset a les 08:00). Pendent de reprendre; falta també el glossari.yml.
