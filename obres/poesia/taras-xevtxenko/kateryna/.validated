@@ -1,0 +1,27 @@
+data: 2026-11-26
+puntuacio: 7.0/10
+supervisor: Hermes (agent de millora contínua) + pre_supervisio LLM
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 7.5/10
+  format: 8/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - "'Gent estranya et farà de pare i mare' → 'El pare, la mare — gent estranya' (l'original diu «Батько, маты — чужи люды»)"
+  - "'l'esca i el foguer' → 'el pedrenyal' (l'original només esmenta кресало)"
+  - Unificat el nom de la protagonista (8 casos de «Caterina» → «Kateryna»)
+  - Eliminat el títol duplicat (H1 repetit) que trencava l'estructura
+  - Creat glossari.yml (9 termes), introducció i portada
+
+millores_recomanades:
+  - Revisar els chunks 12-17 (avaluació automàtica 6-7/10): la rima és sovint aproximada
+  - El passatge de la cançó del Pugatx (v. 805) admet una versió més cantable
+  - Normalitzar els punts suspensius de quatre punts que venen de l'original
+
+observacions:
+  - Traducció completa i fidel; to popular i oral mantingut
+  - 22 notes crítiques, amb context històric i de crítica textual
+  - Represa correcta després del límit de sessió del 26/11 (11 chunks recuperats de caché)

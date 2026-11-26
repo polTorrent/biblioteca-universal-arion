@@ -5,21 +5,21 @@ Traduït del ucraïnès per Biblioteca Arion
 
 ---
 
-# Kateryna
+**Kateryna**
 
-*Taras Xevtxenko — Kobzar, Sant Petersburg, 1840*
+*Taras Xevtxenko — Kobzar, Sant Petersburg, 1840*[1]
 
 KATERYNA.
 
-A V. A. JUKOVSKI.
+A V. A. JUKOVSKI.[2]
 
-EN RECORD DEL 22 D'ABRIL DE 1838.
+EN RECORD DEL 22 D'ABRIL DE 1838.[3]
 
 I.
 
 Estimeu-vos, noies morenes,
 
-però no amb moscovites,
+però no amb moscovites,[4]
 
 que els moscovites són gent estranya
 
@@ -47,7 +47,7 @@ quan sap ben bé per què;
 
 la gent no pregunta al cor,
 
-sinó que diu: «És una perduda!»…
+sinó que diu: «És una perduda!»[5]…
 
 Estimeu-vos, doncs, noies morenes,
 
@@ -101,13 +101,13 @@ Van arribar males noves:
 
 les trompetes van tocar a campanya,
 
-Se n'anà el moscovita a Turquia…
-I a la Katrússia li cobriren el cap.
+Se n'anà el moscovita a Turquia…[6]
+I a la Katrússia li cobriren el cap.[7]
 No se n'adonà, i tant li fa
 que tingui la trena coberta!
 Quan es canta, és dolç
 plorar per l'estimat.
-Prometé el de celles negres,
+Prometé el de celles negres,[8]
 si no hi perdia la vida,
 prometé que tornaria,
 i aleshores la Katerina
@@ -125,8 +125,8 @@ a mitjanit agafa les galledes
 i se'n va a buscar aigua,
 perquè no la vegin els enemics.
 Arriba al pou,
-es posa sota el viorn
-i hi canta la cançó del Hryts.
+es posa sota el viorn[9]
+i hi canta la cançó del Hryts.[10]
 Canta i canta, i es plany,
 tant, que fins el viorn en plora.
 Torna a casa, tota contenta
@@ -158,7 +158,7 @@ segur que s'ho va buscar tota sola! —
 
 — Que la misèria us esclafi,
 
-xafarderes de mala llengua! —
+xafarderes de mala llengua! —[11]
 
 .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
 .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
@@ -177,7 +177,7 @@ qui t'acollirà pel món,
 
 ara que no tens l'estimat?
 
-Gent estranya et farà de pare i mare,
+El pare, la mare — gent estranya:
 
 i és dur viure entre ells! —
 
@@ -197,7 +197,7 @@ Aniria al jardí a plorar,
 
 però la gent la veuria.
 
-Quan es pon el sol, Caterina
+Quan es pon el sol, Kateryna
 
 va pel jardinet,
 
@@ -217,7 +217,7 @@ Verdegen pel jardinet
 
 els cirerers i els guinders;
 
-com feia abans, Caterina
+com feia abans, Kateryna
 
 ha sortit al jardí,
 
@@ -273,7 +273,7 @@ A la fi del món, a Moscòvia,
 
 a l'altra banda del mar,
 
-no hi ha enlloc cap Caterina —
+no hi ha enlloc cap Kateryna —
 
 però va néixer per a la dissort —
 
@@ -325,7 +325,7 @@ I on és el teu promès?
 
 On són la portaciris i les donzelles,
 
-els casamenters i els boiars?
+els casamenters i els boiars?[12]
 
 A Moscòvia, filla meva!...
 
@@ -445,7 +445,7 @@ pregà a Déu,
 
 prengué terra de sota el guinder
 
-i se la penjà amb la creu al coll.
+i se la penjà amb la creu al coll.[13]
 
 Digué: — No tornaré!
 
@@ -479,7 +479,7 @@ entre la gent, orfenet,
 fill sense pare!…
 
 Se'n va pel poble,
-plora la Caterina,
+plora la Kateryna,
 al cap, un mocadoret,
 als braços, la criatura;
 surt del poble (el cor li dol),
@@ -554,7 +554,7 @@ Ni sort ni llibertat!…
 
 Amb tedi i amb pena
 
-es posen el *jupan*,
+es posen el *jupan*,[14]
 
 i plorar els fa vergonya…
 
@@ -642,7 +642,7 @@ Llarg camí, companys meus!
 El conec, prou que el conec!
 Se'm glaça fins i tot el cor
 només de recordar-lo.
-També jo l'he trepitjat,
+També jo l'he trepitjat,[15]
 tant de bo ningú més no el trepitgi!
 Us contaria aquella dissort,
 però qui se la creuria!
@@ -658,7 +658,7 @@ hauria de vessar!…
 Per a què!… Prou maldecaps ja té
 cadascú amb els seus —
 Deixem-ho córrer!… I ara, entretant,
-passeu-me l'esca i el foguer,
+passeu-me el pedrenyal
 i el tabac — perquè, sabeu,
 no ens entri l'enyor de casa;
 que, si vas contant dissorts,
@@ -674,7 +674,7 @@ arran d'un bosc ombrívol,
 fan camí uns quants txumaks[T]
 cantant el Pugatx[T];
 fa camí també una jove:
-deu tornar de pelegrina.
+deu tornar de pelegrina.[16]
 Per què va tan trista i abatuda?
 Per què duu els ulls plorosos?
 Duu una svitka[T] apedaçada,
@@ -697,7 +697,7 @@ Ai, germans, que dur que és prendre'l!
 I per què ho fa?… Ah, la criatura!…
 Al capdavall, n'és la mare…
 Plorant, segueix el camí,
-a Brovari reposa,
+a Brovari[17] reposa,
 i amb aquell xah tan amarg
 compra al fill un pa de mel…
 Molt de temps, molt, la pobrissona
@@ -770,6 +770,448 @@ i el coret reposarà
 mentre les llàgrimes ragin.
 .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
 .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+
+.     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+
+On deu errar la Katrussia?…
+
+Sota les tanques va dormir,
+
+ben d'hora es va llevar,
+
+cap a Moscòvia va cuitar.
+
+I tot d'una, vet aquí l'hivern:
+
+pel camp xiula la torba,
+
+i va Katerina
+
+amb abraces… quina dissort!
+
+I amb un capot tot sol a sobre,
+
+va la Katria, coixejant,
+
+mira… alguna cosa es veu…
+
+Potser són soldadets moscovites…
+
+Desgràcia!… el cor li defalleix…
+
+Hi corre, els surt a l'encontre,
+
+pregunta: «No sabeu res
+
+del meu Ivan, el morenet?»
+
+I ells: «No en sabem res.»
+
+I, tal com fan els moscovites,
+
+riuen, fan broma:
+
+«*Ai, quina dona! Ai, els nostres!
+
+A qui no enganyaran!*»[18]
+
+Katerina se'ls va mirar:
+
+«També sou gent, ja ho veig!
+
+No ploris, fill, dissort meva!
+
+El que hagi de ser, serà!
+
+Tiraré endavant, que ja n'he caminat més,
+
+i potser encara el trobaré;
+
+et deixaré amb ell, colomet meu,
+
+i jo me n'aniré a morir.»
+
+Brama i gemega la tempesta,
+
+El torb rodola i giravolta pel camp;
+
+la Kateryna, dreta enmig de la plana,
+
+dona via lliure al plor.
+
+La tempesta ja s'ha cansat,
+
+aquí i allà badalla:
+
+encara ploraria la Kateryna,
+
+però ja no té llàgrimes…
+
+Mira la seva criatura:
+
+rentada amb el seu plor,
+
+és vermella com una floreta
+
+al matí sota la rosada…
+
+Somriu la Kateryna,
+
+somriu amb dolor,
+
+i el cor, com una serp negra,
+
+se li regira dins del pit;
+
+mira al voltant, en silenci,
+
+i veu un bosc que negreja,
+
+i a tocar del bosc, vora el camí,
+
+sembla que s'albira una barraca.
+
+—Anem, fill meu! Ja es fa fosc.
+
+Si ens deixen entrar a dins…
+
+i si no, allà fora, al ras,
+
+passarem la nit;
+
+arrecerats a la casa dormirem,
+
+fill meu, Ivan!
+
+I on passaràs tu la nit
+
+quan jo ja no hi sigui?…
+
+Amb els gossos, fillet meu!
+
+Fes-te gran allà fora:
+
+els gossos són ferotges i et mossegaran,
+
+però no et parlaran,
+
+no t'ho retrauran rient…
+
+Menjar i beure amb els gossos!
+
+Ai, pobra de mi!
+
+Què puc fer, ai las!…
+
+IV.
+.     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+
+.     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .     .
+
+Brama i xiula la tempesta,
+
+pel bosc endins ha udolat;
+
+com un mar, la plana blanca
+
+tota de neu ha onejat.
+
+Surt el guarda de la casa
+
+per donar un tomb pel bosc,
+
+pperò ca! Fa un temps tan dolent
+
+que no s'hi veu ni el món.
+
+— Ep, ja ho veig! Quin torb que fa!
+
+Que el bosc se'n vagi a pastar:
+
+cap a casa... I allò, què és?…
+
+Quina gentada que hi ha!
+
+Quin mal vent els ha escampat,
+
+com si anessin de servei!
+
+Nitxípor! Mira-te'ls bé:
+
+tots blancs de cap a peus! —
+
+— Què? Moscovites? — On, on són? —
+
+— Calla, que no hi toques gens! —
+
+— On són els meus coloms?… —
+
+— Mira allà, que ja els veus. —
+
+Surt volant la Kateryna,
+
+a mig vestir, tal com va.
+
+— Els moscovites, ben segur,
+
+li han trastocat el cap!
+
+Que de nit no fa res més
+
+que cridar el seu moscovita. —
+
+Entre soques i neu alta
+
+vola, i a penes respira;
+
+descalça, al mig del camí
+
+s'atura, s'eixuga amb les mànigues,
+
+I els moscovites li surten
+al pas, a cavall, tots alhora.
+— Ai, dissort meva! Ai, sort meva! —
+I quan s'hi acosta i els mira,
+al davant va el capità.
+— Ivan meu, amor meu![19]
+Cor meu estimat!
+On has estat tant de temps? —
+I s'aferra als estreps,
+i ell la mira
+i clava els esperons al cavall.
+— Per què em fuges, digues?
+Que ja no et recordes de la Kateryna?
+Que ja no em reconeixes?
+Mira'm, colom meu!
+Mira'm, mira'm a mi:
+sóc la teva Katrussia estimada.
+Per què m'arrenques l'estrep de les mans? —
+I ell esperona el cavall
+com si no la veiés.
+— Espera't, colom meu!
+Mira, no ploro, no;
+no m'has reconegut, Ivan;
+cor meu, mira'm!
+Per Déu t'ho juro, sóc la Katrussia! —
+— *Estúpida, fora d'aquí!*
+*Emporteu-vos aquesta boja.* —
+— Déu meu!… Ivàs!
+Tu també m'abandones!
+I tu que m'ho havies jurat! —
+— *Emporteu-vos-la!* — *Què hi feu aturats?* —
+— A qui? A mi, endur-se'm?…
+Per què, digues, colom meu?
+A qui vols lliurar
+la teva Katria, que t'esperava
+a l'hortet,
+la teva Katria, que et va donar
+un fill?…
+Amor meu, vida meva!
+Almenys tu no reneguis de mi!
+Seré la teva criada…
+Estima'n una altra,
+estima tot el món… Jo oblidaré
+que un dia ens vam estimar,
+que vaig tenir un fill teu,
+
+Mare fadrina m'he tornat…
+Deshonrada… quina vergonya!
+I per què m'he de perdre!…
+Abandona'm, oblida'm,
+però no abandonis el fill.
+No em deixaràs?… Cor meu,
+no fugis de mi.
+Ara et porto el teu fill. —
+Ha deixat anar els estreps
+i corre a la caseta; ja torna,
+li porta el fill;
+sense bolquers, tot plorós,
+la pobra criatura.
+— Mira'l, és aquí, mira'l!
+On t'has amagat?
+Ha fugit… no hi és!… Del fill, del fill
+n'ha renegat el pare…
+Déu meu!… Criatura meva!
+On aniré amb tu?…
+Soldadets! Estimats meus!
+Endueu-vos-el amb vosaltres,
+no el rebutgeu, ànimes bones!
+És un orfenet,
+preneu-lo i doneu-lo
+al vostre oficial, que el faci fill seu…
+Preneu-lo… Si no, l'abandono,
+com el pare l'ha abandonat;
+que la mala hora
+no el deixi mai a ell!…
+En pecat, al món de Déu,
+la mare t'ha portat.
+Creix, doncs, perquè se'n rigui la gent! —
+I l'ha deixat al camí.
+— Queda't a buscar el pare,
+que jo ja l'he buscat… —
+I fuig al bosc, fora del camí, com una boja,
+i la criatura s'hi ha quedat…
+Plora, pobret! I als soldats
+tant els fa: han passat.
+I tant se val; però, per mala sort,
+els guardaboscos l'han sentit…
+Corre la Katria descalça pel bosc,
+corre i es lamenta,
+ara maleeix el seu Ivan,
+ara plora, ara prega,
+surt a la vora del bosc —.
+
+Ha mirat tot al voltant,
+
+i al barranc.... corre…, i al mig de l'estany
+
+s'hi ha trobat, callada....
+
+—Rep, oh Déu, la meva ànima,
+
+i tu, el meu cos.—
+
+Xap!, a l'aigua![20] I sota el glaç
+
+ha retrunyit lluny....
+
+La Kateryna, la de celles negres,
+
+ha trobat el que cercava;
+
+ha bufat el vent sobre l'estany
+
+i no n'ha quedat ni rastre.
+
+No és el vent, el vent furiós,
+
+el que esberla els roures;
+
+no és dissort, ni dissort feixuga,
+
+que una mare es mori;
+
+no són orfes les criatures
+
+que han colgat la mare:
+
+els queda un bon renom,
+
+els queda una tomba;
+
+si la mala gent es riu
+
+de l'orfe petit,
+
+plorarà damunt la tomba
+
+i el cor li reposarà....
+
+Però aquell que és al món,
+
+a aquell, què li ha quedat,
+
+si el pare ni l'ha vist mai
+
+i la mare l'ha renegat?…
+
+Què li queda............?
+
+Qui li dirà mai res?…
+
+Ni parents, ni una caseta:
+
+camins, sorra, dissort....
+
+Carona fina, celles negres,
+
+per a què? Perquè el coneguin!…
+
+Les hi va pintar, no les hi va amagar.
+
+Tant de bo s'esvaïssin!…
+
+V.
+
+Anava un cobzar cap a Kíiv[21]
+
+i es va asseure a reposar;
+
+carregat de sarronets,
+
+el noi que el guia,
+
+una criatura, al seu costat
+
+fa becaines al sol,
+
+i mentrestant el vell cobzar
+
+canta salms de Jesús.
+
+Qui va a peu o a cavall no passa de llarg:
+
+ara un bublik, ara diners;
+
+uns donen al vell, i les noies
+
+una moneda al noi del sarró.
+
+Se'l miren les de celles negres:
+
+—Tan descalç, tan despullat!
+
+Li ha donat, diuen, celles negres,
+
+però no li ha donat sort!
+
+Pel camí cap a Kíiv
+
+va una berlina de sis cavalls,[22]
+
+i a la berlina, la senyora
+
+amb el senyor i la família.
+
+S'ha aturat davant dels captaires,
+
+la polseguera s'assenta;
+
+l'Ivas hi corre, que des de la finestreta
+
+una mà li fa senyals…;
+
+Li dona diners, a l'Ives,
+
+la senyora se'l mira encantada,
+
+i el senyor l'ha mirat…, s'ha girat....
+
+L'ha reconegut, el miserable,
+
+ha reconegut aquells ulls foscos,
+
+les celletes negres,
+
+el pare ha reconegut el seu fill....
+
+però no el vol recollir.
+
+Pregunta la senyora: —Com es diu?
+
+—Ivas. —Kakói mílyi![^1]—…
+
+La berlina arrenca, i a l'Ives
+
+la pols l'ha colgat.
+
+Han comptat el que han rebut,
+
+s'han alçat els pobrissons,
+
+han pregat cap a llevant
+
+i se'n van per la vora del camí.
 
 ---
 

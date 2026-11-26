@@ -1,0 +1,60 @@
+---
+# Glossari de termes clau — Kateryna (Taras Xevtxenko, 1840)
+# Termes del poema amb la forma original ucraïnesa (edició príncep de 1840,
+# grafia iaritxka), transliteració, traducció catalana fixada i context.
+# Els termes marcats amb [T] al text remeten aquí.
+
+termes:
+  - id: sertse
+    ucraïnès: серце (серденько)
+    transliteracio: sertse (serdenko)
+    traduccio: cor (coret)
+    nota: "Cor, i per extensió la persona estimada; el diminutiu серденько és afectuós. Motiu central del poema: el cor de Kateryna «es marceix cantant» (v. 37), la mare li diu «Kateryna, cor meu!» (v. 209) i la mateixa noia, ja mare, surt del poble amb el cor adolorit (v. 541). La traducció manté «cor» i reserva «coret» per al diminutiu."
+
+  - id: moskal
+    ucraïnès: москаль (москалик)
+    transliteracio: moskal (moskalyk)
+    traduccio: moscovita
+    nota: "Amb inicial majúscula a l'original, designa el soldat o funcionari rus destinat a Ucraïna, i no pas l'habitant de Moscou en sentit estricte. És el seductor del poema: «Estimeu-vos, noies morenes, però no amb moscovites». El diminutiu москалик (moscovitet) té un to afectuós que la traducció reprodueix amb el mateix diminutiu català."
+
+  - id: hore
+    ucraïnès: горе
+    transliteracio: hore
+    traduccio: dissort
+    nota: "Dissort, pena, malastre. S'ha evitat «dolor» perquè el mot ucraïnès designa la desgràcia objectiva més que no la sensació física, i perquè no es confongui amb el dolor de part. Apareix set vegades, sempre lligat a la caiguda de la protagonista."
+
+  - id: dolya
+    ucraïnès: доля
+    transliteracio: dolya
+    traduccio: sort
+    nota: "Sort, destí personal; en el folklore ucraïnès, l'ésser que assigna a cada u la seva ventura i sovint l'abandona. El passatge «Hi ha sort al món — i qui la coneix?» (v. 621-623) oposa la sort a la voluntat individual."
+
+  - id: volya
+    ucraïnès: воля
+    transliteracio: volya
+    traduccio: llibertat
+    nota: "Llibertat, i també voluntat pròpia. Al mateix passatge, «Hi ha llibertat al món — i qui la té?», el mot té el sentit social i nacional que li dona la tradició cosaca: no llibertat metafísica, sinó no dependre d'amo."
+
+  - id: txumak
+    ucraïnès: чумак (чумаченько)
+    transliteracio: txumak (txumatxenko)
+    traduccio: txumak
+    nota: "Traficant de sal, peix i gra que menava carros per les rutes d'Ucraïna fins a la mar Negra i la Crimea. El diminutiu чумаченько (txumak jove) és afectuós i folkloritzant. La feina era dura i proverbialment arriscada; al poema donen caritat a Kateryna i responen amb bondat. Marcat amb [T] al text."
+
+  - id: pugatx
+    ucraïnès: Пугач
+    transliteracio: Puhatx
+    traduccio: el Pugatx
+    nota: "Cançó popular sobre Iemelian Pugatxov (Pugatxov, 1742-1775), cap de la gran revolta camperola de 1773-1775 contra Caterina II; circulava oralment entre els txumaks. Cantar-la assenyala la consciència política dels camins i emmarca la desgràcia individual dins la desgràcia col·lectiva. Marcat amb [T] al text."
+
+  - id: svytka
+    ucraïnès: свитка (свытотця)
+    transliteracio: svytka (svytotka)
+    traduccio: svitka (svitotka)
+    nota: "Peça de roba exterior tradicional ucraïnesa, de drap, llarga fins als genolls; el diminutiu despectiu свытотця (svitotka) indica la roba pobra, apedaçada. La traducció fixa «svitka» i «svitotka» en cursiva. Marcat amb [T] al text."
+
+  - id: xah
+    ucraïnès: шаг
+    transliteracio: xah
+    traduccio: xah
+    nota: "Moneda de coure russa equivalent a mig kopek, de valor ínfim. Kateryna demana caritat «per Crist», rep un xah i tremola en prendre'l, perquè sap què li ha costat d'haver de pidolar; amb aquell xah compra pa de mel al fill. Marcat amb [T] al text."

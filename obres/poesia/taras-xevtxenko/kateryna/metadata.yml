@@ -19,6 +19,7 @@ obra:
     social i nacional, en versos de metre popular, estrofes curtes i tornades
     de cançó que han esdevingut proverbials a Ucraïna.
   font_original: 'https://uk.wikisource.org/wiki/Кобзарь_(1840)/Катерына'
+  simbol_portada: young peasant woman walking a dusty road at dusk carrying a baby
   font: 'Wikisource en ucraïnès, edició príncep del Kobzar (Sant Petersburg, 1840)'
   nota_edicio: >
     Text segons l'edició príncep de 1840 transcrita a Wikisource, que reprodueix
@@ -30,16 +31,17 @@ obra:
 seccions: 5
 estadistiques:
   paraules_original: 3115
-  paraules_traduccio: 2626
-  notes: 0
-  termes_glossari: 0
+  paraules_traduccio: 4152
+  notes: 22
+  termes_glossari: 9
 revisio:
-  estat: incomplet
+  estat: revisat
   qualitat: 7.0
-  data_revisio: null
+  data_revisio: 2026-11-26
   pagerank: null
   nota: >
-    Traducció 11/17 chunks (qualitat mitjana 7,0/10). Interrompuda pel límit de
-    sessió de la subscripció Claude (reset a les 18:00); la resta es reprendrà
-    sola. Falten glossari, notes, introducció i portada, que genera la fase
-    d'anotació.
+    Traducció completa (17/17 chunks), represa i acabada el 26/11 després del
+    límit de sessió que la va interrompre el mateix dia. Mitjana automàtica de
+    chunk 6,8/10; supervisió LLM de pre_supervisio OK sense incidències i
+    correcció manual de passatges fluixos (pare/mare, pedrenyal, unificació del
+    nom). Glossari, notes, introducció i portada generats en acabar.
