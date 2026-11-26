@@ -1,0 +1,337 @@
+{
+  "traduccions": {
+    "filantropia / filantropico": {
+      "original": "filantropía / filantrópico",
+      "traduccio": "filantropia / filantròpic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "humanidad": {
+      "original": "humanidad",
+      "traduccio": "humanitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "destino": {
+      "original": "destino",
+      "traduccio": "destí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "conjeturas": {
+      "original": "conjeturas",
+      "traduccio": "conjectures",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tinieblas": {
+      "original": "tinieblas",
+      "traduccio": "tenebres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ideas luminosas": {
+      "original": "ideas luminosas",
+      "traduccio": "idees lluminoses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "perversidad humana": {
+      "original": "perversidad humana",
+      "traduccio": "perversitat humana",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barbaridades": {
+      "original": "barbaridades",
+      "traduccio": "barbaritats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "justicia": {
+      "original": "justicia",
+      "traduccio": "justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vicisitudes": {
+      "original": "vicisitudes",
+      "traduccio": "vicissituds",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "frenesi sanguinario": {
+      "original": "frenesí sanguinario",
+      "traduccio": "frenesí sanguinari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ingenuo (ingenuas expresiones)": {
+      "original": "ingenuo (ingenuas expresiones)",
+      "traduccio": "ingenu (expressions ingènues)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patria": {
+      "original": "patria",
+      "traduccio": "pàtria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "politica": {
+      "original": "política",
+      "traduccio": "política",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gobierno": {
+      "original": "gobierno",
+      "traduccio": "govern",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "conquistadores": {
+      "original": "conquistadores",
+      "traduccio": "conqueridors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tiranos": {
+      "original": "tiranos",
+      "traduccio": "tirans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "oprimidos": {
+      "original": "oprimidos",
+      "traduccio": "oprimits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lazo (que la unia a la espana)": {
+      "original": "lazo (que la unía a la España)",
+      "traduccio": "llaç / vincle",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "contiendas": {
+      "original": "contiendas",
+      "traduccio": "contesa / conteses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nuevo mundo": {
+      "original": "Nuevo Mundo",
+      "traduccio": "Nou Món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "americano meridional": {
+      "original": "americano meridional",
+      "traduccio": "americà meridional",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "estadistica": {
+      "original": "estadística",
+      "traduccio": "estadística",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sumarias": {
+      "original": "sumarias",
+      "traduccio": "sumaris (actuacions sumàries)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "revolucion": {
+      "original": "revolución",
+      "traduccio": "revolució",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "suceso": {
+      "original": "suceso",
+      "traduccio": "èxit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "obispo": {
+      "original": "obispo",
+      "traduccio": "bisbe",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "apostol de la america": {
+      "original": "apóstol de la América",
+      "traduccio": "apòstol d'Amèrica",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "celo": {
+      "original": "celo",
+      "traduccio": "zel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fervor": {
+      "original": "fervor",
+      "traduccio": "fervor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vd. (usted)": {
+      "original": "Vd. (usted)",
+      "traduccio": "vós / vostè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caballero": {
+      "original": "caballero",
+      "traduccio": "senyor / cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "me apresuro a contestar": {
+      "original": "me apresuro a contestar",
+      "traduccio": "em dono pressa a contestar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hacer el honor": {
+      "original": "hacer el honor",
+      "traduccio": "fer l'honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tres siglos ha": {
+      "original": "tres siglos ha",
+      "traduccio": "fa tres segles",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "me conceptuo obligado": {
+      "original": "me conceptúo obligado",
+      "traduccio": "em considero obligat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "del mes pasado (datacio epistolar)": {
+      "original": "del mes pasado (datació epistolar)",
+      "traduccio": "del mes passat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Simón José Antonio de la Santísima Trinidad Bolívar y Palacios Ponte-Andrade y Blanco (24 de juliol de 1783 - 17 de desembre de 1830), Caracas (Capitania General de Veneçuela, Imperi espanyol); va morir a Santa Marta (Gran Colòmbia, actual Colòmbia). Militar i polític criollo veneçolà, líder principal de les guerres d'independència hispanoamericanes, anomenat «el Libertador». Format a Caracas amb tutors com Simón Rodríguez i Andrés Bello, va viatjar per Europa (1799-1802 i 1804-1806) i va jurar al Monte Sacro de Roma (1805) alliberar la seva pàtria. Va dirigir l'alliberament de Veneçuela, Nova Granada, Equador, Perú i Bolívia, i va presidir la Gran Colòmbia (1819-1830).",
+    "context_historic": "Crisi de la monarquia espanyola arran de la invasió napoleònica (1808) i les abdicacions de Baiona, que van originar les juntes de govern a Amèrica. Veneçuela va declarar la independència el 5 de juliol de 1811; la Primera República va caure el 1812, i la Segona (1813-1814) també, davant les forces realistes i la insurrecció de Boves. El 1814-1815 Ferran VII, restaurat al tron, va enviar l'expedició de reconquesta de Pablo Morillo (1815). Bolívar, derrotat i exiliat a Nova Granada, Cartagena i després Jamaica (maig-desembre de 1815), va escriure la carta en aquest moment d'aïllament i de dubtes sobre el suport internacional, en el marc de la Restauració europea posterior al Congrés de Viena.",
+    "context_obra": "Contestación de un Americano Meridional a un caballero de esta isla (coneguda com a «Carta de Jamaica») (6 de setembre de 1815, Kingston (Jamaica)) - Carta política / assaig polític i històric (epístola programàtica). Resposta a una carta de Henry Cullen (comerciant anglès resident a Jamaica, probablement) que demanava a Bolívar informació sobre la revolució hispanoamericana i les seves perspectives. Bolívar hi respon analitzant la situació d'Amèrica, la crueltat del domini espanyol, les causes del fracàs de la primera República i el futur polític del continent, amb l'objectiu implícit de guanyar el suport de la Gran Bretanya. La carta va circular al principi en forma de còpies i traduccions; la primera publicació coneguda va ser en anglès (1818, en un diari britànic), i l'edició castellana va aparèixer després. L'edició de Yanes i Mendoza (Caracas, 1833) és la citada a la font de la mostra; cal comprovar-ne les variants textuals respecte d'altres còpies.",
+    "influencies": [
+      "Il·lustració francesa i Rousseau (via Simón Rodríguez)",
+      "Montesquieu (l'Esperit de les lleis, sobre clima, costums i formes de govern)",
+      "Locke i el pensament polític britànic",
+      "Historiografia i models clàssics (Roma, Grècia)",
+      "Alexander von Humboldt (descripcions de la naturalesa americana)",
+      "Abbé Raynal i William Robertson (debat sobre el Nou Món)",
+      "Bartolomé de las Casas (Brevíssima relació de la destrucció de les Índies)",
+      "Andrés Bello i Francisco de Miranda"
+    ],
+    "temes_principals": [
+      "La injustícia i la crueltat del domini colonial espanyol sobre Amèrica",
+      "El dret dels americans a la independència i la seva legitimitat",
+      "La identitat americana: criollos, indis, negres i mestissos, i la dificultat de definir «un petit gènere humà» propi",
+      "Formes de govern més adequades per a les noves repúbliques (repúbliques, monarquies, federalisme i centralisme)",
+      "Previsions sobre el futur de cada regió d'Amèrica (Mèxic, Amèrica Central, Nova Granada, Veneçuela, Perú, Riu de la Plata, Xile)",
+      "El paper de les potències europees, especialment la Gran Bretanya, i la crítica a la indiferència d'Europa",
+      "La idea d'unitat americana i la imatge d'Istme de Panamà com a possible centre del món"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Ferran VII d'Espanya",
+    "[H] Personatge històric: Carles V (Carles I d'Espanya)",
+    "[H] Personatge històric: Bartolomé de las Casas",
+    "[H] Personatge històric: Montesquieu",
+    "[H] Personatge històric: Alexander von Humboldt",
+    "[H] Personatge històric: Hernán Cortés",
+    "[H] Personatge històric: Francisco Pizarro",
+    "[H] Personatge històric: Moctezuma",
+    "[H] Personatge històric: Atahualpa",
+    "[H] Personatge històric: Francisco de Miranda",
+    "[H] Personatge històric: Pablo Morillo",
+    "[H] Personatge històric: Napoleó Bonaparte",
+    "[H] Personatge històric: Miguel Hidalgo i José María Morelos (referits en la part sobre Mèxic)",
+    "[H] Personatge històric: Tomás Boves (referència indirecta, per la guerra a Veneçuela)",
+    "[H] Personatge històric: Cristòfor Colom",
+    "[H] Personatge històric: Enrique Cullen (destinatari, identificat amb prudència)",
+    "[H] Personatge històric: Jean-Jacques Dessalines/Alexandre Pétion (referències d'Haití, a verificar)",
+    "[C] Referència cultural: La conquesta d'Amèrica i la «llegenda negra» (Las Casas)",
+    "[C] Referència cultural: La Constitució de Cadis de 1812 i la crisi de la monarquia espanyola",
+    "[C] Referència cultural: L'Imperi romà, Grècia i les repúbliques antigues com a model de comparació",
+    "[C] Referència cultural: El sistema colonial espanyol: virregnats, capitanies generals, audiències, encomienda, monopoli comercial",
+    "[C] Referència cultural: L'abdicació de Baiona (1808) i les juntes de govern",
+    "[C] Referència cultural: El terratrèmol de Caracas de 1812 i el seu ús polític pels realistes",
+    "[C] Referència cultural: La Primera i la Segona República de Veneçuela",
+    "[C] Referència cultural: El projecte d'un sistema monàrquic o republicà per a Mèxic i Amèrica del Sud",
+    "[C] Referència cultural: La imatge de Panamà com a «Corint» del Nou Món (referència a l'Istme de Corint)",
+    "[C] Referència cultural: La Restauració europea i el Congrés de Viena",
+    "[C] Referència cultural: La geografia i la divisió administrativa colonial: Nova Espanya, Nova Granada, Perú, Riu de la Plata, Xile",
+    "[C] Referència cultural: La revolució d'Haití com a context",
+    "[T] Terme tècnic: americano meridional",
+    "[T] Terme tècnic: criollo",
+    "[T] Terme tècnic: mestizo / pardo",
+    "[T] Terme tècnic: pacificadores (en referència als espanyols)",
+    "[T] Terme tècnic: monarquía constitucional",
+    "[T] Terme tècnic: república federal / central",
+    "[T] Terme tècnic: despotismo",
+    "[T] Terme tècnic: tiranía",
+    "[T] Terme tècnic: Colombia (nom proposat per a la unió)",
+    "[T] Terme tècnic: Istmo de Panamá",
+    "[T] Terme tècnic: Madre Patria",
+    "[T] Terme tècnic: conquista",
+    "[T] Terme tècnic: dominación",
+    "[T] Terme tècnic: gobierno representativo",
+    "[T] Terme tècnic: sistema democrático",
+    "[T] Terme tècnic: legitimidad",
+    "[T] Terme tècnic: soberanía"
+  ]
+}

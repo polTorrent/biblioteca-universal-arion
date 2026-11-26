@@ -1,0 +1,46 @@
+obra:
+  titol: "Carta de Jamaica"
+  titol_original: "Contestación de un Americano Meridional a un caballero de esta isla"
+  autor: "Simón Bolívar"
+  autor_original: "Simón José Antonio de la Santísima Trinidad Bolívar Palacios y Blanco"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1815
+  any_traduccio: 2026
+  llengua_original: "castellà"
+  categoria: "assaig"
+  genere: "assaig"
+  descripcio: >
+    Carta oberta escrita a Kingston el 6 de setembre de 1815, en ple col·lapse
+    de la Segona República veneçolana, com a resposta a un cavaller anglès de
+    l'illa. Bolívar hi fa el diagnòstic més fred i més dur del domini colonial
+    espanyol —la condició «purament passiva» dels americans, el pacte de Carles V,
+    l'absència de pràctica de govern propi—, hi anticipa el fracàs de les
+    institucions copiades i hi proposa, amb una lucidesa que avui sobra, la unió
+    dels nous estats, el destí particular de cada regió i el congrés de Panamà.
+    És el text fundacional del pensament polític de la independència
+    hispanoamericana i una peça central de la prosa política en castellà.
+  temes:
+    - independència i emancipació
+    - diagnòstic del colonialisme
+    - unió i divisió d'Amèrica
+    - formes de govern i realitat local
+    - destí i profecia política
+  font_original: "https://es.wikisource.org/wiki/Carta_de_Jamaica"
+  simbol_portada: "a quill pen over a map of the Caribbean with a broken chain"
+tradicio_textual:
+  notes: >
+    Text datat a Kingston el 6 de setembre de 1815 i publicat per primer cop a
+    Jamaica; difós després per Francisco Javier Yanes i Cristóbal Mendoza a la
+    «Colección de documentos relativos a la vida pública del Libertador»
+    (Caracas, 1833, t. XXII). L'original reproduït és la còpia autèntica que
+    acompanya la transcripció de Wikisource, amb la nota filològica de Vicente
+    Lecuna sobre les còpies defectuoses. No s'hi ha afegit ni suprimit res del
+    text. Autor mort el 1830: obra en domini públic.
+seccions: 1
+estadistiques:
+  paraules_original: 8229
+revisio:
+  estat: "en_progres"
+llicencia:
+  tipus: "CC BY-SA 4.0"
+  nota: "Text original de domini públic (autor mort el 1830)"
