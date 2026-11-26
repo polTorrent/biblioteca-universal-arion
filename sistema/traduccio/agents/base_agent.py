@@ -313,12 +313,18 @@ class BaseAgent(ABC):
         # límits de longitud d'arguments del SO (ARG_MAX)
         # Netejar CLAUDECODE per evitar error "nested sessions"
         clean_env = {k: v for k, v in os.environ.items() if k != "CLAUDECODE"}
+        # 10 minuts per defecte; configurable per a obres llargues (l'anotador
+        # envia el text sencer en una sola crida i pot superar els 10 min).
+        try:
+            timeout_cli = int(os.environ.get("ARION_CLAUDE_TIMEOUT", "600"))
+        except ValueError:
+            timeout_cli = 600
         result = subprocess.run(
             cmd,
             input=prompt,
             capture_output=True,
             text=True,
-            timeout=600,  # 10 minuts màxim per traduccions llargues
+            timeout=timeout_cli,
             env=clean_env,
         )
 
