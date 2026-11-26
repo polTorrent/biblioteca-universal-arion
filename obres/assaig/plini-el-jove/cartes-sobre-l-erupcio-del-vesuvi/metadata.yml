@@ -1,0 +1,59 @@
+obra:
+  titol: "Cartes sobre l'erupció del Vesuvi"
+  titol_original: "Epistulae VI.16 et VI.20 (ad Tacitum)"
+  autor: "Plini el Jove"
+  autor_original: "Gai Plini Cecili Segon (C. Plinius Caecilius Secundus)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 106
+  any_traduccio: 2026
+  llengua_original: "llatí"
+  categoria: "assaig"
+  genere: "assaig"
+  descripcio: >
+    Dues cartes a Tàcit, escrites uns vint-i-set anys després dels fets, en què
+    Plini el Jove compleix l'encàrrec de narrar per a la posteritat la mort del
+    seu oncle, Plini el Vell, durant l'erupció del Vesuvi de l'any 79. La primera
+    explica com l'oncle, comandant de la flota de Misenum i home de curiositat
+    insaciable, va fer-se portar cap al perill «mentre tots els altres en
+    fugien» i hi va morir; la segona narra, amb una precisió d'observador i un
+    pols sostingut, la fuga del nebot adolescent i de la seva mare entre cendra,
+    foscor i corre-cuita. Són el testimoniatge directe més cèlebre de la
+    catàstrofe i, alhora, una lliçó de com la prosa llatina pot ordenar la por.
+  temes:
+    - erupció del Vesuvi de l'any 79
+    - mort de Plini el Vell
+    - curiositat intel·lectual i deure cívic
+    - fuga i pànic col·lectiu
+    - escriptura de la història i escriptura epistolar
+  font_original: "https://www.thelatinlibrary.com/pliny.ep6.html"
+  simbol_portada: "a plume of volcanic ash over a Roman galley at night"
+tradicio_textual:
+  notes: >
+    Text llatí pres de The Latin Library (liber VI de les Epistulae), que no
+    indica l'edició emprada. Són les
+    epístoles 16 i 20 del llibre VI, adreçades totes dues a Tàcit; se n'ha
+    reproduït el text íntegre, sense afegits ni supressions, llevat de la
+    segmentació en paràgrafs numerats. Autor mort cap al 113 dC: obra en domini
+    públic.
+seccions: 2
+estadistiques:
+  paraules_original: 1457
+  paraules_traduccio: 2342
+  notes: 18
+  termes_glossari: 14
+revisio:
+  estat: "revisat"
+  data_revisio: "2026-11-26"
+  qualitat: 7.8
+  supervisor: "Pipeline V2 (avaluació dimensional)"
+  dimensions:
+    fidelitat: 8.0
+    catala: 7.8
+    estil: 7.6
+  comentari: >
+    Avaluació dimensional del pipeline: 7,8/10 de mitjana (3/4 chunks aprovats,
+    4 refinats). Text complet, sense truncaments ni passatges omesos, verificat
+    contra l'original llatí.
+llicencia:
+  tipus: "CC BY-SA 4.0"
+  nota: "Text original de domini públic (autor mort cap al 113 dC)"

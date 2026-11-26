@@ -1,0 +1,44 @@
+{
+  "sessio_id": "plini-el-jove-cartes-sobre-lerupci-2026-11-26",
+  "obra": {
+    "autor": "Plini el Jove",
+    "titol": "Cartes sobre l'erupció del Vesuvi",
+    "llengua": "llatí"
+  },
+  "timestamps": {
+    "inici": "2026-11-26T14:02:47.476304",
+    "ultima_activitat": "2026-11-26T14:16:58.539313"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 4,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "60267e0bb213",
+      "5f186e3616b1",
+      "eb6816318b05",
+      "cadaa615fec1"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.75,
+    "temps_total_min": 14.18
+  },
+  "errors": [],
+  "warnings": []
+}

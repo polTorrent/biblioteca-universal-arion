@@ -1,0 +1,245 @@
+{
+  "traduccions": {
+    "gloria (immortalis gloria)": {
+      "original": "gloria (immortalis gloria)",
+      "traduccio": "glòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aeternitas / perpetuitas": {
+      "original": "aeternitas / perpetuitas",
+      "traduccio": "eternitat / perennitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "beatus / beatissimus": {
+      "original": "beatus / beatissimus",
+      "traduccio": "feliç, benaurat / sobiranament benaurat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "facere scribenda aut scribere legenda": {
+      "original": "facere scribenda aut scribere legenda",
+      "traduccio": "fer coses dignes d'escriure o escriure coses dignes de llegir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "studium (studere, studiosus)": {
+      "original": "studium (studere, studiosus)",
+      "traduccio": "estudi, dedicació intel·lectual (estudiar, estudiós)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "eruditus (eruditissimus vir)": {
+      "original": "eruditus (eruditissimus vir)",
+      "traduccio": "erudit, home de gran saber",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "securitas": {
+      "original": "securitas",
+      "traduccio": "serenitat, assossec d'ànim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "metus / timor / formido": {
+      "original": "metus / timor / formido",
+      "traduccio": "por / temor / esverament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ratio": {
+      "original": "ratio",
+      "traduccio": "raó, judici raonat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperium (imperio praesens)": {
+      "original": "imperium (imperio praesens)",
+      "traduccio": "comandament (en funció, en el càrrec)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "classis": {
+      "original": "classis",
+      "traduccio": "esquadra (flota)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "liburnica": {
+      "original": "liburnica",
+      "traduccio": "liburna (nau lleugera)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "quadriremis": {
+      "original": "quadriremis",
+      "traduccio": "quadrirrem",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gubernator / gubernaculum": {
+      "original": "gubernator / gubernaculum",
+      "traduccio": "timoner / timó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auxilium": {
+      "original": "auxilium",
+      "traduccio": "auxili, socors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "deorum munus": {
+      "original": "deorum munus",
+      "traduccio": "do dels déus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fortuna (fortes fortuna iuvat)": {
+      "original": "Fortuna (fortes fortuna iuvat)",
+      "traduccio": "Fortuna / «La sort ajuda els valents»",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nonum kal. septembres": {
+      "original": "Nonum Kal. Septembres",
+      "traduccio": "el novè dia abans de les calendes de setembre (24 d'agost)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hora septima": {
+      "original": "hora septima",
+      "traduccio": "l'hora setena (cap a la una del migdia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "usus sole, mox frigida, gustaverat": {
+      "original": "usus sole, mox frigida, gustaverat",
+      "traduccio": "havia pres el sol, després un bany fred, i un àpat lleuger",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soleae": {
+      "original": "soleae",
+      "traduccio": "sandàlies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "codicilli": {
+      "original": "codicilli",
+      "traduccio": "tauletes (de cera), missatge escrit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "villa": {
+      "original": "villa",
+      "traduccio": "vil·la",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "balineum": {
+      "original": "balineum",
+      "traduccio": "bany",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "accubare / cena": {
+      "original": "accubare / cena",
+      "traduccio": "reclinar-se (a taula) / sopar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "diaeta / cubiculum / area": {
+      "original": "diaeta / cubiculum / area",
+      "traduccio": "pavelló (estança) / dormitori / pati",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "avunculus / mater": {
+      "original": "avunculus / mater",
+      "traduccio": "oncle matern / mare",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pinus": {
+      "original": "pinus",
+      "traduccio": "pi pinyer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pumex (pumices)": {
+      "original": "pumex (pumices)",
+      "traduccio": "pedra tosca (pedra pómez)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cinis": {
+      "original": "cinis",
+      "traduccio": "cendra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tremor (crebris vastisque tremoribus)": {
+      "original": "tremor (crebris vastisque tremoribus)",
+      "traduccio": "tremolors, sacsejades (sísmiques)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Gaius Plinius Caecilius Secundus (Plini el Jove); després de l'adopció, Gaius Plinius Caecilius Secundus, nascut Gaius Caecilius (o Gaius Caecilius Cilo, incert en el detall del nomen original) (61/62 d.C. - c. 113 d.C. (data de mort incerta; probablement vers 113, mentre era governador de Bitínia i Pont)), Novum Comum (actual Como, Itàlia, Gàl·lia Transpadana). Nascut a Novum Comum en una família benestant, va quedar orfe de pare i fou tutelat per Virgini Rufus i adoptat per testament pel seu oncle matern Plini el Vell, que va morir en l'erupció del Vesuvi l'any 79. Va estudiar retòrica a Roma amb Quintilià i va fer una brillant carrera com a advocat i magistrat (cursus honorum): pretor, prefecte de l'erari, cònsol sufecte l'any 100 i governador de Bitínia i Pont vers 109-111. És autor del Panegíric de Trajà i d'un epistolari de deu llibres, que inclou la correspondència amb l'emperador Trajà.",
+    "context_historic": "Visqué sota els Flavis (Vespasià, Titus, Domicià), Nerva i Trajà. El règim de Domicià, especialment els seus darrers anys (terror i processos contra senadors), va marcar profundament l'autor, que després es presenta com a supervivent i beneficiari de la nova època d'Nerva i Trajà (el 'principat il·lustrat'). L'erupció del Vesuvi (24 d'agost, tradicionalment, o octubre segons un debat arqueològic i textual recent) del 79 d.C., sota Titus, va destruir Pompeia, Herculà, Estàbia i altres assentaments. Plini tenia aleshores uns 17-18 anys i era a Miseno amb el seu oncle, comandant de la flota.",
+    "context_obra": "Epistulae VI.16 i VI.20 (C. Plinii Caecilii Secundi Epistularum Liber Sextus), tradicionalment anomenades 'Cartes sobre l'erupció del Vesuvi'; el títol és convencional i no original (Les cartes van ser escrites probablement vers 106-107 d.C. (el llibre VI es data aproximadament entre 106 i 108); els fets que descriuen són del 79 d.C. Incert en la data exacta de publicació.) - Epistolografia literària (cartes publicades amb finalitat artística i historiogràfica); relat de testimoni ocular (inclou elements de narració històrica i de l'exitus illustrium virorum). Tàcit, que preparava les seves Històries, va demanar a Plini un relat de la mort del seu oncle (VI.16). Plini respon amb una primera carta sobre la mort de Plini el Vell a Estàbia i, a petició posterior de Tàcit, afegeix una segona carta (VI.20) sobre el que va viure ell mateix a Miseno amb la seva mare després de la partida de l'oncle. Les cartes foren seleccionades i publicades per Plini dins de l'epistolari, en què el destinatari és Cornelius Tacitus.",
+    "influencies": [
+      "Ciceró (model d'eloqüència i d'epistolografia, encara que Plini no el vol simplement imitar)",
+      "Quintilià (formació retòrica, Institutio oratoria)",
+      "Plini el Vell (oncle i tutor, model d'erudició i dedicació a l'estudi)",
+      "Tàcit (amic i corresponsal; l'epistolari VI.16 i VI.20 respon a una petició seva per a les Històries)",
+      "Estoïcisme romà i la tradició de l'exitus illustrium virorum (morts exemplars d'homes il·lustres)",
+      "Poetes com Catul i els neotèrics (en els seus versos ocasionals)"
+    ],
+    "temes_principals": [
+      "La mort exemplar i la glòria de l'home il·lustre (exitus illustrium virorum)",
+      "Memòria, fama i immortalitat literària (el valor de l'escriptura històrica)",
+      "Curiositat científica i deure públic (l'oncle com a naturalista i com a comandant de la flota)",
+      "Fortitud i serenitat davant del desastre (constantia, tranquil·litat de l'oncle)",
+      "Pànic col·lectiu, pietat filial i supervivència (Plini i la seva mare a Miseno)",
+      "Relació entre l'individu i les forces de la natura / el destí i la providència"
+    ]
+  },
+  "notes_pendents": []
+}
