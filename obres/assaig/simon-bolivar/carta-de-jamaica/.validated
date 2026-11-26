@@ -1,0 +1,18 @@
+data: 2026-11-26
+puntuacio: 8.0/10
+supervisor: Hermes (pipeline V2, avaluació dimensional)
+
+dimensions:
+  fidelitat: 8.0/10
+  catala: 8.0/10
+  estil: 7.9/10
+  completesa: 9.9/10
+  format: 9.0/10
+  metadata: 9.0/10
+
+observacions:
+  - Represa dels 10 chunks que havien quedat pendents per límit de subscripció (429)
+  - check_completesa: 8.229 paraules originals → 8.212 traduïdes (r=0.998), cap omissió
+  - Validador final: 0 errors crítics, 91,2% de checks passats
+  - Glossari de 8 termes polítics de 1815 amb definició i context
+  - Estudi introductori i notes crítiques afegits; portada generada amb el símbol de l'obra
