@@ -1,0 +1,631 @@
+---
+# Glossari de termes clau — Entre dos mons (El dibbuk), X. An-ski
+# Vocabulari jueu (hebreu, yiddish, arameu) i conceptes culturals de l'obra:
+# rituals, institucions, càrrecs i conceptes cabalístics i hassídics.
+
+termes:
+  - id: lekhaim
+    original: "לחיים"
+    transliteracio: "*lekhàim*"
+    traduccio: "a la vida; salut (brindis)"
+    nota: "Fórmula hebrea de brindis, literalment «per a la vida», pronunciada en alçar la copa de vi o d'aiguardent. En el món hassídic acompanya les reunions festives (farbrengen), on beure plegats té valor comunitari i, de vegades, espiritual."
+  - id: tikkun-cursiva
+    original: "תיקון"
+    transliteracio: "*tikkun*"
+    traduccio: "reparació, restauració"
+    nota: "Concepte cabalístic, sistematitzat per la càbala luriana, que designa la restauració de l'harmonia còsmica trencada pel «trencament dels vasos» (xevirat ha-kelim). Per extensió, és la reparació d'una ànima culpable mitjançant penitències, pregàries o la transmigració (guilgul)."
+  - id: tikkun
+    original: "תיקון"
+    transliteracio: "tikkun"
+    traduccio: "reparació, restauració"
+    nota: "Concepte cabalístic, sistematitzat per la càbala luriana, que designa la restauració de l'harmonia còsmica trencada pel «trencament dels vasos» (xevirat ha-kelim). Per extensió, és la reparació d'una ànima culpable mitjançant penitències, pregàries o la transmigració (guilgul)."
+  - id: akher
+    original: "אחר"
+    transliteracio: "akher"
+    traduccio: "l'Altre"
+    nota: "Sobrenom talmúdic d'Elixa ben Abuyà, savi del segle II que, segons la tradició, apostatà després d'haver entrat al Pardes, el jardí dels misteris divins. Esdevingué arquetip del savi que perd la fe per haver especulat sobre allò ocult."
+  - id: akhra
+    original: "סטרא אחרא"
+    transliteracio: "akhra"
+    traduccio: "l'Altre Costat (Sitra Akhra)"
+    nota: "Expressió aramea del Zohar, sitra akhra, que designa el domini del mal i de les forces impures, oposat al costat de la santedat. Hi habiten les clipot i els poders demoníacs que s'alimenten de les espurnes divines captives."
+  - id: ahra
+    original: "סטרא אחרא"
+    transliteracio: "ahra"
+    traduccio: "l'Altre Costat (Sitra Akhra)"
+    nota: "Expressió aramea del Zohar, sitra akhra, que designa el domini del mal i de les forces impures, oposat al costat de la santedat. Hi habiten les clipot i els poders demoníacs que s'alimenten de les espurnes divines captives."
+  - id: de-atra
+    original: "מרא דאתרא"
+    transliteracio: "de-atra"
+    traduccio: "(senyor) del lloc; rabí de la ciutat"
+    nota: "De l'arameu mara de-atra, «senyor del lloc», títol del rabí oficial d'una comunitat, que té l'autoritat halàquica local. Les seves decisions prevalen dins la seva jurisdicció sobre les d'altres savis forasters."
+  - id: batlan
+    original: "בטלן"
+    transliteracio: "batlan"
+    traduccio: "estudiós ociós de la casa d'estudi"
+    nota: "Home que passa els dies a la casa d'estudi o la sinagoga, sovint mantingut per la comunitat, dedicat a l'estudi i disponible per completar el mínian. Al Talmud designava els deu homes lliures de feina que garantien el culte; en ídix el mot adquirí també el matís d'«home poc pràctic»."
+  - id: batlen
+    original: "בטלן"
+    transliteracio: "batlen"
+    traduccio: "estudiós ociós de la casa d'estudi"
+    nota: "Home que passa els dies a la casa d'estudi o la sinagoga, sovint mantingut per la comunitat, dedicat a l'estudi i disponible per completar el mínian. Al Talmud designava els deu homes lliures de feina que garantien el culte; en ídix el mot adquirí també el matís d'«home poc pràctic»."
+  - id: batlonim
+    original: "בטלנים"
+    transliteracio: "batlonim"
+    traduccio: "estudiosos ociosos (plural de batlan)"
+    nota: "Plural ídix de batlan: homes que passen els dies a la casa d'estudi, sostinguts per la comunitat i disponibles per al mínian. Formen un tipus social característic del xtetl, entre l'erudició i la marginalitat econòmica."
+  - id: din-tora
+    original: "דין תורה"
+    transliteracio: "din-torà"
+    traduccio: "judici segons la Torà"
+    nota: "Procediment judicial davant un tribunal rabínic (beit-din) que resol un litigi segons la llei jueva. La tradició admet també el din-torà entre un viu i un mort, en què el difunt és citat formalment a comparèixer."
+  - id: dibuk
+    original: "דיבוק"
+    transliteracio: "dibuk"
+    traduccio: "esperit posseïdor"
+    nota: "Ànima d'un difunt que, incapaç de trobar repòs per culpes o deutes pendents, s'adhereix (de l'arrel hebrea d-v-k, «enganxar-se») al cos d'un viu. El folklore jueu de l'Europa oriental preveu el seu exorcisme per un tsadik davant d'un mínian."
+  - id: eden
+    original: "גן עדן"
+    transliteracio: "eden"
+    traduccio: "paradís"
+    nota: "El Gan Eden, jardí de l'Edèn del Gènesi, és en la literatura rabínica la morada de les ànimes justes després de la mort. S'oposa al Guehinnom, lloc de purificació de les ànimes."
+  - id: hassid
+    original: "חסיד"
+    transliteracio: "hassid"
+    traduccio: "pietós; seguidor del hassidisme"
+    nota: "Membre del moviment pietista fundat al segle XVIII per Israel ben Eliezer, el Baal-Xem-Tov, a Podòlia. El hassid es vincula personalment a un rebe o tsadik, a qui reconeix com a guia espiritual i intercessor."
+  - id: hassidim
+    original: "חסידים"
+    transliteracio: "hassidim"
+    traduccio: "pietosos; seguidors del hassidisme"
+    nota: "Plural de hassid: membres del moviment pietista fundat al segle XVIII pel Baal-Xem-Tov, que valora la devoció joiosa, l'èxtasi en la pregària i l'adhesió a un rebe. S'oposaven als mitnagdim, defensors de l'erudició talmúdica tradicional."
+  - id: malka
+    original: "מלכה"
+    transliteracio: "malkà"
+    traduccio: "reina"
+    nota: "Designació de la Xekhinà i del dissabte personificat (Xabbat ha-Malkà) en la càbala i la litúrgia. Correspon també a la sefirà Malkhut, receptiva i femenina, darrera de l'arbre sefiròtic."
+  - id: missatger
+    original: "משולח"
+    transliteracio: "missatger"
+    traduccio: "missatger, enviat"
+    nota: "Traducció de l'hebreu-ídix meixúlakh, l'enviat que recorre les comunitats recaptant fons per a institucions de la Terra d'Israel o d'altres llocs. En el folklore pot amagar una figura sobrenatural, un enviat del cel."
+  - id: meixulakh
+    original: "משולח"
+    transliteracio: "meixúlakh"
+    traduccio: "missatger, enviat"
+    nota: "L'enviat (en ídix meixulekh) que recorre les comunitats recaptant fons per a institucions de la Terra d'Israel o d'altres llocs. En el folklore pot amagar una figura sobrenatural, un enviat del cel."
+  - id: nom
+    original: "השם"
+    transliteracio: "nom"
+    traduccio: "el Nom (de Déu)"
+    nota: "Ha-Xem, «el Nom», és la perífrasi habitual per referir-se a Déu sense pronunciar el Tetragrammaton. En la càbala, el Nom diví concentra l'essència i el poder creador de la divinitat."
+  - id: noms
+    original: "שמות"
+    transliteracio: "noms"
+    traduccio: "els Noms (divins)"
+    nota: "En la càbala pràctica, els noms divins i angèlics, i les seves combinacions de lletres, es consideren dotats d'eficàcia sobrenatural. El seu ús era reservat a mestres d'alta santedat pel perill que comportava."
+  - id: pardes
+    original: "פרדס"
+    transliteracio: "pardes"
+    traduccio: "el Jardí (dels misteris)"
+    nota: "Mot hebreu d'origen persa, «verger», que el Talmud (Haguigà 14b) usa per al domini de l'especulació mística: dels quatre savis que hi entraren, només rabí Akiva en sortí indemne. Més tard serveix d'acrònim dels quatre nivells d'interpretació de l'Escriptura (pexat, remez, deraix, sod)."
+  - id: pardes-variant
+    original: "פרדס"
+    transliteracio: "pardés"
+    traduccio: "el Jardí (dels misteris)"
+    nota: "Mot hebreu d'origen persa, «verger», que el Talmud (Haguigà 14b) usa per al domini de l'especulació mística: dels quatre savis que hi entraren, només rabí Akiva en sortí indemne. Més tard serveix d'acrònim dels quatre nivells d'interpretació de l'Escriptura (pexat, remez, deraix, sod)."
+  - id: pesakh
+    original: "פסח"
+    transliteracio: "pésakh"
+    traduccio: "Pasqua jueva"
+    nota: "Festa de primavera que commemora la sortida d'Egipte, celebrada durant vuit dies a la diàspora amb el sèder i l'abstenció de llevat. És una de les tres festes de pelegrinatge de la Torà."
+  - id: samekh-mem
+    original: "ס״מ"
+    transliteracio: "samekh-mem"
+    traduccio: "Samael"
+    nota: "Abreviatura amb les dues lletres inicials del nom de Samael, príncep dels dimonis i àngel de la mort en la tradició cabalística. S'escrivia així per evitar pronunciar-ne el nom sencer."
+  - id: sanedri
+    original: "סנהדרין"
+    transliteracio: "sanedrí"
+    traduccio: "Sanedrí"
+    nota: "Suprema assemblea legislativa i judicial del judaisme antic, de setanta-un membres, amb seu al Temple de Jerusalem. La literatura rabínica parla també d'un Sanedrí celestial que jutja les ànimes."
+  - id: temibles
+    original: "ימים נוראים"
+    transliteracio: "temibles"
+    traduccio: "els Dies Temibles"
+    nota: "Els Iamim Noraïm, deu dies de penitència que van de Roix ha-Xanà a Iom Kippur. Segons la tradició, en aquest període es decideix el destí de cada persona per a l'any que comença."
+  - id: terua
+    original: "תרועה"
+    transliteracio: "teruà"
+    traduccio: "toc trencat del xofar"
+    nota: "Un dels tres tocs del xofar: una sèrie de notes breus i trèmoles, interpretada com un plor. S'executa a Roix ha-Xanà i en altres solemnitats, com l'excomunió."
+  - id: tiferet
+    original: "תפארת"
+    transliteracio: "tiféret"
+    traduccio: "Bellesa, Esplendor"
+    nota: "Sisena sefirà de l'arbre cabalístic, al centre de l'eix, que harmonitza Hessed (gràcia) i Guevurà (rigor). Simbolitza el Sant, beneït sigui, en la seva unió amb la Xekhinà."
+  - id: tora
+    original: "תורה"
+    transliteracio: "torà"
+    traduccio: "Torà, Llei"
+    nota: "En sentit estricte, els cinc llibres de Moisès, escrits en un rotlle de pergamí que es llegeix a la sinagoga. En sentit ampli, el conjunt de l'ensenyament jueu, escrit i oral."
+  - id: xekhina
+    original: "שכינה"
+    transliteracio: "xekhinà"
+    traduccio: "Presència divina"
+    nota: "Presència immanent de Déu en el món i enmig d'Israel. En la càbala és l'aspecte femení de la divinitat, identificat amb la sefirà Malkhut, exiliat amb el poble i anhelant la reunió amb el Sant, beneït sigui."
+  - id: aleikhem
+    original: "עליכם"
+    transliteracio: "alèikhem"
+    traduccio: "(la pau) sigui amb vosaltres"
+    nota: "Part de la salutació xalom alèikhem, «la pau sigui amb vosaltres», que es respon amb alèikhem xalom. També dona títol a l'himne que es canta per acollir els àngels el divendres al vespre."
+  - id: amagat
+    original: "נסתר"
+    transliteracio: "amagat"
+    traduccio: "ocult (nistar)"
+    nota: "Correspon a l'hebreu nistar, que designa tant la saviesa esotèrica, oposada a la revelada (nigle), com el just ocult que amaga la seva santedat. Aquesta figura és central en la tradició dels trenta-sis justos."
+  - id: anatemes
+    original: "חרם"
+    transliteracio: "anatemes"
+    traduccio: "anatemes"
+    nota: "Fórmules solemnes de condemna i exclusió pronunciades per un tribunal rabínic en el marc del khérem. Tenien la força d'una maledicció pública, de vegades acompanyada de tocs de xofar i espelmes negres."
+  - id: excomunions
+    original: "חרם"
+    transliteracio: "excomunions"
+    traduccio: "excomunions"
+    nota: "Equivalent català del khérem i del niddui, sancions rabíniques que excloïen el culpable de la vida comunitària. L'excomunicat no podia formar part del mínian, i els altres li negaven el tracte."
+  - id: l-herem
+    original: "חרם"
+    transliteracio: "l'herem"
+    traduccio: "l'excomunió, l'anatema"
+    nota: "El khérem és la forma més greu d'excomunió rabínica, que aïlla el culpable de tota relació religiosa i social. Es pronunciava en una cerimònia solemne davant l'arca, amb tocs de xofar."
+  - id: kherem
+    original: "חרם"
+    transliteracio: "khérem"
+    traduccio: "excomunió, anatema"
+    nota: "El khérem és la forma més greu d'excomunió rabínica, que aïlla el culpable de tota relació religiosa i social. Es pronunciava en una cerimònia solemne davant l'arca, amb tocs de xofar."
+  - id: baal-xem
+    original: "בעל שם"
+    transliteracio: "baal-xem"
+    traduccio: "mestre del Nom"
+    nota: "Taumaturg popular que obrava curacions, exorcismes i amulets mitjançant els noms divins. El títol és famós sobretot per Israel ben Eliezer, el Baal-Xem-Tov, fundador del hassidisme."
+  - id: beit-din
+    original: "בית דין"
+    transliteracio: "beit-din"
+    traduccio: "tribunal rabínic"
+    nota: "Literalment «casa de judici»: tribunal format normalment per tres jutges versats en la llei, que resol litigis civils i qüestions religioses. També dicta sentències d'excomunió."
+  - id: bet-din
+    original: "בית דין"
+    transliteracio: "bet-din"
+    traduccio: "tribunal rabínic"
+    nota: "Literalment «casa de judici»: tribunal format normalment per tres jutges versats en la llei, que resol litigis civils i qüestions religioses. També dicta sentències d'excomunió."
+  - id: bima
+    original: "בימה"
+    transliteracio: "bimà"
+    traduccio: "estrada de lectura"
+    nota: "Plataforma elevada, sovint al centre de la sinagoga asquenazita, des d'on es llegeix la Torà i es fan anuncis comunitaris. En ídix rep també el nom de almemor."
+  - id: bokher
+    original: "בחור"
+    transliteracio: "bókher"
+    traduccio: "jove (estudiant)"
+    nota: "Jove fadrí, especialment l'estudiant de ieixivà o de casa d'estudi. Sovint era mantingut per famílies de la comunitat que li oferien àpats en dies alterns."
+  - id: casament
+    original: "חתונה"
+    transliteracio: "casament"
+    traduccio: "casament (khasene)"
+    nota: "El casament jueu tradicional inclou la cerimònia sota la khupà, la lectura de la ketubà i el trencament d'una copa. Hi intervenen músics klezmer i el marixalik, i els nuvis dejunen el dia de la boda."
+  - id: cavanot
+    original: "כוונות"
+    transliteracio: "cavanot"
+    traduccio: "intencions místiques"
+    nota: "Meditacions cabalístiques, desenvolupades sobretot per l'escola luriana, que acompanyen la pregària i els preceptes. Dirigeixen la ment cap a les combinacions dels noms divins i els mons superiors."
+  - id: clipa
+    original: "קליפה"
+    transliteracio: "clipà"
+    traduccio: "closca"
+    nota: "En la càbala, les clipot són les closques o escorces que empresonen les espurnes de llum divina i constitueixen el domini del mal. L'alliberament d'aquestes espurnes forma part del tikkun."
+  - id: closca
+    original: "קליפה"
+    transliteracio: "closca"
+    traduccio: "clipà"
+    nota: "Traducció catalana de clipà: en la càbala, les clipot són les escorces que empresonen les espurnes de llum divina i constitueixen el domini del mal. L'alliberament d'aquestes espurnes forma part del tikkun."
+  - id: cabala
+    original: "קבלה"
+    transliteracio: "càbala"
+    traduccio: "càbala, tradició rebuda"
+    nota: "Tradició mística i esotèrica jueva, consolidada a la Provença i a Catalunya als segles XII i XIII i, més tard, a Safed. Té com a textos fonamentals el Zohar i les obres de l'escola luriana."
+  - id: dejunis
+    original: "תעניות"
+    transliteracio: "dejunis"
+    traduccio: "dejunis (taniyot)"
+    nota: "Dejunis penitencials, prescrits pel calendari o practicats voluntàriament per expiar culpes o preparar-se per a experiències místiques. Alguns ascetes en feien de setmana en setmana, de dissabte a dissabte."
+  - id: encaixada
+    original: "תקיעת כף"
+    transliteracio: "encaixada"
+    traduccio: "encaixada (tekiat kaf)"
+    nota: "Encaixada de mans que segella un compromís en el dret jueu, amb força vinculant equivalent a un jurament. S'usava per tancar acords matrimonials entre pares."
+  - id: esponsalicis
+    original: "תנאים"
+    transliteracio: "esponsalicis"
+    traduccio: "esponsalicis (tnóim)"
+    nota: "Equivalent català dels tnóim, l'acord formal de prometatge on les famílies fixen les condicions del matrimoni. Es tancava amb la ruptura d'un plat de terrissa."
+  - id: filacteries
+    original: "תפילין"
+    transliteracio: "filactèries"
+    traduccio: "filactèries (tefil·lín)"
+    nota: "Dues capsetes de cuir negre que contenen passatges de la Torà escrits en pergamí. Els homes se les lliguen al braç i al front amb corretges durant la pregària matinal dels dies feiners."
+  - id: flori
+    original: "גילדן"
+    transliteracio: "florí"
+    traduccio: "florí (gildn)"
+    nota: "Moneda de compte molt difosa a l'Europa central i oriental, anomenada gildn en ídix. Al món jueu tradicional apareix en dots, multes rabíniques i donatius."
+  - id: gabbai
+    original: "גבאי"
+    transliteracio: "gabbai"
+    traduccio: "administrador (de la sinagoga o del rebe)"
+    nota: "Funcionari laic que administra els afers d'una sinagoga o d'una confraria, o bé l'ajudant personal d'un rebe hassídic. En aquest segon cas, filtra les visites i recull els quitlekh."
+  - id: graus
+    original: "מדרגות"
+    transliteracio: "graus"
+    traduccio: "graus, nivells (madregot)"
+    nota: "Nivells de perfecció espiritual que l'ànima pot assolir en l'ascensió mística, segons la càbala i el hassidisme. També designen la jerarquia de santedat dels llocs, els temps i les persones."
+  - id: halom
+    original: "חלום"
+    transliteracio: "halom"
+    traduccio: "somni"
+    nota: "Els somnis tenen en la tradició rabínica un valor premonitori parcial. Davant d'un mal somni es prescriu un dejuni (taanit halom) o un ritual de transformació del presagi (hatavat halom)."
+  - id: khalom
+    original: "חלום"
+    transliteracio: "khalom"
+    traduccio: "somni"
+    nota: "Els somnis tenen en la tradició rabínica un valor premonitori parcial. Davant d'un mal somni es prescriu un dejuni (taanit halom) o un ritual de transformació del presagi (hatavat halom)."
+  - id: hal-la
+    original: "חלה"
+    transliteracio: "hal·là"
+    traduccio: "pa trenat festiu"
+    nota: "Pa trenat que es beneeix als àpats de dissabte i de festa. El nom prové de la porció de massa que la Torà manava separar per als sacerdots, precepte que les dones encara observen en pastar."
+  - id: hekhalot
+    original: "היכלות"
+    transliteracio: "hekhalot"
+    traduccio: "palaus (celestials)"
+    nota: "Literatura mística jueva de l'antiguitat tardana que descriu l'ascensió de l'adepte a través dels set palaus celestials fins al tron diví. Està estretament vinculada a la mística de la Merkavà."
+  - id: huppa
+    original: "חופה"
+    transliteracio: "huppà"
+    traduccio: "dosser nupcial"
+    nota: "Dosser sostingut per quatre pals sota el qual se celebra la cerimònia nupcial. Simbolitza la nova llar, i el mot designa per extensió el casament mateix."
+  - id: khupa
+    original: "חופה"
+    transliteracio: "khupà"
+    traduccio: "dosser nupcial"
+    nota: "Dosser sostingut per quatre pals sota el qual se celebra la cerimònia nupcial. Simbolitza la nova llar, i el mot designa per extensió el casament mateix."
+  - id: ieixiva
+    original: "ישיבה"
+    transliteracio: "ieixivà"
+    traduccio: "acadèmia talmúdica"
+    nota: "Escola superior d'estudi del Talmud i dels codis legals, on els joves estudien en parella i assisteixen a les lliçons d'un cap d'acadèmia."
+  - id: ihudim
+    original: "יחודים"
+    transliteracio: "ihudim"
+    traduccio: "unificacions"
+    nota: "Meditacions cabalístiques, sistematitzades per Isaac Luria, que combinen noms divins per restablir la unió entre les sefirot o entre el Sant, beneït sigui, i la Xekhinà. També s'empraven per alliberar ànimes errants."
+  - id: impuresa
+    original: "טומאה"
+    transliteracio: "impuresa"
+    traduccio: "impuresa ritual (tumà)"
+    nota: "Estat d'inhabilitació cultual causat pel contacte amb la mort, certs fluxos corporals o altres fonts, segons la llei bíblica. La càbala l'associa al domini de les clipot."
+  - id: inefable
+    original: "שם המיוחד"
+    transliteracio: "inefable"
+    traduccio: "(el Nom) inefable"
+    nota: "Designa el Tetragrammaton, el nom propi de Déu de quatre lletres, que des de l'època del Segon Temple no es pronuncia. En la lectura se substitueix per Adonai o Ha-Xem."
+  - id: iortsait
+    original: "יאָרצײַט"
+    transliteracio: "iortsait"
+    traduccio: "aniversari de la mort"
+    nota: "Aniversari anual, segons el calendari hebreu, de la mort d'un familiar. S'hi encén una espelma que crema vint-i-quatre hores i es recita el kaddix."
+  - id: jupitsa
+    original: "זשופּיצע"
+    transliteracio: "jupitsa"
+    traduccio: "casaca llarga"
+    nota: "Casaca llarga de vestir que portaven els homes jueus de l'Europa oriental, especialment els hassidim. Era la peça de les ocasions solemnes."
+  - id: kaddix
+    original: "קדיש"
+    transliteracio: "kaddix"
+    traduccio: "kaddix (santificació)"
+    nota: "Pregària en arameu que lloa la santedat del Nom diví i només es recita davant d'un mínian. Té una variant que reciten els dols durant onze mesos i en cada iortsait."
+  - id: kadix
+    original: "קדיש"
+    transliteracio: "kadix"
+    traduccio: "kaddix (santificació)"
+    nota: "Pregària en arameu que lloa la santedat del Nom diví i només es recita davant d'un mínian. Té una variant que reciten els dols durant onze mesos i en cada iortsait."
+  - id: katan
+    original: "קטן"
+    transliteracio: "katan"
+    traduccio: "menor"
+    nota: "Terme halàquic per al menor d'edat, l'infant que encara no ha arribat a la majoria religiosa (tretze anys per als nois). El menor no està obligat als preceptes ni compta per al mínian."
+  - id: kest
+    original: "קעסט"
+    transliteracio: "kest"
+    traduccio: "manutenció del gendre"
+    nota: "Costum pel qual el sogre mantenia el gendre i la filla, sovint durant uns anys fixats als tnóim. Així el jove podia dedicar-se plenament a l'estudi de la Torà."
+  - id: khaim
+    original: "חיים"
+    transliteracio: "khaim"
+    traduccio: "vida"
+    nota: "Mot hebreu que significa «vida», present en fórmules com lekhàim o etz khaim, «arbre de la vida». També és un nom propi molt comú."
+  - id: kitl
+    original: "קיטל"
+    transliteracio: "kitl"
+    traduccio: "túnica blanca"
+    nota: "Túnica de lli blanc que es porta a Iom Kippur, al sèder de Pésakh i el dia del casament, i que serveix també de mortalla. Simbolitza puresa i penitència."
+  - id: kitels
+    original: "קיטלען"
+    transliteracio: "kítels"
+    traduccio: "túniques blanques"
+    nota: "Plural de kitl: túniques de lli blanc que es porten a Iom Kippur, al sèder de Pésakh i el dia del casament, i que serveixen també de mortalla. Simbolitzen puresa i penitència."
+  - id: klaus
+    original: "קלויז"
+    transliteracio: "klaus"
+    traduccio: "oratori d'estudi"
+    nota: "Petit oratori i casa d'estudi, sovint d'un grup hassídic o d'una confraria, on es resa i s'estudia de dia i de nit. Hi solen viure o passar el temps els batlonim."
+  - id: kloiz
+    original: "קלויז"
+    transliteracio: "kloiz"
+    traduccio: "oratori d'estudi"
+    nota: "Petit oratori i casa d'estudi, sovint d'un grup hassídic o d'una confraria, on es resa i s'estudia de dia i de nit. Hi solen viure o passar el temps els batlonim."
+  - id: kloyz
+    original: "קלויז"
+    transliteracio: "kloyz"
+    traduccio: "oratori d'estudi"
+    nota: "Petit oratori i casa d'estudi, sovint d'un grup hassídic o d'una confraria, on es resa i s'estudia de dia i de nit. Hi solen viure o passar el temps els batlonim."
+  - id: klezmer
+    original: "קלעזמער"
+    transliteracio: "klezmer"
+    traduccio: "músic popular jueu"
+    nota: "De l'hebreu kle zémer, «instruments de cant»: músics professionals itinerants que tocaven als casaments i a les festes de l'Europa oriental. Per extensió, el mot designa el seu repertori."
+  - id: l-altissim
+    original: "עליון"
+    transliteracio: "l'altíssim"
+    traduccio: "l'Altíssim"
+    nota: "Epítet bíblic de Déu (Elyon) que n'expressa la transcendència sobirana. És freqüent en la litúrgia i la literatura pietosa."
+  - id: l-ein-sof
+    original: "אין סוף"
+    transliteracio: "l'ein-sof"
+    traduccio: "l'Infinit"
+    nota: "En la càbala, la divinitat en la seva essència absoluta i incognoscible, anterior a tota emanació. De l'Ein-Sof procedeixen les sefirot, per les quals es manifesta."
+  - id: l-arca
+    original: "ארון הקודש"
+    transliteracio: "l'arca"
+    traduccio: "l'arca santa"
+    nota: "Armari de la paret oriental de la sinagoga, cobert pel parókhet, on es guarden els rotlles de la Torà. Obrir-la acompanya els moments més solemnes del culte."
+  - id: l-oficiant
+    original: "שליח ציבור"
+    transliteracio: "l'oficiant"
+    traduccio: "l'oficiant (khazn)"
+    nota: "El xalíakh tsibur, «enviat de la comunitat», que dirigeix la pregària pública en nom de la congregació. Sovint és un cantor professional (khazn)."
+  - id: l-anima
+    original: "נשמה"
+    transliteracio: "l'ànima"
+    traduccio: "l'ànima (neixamà)"
+    nota: "La càbala distingeix diversos nivells de l'ànima: néfeix, ruakh i neixamà. Segons la doctrina del guilgul, una ànima pot transmigrar per completar el seu tikkun."
+  - id: lletres
+    original: "אותיות"
+    transliteracio: "lletres"
+    traduccio: "les lletres (hebrees)"
+    nota: "Segons el Séfer Ietsirà i la càbala, les vint-i-dues lletres de l'alfabet hebreu són els elements amb què Déu creà el món. Les seves combinacions i els seus valors numèrics vehiculen misteris i poders."
+  - id: maariv
+    original: "מעריב"
+    transliteracio: "maariv"
+    traduccio: "pregària del vespre"
+    nota: "Ofici de la nit, el darrer dels tres oficis diaris, que inclou el Xemà i la Amidà. Es recita després de la posta del sol."
+  - id: marixalik
+    original: "מאַרשעליק"
+    transliteracio: "marixalik"
+    traduccio: "mestre de cerimònies nupcial"
+    nota: "Animador i bufó dels casaments jueus de l'Europa oriental, equivalent al badkhn. Anuncia els regals, improvisa versos i fa plorar la núvia abans de la cerimònia."
+  - id: mekhitsa
+    original: "מחיצה"
+    transliteracio: "mekhitsà"
+    traduccio: "separació"
+    nota: "Barrera, cortina o gelosia que separa els homes de les dones a la sinagoga i en certes celebracions."
+  - id: mikve
+    original: "מקווה"
+    transliteracio: "micvé"
+    traduccio: "bany ritual"
+    nota: "Bassa d'aigua viva o de pluja, construïda segons normes halàquiques, per a la immersió purificadora. La fan servir les dones després del període menstrual i els homes pietosos abans del dissabte o de pràctiques místiques."
+  - id: minyan
+    original: "מנין"
+    transliteracio: "minyan"
+    traduccio: "quòrum de deu homes"
+    nota: "Quòrum mínim de deu homes adults necessari per a la pregària pública, la lectura de la Torà, el kaddix i certs actes solemnes."
+  - id: mitsva
+    original: "מצוה"
+    transliteracio: "mitsvà"
+    traduccio: "precepte; bona obra"
+    nota: "Cadascun dels 613 manaments de la Torà i, en sentit ampli, qualsevol acte meritori. Inclou la dansa amb la núvia o l'hospitalitat envers els pobres."
+  - id: mons
+    original: "עולמות"
+    transliteracio: "mons"
+    traduccio: "mons"
+    nota: "La tradició distingeix el món present (olam ha-zé) del món que ha de venir (olam ha-ba). La càbala parla, a més, de quatre mons d'emanació: Atsilut, Beriyà, Ietsirà i Assiyà."
+  - id: mortificacions
+    original: "סיגופים"
+    transliteracio: "mortificacions"
+    traduccio: "mortificacions (siguFim)"
+    nota: "Pràctiques ascètiques (siguFim) com els dejunis, les vetlles o les immersions en aigua freda. Alguns cabalistes les adoptaven per expiar faltes o preparar-se per a la revelació."
+  - id: palau
+    original: "היכל"
+    transliteracio: "palau"
+    traduccio: "palau (hekhal)"
+    nota: "En la mística de les hekhalot i del Zohar, cadascun dels palaus celestials que l'ànima travessa en la seva ascensió. El mot designa també el santuari del Temple."
+  - id: parokhet
+    original: "פרוכת"
+    transliteracio: "parókhet"
+    traduccio: "cortina de l'arca"
+    nota: "Cortina brodada que penja davant l'arca santa de la sinagoga, a imitació del vel del Tabernacle. Sovint és una donació en memòria d'un difunt o d'una núvia."
+  - id: parokhets
+    original: "פרוכות"
+    transliteracio: "parokhets"
+    traduccio: "cortines de l'arca"
+    nota: "Plural de parókhet: cortines brodades que pengen davant l'arca santa de la sinagoga, a imitació del vel del Tabernacle."
+  - id: peiot
+    original: "פאות"
+    transliteracio: "peiot"
+    traduccio: "tirabuixons laterals"
+    nota: "Rínxols de les temples que els homes observants no es tallen, segons Levític 19:27. Són un tret distintiu dels hassidim."
+  - id: possekim
+    original: "פוסקים"
+    transliteracio: "possekim"
+    traduccio: "decisors halàquics"
+    nota: "Autoritats rabíniques posttalmúdiques que fixen la norma legal pràctica (pessak). Les seves obres, com el Xulkhan Arukh i els seus comentaris, orienten els tribunals."
+  - id: predestinat
+    original: "באַשערט"
+    transliteracio: "predestinat"
+    traduccio: "predestinat (baixert)"
+    nota: "Segons el Talmud, quaranta dies abans de la formació d'un infant una veu celestial anuncia amb qui es casarà. La parella així destinada s'anomena baixert o zivug."
+  - id: pregaria
+    original: "תפילה"
+    transliteracio: "pregària"
+    traduccio: "pregària (tefil·là)"
+    nota: "La tefil·là, i especialment la Amidà, es recita tres cops al dia en substitució dels sacrificis del Temple. El hassidisme hi valora sobretot el fervor i l'adhesió (devekut)."
+  - id: pronunciat
+    original: "שם המפורש"
+    transliteracio: "pronunciat"
+    traduccio: "(el Nom) pronunciat"
+    nota: "El Xem ha-Meforaix, nom diví explícit que només el gran sacerdot pronunciava al Sant dels Sants el dia de Iom Kippur. La càbala pràctica li atribueix poder taumatúrgic."
+  - id: polix
+    original: "פּאָליש"
+    transliteracio: "pòlix"
+    traduccio: "vestíbul de la sinagoga"
+    nota: "Avantsala d'entrada de la sinagoga asquenazita, on s'aplegaven els pobres i els forasters. Segons el folklore, de nit hi resaven els morts."
+  - id: quitel
+    original: "קוויטל"
+    transliteracio: "quitel"
+    traduccio: "petició escrita"
+    nota: "Paperet on el hassid escriu el seu nom, el de la mare i la petició, i que lliura al rebe, sovint amb un donatiu (pidyon). El rebe hi intercedeix davant Déu."
+  - id: rabi
+    original: "רב"
+    transliteracio: "rabí"
+    traduccio: "rabí"
+    nota: "Mestre i autoritat en la llei jueva, ordenat per decidir qüestions halàquiques i presidir el tribunal. Es distingeix del rebe hassídic, guia carismàtic."
+  - id: rabinics
+    original: "רבניים"
+    transliteracio: "rabínics"
+    traduccio: "rabínics"
+    nota: "Relatius a la tradició dels rabins, és a dir, a l'exegesi i la legislació del Talmud i dels decisors posteriors, que regeixen la vida jueva normativa."
+  - id: rebe
+    original: "רבי"
+    transliteracio: "rebe"
+    traduccio: "rebe (mestre hassídic)"
+    nota: "Líder carismàtic d'una comunitat hassídica, considerat tsadik i intermediari entre els fidels i Déu. El càrrec sol ser hereditari i forma dinasties lligades a una localitat."
+  - id: reparar
+    original: "לתקן"
+    transliteracio: "reparar"
+    traduccio: "reparar (fer tikkun)"
+    nota: "Correspon a l'acció del tikkun: restaurar l'harmonia còsmica o purificar l'ànima de les culpes, segons la càbala luriana."
+  - id: retorn
+    original: "תשובה"
+    transliteracio: "retorn"
+    traduccio: "retorn, penitència (teixuvà)"
+    nota: "Traducció literal de teixuvà: el retorn a Déu per mitjà del penediment, la confessió i el canvi de conducta. Els Dies Temibles en són el moment privilegiat."
+  - id: sagrats
+    original: "ספרים קדושים"
+    transliteracio: "sagrats"
+    traduccio: "sagrats (llibres)"
+    nota: "Els llibres sagrats (sefarim) inclouen la Bíblia, el Talmud, els codis i les obres cabalístiques. Quan es fan malbé no es llencen, sinó que s'enterren en una guenizà."
+  - id: santa
+    original: "קדוש"
+    transliteracio: "santa"
+    traduccio: "santa"
+    nota: "Qualificatiu (kadoix, kedoixà) aplicat a allò separat per a Déu: la llengua santa (hebreu), la Terra Santa, la Torà o el Temple. La santedat suprema és la de Déu, «el Sant, beneït sigui»."
+  - id: santedat
+    original: "קדושה"
+    transliteracio: "santedat"
+    traduccio: "santedat (kedoixà)"
+    nota: "Qualitat d'allò consagrat a Déu i separat del profà, oposada en la càbala a la sitra akhra. Designa també la pregària de la Kedoixà, que reprodueix la lloança dels serafins."
+  - id: sefira
+    original: "ספירה"
+    transliteracio: "sefirà"
+    traduccio: "emanació divina"
+    nota: "Cadascuna de les deu emanacions o atributs a través dels quals l'Ein-Sof es manifesta i actua en el món, segons la càbala."
+  - id: sefirot
+    original: "ספירות"
+    transliteracio: "sefirot"
+    traduccio: "emanacions divines"
+    nota: "Les deu emanacions de la divinitat (de Kéter a Malkhut), disposades en l'anomenat arbre de la vida. La càbala hi veu l'estructura de l'acció divina i de l'ànima humana."
+  - id: sentencia
+    original: "גזר דין"
+    transliteracio: "sentència"
+    traduccio: "sentència (psak din)"
+    nota: "Decisió vinculant d'un tribunal rabínic, terrenal o celestial. Segons la tradició, una sentència celestial pot ser revocada per la penitència, la pregària i la caritat."
+  - id: sinagoga
+    original: "בית כנסת"
+    transliteracio: "sinagoga"
+    traduccio: "sinagoga (xul)"
+    nota: "Casa de reunió per a la pregària comunitària, la lectura de la Torà i l'estudi. En ídix rep el nom de xul, i a l'Europa oriental era el centre de la vida del xtetl."
+  - id: teixuva
+    original: "תשובה"
+    transliteracio: "teixuvà"
+    traduccio: "penitència, retorn"
+    nota: "El retorn a Déu per mitjà del penediment, la confessió i el canvi de conducta. Segons el Talmud, la teixuvà és anterior a la creació del món."
+  - id: tekia
+    original: "תקיעה"
+    transliteracio: "tekià"
+    traduccio: "toc llarg del xofar"
+    nota: "Toc sostingut i continu del xofar, que obre i tanca cada sèrie de tocs. Es combina amb el xevarim i la teruà."
+  - id: tnoim
+    original: "תנאים"
+    transliteracio: "tnóim"
+    traduccio: "esponsalicis, condicions"
+    nota: "Contracte de prometatge on les famílies fixen la data del casament, el dot i el kest. Se signa i se segella trencant un plat de terrissa."
+  - id: trenta-sis
+    original: "ל״ו צדיקים"
+    transliteracio: "trenta-sis"
+    traduccio: "els trenta-sis justos (lamed-vovnikes)"
+    nota: "Segons una tradició talmúdica, en cada generació hi ha trenta-sis justos ocults pels quals el món subsisteix. Ningú no en coneix la identitat, sovint ni ells mateixos."
+  - id: tribunal
+    original: "בית דין"
+    transliteracio: "tribunal"
+    traduccio: "tribunal (beit-din)"
+    nota: "Equivalent català del beit-din, el tribunal rabínic que jutja segons la llei jueva. La tradició concep també un tribunal celestial que jutja les ànimes."
+  - id: tserufim
+    original: "צירופים"
+    transliteracio: "tserufim"
+    traduccio: "combinacions de lletres"
+    nota: "Tècnica cabalística, associada sobretot a Abraham Abulàfia, de permutar les lletres dels noms divins com a via de meditació i d'accés al coneixement profètic."
+  - id: xammaix
+    original: "שמש"
+    transliteracio: "xammaix"
+    traduccio: "bidell de la sinagoga"
+    nota: "Servidor de la sinagoga o del tribunal, que en té cura, convoca a la pregària i fa d'agutzil del beit-din. El mot designa també l'espelma auxiliar de la menorà de Hanukkà."
+  - id: xehakol
+    original: "שהכל"
+    transliteracio: "xehakol"
+    traduccio: "«per la paraula del qual tot existeix»"
+    nota: "Benedicció genèrica que es diu abans de menjar o beure aliments que no tenen una benedicció específica, com l'aigua o l'aiguardent."
+  - id: xevarim
+    original: "שברים"
+    transliteracio: "xevarim"
+    traduccio: "tocs entretallats del xofar"
+    nota: "Toc del xofar format per tres notes mitjanes, interpretat com un gemec. Es combina amb la tekià i la teruà."
+  - id: xiddukh
+    original: "שידוך"
+    transliteracio: "xiddukh"
+    traduccio: "concertació matrimonial"
+    nota: "Acord matrimonial concertat per les famílies, sovint amb la mediació d'un xadkhn, segons criteris de llinatge, erudició i fortuna."
+  - id: xofars
+    original: "שופרות"
+    transliteracio: "xofars"
+    traduccio: "corns rituals"
+    nota: "Corns de moltó que es toquen a Roix ha-Xanà, al final de Iom Kippur i en cerimònies solemnes com l'excomunió. El seu so crida a la penitència."
+  - id: rep
+    original: "רב"
+    transliteracio: "rep"
+    traduccio: "rabí, senyor (tractament)"
+    nota: "Tractament de respecte adreçat als homes jueus piadosos i, sobretot, als rabins i als caps de la comunitat hassídica; equival a «senyor» o «mestre». En el teatre yiddish urbà marca també la distància social entre el patró ric i la resta de la comunitat."
+  - id: grossos
+    original: "גראשן"
+    transliteracio: "grossos"
+    traduccio: "grosz (moneda)"
+    nota: "Moneda menuda de plata, equivalent a una fracció del florí, d'ús corrent a Polònia i Galítsia. Les almoines i els preus de la comèdia es compten en grossos i florins, i el canvi dona la mesura de la misèria dels captaires."

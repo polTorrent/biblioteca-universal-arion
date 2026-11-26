@@ -2203,6 +2203,384 @@ REP AZRIEL.
 
 El Tribunal de Justícia ha escoltat totes dues parts i dicta aquesta sentència: Atès que no consta si, en el moment de l'encaixada de mans entre Nissen fill de Rivke i Sender fill de Henie, les seves mullers ja havien concebut; i atès que, segons la nostra santa Torà, no té cap validesa un acord sobre una cosa que encara no ha estat creada, no podem establir que Sender estigués obligat a complir l'encaixada de mans. Però, com que als palaus celestials l'encaixada de mans va ser acceptada, i en el cor del fill de Nissen fill de Rivke hi fou plantat el pensament que la filla de Sender fill de Henie era la seva predestinada; i com que, per la conducta posterior de Sender, s'abateren grans desgràcies sobre Nissen fill de Rivke i el seu fill —el Tribunal de Justícia decreta que Sender doni als pobres la meitat dels seus béns, i que tota la vida guardi el iortsait i reciti el kadix per Nissen fill de Rivke i pel seu fill, com si fossin fills seus. ‹Pausa.› El Tribunal de Justícia prega al mort pur Nissen fill de Rivke que perdoni Sender amb perdó complet. I encara li prega que, per decret patern, ordeni al seu fill que abandoni el cos de la donzella Leah filla de Khane, perquè no s'assequi una branca de l'arbre fecund del poble d'Israel. I per això el Totpoderós mostrarà la seva gran gràcia a Nissen fill de Rivke i al seu fill errant.
 
+TOTS.
+
+Amén! ‹Pausa.›
+
+REP AZRIEL.
+
+Ànima pura de Nissen, fill de Rivke: has sentit la nostra sentència? L'acceptes? ‹Una pausa terrible.› Sender, fill de Henye! Has sentit la nostra sentència? L'acceptes?
+
+SENDER.
+
+Sí. L'accepto.
+
+REP AZRIEL.
+
+Ànima pura de Nissen, fill de Rivke: el DIN-torà[T] entre tu i Sender, fill de Henye, ha arribat a la fi. Ara has de tornar al teu repòs. I decretem que, pel camí, no facis mal a cap persona ni a cap ésser vivent. ‹Pausa.› Mikhl! Fes treure la mekhitsà[T] i fes portar aigua. ‹Mikhl fa entrar dos homes, que despengen la cortina. Amb el bastó, Rep Azriel traça un cercle al mateix lloc d'abans, però ara de dreta a esquerra. Porten una palangana i un gerro. Tots es renten les mans.› Sender? Ja han arribat els consogres?
+
+SENDER.
+
+Encara no se'ls sent arribar.
+
+REP AZRIEL.
+
+Envia'ls un altre genet a l'encontre. Que facin córrer els cavalls tant com puguin. Fes preparar la khupà[T] i els músics. Fes vestir la núvia amb el vestit de noces, perquè, així que el dibuk surti, la puguin dur sota la khupà. Allò que s'ha de fer, que es faci i s'acabi! ‹Sender surt. Rep Azriel es treu el mantell de pregària i les filactèries, i ho plega tot.›
+
+R. XIMXON
+
+‹En veu baixa, als jutges.›
+
+Heu entès que el mort no ha perdonat el tribunal?
+
+PRIMER I SEGON JUTGES
+
+‹En veu baixa, esglaiats.›
+
+Ho hem entès.
+
+R. XIMXON
+
+Heu entès que el mort no ha acceptat la sentència?
+
+PRIMER I SEGON JUTGES
+
+Ho hem entès.
+
+R. XIMXON
+
+Heu notat que, a les paraules de R. Azrielke, no ha respost amén?
+
+PRIMER I SEGON JUTGES
+
+Ho hem notat.
+
+R. XIMXON
+
+És molt mal senyal!
+
+PRIMER I SEGON JUTGES
+
+És molt mal senyal!
+
+R. XIMXON
+
+Mireu com està de trasbalsat, R. Azriel. Li tremolen les mans. ‹Pausa.› Nosaltres ja hem fet la nostra part; ens en podem anar... ‹Els jutges surten en silenci, sense que ningú se n'adoni. R. Ximxon també es disposa a sortir.›
+
+R. AZRIEL
+
+Rabí, quedeu-vos aquí fins que el dibuk[T] surti, i oficiareu el casament. ‹R. Ximxon sospira i, amb el cap cot, s'asseu en un racó. Una pausa amenaçadora.› Senyor del món! Amagats i meravellosos són els teus camins. Però el camí per on jo vaig, ben cert que és il·luminat per la resplendor de la flama de la teva santa voluntat. I no me n'apartaré ni a dreta ni a esquerra... ‹Alça el cap.› Mikhoel. Ho tens tot a punt?
+
+MIKHL.
+
+Sí, rebe.
+
+REP AZRIEL.
+
+Fes entrar la donzella. ‹Sender i Frade fan entrar Lea, vestida de núvia, amb un mantell negre sobre les espatlles. La fan seure al sofà. Rep Xemxon s'asseu al costat de Rep Azriel.› Dibuk[T]! En nom del mara de-atra[T] que seu aquí, en nom d'una santa comunitat de jueus, en nom del gran Sanedrí[T] de Jerusalem, jo, Azriel fill d'Hadassà, et conjuro per darrera vegada: abandona el cos de la donzella, Lea filla de Hanna!
+
+LEA.
+
+(El dibuk).
+
+‹Decidida.›
+
+No sortiré!
+
+REP AZRIEL.
+
+Mikhl, crida gent i porta kítels[T], xofars[T] i espelmes negres. ‹Mikhl surt i torna amb quinze homes; entre ells, el missatger. Porten kítels, xofars i espelmes.› Traieu els llibres sagrats[T]! ‹Mikhl treu set rotlles de la Torà[T] i els reparteix entre set homes.›. ‹Reparteix set xofars.› Esperit obstinat! Ja que no et sotmets a la nostra ordre, et lliuro al poder dels esperits superiors: que siguin ells qui t'arrenquin per la força. Toqueu la tekià[T]! ‹Toquen la tekià.›.
+
+LEA.
+
+(El dibuk).
+
+‹Fa una estrebada, es debat, crida.›
+
+Deixeu-me! No m'estireu! No vull! No puc sortir!
+
+R. AZRIEL
+
+Ja que els esperits superiors no et poden vèncer, et lliuro a la potestat dels esperits mitjans, ni bons ni dolents, perquè t'arrenquin amb la seva crueltat. Toqueu xevarim[T]. (Toquen xevarim.)
+
+LEA
+
+(Dibuk.)
+
+(Sense forces.)
+
+Ai de mi! Totes les forces del món s'han alçat contra mi. M'estiren els esperits més terribles, que no coneixen la pietat. Contra mi s'alcen grans savis i justos, i entre ells l'ànima del meu pare, i em decreten que surti. No. Mentre em quedi dins una sola espurna de força, lluitaré i no sortiré.
+
+R. AZRIEL
+
+(Per a si.)
+
+No hi ha dubte: algú de poderós l'ajuda. (Pausa.) Mikhael! Que posin els llibres sagrats a l'arca santa. (Els hi posen.) Cobreix l'arca santa amb un parókhet[T] negre. (Mikhael la cobreix.) Encén les espelmes negres. (Les encenen.) Que tothom es vesteixi el quitel[T] blanc. (Tots, i també R. Azriel i R. Ximxon, es vesteixen quitels blancs. R. Azriel s'aixeca i alça la mà. Amb veu forta i terrible.) Alça't, Déu! Que s'escampin els teus enemics i fugin del teu davant! Com s'escampa el fum, que s'escampin ells... Esperit pecador i rebel! Amb la força del Déu totpoderós i amb l'autoritat de la santa Torà, jo, Azriel ben Hadassa, trenco tots els fils que et lliguen al món dels vius i al cos i a l'ànima de la donzella Lea bat Khanà...
+
+LEÀ
+
+(*Dibuk.*)
+
+(*Fa un crit.*)
+
+Ai de mi!
+
+REP AZRIEL
+
+I jo t'excomunico i et separo de la comunitat d'Israel!! Teruà[T]!!!
+
+EL MISSATGER
+
+L'última espurna s'ha fos amb la flama.
+
+LEÀ
+
+(*Dibuk.*)
+
+(*Sense forces.*)
+
+Ja no puc lluitar més... (*Comencen a tocar la teruà.*)
+
+REP AZRIEL
+
+(*Fa aturar de seguida els xofars[T]. A Leà.*)
+
+Et sotmets?
+
+LEÀ
+
+(*Dibuk.*)
+
+(*Amb una veu morta.*)
+
+Em sotmeto...
+
+REP AZRIEL
+
+Promets que abandonaràs de bon grat el cos de la donzella Leà, filla de Hannà, i que no hi tornaràs mai més?
+
+LEÀ
+
+(*Dibuk.*)
+
+(*Com si cremés.*)
+
+Ho prometo.
+
+REP AZRIEL
+
+Amb el mateix poder i la mateixa autoritat amb què t'he excomunicat, t'aixeco ara l'herem[T]. (*A Mikhael.*) Apaga les espelmes i traieu la cortina negra de l'arca[T]. (*Mikhael ho fa.*) Desa els xofars. (*Mikhael els recull.*) I que els homes convocats es treguin els kítels[T] i surtin. (*Els catorze homes es treuen els kítels i surten amb el missatger i amb Mikhael. Rep Azriel alça les mans enlaire.*) Senyor del món! Déu de misericòrdia i de clemència! Mira el gran dolor d'aquesta ànima errant i turmentada, que ha caigut per pecats i errors d'altri. Aparta la mirada de les seves faltes, i que pugin fins a Tu com un encens les seves bones obres d'abans, el seu gran dolor i el mèrit dels seus pares. Senyor del món, aparta del seu camí tots els àngels destructors i prepara-li un repòs etern als teus palaus. Amén!
+
+TOTS.
+
+Amén!
+
+LEAH.
+
+(Dibuk.)
+
+‹Té una forta esgarrifança.›
+
+Digues el kaddix[T] per mi. El temps fixat s'acaba!
+
+REP AZRIEL.
+
+Sender! Digues el primer kaddix.
+
+SENDER.
+
+Itgaddal veitkaddaix xemeh rabbà. Be'alma di verà khirutteh...[^1] ‹El rellotge toca les dotze.›
+
+LEAH.
+
+(Dibuk.)
+
+‹Fa un bot, esglaiada.›
+
+A-aiii!!! ‹Cau al sofà com si es desmaiés.›
+
+REP AZRIEL.
+
+Porteu la núvia sota la khupà[T]! ‹Entra corrent en Mikhl.›
+
+MIKHL.
+
+‹Molt trasbalsat.›
+
+Ara mateix ha tornat l'últim genet. Diu que als consogres se'ls ha trencat una roda i venen a peu. Però ja són a prop, dalt del turó, ja es veuen des d'aquí!
+
+REP AZRIEL.
+
+‹Molt sorprès.›
+
+Allò que havia de ser, que sigui! ‹A Sender.› Les velles es quedaran aquí amb la núvia, i tots nosaltres sortirem a rebre el nuvi. ‹Amb el bastó traça un cercle al voltant de Leah, d'esquerra a dreta. Es treu el kitl[T], el penja vora la porta i surt amb el bastó a la mà; el segueixen Sender i Mikhl. Llarga pausa.›
+
+LEAH.
+
+‹Es desperta. Amb una veu molt feble.›
+
+Qui hi ha amb mi? Sou vós, àvieta? Àvia? Em sento tan feixuga... Ajudeu-me... Bressoleu-me...
+
+[^1]: Inici del kaddix, pregària en arameu: «Magnificat i santificat sigui el seu gran Nom en el món que ell creà segons la seva voluntat...». Aquí el recita el pare per l'ànima del difunt, a petició del dibuk.
+
+FRADE.
+
+‹L'acaricia.›
+
+Que no et pesi, filleta. Que pesi al tàtar, al gat negre, i que el teu coret se senti lleuger com una plometa, com un alenet, com un floquet de neu blanca. Que els angelets sants voleiïn al teu voltant amb les aletes. ‹Se sent la música dels klezmorim, com quan es porta la núvia a la jupà.›
+
+LEA.
+
+‹Esglaiada, agafa la Frade per la mà.›
+
+Ho sentiu? Van a ballar al voltant de la santa tomba, a alegrar els nuvis morts!
+
+FRADE.
+
+No tremolis, filleta, no tinguis por. Al teu voltant hi ha una gran guàrdia, una guàrdia poderosa. Seixanta valents amb les espases nues et guarden d'un mal encontre, i els sants patriarques i les santes matriarques et guarden del mal d'ull. ‹A poc a poc passa a un cant escandit.›
+
+Aviat et duran sota la jupà,
+en bona hora, en hora de bona estrella...
+La teva mare, la justa, surt del paradís,
+del paradís surt,
+d'or i de plata guarnida.
+Dos angelets li surten a l'encontre,
+a l'encontre surten.
+La prenen per les mans,
+l'un a la dreta i l'altre a l'esquerra:
+«Hanna meva, Hanna bella,
+per què t'has guarnit d'or i plata, tan bella?»
+I la Hanna així els respon:
+«Com no m'he de guarnir? La festa és gran per a mi!
+La meva filla única, la meva corona de llum,
+va cap a la jupà amb bona fortuna!»
+—«Hanna meva, Hanna bella!
+Per què duus a la cara dolor i tristesa?»
+I la Hanna així els respon:
+«Com no m'he de doldre? La festa em fa tant de mal!
+La meva filla, a la jupà, la duu gent estranya,
+i jo, de dol, m'he de quedar en un racó...»
+Ja duen la núvia cap a la jupà,
+i li surten a l'encontre joves i vells.
+Arriba el profeta Elies i pren la gran copa a la mà...
+i fa una benedicció sobre el país sencer...
+
+Amén i amén... ‹S'adorm. Llarga pausa.›
+
+LEA.
+
+‹Amb els ulls closos. Deixa anar un sospir feixuc i obre els ulls.›
+
+Qui sospira aquí, tan fondo?
+
+LA VEU DE KHANAN.
+
+Jo.
+
+LEA.
+
+Sento la teva veu, però no et veig.
+
+LA VEU DE KHANAN.
+
+Un cercle de conjur em separa de tu...
+
+LEA.
+
+La teva veu m'és dolça com el plor d'un violí en una nit callada... Digues-me, qui ets?
+
+LA VEU DE KHANAN.
+
+Ho he oblidat... Només a través dels teus pensaments puc recordar qui soc...
+
+LEA.
+
+Ara me'n recordo... El meu cor se sentia atret per una estrella lluminosa... En nits callades vessava llàgrimes dolces, i en somnis veia sempre una figura... Eres tu?
+
+LA VEU DE KHANAN.
+
+Jo...
+
+LEA.
+
+Sí, me'n recordo... Tenies uns cabells suaus, com amarats de plor, i uns ulls tristos i dolços... Tenies uns dits llargs i prims... Dia i nit només pensava en tu... ‹Pausa. Trista.› Però tu te'n vas anar lluny de mi, i la meva llum es va apagar, i la meva ànima es va marcir. I era com una vídua desolada quan se'm va acostar un home desconegut... Després vas tornar, i al meu cor va florir una vida feta de mort i una alegria feta de tristesa... Per què m'has tornat a abandonar?
+
+VEU DE HANAN.
+
+He trencat totes les barreres, he passat per damunt de la mort, he desfet totes les lleis dels temps i de les generacions. He lluitat amb els forts, amb els poderosos, amb els despietats. I quan se'm va esgotar l'última espurna de força, vaig abandonar el teu cos per tornar a la teva ànima.
+
+LEA.
+
+‹Tendrament.›
+
+Torna amb mi, nuvi meu, marit meu... Et duré mort dins el cor, i en els somnis de la nit bressolarem junts els fillets que no hem tingut. ‹Plora.› Els cosirem camisetes, els cantarem cançonetes. ‹Canta plorant.›
+Non, non, non, petits fillets,
+sense bres ni bolquerets,
+morts que mai no han nascut,
+que abans d'hora s'han perdut...
+
+‹De fora arriba una marxa nupcial que s'acosta. Lea s'estremeix.›
+
+Em porten a la khupà amb un estrany! Vine amb mi, nuvi meu!
+
+VEU DE HANAN.
+
+He abandonat el teu cos i vinc a la teva ànima. ‹Apareix a la paret, vestit de blanc.›
+
+LEA.
+
+‹Joiosa.›
+
+La barrera del cercle s'ha trencat! Et veig, nuvi meu! Vine amb mi!
+
+HANAN.
+
+‹Com un ressò.›
+
+Vine amb mi!
+
+LEA.
+
+‹S'alça, joiosa.›
+
+Vinc cap a tu.
+
+HANAN.
+
+‹Com un ressò.›
+
+Vinc cap a tu.
+
+VEUS.
+
+‹Darrere l'escena.›
+
+Porteu la núvia a la khupà! ‹Una marxa nupcial. Lea deixa sobre el sofà el mantell negre i, tota de blanc, al so de la marxa va cap a Hanan, es posa al seu lloc i és com si es fongués amb ell. Entra Azriel amb el bastó a la mà i, darrere seu, el Missatger. S'aturen vora la porta. A la porta, Sender, Frade i tots els altres.›
+
+LEA.
+
+‹Amb una veu com de molt lluny.›
+
+Una gran llum s'escampa tot al voltant... Estic unida a tu per sempre, el meu predestinat... Junts ens enlairem, més amunt, més amunt, més amunt... ‹Es va fent cada cop més fosc.›
+
+REP AZRIEL.
+
+‹Abaixant el cap.›
+
+Massa tard.
+
+EL MISSATGER.
+
+Beneït sigui el Jutge de veritat. ‹Es fa del tot fosc. De molt lluny s'escolta, molt fluix: ›
+Per què, per què
+l'ànima davalla
+del cim més alt
+al fons més pregon?
+— La caiguda porta
+en si l'ascens...
+
+(Teló.)
+
 ---
 
 *Traducció de domini públic.*

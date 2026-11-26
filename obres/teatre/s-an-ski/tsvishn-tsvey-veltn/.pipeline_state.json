@@ -7,7 +7,7 @@
   },
   "timestamps": {
     "inici": "2026-11-26T00:04:07.739492",
-    "ultima_activitat": "2026-11-26T04:22:34.752978"
+    "ultima_activitat": "2026-11-26T08:50:40.971979"
   },
   "fase_actual": "anotacio",
   "fases_completades": [
@@ -15,7 +15,8 @@
     "glossari",
     "chunking",
     "traduccio",
-    "fusio"
+    "fusio",
+    "anotacio"
   ],
   "chunks": {
     "total": 76,
@@ -86,9 +87,18 @@
       "chunk_64",
       "chunk_65",
       "chunk_66",
-      "chunk_67"
+      "chunk_67",
+      "chunk_68",
+      "chunk_69",
+      "chunk_70",
+      "chunk_71",
+      "chunk_72",
+      "chunk_73",
+      "chunk_74",
+      "chunk_75",
+      "chunk_76"
     ],
-    "en_curs": "chunk_76",
+    "en_curs": null,
     "pendents": [],
     "empremtes": [
       "318b1a4264f1",
@@ -171,7 +181,7 @@
   },
   "metriques": {
     "qualitat_mitjana": 8.06,
-    "temps_total_min": 81.18
+    "temps_total_min": 5.31
   },
   "errors": [
     "[00:37:57] Error chunk 18: Claude CLI ha fallat (exit code 1): {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"da0f1288-8fbb-4a85-9996-b447c72525f0\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\",\"fallback_credit\":null},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subagent_stats\":{\"spawned\":0,\"requested\":{\"background\":0,\"foreground\":0,\"unset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subtype\":\"success\",\"api_error_status\":429,\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your session limit · resets 3am (Europe/Madrid)\",\"type\":\"result\",\"duration_ms\":465,\"uuid\":\"7b94713f-ab28-446d-9871-326807317f3e\",\"queued_turn_count\":0,\"result_index\":0}\n",
