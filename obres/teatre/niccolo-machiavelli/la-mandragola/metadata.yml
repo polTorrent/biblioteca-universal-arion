@@ -1,0 +1,35 @@
+obra:
+  titol: "La mandragola — La mandràgora"
+  titol_original: "La mandragola"
+  autor: Niccolò Machiavelli
+  autor_original: Niccolò Machiavelli
+  traductor: Biblioteca Arion
+  any_original: 1518
+  any_traduccio: 2026
+  llengua_original: italià
+  categoria: teatre
+  genere: teatre
+  descripcio: >
+    Comèdia en cinc actes, en prosa i amb cançons, escrita cap al 1518 i estrenada
+    a Florència el 1526. Callimaco, florentí tornat de París, s'ha encès d'amor per
+    Lucrezia, dona honestíssima del doctor Nicia, que es desviu per tenir un fill.
+    Amb l'ajut del paràsit Ligurio i del frare Timoteo, Callimaco es fa passar per
+    metge i convenç el marit que l'única manera que la dona concebi és beure una
+    poció de mandràgora: com que el bevedor mor, caldrà que Lucrezia passi una nit
+    amb un altre home, que serà, és clar, Callimaco disfressat. La comèdia és una
+    màquina perfecta de simulació: el frare ven benediccions, el marit creu saber-ho
+    tot, la dona acaba manant, i tothom queda content. Machiavelli hi porta al teatre
+    la mateixa mirada freda i lúcida dels seus tractats polítics, i en treu una de
+    les obres fundacionals del teatre còmic europeu.
+  simbol_portada: "a glass phial with a mandrake root beside it on a wooden table"
+  font_original: "https://it.wikisource.org/wiki/La_mandragola"
+seccions: 5
+estadistiques:
+  paraules_original: 13230
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  qualitat: 0
+  data_revisio: "2026-11-26"
