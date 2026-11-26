@@ -9,13 +9,11 @@
     "inici": "2026-11-26T15:02:31.418582",
     "ultima_activitat": "2026-11-26T15:37:14.023792"
   },
-  "fase_actual": "anotacio",
+  "fase_actual": "traduccio",
   "fases_completades": [
     "investigacio",
     "glossari",
-    "chunking",
-    "traduccio",
-    "fusio"
+    "chunking"
   ],
   "chunks": {
     "total": 17,
@@ -32,8 +30,15 @@
       "chunk_10",
       "chunk_11"
     ],
-    "en_curs": "chunk_17",
-    "pendents": [],
+    "en_curs": null,
+    "pendents": [
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17"
+    ],
     "empremtes": [
       "77f070cdb4a6",
       "489ef27a7308",
