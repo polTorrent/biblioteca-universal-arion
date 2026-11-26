@@ -1,0 +1,45 @@
+obra:
+  titol: 'Kateryna'
+  titol_original: 'Катерына'
+  autor: 'Taras Xevtxenko'
+  autor_original: 'Тарас Григорович Шевченко (Taras Xevtxenko)'
+  traductor: 'Biblioteca Arion'
+  any_original: 1840
+  any_traduccio: 2026
+  llengua_original: 'ucraïnès'
+  categoria: poesia
+  genere: poesia
+  descripcio: >
+    Poema narratiu romàntic de Taras Xevtxenko, escrit el 1838-1839 i publicat
+    al primer Kobzar (Sant Petersburg, 1840) amb dedicatòria a Vassili Jukovski.
+    Kateryna, una jove camperola ucraïnesa, s'enamora d'un oficial rus de pas i
+    queda embarassada; quan ell marxa a la guerra i no torna, és rebutjada pel
+    pare, humiliada pel poble i acaba vagant pels camins amb el fill. Xevtxenko
+    hi fondeia el motiu del «Moskal» seductor amb la denúncia de l'opressió
+    social i nacional, en versos de metre popular, estrofes curtes i tornades
+    de cançó que han esdevingut proverbials a Ucraïna.
+  font_original: 'https://uk.wikisource.org/wiki/Кобзарь_(1840)/Катерына'
+  font: 'Wikisource en ucraïnès, edició príncep del Kobzar (Sant Petersburg, 1840)'
+  nota_edicio: >
+    Text segons l'edició príncep de 1840 transcrita a Wikisource, que reprodueix
+    la grafia «iaritxka» (ярижка) de la impremta: ы, ъ i ѣ finals, alternança
+    и/і segons l'etimologia. S'ha conservat l'ortografia de l'original; la
+    traducció no la imita sinó que en restitueix la pronúncia i el ritme. Els
+    numerals romans I-V són els de l'original. L'obra consta de cinc parts i
+    un epíleg en vers.
+seccions: 5
+estadistiques:
+  paraules_original: 3115
+  paraules_traduccio: 2626
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: incomplet
+  qualitat: 7.0
+  data_revisio: null
+  pagerank: null
+  nota: >
+    Traducció 11/17 chunks (qualitat mitjana 7,0/10). Interrompuda pel límit de
+    sessió de la subscripció Claude (reset a les 18:00); la resta es reprendrà
+    sola. Falten glossari, notes, introducció i portada, que genera la fase
+    d'anotació.

@@ -1,0 +1,271 @@
+{
+  "traduccions": {
+    "доля (ed. 1840: доля)": {
+      "original": "доля (ed. 1840: доля)",
+      "traduccio": "sort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "серце / серденько (ed. 1840: серце, серденько)": {
+      "original": "серце / серденько (ed. 1840: серце, серденько)",
+      "traduccio": "cor / coret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "горе / лихо / лишенько (ed. 1840: горе, лыхо, лышенько)": {
+      "original": "горе / лихо / лишенько (ed. 1840: горе, лыхо, лышенько)",
+      "traduccio": "dissort / desgràcia / ai, desgraciada!",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чужі люди (ed. 1840: чужи люды)": {
+      "original": "чужі люди (ed. 1840: чужи люды)",
+      "traduccio": "gent estranya",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "москаль / москалик (ed. 1840: москаль, москалыкъ)": {
+      "original": "москаль / москалик (ed. 1840: Москаль, Москалыкъ)",
+      "traduccio": "moscovita / moscovitet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "московка (ed. 1840: московка)": {
+      "original": "Московка (ed. 1840: Московка)",
+      "traduccio": "moscovita (dona), esposa d'un moscovita",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "похід (ed. 1840: походъ)": {
+      "original": "похід (ed. 1840: походъ)",
+      "traduccio": "campanya (militar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "муштра / муштрувати (ed. 1840: муштръ, муштруе)": {
+      "original": "муштра / муштрувати (ed. 1840: муштръ, муштруе)",
+      "traduccio": "instrucció militar / instruir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "світ божии (ed. 1840: свитъ божыи)": {
+      "original": "світ Божий (ed. 1840: свитъ Божый)",
+      "traduccio": "el món de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "покрити косу / покритка (ed. 1840: накрылы, коса покрыта)": {
+      "original": "покрити косу / покритка (ed. 1840: накрылы, коса покрыта)",
+      "traduccio": "cobrir-li la trena / noia coberta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "бодаи (ed. 1840: бодаи)": {
+      "original": "бодай (ed. 1840: бодай)",
+      "traduccio": "tant de bo / així",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "злидні (ed. 1840: злыдни)": {
+      "original": "злидні (ed. 1840: злыдни)",
+      "traduccio": "la misèria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чорнобриві / чорнобривии / чорнобрива (ed. 1840: чорнобрыви, чорнобрывыи)": {
+      "original": "чорнобриві / чорнобривий / чорнобрива (ed. 1840: чорнобрыви, чорнобрывый)",
+      "traduccio": "noies de celles negres / (el) de celles negres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "кохатися (ed. 1840: кохаитеся)": {
+      "original": "кохатися (ed. 1840: кохайтеся)",
+      "traduccio": "estimar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "жартувати (ed. 1840: жартуючы, жартуе)": {
+      "original": "жартувати (ed. 1840: жартуючы, жартуе)",
+      "traduccio": "jugar / fer broma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "слава (ed. 1840: слава)": {
+      "original": "слава (ed. 1840: слава)",
+      "traduccio": "fama, renom",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ледащо (ed. 1840: ледащо)": {
+      "original": "ледащо (ed. 1840: ледащо)",
+      "traduccio": "perduda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "вулиця (ed. 1840: улыця)": {
+      "original": "вулиця (ed. 1840: улыця)",
+      "traduccio": "el carrer / la colla del carrer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "криниця (ed. 1840: крыныця)": {
+      "original": "криниця (ed. 1840: крыныця)",
+      "traduccio": "pou",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "калина (ed. 1840: калына)": {
+      "original": "калина (ed. 1840: калына)",
+      "traduccio": "viorn (aliguer)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "хустина / хустиночка (ed. 1840: хустынотця)": {
+      "original": "хустина / хустиночка (ed. 1840: хустынотця)",
+      "traduccio": "mocador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "запічок / піч (ed. 1840: запичокъ)": {
+      "original": "запічок / піч (ed. 1840: запичокъ)",
+      "traduccio": "racó de l'estufa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "кватирка (ed. 1840: кватырка)": {
+      "original": "кватирка (ed. 1840: кватырка)",
+      "traduccio": "finestró",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "садок / вишник (ed. 1840: садокъ, садочокъ, вышныкъ)": {
+      "original": "садок / вишник (ed. 1840: садокъ, садочокъ, вышныкъ)",
+      "traduccio": "hortet / guinderar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "черешні / вишні (ed. 1840: черешни, вышни)": {
+      "original": "черешні / вишні (ed. 1840: черешни, вышни)",
+      "traduccio": "cirerers / guinders",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "вороги / вороженьки (ed. 1840: ворогы, вороженькы)": {
+      "original": "вороги / вороженьки (ed. 1840: ворогы, вороженькы)",
+      "traduccio": "enemics / malvolents",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "цокотухи (ed. 1840: цокотухы)": {
+      "original": "цокотухи (ed. 1840: цокотухы)",
+      "traduccio": "xerraires",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "сирота (ed. 1840: сырота)": {
+      "original": "сирота (ed. 1840: сырота)",
+      "traduccio": "orfe",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ненька (ed. 1840: ненька)": {
+      "original": "ненька (ed. 1840: ненька)",
+      "traduccio": "mareta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "кобзар (ed. 1840: кобзарь)": {
+      "original": "кобзар (ed. 1840: Кобзарь)",
+      "traduccio": "kobzar (cantor de kobza)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Taras Hrihórovitx Xevtxenko (ucr. Тарас Григорович Шевченко) (9 de març de 1814 (25 de febrer segons el calendari julià) - 10 de març de 1861), Morintsi, governació de Kíiv, Imperi Rus (actual província de Txerkassi, Ucraïna). Va néixer serf en una família camperola i va quedar orfe de jove. Com a criat del seu amo, el terratinent Pàvel Engelhardt, va arribar a Sant Petersburg, on artistes com Karl Briul·lov i Ivan Soixenko, i el poeta Vassili Jukovski, van comprar-ne la llibertat el 1838. Va estudiar a l'Acadèmia Imperial de les Arts. El 1840 va publicar el 'Kobzar'. El 1847 el van detenir per la seva relació amb la Germandat de Sants Ciril i Metodi i per poemes satírics contra el tsar. Va ser deportat com a soldat ras a la regió d'Orenburg, amb la prohibició expressa d'escriure i de pintar. Va ser alliberat el 1857 i va morir a Sant Petersburg poc abans de l'emancipació dels serfs. Va ser enterrat a Kàniv, a la vora del Dniéper.",
+    "context_historic": "Imperi Rus sota Nicolau I: servitud generalitzada, censura severa i política centralitzadora respecte dels territoris ucraïnesos, l'antic Hetmanat cosac abolit al segle XVIII. Era el moment del Romanticisme europeu i del despertar nacional eslau, amb un fort interès per la poesia popular i la història cosaca. La llengua ucraïnesa era considerada oficialment un 'dialecte petitrús' i tenia un ús literari limitat. Les obres de Kotliarevski i Kvitka-Osnovianenko n'havien iniciat la literatura moderna, i Xevtxenko la va consolidar.",
+    "context_obra": "Катерина (Kateryna); en l'ortografia de l'edició del 1840: Катерына. Porta la dedicatòria 'В. А. Жуковскому. На память 22 апреля 1838' ('A V. A. Jukovski. En record del 22 d'abril de 1838'). (1838, Sant Petersburg (probablement entre la primavera i finals d'any). Primera publicació al 'Kobzar' (Sant Petersburg, 1840).) - Poema narratiu romàntic (poema-balada) en vers, de caràcter sentimental i social. És el primer poema llarg de Xevtxenko. La dedicatòria a Jukovski recorda el 22 d'abril de 1838, data en què va obtenir la carta de manumissió. Aquell dia es va formalitzar la compra de la seva llibertat per 2.500 rubles, recaptats amb la rifa d'un retrat de Jukovski pintat per Briul·lov. El tema de la noia seduïda i abandonada per un militar era freqüent en el folklore i en la literatura sentimental de l'època (cf. 'Marussia' de Kvitka). Xevtxenko el converteix en una denúncia social i nacional. El mateix autor en va pintar un quadre a l'oli, 'Kateryna' (1842).",
+    "influencies": [
+      "Poesia popular ucraïnesa: cançons líriques, balades i dumes èpiques",
+      "Ivan Kotliarevski (Eneida)",
+      "Hrihori Kvitka-Osnovianenko (novel·la sentimental 'Marussia')",
+      "Vassili Jukovski i la balada romàntica",
+      "Aleksandr Puixkin",
+      "Adam Mickiewicz i el romanticisme polonès",
+      "Lord Byron i el romanticisme europeu",
+      "La Bíblia, especialment els Salms i els profetes",
+      "Historiografia cosaca, com la 'Història dels Rus' (Istoriia Rusov)"
+    ],
+    "temes_principals": [
+      "La seducció i l'abandonament d'una noia del poble per un oficial rus ('moskal')",
+      "La deshonra social, l'ostracisme i la crueltat de la comunitat i de la família",
+      "La maternitat i el destí del fill il·legítim (Ivàs), que acaba de guia d'un kobzar cec",
+      "La dimensió nacional: la relació desigual entre Ucraïna i Rússia, sovint llegida com una al·legoria",
+      "La compassió pels humiliats i la crítica moral de la hipocresia",
+      "La desesperació i el suïcidi"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Kateryna, la protagonista, noia camperola ucraïnesa",
+    "[H] Personatge històric: Ivan (Ivàs), el fill de Kateryna",
+    "[H] Personatge històric: L'oficial rus ('moskal'), seductor de Kateryna, sense nom",
+    "[H] Personatge històric: Els pares de Kateryna",
+    "[H] Personatge històric: El kobzar cec, músic ambulant a qui serveix Ivàs",
+    "[H] Personatge històric: Vassili Andréievitx Jukovski (1783-1852), poeta rus i destinatari de la dedicatòria",
+    "[H] Personatge històric: Déu i la Mare de Déu, invocats en les apòstrofes religioses",
+    "[C] Referència cultural: Dedicatòria i data del 22 d'abril de 1838: l'alliberament de Xevtxenko de la servitud gràcies a la rifa del retrat de Jukovski pintat per Briul·lov",
+    "[C] Referència cultural: 'Moskal': en l'ucraïnès de l'època designava alhora el soldat de l'exèrcit imperial rus i el rus en general. És una ambigüitat clau per a la traducció i requereix nota",
+    "[C] Referència cultural: 'Moskovsxina' (Московщина): Moscòvia o Rússia, vista com a terra estrangera",
+    "[C] Referència cultural: El reclutament militar a l'Imperi Rus i les tropes estacionades a Ucraïna",
+    "[C] Referència cultural: La figura del kobzar o lirnik, cantor cec itinerant de dumes i salms, sovint acompanyat d'un noi guia (povodir)",
+    "[C] Referència cultural: Les normes morals de la comunitat camperola: la deshonra de la 'pokrytka', la noia mare soltera obligada a cobrir-se el cap",
+    "[C] Referència cultural: El paisatge simbòlic ucraïnès: l'estepa, els kurhans (túmuls), el salze, el roure i el gorg on s'ofega la noia, motiu folklòric",
+    "[C] Referència cultural: El 'khutir' (masia o llogaret aïllat) i la vida rural ucraïnesa",
+    "[C] Referència cultural: Els txumaks (traginers que transportaven sal i peix), si apareixen al text",
+    "[C] Referència cultural: El 'Kobzar' (1840), recull on es va publicar el poema, i el paper del seu mecenes Ievhen Hrebinka",
+    "[C] Referència cultural: Ortografia de l'edició del 1840: grafia de base russa (tipus 'iarijka'), en què 'ы' representa la 'и' ucraïnesa i 'и' la 'і'. La mostra la reprodueix, i convé explicar-ho en nota sobre el text original",
+    "[T] Terme tècnic: Москаль (moskal) – soldat rus / rus",
+    "[T] Terme tècnic: Чорнобрива (txornobriva) – 'la de celles negres', epítet popular de la noia bonica",
+    "[T] Terme tècnic: Покритка (pokritka) – noia deshonrada, mare soltera",
+    "[T] Terme tècnic: Кобзар (kobzar) – cantor popular cec que toca la kobza o la bandura; també és el títol del recull",
+    "[T] Terme tècnic: Кобза / бандура – instruments de corda tradicionals",
+    "[T] Terme tècnic: Дума (duma) – cant èpic popular ucraïnès",
+    "[T] Terme tècnic: Хутір (khutir) – masia o llogaret",
+    "[T] Terme tècnic: Поводир (povodir) – noi que guia un cec",
+    "[T] Terme tècnic: Ледащо (ledaixtxo) – 'mala peça, perduda', insult moral",
+    "[T] Terme tècnic: Poema (поема) – en la tradició eslava, narració llarga en vers",
+    "[T] Terme tècnic: Tetràmetre trocaic i vers 'kolomiika', mètrica d'arrel popular"
+  ]
+}
