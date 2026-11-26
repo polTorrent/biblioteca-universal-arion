@@ -258,6 +258,76 @@
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
+    },
+    "procesos": {
+      "original": "procesos",
+      "traduccio": "processos (judicials)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lazo": {
+      "original": "lazo",
+      "traduccio": "llaç (vincle)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "calculos de la politica": {
+      "original": "cálculos de la política",
+      "traduccio": "càlculs de la política",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tinieblas / ideas luminosas": {
+      "original": "tinieblas / ideas luminosas",
+      "traduccio": "tenebres / idees lluminoses",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virtudes": {
+      "original": "virtudes",
+      "traduccio": "virtuts",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "criticos modernos": {
+      "original": "críticos modernos",
+      "traduccio": "crítics moderns",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "posteridad": {
+      "original": "posteridad",
+      "traduccio": "posteritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "obispo de chiapas": {
+      "original": "obispo de Chiapas",
+      "traduccio": "bisbe de Chiapas",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vd.": {
+      "original": "Vd.",
+      "traduccio": "Vós / vostè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "carta": {
+      "original": "carta",
+      "traduccio": "carta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     }
   },
   "personatges": {},
@@ -286,52 +356,5 @@
       "La idea d'unitat americana i la imatge d'Istme de Panamà com a possible centre del món"
     ]
   },
-  "notes_pendents": [
-    "[H] Personatge històric: Ferran VII d'Espanya",
-    "[H] Personatge històric: Carles V (Carles I d'Espanya)",
-    "[H] Personatge històric: Bartolomé de las Casas",
-    "[H] Personatge històric: Montesquieu",
-    "[H] Personatge històric: Alexander von Humboldt",
-    "[H] Personatge històric: Hernán Cortés",
-    "[H] Personatge històric: Francisco Pizarro",
-    "[H] Personatge històric: Moctezuma",
-    "[H] Personatge històric: Atahualpa",
-    "[H] Personatge històric: Francisco de Miranda",
-    "[H] Personatge històric: Pablo Morillo",
-    "[H] Personatge històric: Napoleó Bonaparte",
-    "[H] Personatge històric: Miguel Hidalgo i José María Morelos (referits en la part sobre Mèxic)",
-    "[H] Personatge històric: Tomás Boves (referència indirecta, per la guerra a Veneçuela)",
-    "[H] Personatge històric: Cristòfor Colom",
-    "[H] Personatge històric: Enrique Cullen (destinatari, identificat amb prudència)",
-    "[H] Personatge històric: Jean-Jacques Dessalines/Alexandre Pétion (referències d'Haití, a verificar)",
-    "[C] Referència cultural: La conquesta d'Amèrica i la «llegenda negra» (Las Casas)",
-    "[C] Referència cultural: La Constitució de Cadis de 1812 i la crisi de la monarquia espanyola",
-    "[C] Referència cultural: L'Imperi romà, Grècia i les repúbliques antigues com a model de comparació",
-    "[C] Referència cultural: El sistema colonial espanyol: virregnats, capitanies generals, audiències, encomienda, monopoli comercial",
-    "[C] Referència cultural: L'abdicació de Baiona (1808) i les juntes de govern",
-    "[C] Referència cultural: El terratrèmol de Caracas de 1812 i el seu ús polític pels realistes",
-    "[C] Referència cultural: La Primera i la Segona República de Veneçuela",
-    "[C] Referència cultural: El projecte d'un sistema monàrquic o republicà per a Mèxic i Amèrica del Sud",
-    "[C] Referència cultural: La imatge de Panamà com a «Corint» del Nou Món (referència a l'Istme de Corint)",
-    "[C] Referència cultural: La Restauració europea i el Congrés de Viena",
-    "[C] Referència cultural: La geografia i la divisió administrativa colonial: Nova Espanya, Nova Granada, Perú, Riu de la Plata, Xile",
-    "[C] Referència cultural: La revolució d'Haití com a context",
-    "[T] Terme tècnic: americano meridional",
-    "[T] Terme tècnic: criollo",
-    "[T] Terme tècnic: mestizo / pardo",
-    "[T] Terme tècnic: pacificadores (en referència als espanyols)",
-    "[T] Terme tècnic: monarquía constitucional",
-    "[T] Terme tècnic: república federal / central",
-    "[T] Terme tècnic: despotismo",
-    "[T] Terme tècnic: tiranía",
-    "[T] Terme tècnic: Colombia (nom proposat per a la unió)",
-    "[T] Terme tècnic: Istmo de Panamá",
-    "[T] Terme tècnic: Madre Patria",
-    "[T] Terme tècnic: conquista",
-    "[T] Terme tècnic: dominación",
-    "[T] Terme tècnic: gobierno representativo",
-    "[T] Terme tècnic: sistema democrático",
-    "[T] Terme tècnic: legitimidad",
-    "[T] Terme tècnic: soberanía"
-  ]
+  "notes_pendents": []
 }

@@ -40,7 +40,13 @@ seccions: 1
 estadistiques:
   paraules_original: 8229
 revisio:
-  estat: "en_progres"
+  estat: "revisat"
+  qualitat: 8.0
+  data_revisio: "2026-11-26"
+  dimensions:
+    fidelitat: 8.0
+    catala: 8.0
+    estil: 7.9
 llicencia:
   tipus: "CC BY-SA 4.0"
   nota: "Text original de domini públic (autor mort el 1830)"
