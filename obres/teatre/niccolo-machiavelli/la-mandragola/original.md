@@ -640,25 +640,6 @@ Ligurio
 Non vi dia briga che io dica qualche cosa che vi paja disforme a quello che noi vogliamo, perché tutto tornerà a proposito.
 Nicia
 In buon ora.
-SCENA TERZA.
-F. TIMOTEO, E UNA DONNA.
-F.Tz'm. S E voi vi voleﬁe confelTare , io farò ciò che voi vo-
-lete. i u -
-Donna. Non per oggi; io fono afpettata,e mi balia ell'ermi sfos
-gata un poco cosi ritta ritta. Avete voi detto quelle melTe
-della nolira Donna .3
-F.Tim. Madonna si.
-Donna. T ogliene ora quello ﬁorino, e direte due meli ogni lu-
-nedì la melTa de’ morti per l’ anima del mio marito .Ed an-
-cora che folTe un omaccio , pure le carni tirano; io non pof-
-fo far, ch’io non mi ril'enta, quando io me ne ricordo. Ma
-credete voi, ch’ei ﬁa in purgatorio?
-F.Tim. Senza dubbio.
-Donna. Io non fo già cotello. Voi l'apete pure quello che mi
-faceva qualche volta . Oh! quanto me ne dolﬁ io con elTo voi.
-Io mi difcofiava quanto io pOteva; ma egli era si importu-
-no. Uh! noﬁro Signore.
-F. Tim.
 
 
 ## SCENA TERZA
