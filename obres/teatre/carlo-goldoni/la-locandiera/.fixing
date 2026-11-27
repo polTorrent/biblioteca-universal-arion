@@ -1,0 +1,22 @@
+# Estat: traducció INCOMPLETA (69/111 chunks — Actes I i II)
+
+Data: 2026-11-27 15:00
+
+## Situació
+La represa del pipeline ha traduït els chunks 29-69 (Acte Segon complet) i s'ha
+tornat a aturar pel **límit de sessió de la subscripció** (429 usage_limit_reached)
+en arribar al chunk 70. L'estat queda desat i la caché (`.chunks_traduïts.json`)
+conté els chunks 1-69 sencers i sense buits.
+
+`traduccio.md` recull els Actes I i II (37 escenes), sense blocs `[ERROR:` ni
+metadades filtrades, i acaba net al teló del Segon Acte. Falta l'**Acte Tercer
+sencer** (chunks 70-111).
+
+## Accions per a la propera execució
+1. Revisar la quota (`quota-probe.py`); si és FREE, tornar a llançar el mateix pipeline
+   amb ruta ABSOLUTA:
+   `python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/teatre/carlo-goldoni/la-locandiera`
+2. No tocar res més: la represa reaprofita la caché si la fragmentació coincideix.
+3. Quan acabi sencer (111/111, anotació inclosa), validar i esborrar aquest fitxer.
+
+No és cap error de traducció: és una aturada per quota.
