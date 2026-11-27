@@ -1,22 +1,20 @@
-# Estat: traducció INCOMPLETA (69/111 chunks — Actes I i II)
+# Pendent: NOMÉS anotació crítica
 
-Data: 2026-11-27 15:00
+Data: 2026-11-27 20:10
 
 ## Situació
-La represa del pipeline ha traduït els chunks 29-69 (Acte Segon complet) i s'ha
-tornat a aturar pel **límit de sessió de la subscripció** (429 usage_limit_reached)
-en arribar al chunk 70. L'estat queda desat i la caché (`.chunks_traduïts.json`)
-conté els chunks 1-69 sencers i sense buits.
+Traducció COMPLETA: 111/111 chunks aprovats, mitjana dimensional 8.1/10, sense
+blocs `[ERROR:` ni metadades filtrades. Actes I, II i III sencers (20 escenes
+al Tercer, ràtio 0,98). El glossari (30 termes) i la introducció ja hi són.
 
-`traduccio.md` recull els Actes I i II (37 escenes), sense blocs `[ERROR:` ni
-metadades filtrades, i acaba net al teló del Segon Acte. Falta l'**Acte Tercer
-sencer** (chunks 70-111).
+L'única fase que falta és l'**anotació crítica** (`notes.md`): l'`AnotadorCritic`
+ha estat rebutjat per límit de sessió de la subscripció (429 `usage_limit_reached`,
+reset a les 00:00). La traducció NO s'ha de refer: els chunks són a la caché.
 
-## Accions per a la propera execució
-1. Revisar la quota (`quota-probe.py`); si és FREE, tornar a llançar el mateix pipeline
-   amb ruta ABSOLUTA:
-   `python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/teatre/carlo-goldoni/la-locandiera`
-2. No tocar res més: la represa reaprofita la caché si la fragmentació coincideix.
-3. Quan acabi sencer (111/111, anotació inclosa), validar i esborrar aquest fitxer.
+## Acció per a la propera execució
+Quan `quota-probe.py` digui FREE, llançar el mateix pipeline amb ruta absoluta:
 
-No és cap error de traducció: és una aturada per quota.
+`python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/teatre/carlo-goldoni/la-locandiera`
+
+El pipeline salta la traducció (tot a la caché) i reintenta només l'anotació.
+En acabar: esborrar aquest fitxer, validar i actualitzar `metadata.yml`.
