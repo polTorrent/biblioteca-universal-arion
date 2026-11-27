@@ -1,0 +1,42 @@
+title: Poètica
+author: Aristòtil
+source_language: grec
+status: validat
+obra:
+  titol: Poètica
+  titol_original: Περὶ ποιητικῆς
+  titol_llati: De arte poetica
+  autor: Aristòtil
+  autor_original: Ἀριστοτέλης
+  traductor: Biblioteca Arion
+  any_original: c. 335 aC
+  any_traduccio: 2026
+  llengua_original: grec
+  descripció: >-
+    Tractat fundacional de la teoria literària occidental. En vint-i-sis capítols
+    breus, Aristòtil defineix la naturalesa de la poesia com a mimesi, analitza
+    l'origen i els gèneres (èpica, tragèdia, comèdia, ditirambe) i desenvolupa una
+    teoria de la tragèdia centrada en la trama, el caràcter i la catarsi. És el text
+    de referència del classicisme europeu i de tota la reflexió posterior sobre la
+    ficció, i el nucli de la seva controvèrsia hermenèutica continua tenint interès.
+  simbol_portada: "Greek theatre mask"
+  font_original: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0055
+categoria: filosofia
+genere: tractat de poètica
+llibres: 1
+capitols: 26
+estadistiques:
+  paraules_original: 10418
+  paraules_traduccio: 13355
+  notes: 50
+  termes_glossari: 26
+  cobertura_percentatge: 100
+revisio:
+  estat: validat
+  qualitat: 7.2
+  data_revisio: '2026-11-27'
+  comentari: >-
+    Traducció completa dels 26 capítols (avaluació per chunks del pipeline: 7,2/10
+    de mitjana). Ràtio paraules traducció/original 1,28; check_completesa sense
+    omissions. Glossari de 26 termes tècnics, 50 notes crítiques i introducció.
+    Original grec complet (Kassel, OCT 1965) amb marcadors Bekker.

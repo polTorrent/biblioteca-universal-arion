@@ -1,0 +1,25 @@
+data: 2026-11-27
+puntuacio: 7.2/10
+supervisor: Hermes (millora contínua, avaluació dimensional del pipeline)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 7.5/10
+  format: 7/10
+  metadata: 7/10
+
+correccions_aplicades:
+  - Neteja de la capçalera duplicada i dels marcadors Bekker dins traduccio.md
+  - Glossari de 26 termes tècnics amb transliteració i nota, i marcadors [T] a la primera aparició
+  - Introducció, notes crítiques (50) i estat de revisió completats a metadata.yml
+
+millores_recomanades:
+  - Revisió humana del capítol 20-22 (elocució): és el tram més tècnic i el de pitjor valoració per chunks
+  - Nova avaluació humana de la catarsi i de l'hamartia, termes de la nota al capítol 6
+  - Nou repàs de les 9 notes no referenciades al text
+
+observacions:
+  - Traducció completa dels 26 capítols, sense cap bloc d'error ni omissió (check_completesa, ràtio 1,28)
+  - Original grec complet de l'edició Kassel amb pàgines Bekker
+  - Puntuació per chunks 7,2/10 el global; 10 dels 33 chunks per sobre del llindar intern de 8

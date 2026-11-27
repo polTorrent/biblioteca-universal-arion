@@ -1,0 +1,314 @@
+{
+  "traduccions": {
+    "μιμησις": {
+      "original": "μίμησις",
+      "traduccio": "imitació (mímesi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ποιητικη": {
+      "original": "ποιητική",
+      "traduccio": "poètica (art poètica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ποιησις": {
+      "original": "ποίησις",
+      "traduccio": "poesia; composició poètica",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μυθος": {
+      "original": "μῦθος",
+      "traduccio": "argument (trama)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ειδος": {
+      "original": "εἶδος",
+      "traduccio": "espècie (subgènere)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "δυναμις": {
+      "original": "δύναμις",
+      "traduccio": "capacitat (funció)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μεθοδος": {
+      "original": "μέθοδος",
+      "traduccio": "mètode (línia d'investigació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μοριον": {
+      "original": "μόριον",
+      "traduccio": "part (component)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φυσις": {
+      "original": "φύσις",
+      "traduccio": "natura (ordre natural)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φυσιολογος": {
+      "original": "φυσιολόγος",
+      "traduccio": "filòsof de la natura (fisiòleg)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τεχνη": {
+      "original": "τέχνη",
+      "traduccio": "art (tècnica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ηθος (pl. ηθη)": {
+      "original": "ἦθος (pl. ἤθη)",
+      "traduccio": "caràcter",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "παθος (pl. παθη)": {
+      "original": "πάθος (pl. πάθη)",
+      "traduccio": "passió (emoció, afecció)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "πραξις (part. πραττοντες)": {
+      "original": "πρᾶξις (part. πράττοντες)",
+      "traduccio": "acció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "σπουδαιος": {
+      "original": "σπουδαῖος",
+      "traduccio": "excel·lent (seriós, moralment elevat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "φαυλος": {
+      "original": "φαῦλος",
+      "traduccio": "vulgar (inferior)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αρετη": {
+      "original": "ἀρετή",
+      "traduccio": "virtut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "κακια": {
+      "original": "κακία",
+      "traduccio": "vici (maldat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "διαφορα": {
+      "original": "διαφορά",
+      "traduccio": "diferència (tret distintiu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "λογος": {
+      "original": "λόγος",
+      "traduccio": "llenguatge (paraula, discurs)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "συνηθεια": {
+      "original": "συνήθεια",
+      "traduccio": "costum (pràctica rutinària)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αυλητικη": {
+      "original": "αὐλητική",
+      "traduccio": "música d'aulos (art de l'aulos)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "κιθαριστικη": {
+      "original": "κιθαριστική",
+      "traduccio": "música de cítara",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ορχησις / ορχηστης": {
+      "original": "ὄρχησις / ὀρχηστής",
+      "traduccio": "dansa / ballarí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "συριγξ (pl. συριγγες)": {
+      "original": "σῦριγξ (pl. σύριγγες)",
+      "traduccio": "siringa (flauta de Pan)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "γραφευς": {
+      "original": "γραφεύς",
+      "traduccio": "pintor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "εποποιια": {
+      "original": "ἐποποιία",
+      "traduccio": "epopeia (poesia èpica)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τραγωδια": {
+      "original": "τραγῳδία",
+      "traduccio": "tragèdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "κωμωδια": {
+      "original": "κωμῳδία",
+      "traduccio": "comèdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "διθυραμβος": {
+      "original": "διθύραμβος",
+      "traduccio": "ditirambe",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "νομος (musical)": {
+      "original": "νόμος (musical)",
+      "traduccio": "nom (cant citaròdic)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "παρωδια": {
+      "original": "παρῳδία",
+      "traduccio": "paròdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μιμος": {
+      "original": "μῖμος",
+      "traduccio": "mim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "σωκρατικοι λογοι": {
+      "original": "Σωκρατικοὶ λόγοι",
+      "traduccio": "diàlegs socràtics",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ρυθμος": {
+      "original": "ῥυθμός",
+      "traduccio": "ritme",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "αρμονια": {
+      "original": "ἁρμονία",
+      "traduccio": "harmonia (melodia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μετρον": {
+      "original": "μέτρον",
+      "traduccio": "metre (vers)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "μελος": {
+      "original": "μέλος",
+      "traduccio": "melodia (cant)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ραψωδια": {
+      "original": "ῥαψῳδία",
+      "traduccio": "rapsòdia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "τριμετρον": {
+      "original": "τρίμετρον",
+      "traduccio": "trímetre (iàmbic)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ελεγειον": {
+      "original": "ἐλεγεῖον",
+      "traduccio": "dístic elegíac",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Aristòtil d'Estagira (en grec Ἀριστοτέλης, Aristotélēs) (384 a.C. - 322 a.C.), Estagira (Calcídica, Macedònia); mort a Calcis, a l'illa d'Eubea. Fill de Nicòmac, metge de la cort del rei macedoni Amintes III. Als disset anys va ingressar a l'Acadèmia de Plató a Atenes, on va romandre uns vint anys. Més tard va ser preceptor d'Alexandre el Gran a Pel·la i va fundar el Liceu (Lykeion) a Atenes el 335 a.C. Es va retirar a Calcis el 323 a.C. arran del clima antimacedoni posterior a la mort d'Alexandre.",
+    "context_historic": "Viu en el pas de l'època clàssica a l'hel·lenística. La polis atenesa perd hegemonia davant l'ascens de Macedònia amb Filip II (victòria de Queronea, 338 a.C.) i Alexandre el Gran. La cultura teatral atenesa del segle V a.C. (Èsquil, Sòfocles, Eurípides) ja és una tradició canònica en la seva època, i la comèdia i la retòrica coneixen un gran desenvolupament. Les escoles filosòfiques (Acadèmia, Liceu) institucionalitzen la recerca.",
+    "context_obra": "Περὶ ποιητικῆς (Peri poiētikēs; llatí: De arte poetica / Poetica) (Incerta; generalment situada cap al 335-323 a.C., durant el segon període atenès (Liceu). Alguns estudiosos proposen una redacció o revisió anterior.) - Tractat filosòfic de teoria literària i poètica (text de caràcter lectiu, no destinat originalment a la publicació). Probablement notes de curs per al Liceu, sense dedicatari conegut. Respon implícitament a la crítica de Plató a la poesia a la República, i reivindica la poesia com a activitat mimètica amb valor cognitiu. El text conservat és incomplet: el llibre II, dedicat a la comèdia (i probablement a la catarsi), s'ha perdut (referències a la Poètica en Retòrica I.11 i en el llistat de Diògenes Laerci; l'anomenat Tractatus Coislinianus pot en relació amb aquest llibre perdut, però és d'autoria i valor discutits).",
+    "influencies": [
+      "Plató i l'Acadèmia (en diàleg crític, sobretot amb la crítica platònica de la mimesi a la República, llibres II-III i X)",
+      "Filòsofs presocràtics (física i metafísica)",
+      "Tradició tràgica i èpica atenesa (Homer, Èsquil, Sòfocles, Eurípides)",
+      "Medicina hipocràtica i tradició biològica (rerefons familiar i empirisme)",
+      "Retòrica i sofística (Gòrgies, Isòcrates)"
+    ],
+    "temes_principals": [
+      "La mimesi (imitació) com a fonament de l'art poètic",
+      "La definició de la tragèdia i els seus sis elements (mythos, ēthē, lexis, dianoia, opsis, melopoiia)",
+      "La primacia del mite (trama) i la unitat d'acció, amb els conceptes de versemblança i necessitat",
+      "Catarsi (κάθαρσις), pietat (ἔλεος) i por (φόβος) com a efecte de la tragèdia",
+      "Peripècia (peripeteia), reconeixement (anagnōrisis) i fal·lera o error tràgic (hamartia)",
+      "L'èpica en comparació amb la tragèdia; poesia i història"
+    ]
+  },
+  "notes_pendents": []
+}

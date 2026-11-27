@@ -1,0 +1,190 @@
+termes:
+  - original: "μίμησις"
+    transliteracio: "mimēsis"
+    traduccio: "imitació"
+    notes: >
+      Concepte central del tractat. Designa l'activitat de tota poesia i de tota
+      art figurativa: reproduir per mitjans diversos (ritme, paraula, melodia, forma)
+      una acció humana. No és còpia servil sinó construcció d'un món versemblant;
+      Aristòtil la distingeix per l'objecte, el mitjà i la manera.
+
+  - original: "μῦθος"
+    transliteracio: "mythos"
+    traduccio: "argument"
+    notes: >
+      La disposició dels fets dins l'obra, «ànima» de la tragèdia (cap. 6). No és
+      el tema ni la faula transmesa, sinó l'estructuració dels incidents segons
+      versemblança i necessitat.
+
+  - original: "ἦθος (pl. ἤθη)"
+    transliteracio: "ēthos"
+    traduccio: "caràcter"
+    notes: >
+      Disposició moral del personatge tal com es manifesta en les decisions. És la
+      segona part de la tragèdia per importància; sense caràcter hi pot haver
+      tragèdia, però no al revés.
+
+  - original: "πάθος (pl. πάθη)"
+    transliteracio: "pathos"
+    traduccio: "passió"
+    notes: >
+      Afecció o emoció soferta, la representació de la qual ha de ser el motor de
+      la compassió i del temor que la tragèdia suscita.
+
+  - original: "πρᾶξις (part. πράττοντες)"
+    transliteracio: "praxis"
+    traduccio: "acció"
+    notes: >
+      Activitat dels personatges que la tragèdia imita: la imitació és d'accions i
+      de vida, no de persones. El fi de la tragèdia és una acció, no una qualitat.
+
+  - original: "εἶδος"
+    transliteracio: "eidos"
+    traduccio: "espècie"
+    notes: >
+      Aquí, en l'àmbit poètic, subespècie o forma determinada de cada gènere
+      (per exemple, les espècies de tragèdia), ja sigui segons la manera o segons
+      l'objecte de la imitació.
+
+  - original: "μόριον"
+    transliteracio: "morion"
+    traduccio: "part"
+    notes: >
+      Component estructural d'un gènere. Les sis parts de la tragèdia (argument,
+      caràcters, elocució, pensament, espectacle i melopeia) es distingeixen de les
+      parts quantitatives, com el pròleg o l'èxode.
+
+  - original: "δύναμις"
+    transliteracio: "dynamis"
+    traduccio: "capacitat"
+    notes: >
+      Potència o facultat pròpia d'una cosa; en el primer capítol, l'efecte peculiar
+      de cada gènere de imitació.
+
+  - original: "φύσις"
+    transliteracio: "physis"
+    traduccio: "natura"
+    notes: >
+      Principi intern de desenvolupament; el tractat explica la poesia com a
+      resultat d'inclinations naturals a imitar i a gaudir de les imitacions.
+
+  - original: "τέχνη"
+    transliteracio: "technē"
+    traduccio: "art"
+    notes: >
+      Activitat regida per regles i apresa, per oposició al costum i a l'atzar.
+      El tractat descriu la poètica com una tècnica, amb regles i errors propis.
+
+  - original: "ἐποποιία"
+    transliteracio: "epopoiia"
+    traduccio: "epopeia"
+    notes: >
+      Gènere heroic en vers, que imita accions elevades mitjançant la narració. El
+      tractat el compara sistemàticament amb la tragèdia i n'examina la superioritat
+      o inferioritat.
+
+  - original: "τραγῳδία"
+    transliteracio: "tragōidia"
+    traduccio: "tragèdia"
+    notes: >
+      Gènere central del tractat: imitació d'una acció greu i completa, mitjançant
+      llenguatge elaborat, feta per actors i no per narració, que mitjançant la
+      compassió i el temor consuma la catarsi d'aquestes passions.
+
+  - original: "κωμῳδία"
+    transliteracio: "kōmōidia"
+    traduccio: "comèdia"
+    notes: >
+      Imitació d'homes inferiors, però no envers qualsevol vici, sinó envers el
+      ridícul com a part específica del lleig, sense dolor ni destrucció.
+
+  - original: "διθύραμβος"
+    transliteracio: "dithyrambos"
+    traduccio: "ditirambe"
+    notes: >
+      Càntic coral a Dionís; el tractat el classifica entre les imitacions i n'esmenta
+      els precursors de la tragèdia.
+
+  - original: "ῥυθμός"
+    transliteracio: "rhythmos"
+    traduccio: "ritme"
+    notes: >
+      Ordenació del moviment; és un dels mitjans de la imitació i, en la dansa,
+      l'únic mitjà.
+
+  - original: "ἁρμονία"
+    transliteracio: "harmonia"
+    traduccio: "harmonia"
+    notes: >
+      Ordinació dels sons en la melodia; mitjà de imitació propi de l'aulètica i de
+      la cítara.
+
+  - original: "μέτρον"
+    transliteracio: "metron"
+    traduccio: "metre"
+    notes: >
+      Unitat rítmica del vers. El tractat discuteix quins metres convenen a cada
+      gènere i per què el iàmbic s'imposà al trimetre en la tragèdia.
+
+  - original: "μέλος"
+    transliteracio: "melos"
+    traduccio: "melodia"
+    notes: >
+      Cant; part constitutiva de la tragèdia (melopeia) i del ditirambe, absent de
+      l'èpica.
+
+  - original: "κάθαρσις"
+    transliteracio: "katharsis"
+    traduccio: "catarsi"
+    notes: >
+      Purificació o descàrrega, terme únic de la definició de la tragèdia (cap. 6) i
+      un dels punts més discutits de la història de la poètica.
+
+  - original: "περιπέτεια"
+    transliteracio: "peripeteia"
+    traduccio: "peripècia"
+    notes: >
+      Canvi dels fets vers el contrari del que s'havia previst; amb el reconeixement,
+      és el recurs que genera compassió i temor.
+
+  - original: "ἀναγνώρισις"
+    transliteracio: "anagnōrisis"
+    traduccio: "reconeixement"
+    notes: >
+      Pas de la ignorància al coneixement en la trama, sovint de persones lligades per
+      parents o amistat; el millor és el que sorgeix de la peripècia mateixa.
+
+  - original: "λέξις"
+    transliteracio: "lexis"
+    traduccio: "elocució"
+    notes: >
+      Composició dels versos mitjançant la paraula; una de les sis parts de la
+      tragèdia, tractada als capítols 20-22.
+
+  - original: "διάνοια"
+    transliteracio: "dianoia"
+    traduccio: "pensament"
+    notes: >
+      Facultat de dir el que convé i és inherent a la situació, pròpia de la
+      política i de la retòrica; en els personatges, el que manifesten en parlar.
+
+  - original: "ἁμαρτία"
+    transliteracio: "hamartia"
+    traduccio: "error"
+    notes: >
+      Falla o equivocació del protagonista que provoca la desgràcia; és el que fa
+      passar el personatge de la fortuna a l'infortuni sense que sigui dolent.
+
+  - original: "ἔλεος"
+    transliteracio: "eleos"
+    traduccio: "compassió"
+    notes: >
+      Emoció davant del sofriment immerescut, juntament amb el temor un dels dos
+      efectes propis de la tragèdia.
+
+  - original: "φόβος"
+    transliteracio: "phobos"
+    traduccio: "por"
+    notes: >
+      Temor que sent l'espectador davant d'una desgràcia semblant a les que el poden
+      afectar; neix de la semblança entre el protagonista i nosaltres.
