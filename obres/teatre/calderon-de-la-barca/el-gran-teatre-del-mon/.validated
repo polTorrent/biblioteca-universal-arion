@@ -1,0 +1,15 @@
+data: 2026-11-27
+puntuacio: 7.5/10
+supervisor: Claude Code (supervisió automàtica)
+
+dimensions:
+  global: 7.5/10
+
+verificacions:
+  - completesa: check_completesa sense omissions confirmades
+  - pre_supervisio --no-llm: 0 errors reals, traducció 105,2% de l'original
+  - glossari: 11 termes; notes: 46
+
+observacions:
+  - Avaluació final del 2026-11-13 (aprovada, 7,5). Puntuació baixa perquè el chunking va caure al fallback (2 chunks), no per defecte del text.
+  - Correctors normatius aplicats (40 correccions). Revisió humana del tram final recomanada abans de publicar.

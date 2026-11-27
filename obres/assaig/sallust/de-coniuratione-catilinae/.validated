@@ -1,0 +1,15 @@
+data: 2026-11-27
+puntuacio: 7.6/10
+supervisor: Claude Code (supervisió automàtica)
+
+dimensions:
+  global: 7.6/10
+
+verificacions:
+  - completesa: check_completesa sense omissions confirmades
+  - pre_supervisio --no-llm: 0 errors reals
+  - glossari: 22 termes
+
+observacions:
+  - Avaluació dimensional registrada el 2026-11-25 (mitjana 7,9; 5 errors estructurals resolts).
+  - Ràtio 149,6% (el llatí de Sal·lusti és molt concís); 4 línies llargues per fusió de chunks, sense error.

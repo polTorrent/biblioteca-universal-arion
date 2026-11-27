@@ -1,0 +1,15 @@
+data: 2026-11-27
+puntuacio: 7.9/10
+supervisor: Claude Code (supervisió automàtica)
+
+dimensions:
+  global: 7.9/10
+
+verificacions:
+  - completesa: check_completesa sense omissions confirmades
+  - pre_supervisio --no-llm: 0 errors reals, traducció 101,5% de l'original
+  - notes crítiques: 79; glossari: 15 termes
+
+observacions:
+  - Comèdia en cinc actes; traducció completa, cap [ERROR].
+  - Capçaleres d'escena repetides per acte (estructura correcta de teatre).
