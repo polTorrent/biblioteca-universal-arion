@@ -26,11 +26,11 @@ seccions: 5
 estadistiques:
   paraules_original: 20580
   paraules_traduccio: 21114
-  notes: 0
+  notes: 38
   termes_glossari: 30
 revisio:
-  estat: revisat
-  qualitat: 8.1
-  data_revisio: "2026-11-27"
-  avaluacio: dimensional-v2, 111/111 chunks aprovats, mitjana 8.1
-  pendent: notes crítiques (AnotadorCritic bloquejat per límit de subscripció 429; reintentar després de les 00:00)
+  estat: validat
+  qualitat: 8.15
+  data_revisio: "2026-11-28"
+  avaluacio: dimensional-v2, 111/111 chunks aprovats, mitjana 8.15; anotació crítica completa (38 notes); validador final 33/35 (94,3%)
+

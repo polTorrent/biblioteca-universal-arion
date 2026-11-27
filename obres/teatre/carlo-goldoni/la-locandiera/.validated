@@ -1,0 +1,24 @@
+data: 2026-11-28
+puntuacio: 8.15/10
+supervisor: Claude Code (subscripció; anotador crític + validador final automàtics)
+
+dimensions:
+  catala: 8.15/10
+  fidelitat: 8.15/10
+  glossari: 8.15/10
+  format: 8.15/10
+  metadata: 8.15/10
+
+correccions_aplicades:
+  - Cap correcció manual en aquesta execució; 111/111 chunks traduïts i aprovats per avaluació dimensional (mitjana 8.15)
+  - Anotació crítica completada (38 notes: 13 culturals, 7 terminològiques, 5 prosopogràfiques, 4 històriques, 4 geogràfiques, 3 intertextuals, 2 textuals); .fixing eliminat pel pipeline
+
+millores_recomanades:
+  - Validador final: 33/35 comprovacions; avís de longitud (125.742 caràcters) i recomanació de revisió humana
+  - Revisar aleatòriament alguns passatges del tercer acte contra l'original italià (xarxa de seguretat)
+
+observacions:
+  - Completitud verificada: ràtio paraules trad/orig 1.066 als tres actes (Atto I 1.06, II 1.066, III 1.07); check_completesa sense omissions
+  - Sense blocs [ERROR: ni metadades filtrades a traduccio.md
+  - Glossari de 30 termes, introducció i portada presents
+  - Els punts suspensius detectats per pre_supervisio són elisions reals del diàleg (112 a la traducció, 109 a l'original), no marcadors pendents

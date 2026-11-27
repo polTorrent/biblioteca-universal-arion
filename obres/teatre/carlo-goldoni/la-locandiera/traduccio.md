@@ -9,9 +9,9 @@ Traduït del italià per Biblioteca Arion
 
 ESCENA PRIMERA.
 
-Sala d'un hostal.
+Sala d'un hostal.[1]
 
-El marquès de Forlipopoli i el comte d'Albafiorita.
+El marquès de Forlipopoli[2] i el comte d'Albafiorita.[3]
 
 Marquès. Entre vós i jo hi ha una certa diferència.
 
@@ -25,7 +25,7 @@ Marquès. Jo sóc el marquès de Forlipopoli.
 
 Comte. I jo sóc el comte d'Albafiorita.
 
-Marquès. Sí, comte! Un comtat comprat.
+Marquès. Sí, comte! Un comtat comprat.[4]
 
 Comte. Jo vaig comprar el comtat quan vós vau vendre el marquesat.
 
@@ -35,19 +35,19 @@ Comte. I qui us perd el respecte? Sou vós qui, parlant amb massa llibertat...
 
 Marquès. Sóc en aquest hostal perquè estimo l'hostalera. Tothom ho sap, i tothom ha de respectar una noia que m'agrada a mi.
 
-Comte. Ah, aquesta sí que és bona! Que voldríeu impedir-me d'estimar la Mirandolina? Per què us penseu que sóc a Florència? Per què us penseu que sóc en aquest hostal?
+Comte. Ah, aquesta sí que és bona! Que voldríeu impedir-me d'estimar la Mirandolina? Per què us penseu que sóc a Florència?[5] Per què us penseu que sóc en aquest hostal?
 
 Marquès. Ah, molt bé. Vós no en traureu res.
 
 Comte. Jo no, i vós sí?
 
-Marquès. Jo sí, i vós no. Jo soc qui soc. La Mirandolina necessita la meva protecció.
+Marquès. Jo sí, i vós no. Jo soc qui soc. La Mirandolina necessita la meva protecció.[6]
 
 Comte. La Mirandolina necessita diners, i no pas protecció.
 
 Marquès. Diners?... no n'hi falten.
 
-Comte. Jo gasto un sequí cada dia, senyor Marquès, i li faig regals sense parar.
+Comte. Jo gasto un sequí cada dia,[7] senyor Marquès, i li faig regals sense parar.
 
 Marquès. I el que faig jo, no ho dic.
 
@@ -57,7 +57,7 @@ Marquès. No se sap tot.
 
 Comte. Sí, estimat senyor Marquès, que se sap. Els cambrers ho diuen. Tres pauls al dia.
 
-Marquès. A propòsit de cambrers: hi ha aquell cambrer que es diu Fabrizio, que no m'agrada gaire. Em sembla que l'hostalera el mira amb molt bons ulls.
+Marquès. A propòsit de cambrers: hi ha aquell cambrer que es diu Fabrizio,[8] que no m'agrada gaire. Em sembla que l'hostalera el mira amb molt bons ulls.
 
 Comte. Potser s'hi vol casar. No estaria pas malament. Fa sis mesos que li va morir el pare. Una noia sola al capdavant d'un hostal es veurà en un bon embolic. Per part meva, si es casa, li he promès tres-cents escuts.
 
@@ -91,7 +91,7 @@ Marquès. Ase.
 
 Fabrizio. Per què, il·lustríssim senyor?
 
-Marquès. Què és això d'il·lustríssim?
+Marquès. Què és això d'il·lustríssim?[9]
 
 Fabrizio. És el títol que també he donat a l'altre cavaller.
 
@@ -147,7 +147,7 @@ Comte. Ho entenc millor que vós.
 
 ESCENA IV.
 
-El Cavaller de Ripafratta, que surt de la seva cambra, i els anteriors.
+El Cavaller de Ripafratta,[10] que surt de la seva cambra, i els anteriors.
 
 Cavaller. Amics, què és aquest enrenou? Hi ha alguna discòrdia entre vosaltres?
 
@@ -229,7 +229,7 @@ Cavaller. Us la deixo, ni que fos més bella que Venus.
 
 ESCENA V
 
-Mirandolina i els mateixos.
+Mirandolina[11] i els mateixos.
 
 Mirandolina. Servidora de vostès, senyors cavallers. Qui de vostès em demana?
 
@@ -383,7 +383,7 @@ ESCENA IX
 
 Mirandolina, sola.
 
-Ui, què ha dit! L'excel·lentíssim senyor marquès Arsura es casaria amb mi? I amb tot, si em volgués per muller, hi hauria una petita dificultat: jo no el voldria. M'agrada el rostit, i del fum no en sé què fer. Si m'hagués casat amb tots els que han dit que em volien, oh, quants marits que tindria! Tots els que arriben a aquest hostal s'enamoren de mi, tots em fan l'aleta; i n'hi ha molts i molts que s'ofereixen a casar-se amb mi així, sense més ni més. I aquest senyor cavaller, esquerp com un ós, em tracta amb tanta brusquedat? És el primer foraster que arriba al meu hostal i no té ganes de tractar amb mi. No dic que tothom s'hagi d'enamorar d'un salt; però menysprear-me així? Això sí que em fa bullir la sang de mala manera. És enemic de les dones? No les pot veure? Pobre boig! Encara no deu haver trobat la que el sàpiga portar. Però la trobarà. La trobarà. I qui sap si no l'ha trobada ja? Doncs amb aquest, precisament, m'hi entesto. Els qui em corren al darrere, de seguida, de seguida m'avorreixen. La noblesa no és per a mi. La riquesa, l'aprecio i no l'aprecio. Tot el meu plaer és veure'm servida, festejada, adorada. Aquesta és la meva feblesa, i és la feblesa de gairebé totes les dones. En casar-me no hi penso ni de broma; no necessito ningú; visc honradament i gaudeixo de la meva llibertat. Tracto amb tothom, però no m'enamoro mai de ningú. Vull burlar-me de tantes caricatures d'amants delerosos; i vull fer servir […]
+Ui, què ha dit! L'excel·lentíssim senyor marquès Arsura[12] es casaria amb mi? I amb tot, si em volgués per muller, hi hauria una petita dificultat: jo no el voldria. M'agrada el rostit, i del fum no en sé què fer.[13] Si m'hagués casat amb tots els que han dit que em volien, oh, quants marits que tindria! Tots els que arriben a aquest hostal s'enamoren de mi, tots em fan l'aleta; i n'hi ha molts i molts que s'ofereixen a casar-se amb mi així, sense més ni més. I aquest senyor cavaller, esquerp com un ós, em tracta amb tanta brusquedat? És el primer foraster que arriba al meu hostal i no té ganes de tractar amb mi. No dic que tothom s'hagi d'enamorar d'un salt; però menysprear-me així? Això sí que em fa bullir la sang de mala manera. És enemic de les dones? No les pot veure? Pobre boig! Encara no deu haver trobat la que el sàpiga portar. Però la trobarà. La trobarà. I qui sap si no l'ha trobada ja? Doncs amb aquest, precisament, m'hi entesto. Els qui em corren al darrere, de seguida, de seguida m'avorreixen. La noblesa no és per a mi. La riquesa, l'aprecio i no l'aprecio. Tot el meu plaer és veure'm servida, festejada, adorada. Aquesta és la meva feblesa, i és la feblesa de gairebé totes les dones. En casar-me no hi penso ni de broma; no necessito ningú; visc honradament i gaudeixo de la meva llibertat. Tracto amb tothom, però no m'enamoro mai de ningú. Vull burlar-me de tantes caricatures d'amants delerosos; i vull fer servir […]
 
 tot l'art per vèncer, abatre i esmicolar aquells cors bàrbars i durs que ens són enemics, a nosaltres, que som el millor que la bella mare natura ha fet al món.
 
@@ -445,11 +445,11 @@ El Cavaller i un Criat.
 
 Criat. Il·lustríssim, han portat aquesta carta.
 
-Cavaller. Porta'm la xocolata. (El criat se'n va.)
+Cavaller. Porta'm la xocolata.[14] (El criat se'n va.)
 
 (El Cavaller obre la carta.)
 
-Siena, primer de gener de 1753. (Qui escriu?) Orazio Taccagni. Amic caríssim. La tendra amistat que m'uneix a vós m'empeny a avisar-vos sense demora que cal que torneu a la pàtria. Ha mort el comte Manna... (Pobre cavaller! Me'n sap greu.) Ha deixat la seva única filla, fadrina, hereva de cent cinquanta mil escuts. Tots els vostres amics voldrien que una fortuna així us toqués a vós, i ja van maniobrant... Que no s'hi escarrassin per mi, que no en vull saber res. Prou que ho saben, que no vull dones pel mig. I aquest estimat amic meu, que ho sap millor que ningú, m'empipa més que tots. (Esquinça la carta.) Què me n'he de fer, jo, de cent cinquanta mil escuts? Mentre visc sol, amb menys ja en tinc prou. Si anés acompanyat, no en tindria prou ni amb molt més. Muller, jo? Abans una febre quartana.
+Siena, primer de gener de 1753.[15] (Qui escriu?) Orazio Taccagni.[16] Amic caríssim. La tendra amistat que m'uneix a vós m'empeny a avisar-vos sense demora que cal que torneu a la pàtria. Ha mort el comte Manna... (Pobre cavaller! Me'n sap greu.) Ha deixat la seva única filla, fadrina, hereva de cent cinquanta mil escuts. Tots els vostres amics voldrien que una fortuna així us toqués a vós, i ja van maniobrant... Que no s'hi escarrassin per mi, que no en vull saber res. Prou que ho saben, que no vull dones pel mig. I aquest estimat amic meu, que ho sap millor que ningú, m'empipa més que tots. (Esquinça la carta.) Què me n'he de fer, jo, de cent cinquanta mil escuts? Mentre visc sol, amb menys ja en tinc prou. Si anés acompanyat, no en tindria prou ni amb molt més. Muller, jo? Abans una febre quartana.
 
 ESCENA XII.
 
@@ -555,7 +555,7 @@ Mirandolina. Li prego, almenys, que es digni de mirar si és del seu gust.
 
 Cavaller. Quina roba és?
 
-Mirandolina. Els llençols són de tela de Reims. (avança encara més)
+Mirandolina. Els llençols són de tela de Reims.[17] (avança encara més)
 
 Cavaller. De Reims?
 
@@ -711,7 +711,7 @@ ESCENA XVII
 
 Una altra cambra de l'hostal.
 
-Ortensia, Dejanira, Fabrizio.
+Ortensia, Dejanira,[18] Fabrizio.
 
 Fabrizio. Si volen passar aquí, il·lustríssimes. Mirin aquesta altra cambra. Aquella és per dormir, i aquesta per menjar, per rebre, per fer-ne el que vulguin manar.
 
@@ -747,11 +747,11 @@ Ortensia. Estimada, que n'esteu, de poc esperit! Dues comediantes avesades a fer
 
 Dejanira. Arribaran els nostres companys i de seguida ens deixaran en evidència.[^1]
 
-Ortensia. Avui no poden arribar a Florència. De Pisa fins aquí, en barca pel riu, [^2] s'hi necessiten tres dies com a mínim.
+Ortensia. Avui no poden arribar a Florència. De Pisa fins aquí, en barca pel riu,[19] [^2] s'hi necessiten tres dies com a mínim.
 
 Dejanira. Mireu quina bestiesa! Venir en barca!
 
-Ortensia. Per falta de calés.[^3] Prou feina hem fet nosaltres de venir en calessa.
+Ortensia. Per falta de calés.[20][^3] Prou feina hem fet nosaltres de venir en calessa.
 
 Dejanira. Ens ha anat bé, aquella funció de més que vam fer.
 
@@ -777,7 +777,7 @@ Dejanira. (Ara ve el bo.)
 
 Ortensia. I per què he de donar el meu nom?
 
-Fabrizio. Nosaltres, els hostalers, estem obligats a donar el nom, el llinatge, la pàtria i la condició de tots els viatgers que s'allotgen al nostre hostal. I si no ho féssim, pobres de nosaltres!
+Fabrizio. Nosaltres, els hostalers, estem obligats a donar el nom, el llinatge, la pàtria i la condició de tots els viatgers que s'allotgen al nostre hostal.[21] I si no ho féssim, pobres de nosaltres!
 
 Dejanira. (Amiga, s'han acabat els títols.) (en veu baixa, a Ortensia)
 
@@ -785,7 +785,7 @@ Ortensia. N'hi deu haver molts que donen un nom fals.
 
 Fabrizio. Pel que fa a això, nosaltres escrivim el nom que ens dicten i no en demanem res més.
 
-Ortensia. Escriviu. La baronessa Ortensia del Poggio, de Palerm.
+Ortensia. Escriviu. La baronessa Ortensia del Poggio, de Palerm.[22]
 
 Fabrizio. (Siciliana? Sang calenta). (escrivint) I vostè, il·lustríssima?
 
@@ -989,7 +989,7 @@ MARQUÈS. N'heu vist mai cap de tan bonic? (a Ortensia)
 
 ORTENSIA. És superb. No n'he vist mai cap d'igual. (Si me'l regalés, me'l quedaria.) (a part)
 
-MARQUÈS. Aquest ve de Londres. (a Dejanira)
+MARQUÈS. Aquest ve de Londres.[23] (a Dejanira)
 
 DEJANIRA. És bonic; m'agrada molt.
 
@@ -1055,7 +1055,7 @@ Mirandolina. (Com li plagui: m'alegro que s'entretingui.)
 
 (al Marquès)
 
-Ortensia. Vós sereu tota la nostra tertúlia.
+Ortensia. Vós sereu tota la nostra tertúlia.[24]
 
 Dejanira. No coneixem ningú. No tenim ningú més que vós.
 
@@ -1221,7 +1221,7 @@ Notes de l'autor
 
 ↑ En argot, *miccheggiare* vol dir demanar regals i coses per l'estil.
 
-Notes de l'editor↑ Les edd. Paper. Bettin. etc. afegeixen: *del mondo*.
+Notes de l'editor[25]↑ Les edd. Paper. Bettin. etc. afegeixen: *del mondo*.
 
 ↑ A les edd. Pap. Bett. etc. continua: *Io era avvezzo con escalfi paoli a battere a tante porte. Ho speso tanto con costei, e non ho potuto*, etc.
 
@@ -1283,7 +1283,7 @@ Cavaller. Pobre babau! I què vols que en faci, de tu? (li dona el plat, i ell l
 
 Criat. Una dona així, la serviria com un gosset. (va a buscar un plat)
 
-Cavaller. Per Bacus! Aquesta dona els encisa a tots. Tindria gràcia que m'encisés a mi també. Au, doncs: demà me'n vaig a Liorna. Que s'hi escarrassi avui, si pot, però que sàpiga que no sóc tan feble. Per vèncer l'aversió que tinc a les dones, cal molt més que això.
+Cavaller. Per Bacus! Aquesta dona els encisa a tots. Tindria gràcia que m'encisés a mi també. Au, doncs: demà me'n vaig a Liorna.[26] Que s'hi escarrassi avui, si pot, però que sàpiga que no sóc tan feble. Per vèncer l'aversió que tinc a les dones, cal molt més que això.
 
 ESCENA II
 
@@ -1389,7 +1389,7 @@ Cavaller. Dóna'm beure. (al criat, amb certa passió)
 
 Mirandolina. Amb aquest plat, senyor, cal beure'n de bo.
 
-Cavaller. Porta'm vi de Borgonya. (al criat)
+Cavaller. Porta'm vi de Borgonya.[27] (al criat)
 
 Mirandolina. Molt bé. El vi de Borgonya és una joia. Al meu parer, per acompanyar el menjar és el millor vi que es pot beure.
 
@@ -1689,7 +1689,7 @@ Marquès. El tinc aquí, l'he portat amb mi, vull que en gaudim plegats: i, eh!,
 
 Mirandolina. Pel que veig, senyor marquès, no vol que el seu vi ens pugi al cap.
 
-Marquès. Aquest? Es beu a gotes, com l'esperit de melissa. Ep! Els gotets. (obre l'ampolla)
+Marquès. Aquest? Es beu a gotes, com l'esperit de melissa.[28] Ep! Els gotets. (obre l'ampolla)
 
 Criat. (Porta uns gotets per al vi de Xipre.)
 
@@ -1835,7 +1835,7 @@ Mirandolina. Dreta, dreta.
 
 Cavaller. Teniu. (li dóna el got amb dolcesa)
 
-Mirandolina. Faig un brindis i me'n vaig de seguida. Un brindis que em va ensenyar la meva àvia.
+Mirandolina. Faig un brindis i me'n vaig de seguida. Un brindis que em va ensenyar la meva àvia.[29]
 
 Visca Bacus, visca amor:
 
@@ -1871,7 +1871,7 @@ Ortensia. Es veu que voldria ser generós, però no en té.
 
 Dejanira. Dona el poc que pot, i vol que tothom ho sàpiga.
 
-Comte. Aquest seria un bon caràcter per a una de les vostres comèdies.
+Comte. Aquest seria un bon caràcter per a una de les vostres comèdies.[30]
 
 Ortensia. Esperi que arribi la companyia i que anem al teatre, i potser en farem un bon tip de riure.
 
@@ -2167,7 +2167,7 @@ Cavaller. I els pixavins, com els tracta, mestressa? (a Dejanira)
 
 Dejanira. No sóc d'aquestes...
 
-Cavaller. Jo també sé parlar en argot.
+Cavaller. Jo també sé parlar en argot.[31]
 
 Ortensia. Oh, quin senyor Cavaller més encantador! (el vol agafar pel braç)
 
@@ -2787,7 +2787,7 @@ El CAVALLER, sol.
 
 Oh, maleït el moment que vaig començar a mirar-me-la! He caigut al parany, i ja no hi ha remei.
 
-(I)
+(I)[32]
 
 ESCENA VIII.
 
@@ -2849,7 +2849,7 @@ ESCENA IX.
 
 El Marquès, sol.
 
-Està enamorat, té vergonya i no voldria que se sabés. Però potser no vol que se sàpiga perquè em té por; deu sentir-se cohibit de declarar-se rival meu. Em sap greu de debò, aquesta taca; si sabés com treure-la! Aquestes dones solen tenir alguna terra per treure taques. (mira a la tauleta i al cistell) Que bonica, aquesta ampolleta! Serà d'or o de similor? Bah, serà de similor: si fos d'or, no la deixarien aquí. Si hi hagués aigua de la reina, aniria bé per treure aquesta taca. (l'obre, l'ensuma i la tasta) És esperit de melissa. Tant se val, també servirà. Ho vull provar.
+Està enamorat, té vergonya i no voldria que se sabés. Però potser no vol que se sàpiga perquè em té por; deu sentir-se cohibit de declarar-se rival meu. Em sap greu de debò, aquesta taca; si sabés com treure-la! Aquestes dones solen tenir alguna terra per treure taques. (mira a la tauleta i al cistell) Que bonica, aquesta ampolleta! Serà d'or o de similor?[33] Bah, serà de similor: si fos d'or, no la deixarien aquí. Si hi hagués aigua de la reina,[34] aniria bé per treure aquesta taca. (l'obre, l'ensuma i la tasta) És esperit de melissa. Tant se val, també servirà. Ho vull provar.
 
 ESCENA X
 
@@ -2917,7 +2917,7 @@ Marquès. Escolteu. En confiança. No és or. És similor.
 
 Dejanira. Encara millor. L'aprecio més que si fos d'or. I a més, tot el que ve de les seves mans és preciós.
 
-Marquès. Prou. No sé què dir: quedeu-vos-el, si us digneu. (Paciència! L'hauré de pagar a la Mirandolina. Què pot valer? Un felip?) (a part)
+Marquès. Prou. No sé què dir: quedeu-vos-el, si us digneu. (Paciència! L'hauré de pagar a la Mirandolina. Què pot valer? Un felip?)[35] (a part)
 
 Dejanira. El senyor marquès és un cavaller generós.
 
@@ -3353,7 +3353,7 @@ Comte. Juro pel cel que no se m'escapareu de les mans.
 
 Cavaller. Escapar-me, jo? Tinc prou coratge per plantar-vos cara fins i tot amb aquest tros de fulla.
 
-Marquès. És fulla d'Espanya: no té por.
+Marquès. És fulla d'Espanya:[36] no té por.
 
 Comte. Menys bravates, senyor fanfarró.
 
@@ -3481,7 +3481,7 @@ Criat. Senyora mestressa, abans de marxar he vingut a presentar-vos els meus res
 
 Mirandolina. Que us n'aneu?
 
-Criat. Sí. El meu amo va a la posta. Fa enganxar els cavalls: m'espera amb l'equipatge, i ens n'anem a Liorna.
+Criat. Sí. El meu amo va a la posta.[37] Fa enganxar els cavalls: m'espera amb l'equipatge, i ens n'anem a Liorna.
 
 Mirandolina. Perdoneu si no us he fet...
 
@@ -3535,7 +3535,7 @@ MIRANDOLINA. Sí, senyor.
 
 MARQUÈS. Aquí la teniu. L'he trobada jo i us la torno. Me n'aniré per complaure-us, però sigui on sigui, feu-ne cabal, de la meva protecció.
 
-MIRANDOLINA. Aquestes paraules em seran ben estimades, dins els límits de la conveniència i de l'honestedat. Ara que canvio d'estat, vull canviar de costums. I vostès, senyors, aprofitin també el que han vist, en benefici i seguretat del seu cor. I si mai es trobessin en ocasió de dubtar, d'haver de cedir, d'haver de caure, pensin en les malícies apreses i recordin-se de l'Hostalera.
+MIRANDOLINA. Aquestes paraules em seran ben estimades, dins els límits de la conveniència i de l'honestedat. Ara que canvio d'estat, vull canviar de costums. I vostès, senyors, aprofitin també el que han vist, en benefici i seguretat del seu cor. I si mai es trobessin en ocasió de dubtar, d'haver de cedir, d'haver de caure, pensin en les malícies apreses i recordin-se de l'Hostalera.[38]
 
 FI DE LA COMÈDIA.
 
