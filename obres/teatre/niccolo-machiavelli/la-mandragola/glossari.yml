@@ -1,0 +1,65 @@
+# Glossari de termes clau — La mandragola, de Niccolò Machiavelli
+# Vocabulari florentí del Cinc-cents, oficis, càrrecs eclesiàstics, fórmules
+# de tractament i conceptes de la comèdia, amb la traducció adoptada.
+
+termes:
+  - id: mandragola
+    original: "mandragola"
+    traduccio: "mandràgora"
+    nota: "Planta solanàcia de rel reputació en la medicina popular: la seva arrel, de forma antropomorfa, s'usava com a afrodisíac i com a remei per a la infertilitat. Al centre de la comèdia, la falsa poció de mandràgora és el parany que permet a Callimaco passar una nit amb Lucrezia."
+  - id: messer
+    original: "messer"
+    traduccio: "micer"
+    nota: "Tractament honorífic florentí equivalent a «senyor» o «mestre», adreçat a doctors, notaris i ciutadans de pes. Conservat com a catalanisme històric per mantenir el to cerimoniós i una mica ridícul amb què Nicia és tractat."
+  - id: dottore
+    original: "dottore"
+    traduccio: "doctor (en lleis)"
+    nota: "Títol acadèmic de Nicia, doctor en lleis, que ell exhibeix com a garjola de la seva suposada saviesa. La seva erudició buida és un dels ressorts còmics de l'obra."
+  - id: frate
+    original: "frate"
+    traduccio: "frare; fra (davant de nom)"
+    nota: "Religiós mendicant. Fra Timoteo, el confés venal de la comèdia, representa la corrupció eclesiàstica del moment: ven indulgències i benediccions i tapa amb la seva autoritat l'engany contra el marit."
+  - id: parassito
+    original: "parassito"
+    traduccio: "paràsit"
+    nota: "Terme tècnic de la comèdia llatina i renaixentista: el vividor que es guanya el menjar llagotejant i servint d'alcavot. Ligurio n'és l'exemple perfecte, i ell és qui ordeix tota la maquinació."
+  - id: virtù
+    original: "virtù"
+    traduccio: "virtut"
+    nota: "Concepte central del pensament de Machiavelli: energia, empenta i habilitat per dominar la fortuna i imposar-se als homes. Aquí, però, entra en joc en clau còmica, aplicat a l'astúcia i a l'engany."
+  - id: inganno
+    original: "inganno / ingannare"
+    traduccio: "engany / enganyar"
+    nota: "La matèria mateixa de la comèdia: una cadena d'enganys on cadascú n'és alhora autor i víctima, i on la mentida acaba redundant en benefici de tots."
+  - id: favola
+    original: "favola"
+    traduccio: "faula, comèdia"
+    nota: "Nom que el pròleg dona a l'obra, sense el to moralitzant que té avui «faula»: vol dir simplement la ficció escènica que es representa."
+  - id: tralignare
+    original: "tralignare"
+    traduccio: "degenerar, desviar-se del llinatge"
+    nota: "Apartar-se de la nissaga pròpia, sortir-se'n del que s'esperava. El pròleg l'aplica a la comèdia, que no neix del brollador noble dels antics sinó de l'enginy florentí modern."
+  - id: stato
+    original: "stato (felice stato)"
+    traduccio: "estat, condició"
+    nota: "Situació o condició de la persona; connecta la comèdia domèstica amb el lèxic polític del Machiavelli teòric de la política, el «felice stato» del pròleg."
+  - id: pregio
+    original: "pregio"
+    traduccio: "estima, mèrit, prestigi"
+    nota: "Valor reconegut socialment. El pròleg prega al públic que no desdenyi l'obra pel seu mèrit modest, sense pretensions."
+  - id: gentilezza
+    original: "gentilezza"
+    traduccio: "gentilesa, noblesa"
+    nota: "Noblesa d'origen o de tarannà. En boca de Sostrata i de Nicia serveix per fer parlar la dèria genealògica dels burgesos florentins."
+  - id: famiglio
+    original: "famiglio"
+    traduccio: "criat, fàmul"
+    nota: "Servent domèstic. Siro i la Serva completen el quadre de la casa burgesa on es desenvolupa la trama."
+  - id: apparato
+    original: "apparato"
+    traduccio: "decorat, escenografia"
+    nota: "Conjunt de decorats i atuells d'escena. El pròleg parla de l'«apparato della scena» per disculpar la pobresa de la posada."
+  - id: componitore
+    original: "componitore"
+    traduccio: "autor, compositor"
+    nota: "Qui compon l'obra. El pròleg se'n serveix per parlar del seu treball amb un to de falsa modèstia."

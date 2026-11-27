@@ -26,10 +26,10 @@ obra:
 seccions: 5
 estadistiques:
   paraules_original: 13075
-  paraules_traduccio: 0
-  notes: 0
-  termes_glossari: 0
+  paraules_traduccio: 13270
+  notes: 79
+  termes_glossari: 15
 revisio:
-  estat: en_progres
-  qualitat: 0
-  data_revisio: "2026-11-26"
+  estat: revisat
+  qualitat: 7.9
+  data_revisio: "2026-11-27"
