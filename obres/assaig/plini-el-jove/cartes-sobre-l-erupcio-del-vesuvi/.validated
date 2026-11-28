@@ -1,0 +1,18 @@
+data: 2026-11-29
+puntuacio: 7.8/10
+supervisor: Pipeline V2 (avaluació dimensional) + pre_supervisio --no-llm
+
+dimensions:
+  catala: 7.8/10
+  fidelitat: 8/10
+  estil: 7.6/10
+  glossari: 9/10
+  notes: 9/10
+  metadata: 9.5/10
+
+observacions:
+  - Obra completa: les dues epístoles (VI.16 i VI.20) traduïdes íntegres, sense truncaments ni omissions; final verificat contra l'original llatí.
+  - Ràtio traducció/original 160,7 % — normal en llatí, que és molt compacte.
+  - pre_supervisio: 0 errors reals, decisió SUPERVISAR. Els avisos «placeholder '...'» i «1 línia >2000 chars» són falsos positius (punts suspensius legítims; paràgraf llarg de la carta VI.16).
+  - 18 notes i glossari de 14 termes, tots amb context llatí.
+  - Qualitat per sobre del llindar de publicació (7/10).

@@ -42,8 +42,9 @@ estadistiques:
   notes: 18
   termes_glossari: 14
 revisio:
-  estat: "revisat"
+  estat: "validat"
   data_revisio: "2026-11-26"
+  data_validacio: "2026-11-29"
   qualitat: 7.8
   supervisor: "Pipeline V2 (avaluació dimensional)"
   dimensions:
