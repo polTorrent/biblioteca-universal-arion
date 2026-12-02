@@ -1,0 +1,50 @@
+{
+  "sessio_id": "elias-lönnrot-kalevala-—-cant-prim-2026-12-02",
+  "obra": {
+    "autor": "Elias Lönnrot",
+    "titol": "Kalevala — Cant primer: El naixement de Väinämöinen",
+    "llengua": "finès"
+  },
+  "timestamps": {
+    "inici": "2026-12-02T18:03:35.665360",
+    "ultima_activitat": "2026-12-02T18:25:29.606852"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 7,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "87ed43408d14",
+      "01003a9397ee",
+      "83ea5a7b5c5b",
+      "051ee2f7f98f",
+      "71532320c990",
+      "55df13a415d5",
+      "59d43abd2762"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.28,
+    "temps_total_min": 21.9
+  },
+  "errors": [],
+  "warnings": []
+}

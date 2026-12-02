@@ -1,0 +1,27 @@
+obra:
+  titol: "Kalevala — Cant primer: El naixement de Väinämöinen"
+  titol_original: "Kalevala — Ensimmäinen runo"
+  autor: "Elias Lönnrot"
+  autor_original: "Elias Lönnrot"
+  traductor: "Biblioteca Arion"
+  any_original: 1849
+  any_traduccio: 2026
+  llengua_original: "finès"
+  categoria: "poesia"
+  genere: "poesia"
+  font_original: "https://fi.wikisource.org/wiki/Kalevala_-_Ensimm%C3%A4inen_runo"
+  descripcio: >
+    Cant inaugural de la gran èpica popular finlandesa: el pròleg del cantor,
+    la creació del món per la verge de l'aire, Ilmatar, i el naixement de
+    Väinämöinen, el vell savi i mag. Versosil·làbic de quatre peus amb
+    al·literació, restituït en català.
+seccions: 22
+estadistiques:
+  paraules_original: 961
+  paraules_traduccio: 1850
+  notes: 19
+  termes_glossari: 14
+revisio:
+  estat: "revisat"
+  qualitat: 7.3
+  data_revisio: "2026-12-02"

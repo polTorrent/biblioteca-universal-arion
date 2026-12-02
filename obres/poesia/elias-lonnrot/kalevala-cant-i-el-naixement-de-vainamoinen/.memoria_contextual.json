@@ -1,0 +1,321 @@
+{
+  "traduccions": {
+    "mieli": {
+      "original": "mieli",
+      "traduccio": "ànim, desig",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "synty / syntyminen": {
+      "original": "synty / syntyminen",
+      "traduccio": "origen, naixement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "luomatoin sikio": {
+      "original": "luomatoin sikiö",
+      "traduccio": "criatura no nascuda (fetus increat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kaiho": {
+      "original": "kaiho",
+      "traduccio": "enyorança, melangia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ika / ian kaiken": {
+      "original": "ikä / iän kaiken",
+      "traduccio": "edat, vida; per sempre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tietaa / tieto": {
+      "original": "tietää / tieto",
+      "traduccio": "saber; coneixement",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sana / sanainen arkku": {
+      "original": "sana / sanainen arkku",
+      "traduccio": "paraula; cofre de paraules",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "suku / sukuvirsi / lajivirsi": {
+      "original": "suku / sukuvirsi / lajivirsi",
+      "traduccio": "llinatge; cant del llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kansa": {
+      "original": "kansa",
+      "traduccio": "poble, gent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nuoriso": {
+      "original": "nuoriso",
+      "traduccio": "jovent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "raja": {
+      "original": "raja",
+      "traduccio": "confins, frontera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "luote (pl. luottehet)": {
+      "original": "luote (pl. luottehet)",
+      "traduccio": "encanteri, conjur",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sampo": {
+      "original": "Sampo",
+      "traduccio": "Sampo",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impi": {
+      "original": "impi",
+      "traduccio": "donzella, verge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pyhyys": {
+      "original": "pyhyys",
+      "traduccio": "castedat, santedat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "luonnotar": {
+      "original": "luonnotar",
+      "traduccio": "filla de la natura, esperit creador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veen emo": {
+      "original": "veen emo",
+      "traduccio": "mare de les aigües",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ylijumala": {
+      "original": "ylijumala",
+      "traduccio": "déu suprem",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ikirunoja": {
+      "original": "ikirunoja",
+      "traduccio": "cantor etern",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ilma": {
+      "original": "ilma",
+      "traduccio": "aire, cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kasi katehen": {
+      "original": "käsi kätehen",
+      "traduccio": "mà amb mà (cant en parella)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kasvinkumppali": {
+      "original": "kasvinkumppali",
+      "traduccio": "company d'infantesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kirvesvarsi": {
+      "original": "kirvesvarsi",
+      "traduccio": "mànec de destral",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "varttina": {
+      "original": "värttinä",
+      "traduccio": "fus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "piima (piimasuu) / maitoparta": {
+      "original": "piimä (piimäsuu) / maitoparta",
+      "traduccio": "llet agra; 'boca de llet agra', 'bigoti de llet'",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paimen / karjanlaidun": {
+      "original": "paimen / karjanlaidun",
+      "traduccio": "pastor; pastura del bestiar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kelkka / reki": {
+      "original": "kelkka / reki",
+      "traduccio": "trineu petit / trineu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "riihi": {
+      "original": "riihi",
+      "traduccio": "assecador de gra (era coberta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aitta": {
+      "original": "aitta",
+      "traduccio": "graner, rebost",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vakkanen / rasia": {
+      "original": "vakkanen / rasia",
+      "traduccio": "capseta, cistelleta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tupa": {
+      "original": "tupa",
+      "traduccio": "sala, casa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kurkihirsi / katos": {
+      "original": "kurkihirsi / katos",
+      "traduccio": "biga carenera; sostre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rahi": {
+      "original": "rahi",
+      "traduccio": "banc, escambell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ruis (rukihinen)": {
+      "original": "ruis (rukihinen)",
+      "traduccio": "sègol",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "olut ohrainen": {
+      "original": "olut ohrainen",
+      "traduccio": "cervesa d'ordi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "taarivesi": {
+      "original": "taarivesi",
+      "traduccio": "aigua de pòsit (beguda fluixa)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kera / sommelo": {
+      "original": "kerä / sommelo",
+      "traduccio": "cabdell; embull",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ahjo": {
+      "original": "ahjo",
+      "traduccio": "farga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kalpa": {
+      "original": "kalpa",
+      "traduccio": "espasa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jousi": {
+      "original": "jousi",
+      "traduccio": "arc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virsi": {
+      "original": "virsi",
+      "traduccio": "cant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "laulaa / sanella": {
+      "original": "laulaa / sanella",
+      "traduccio": "cantar / recitar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Elias Lönnrot (9 d'abril de 1802 - 19 de març de 1884), Sammatti, regió d'Uusimaa (Finlàndia, aleshores part del Regne de Suècia). Fill d'un sastre de família humil, va estudiar a la Universitat de Turku (Åbo) i, després de l'incendi de 1827, a Hèlsinki, on es doctorà en medicina el 1832. Va exercir de metge de districte a Kajaani (1833-1853), des d'on va fer onze viatges de recerca per Carèlia, la Carèlia Bàltica (Viena) i Ingria per recollir poesia popular oral. Més tard fou catedràtic de llengua i literatura fineses a la Universitat de Hèlsinki (1853-1862). També va publicar el Kanteletar (1840), reculls de proverbis i endevinalles, i un gran diccionari finès-suec.",
+    "context_historic": "Finlàndia va passar de domini suec a Gran Ducat autònom de l'Imperi rus el 1809. La llengua de cultura i administració era el suec, i el finès no tenia gaire tradició escrita culta. En aquest marc, el romanticisme nacional (els romàntics de Turku i després la Societat de Literatura Finesa, SKS, fundada el 1831 amb participació de Lönnrot) buscava fonamentar una identitat nacional finesa en la llengua i la poesia popular. L'obra de Lönnrot va contribuir decisivament al moviment fennòman i a la construcció cultural de la nació, que culminaria en la independència de 1917.",
+    "context_obra": "Kalevala (edició definitiva: Kalevala, 1849; anomenada 'Uusi Kalevala', Nou Kalevala). Cant primer: 'Ensimmäinen runo'. L'edició de 1835 duia el títol 'Kalewala taikka Wanhoja Karjalan Runoja Suomen kansan muinoisista ajoista' ('Kalevala o antigues runes de Carèlia sobre els temps antics del poble finès') (Primera edició (Vell Kalevala): 1835, amb pròleg datat el 28 de febrer de 1835 (data celebrada avui com a Dia del Kalevala). Edició ampliada i definitiva (Nou Kalevala): 1849. Basada en cants recollits sobretot entre 1828 i 1847.) - Poesia èpica (epopeia nacional compilada a partir de poesia popular oral: cants èpics, encanteris o loitsut, cants líric i nupcials). Lönnrot volia reconstruir, a partir dels cants fragmentaris que encara es cantaven sobretot a la Carèlia Bàltica (dins l'Imperi rus), una epopeia unitària comparable als poemes homèrics, en la creença romàntica que aquests fragments eren restes d'una èpica antiga perduda. Va ser publicada per la Societat de Literatura Finesa (SKS). No du una dedicatòria personal; el seu propòsit era cultural i nacional: dotar el poble finès d'una obra fundacional en la seva llengua. El Cant primer obre l'obra amb un pròleg del cantor (el motiu dels dos cantors que s'agafen de les mans, present a la mostra) i després narra la cosmogonia.",
+    "influencies": [
+      "Johann Gottfried Herder i la idea romàntica de la poesia popular (Volkspoesie) com a ànima del poble",
+      "Henrik Gabriel Porthan i la seva dissertació De poësi Fennica (1766-1778)",
+      "Romàntics de Turku: Reinhold von Becker, Adolf Ivar Arwidsson, Carl Axel Gottlund",
+      "Zacharias Topelius el Vell, recol·lector de poesia popular (Suomen Kansan Vanhoja Runoja, 1822-1831)",
+      "Debat homèric de Friedrich August Wolf (Prolegomena ad Homerum, 1795) sobre la compilació de l'èpica a partir de cants independents",
+      "Els cantors populars (runolaulajat) que va entrevistar: Arhippa Perttunen, Ontrei Malinen, Vaassila Kieleväinen, entre altres"
+    ],
+    "temes_principals": [
+      "Cosmogonia: creació del món a partir dels ous d'un ocell aquàtic trencats sobre el genoll de la Mare de les Aigües",
+      "Naixement de Väinämöinen, el cantor savi primordial",
+      "El poder de la paraula i del cant (la tradició oral com a saber ancestral)",
+      "La transmissió del cant entre generacions i entre cantors",
+      "Identitat i memòria col·lectiva del poble del nord ('Pohjan mailla', les terres del nord)"
+    ]
+  },
+  "notes_pendents": []
+}
