@@ -1,0 +1,11 @@
+# Introducció
+
+«Le Horla» és el relat més cèlebre de Guy de Maupassant (Tourville-sur-Arques, 1850 – París, 1893) i un dels textos fundadors del fantàstic modern. Maupassant, deixeble de Flaubert i mestre del conte breu, havia construït una obra de més de tres-cents relats sobre la vida de província, la guerra del 1870 i la petitesa burgesa; a partir del 1885 la seva salut, minada per la sífilis, va començar a cedir i el seu món literari es va poblar d'al·lucinacions, insomnis i dobles. «Le Horla» neix d'aquest esfondrament personal i el converteix en matèria literària.
+
+El relat té dues versions. La primera va aparèixer a *Gil Blas* el 26 d'octubre del 1886, en forma de confidència oral davant d'un grup de metges. La segona, la definitiva, publicada l'any següent al recull *Le Horla* (París, Paul Ollendorff, 1887), abandona el marc clínic i adopta la forma de diari íntim: una successió de dates que van del 8 de maig al 10 de setembre i que mesuren, dia a dia, la caiguda del narrador. És aquesta versió que es tradueix ací, perquè és la que Maupassant va considerar acabada i la que la crítica ha fixat.
+
+El text no té fantasmes ni aparicions. El terror arriba per vies que el segle XIX considerava científiques: el magnetisme, la hipnosi, la suggestió a distància, les epidèmies de deliri. El narrador, un home sol i ordenat, veu com l'aigua de la gerra desapareix, com un got es buida sol, com el mirall deixa de reflectir-lo, i conclou que un ésser invisible conviu amb ell i el domina. Quan l'anomena «el Horla» —format sobre la paraula normanda *Horsain*, «el de fora»— ja no té cap refugi tret de la llum de la finestra i, quan l'invisible també hi entra, del foc.
+
+La traducció vol conservar el ritme del diari, la sequedat dels dies sense esdeveniments i la precisió dels detalls domèstics que fan versemblant l'impossible. Manté els noms propis i els termes tècnics del seu temps, recollits al glossari, i no suavitza el to confessional ni les repeticions amb què el narrador mesura l'avenç de la por: el text ha de sonar com una corba que baixa, no com una successió d'episodis. Les notes aclareixen les referències geogràfiques, científiques i biogràfiques necessàries per llegir-lo en el seu context.
+
+L'obra és de domini públic: han vençut els setanta anys *post mortem* de l'autor i el text original es pot consultar lliurement a Wikisource.

@@ -1,0 +1,68 @@
+{
+  "sessio_id": "guy-de-maupassant-le-horla-—-el-horla-2026-12-03",
+  "obra": {
+    "autor": "Guy de Maupassant",
+    "titol": "Le Horla — El Horla",
+    "llengua": "francès"
+  },
+  "timestamps": {
+    "inici": "2026-12-03T00:02:52.035465",
+    "ultima_activitat": "2026-12-03T00:43:32.836673"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 16,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "84e5eda47dcb",
+      "1f0d58f18c2f",
+      "eca6b5a55e50",
+      "1758bfdc6c1a",
+      "996128b3345e",
+      "98b1f6498bad",
+      "e029ed8aebf2",
+      "11f3209e4bab",
+      "3c94eae4b456",
+      "94ddb9949f14",
+      "74f4e0bbdf57",
+      "586ec5956353",
+      "66d93fb5d34d",
+      "85f99bcce9e5",
+      "cecb71b831ae",
+      "cddb9cbaa654"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.94,
+    "temps_total_min": 40.68
+  },
+  "errors": [],
+  "warnings": []
+}
