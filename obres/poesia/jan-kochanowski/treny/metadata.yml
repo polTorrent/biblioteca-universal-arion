@@ -36,11 +36,13 @@ obra:
       descripcio: "Testimoni alternatiu amb variants i notes filològiques — Wikiźródła, edició de 1919"
 seccions: 21
 estadistiques:
-  paraules_original: 3994
-  paraules_traduccio: 4149
-  notes: 0
-  termes_glossari: 0
+  paraules_original: 3959
+  paraules_traduccio: 5076
+  notes: 43
+  termes_glossari: 30
 revisio:
-  estat: "en_progres"
-  qualitat: 0
-  data_revisio: "2026-12-02"
+  estat: revisat
+  data_inici: '2026-12-02'
+  data_revisio: '2026-12-02'
+  qualitat: 7.2
+  requereix_revisio_humana: true
