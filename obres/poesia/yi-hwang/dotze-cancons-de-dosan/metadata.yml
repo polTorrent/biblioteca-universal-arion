@@ -1,0 +1,54 @@
+obra:
+  titol: Dotze cançons de la muntanya Dosan
+  titol_original: 陶山十二曲 (도산십이곡)
+  autor: Yi Hwang (Toegye)
+  autor_original: 李滉
+  traductor: Biblioteca Arion (IA + comunitat)
+  any_original: 1565
+  any_traduccio: 2026
+  llengua_original: coreà
+  categoria: poesia
+  genere: poesia
+  subgenere: sijo
+  descripcio: >-
+    Dotze sijo (cançons breus de tres versos) compostos el 1565 pel gran
+    erudit neoconfucià Yi Hwang, àlies Toegye. Les sis primeres cançons
+    («言志», el propòsit) canten el retir a la muntanya Dosan, lluny de la
+    cort i dels càrrecs; les sis segones («言學», l'estudi) exposen el camí
+    de l'aprenentatge moral amb imatges de la natura que no s'atura. És una
+    de les obres fundacionals de la lírica coreana i el model clàssic del
+    sijo culte. El text es conserva a l'antologia 청구영언 (1728) amb
+    l'ortografia antiga i els caràcters sinítics, i va acompanyat del
+    prefaci que el mateix autor hi posà per explicar-ne la intenció.
+  font_original: 'https://ko.wikisource.org/wiki/청구영언/이삭대엽'
+  domini_public: true
+  simbol_portada: "green mountain and flowing stream"
+  temes:
+  - retir i vida contemplativa
+  - natura
+  - aprenentatge moral
+  - neoconfucianisme
+  - lloc de l'home al món
+  context:
+    tradicio: sijo coreà de l'època Joseon
+    influencies:
+    - Confuci
+    - Menci
+    - Zhu Xi
+    - Li Pyeon (李鼈), «Yukka»
+    obres_relacionades:
+    - Eobuga (Cançons del pescador) de Yi Hyeon-bo
+    - Cheongguyeongeon, antologia de sijo de 1728
+    - Dosan seodang (acadèmia fundada per l'autor)
+  estadistiques:
+    poemes: 12
+    paraules_original: 300
+    paraules_traduccio: 780
+    notes: 20
+    termes_glossari: 13
+revisio:
+  estat: revisat
+  data_inici: '2026-12-02'
+  data_revisio: '2026-12-02'
+  qualitat: 8.0
+  requereix_revisio_humana: true

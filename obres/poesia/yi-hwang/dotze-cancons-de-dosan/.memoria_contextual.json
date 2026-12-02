@@ -1,0 +1,407 @@
+{
+  "traduccions": {
+    "言志": {
+      "original": "言志",
+      "traduccio": "expressar el propòsit (el propòsit)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "言學": {
+      "original": "言學",
+      "traduccio": "parlar de l'estudi (l'estudi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "淳風": {
+      "original": "淳風",
+      "traduccio": "costums purs (de l'antiguitat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "人性": {
+      "original": "人性",
+      "traduccio": "naturalesa humana",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "四時佳興": {
+      "original": "四時佳興",
+      "traduccio": "el goig de les quatre estacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "魚躍鳶飛": {
+      "original": "魚躍鳶飛",
+      "traduccio": "el peix salta, l'esparver vola",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "雲影天光": {
+      "original": "雲影天光",
+      "traduccio": "ombra dels núvols i llum del cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "耳目聰明 / 聾瞽": {
+      "original": "耳目聰明 / 聾瞽",
+      "traduccio": "d'oïda fina i vista clara / sords i cecs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "古人": {
+      "original": "古人",
+      "traduccio": "els antics (savis)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "녀ᄃᆞᆫ 길": {
+      "original": "녀ᄃᆞᆫ 길",
+      "traduccio": "el camí que (ells) van seguir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "萬古常靑": {
+      "original": "萬古常靑",
+      "traduccio": "sempre verds per tots els segles",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "愚夫": {
+      "original": "愚夫",
+      "traduccio": "l'home senzill (l'ignorant)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "聖人": {
+      "original": "聖人",
+      "traduccio": "el savi (sant savi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "情性": {
+      "original": "情性",
+      "traduccio": "sentiments i naturalesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "蕩滌鄙吝": {
+      "original": "蕩滌鄙吝",
+      "traduccio": "netejar la mesquinesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "感發融通": {
+      "original": "感發融通",
+      "traduccio": "commoure i comunicar en harmonia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "허믈": {
+      "original": "허믈",
+      "traduccio": "falta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "自省": {
+      "original": "自省",
+      "traduccio": "examinar-se a si mateix",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "草野愚生": {
+      "original": "草野愚生",
+      "traduccio": "un estudiós ignorant dels camps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "太平聖代": {
+      "original": "太平聖代",
+      "traduccio": "era santa de gran pau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "英才": {
+      "original": "英才",
+      "traduccio": "talents excel·lents",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "彼美一人": {
+      "original": "彼美一人",
+      "traduccio": "aquella bella persona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "皎皎白駒": {
+      "original": "皎皎白駒",
+      "traduccio": "el poltre blanc resplendent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "君子": {
+      "original": "君子",
+      "traduccio": "l'home noble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "文人": {
+      "original": "文人",
+      "traduccio": "lletrats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天": {
+      "original": "天",
+      "traduccio": "el Cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "樂": {
+      "original": "樂",
+      "traduccio": "música (ritual) / goig",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "泉石膏肓": {
+      "original": "泉石膏肓",
+      "traduccio": "un amor incurable per les fonts i les roques",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "烟霞": {
+      "original": "烟霞",
+      "traduccio": "boires i calitges",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "風月": {
+      "original": "風月",
+      "traduccio": "el vent i la lluna",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "幽蘭": {
+      "original": "幽蘭",
+      "traduccio": "l'orquídia amagada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "白雪": {
+      "original": "白雪",
+      "traduccio": "la neu blanca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "갈매기 (ᄀᆞᆯ며기) / 오명가명": {
+      "original": "갈매기 (ᄀᆞᆯ며기) / 오명가명",
+      "traduccio": "gavines / anant i venint",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "臺": {
+      "original": "臺",
+      "traduccio": "terrassa (mirador)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "萬卷生涯": {
+      "original": "萬卷生涯",
+      "traduccio": "una vida entre deu mil volums",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "往來風流": {
+      "original": "往來風流",
+      "traduccio": "l'elegància de les passejades",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "蕭灑": {
+      "original": "蕭灑",
+      "traduccio": "net i desembarassat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "閑居養疾": {
+      "original": "閑居養疾",
+      "traduccio": "viure retirat tenint cura de la malaltia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "兒輩": {
+      "original": "兒輩",
+      "traduccio": "els joves (els nois)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "憑几 / 舞蹈": {
+      "original": "憑几 / 舞蹈",
+      "traduccio": "recolzat a la tauleta / dansar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "篋笥": {
+      "original": "篋笥",
+      "traduccio": "cofre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "嘉靖四十四年 歲乙丑 暮春旣望": {
+      "original": "嘉靖四十四年 歲乙丑 暮春旣望",
+      "traduccio": "any 44 de l'era Jiajing, any yichou, dia setze del darrer mes de primavera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "曲": {
+      "original": "曲",
+      "traduccio": "cançó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "歌曲": {
+      "original": "歌曲",
+      "traduccio": "cançons",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "淫哇": {
+      "original": "淫哇",
+      "traduccio": "cants lascius",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "矜豪放蕩 / 褻慢戲狎": {
+      "original": "矜豪放蕩 / 褻慢戲狎",
+      "traduccio": "fatxenderia i dissipació / grolleria i frivolitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "溫柔敦厚": {
+      "original": "溫柔敦厚",
+      "traduccio": "dolçor i gentilesa, sinceritat i profunditat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "玩世不恭": {
+      "original": "玩世不恭",
+      "traduccio": "burla del món i manca de respecte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "音律": {
+      "original": "音律",
+      "traduccio": "teoria musical",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "詠 / 歌": {
+      "original": "詠 / 歌",
+      "traduccio": "recitar salmodiant / cantar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "俚俗之語": {
+      "original": "俚俗之語",
+      "traduccio": "llengua vulgar (vernacla)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "國俗音節": {
+      "original": "國俗音節",
+      "traduccio": "la prosòdia del nostre país",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "腔調": {
+      "original": "腔調",
+      "traduccio": "melodia (mode musical)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "時調": {
+      "original": "時調",
+      "traduccio": "sijo",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Yi Hwang (李滉, 이황); nom de cortesia (ja 字) Gyeongho (景浩); nom literari (ho 號) Toegye (退溪), entre d'altres com Dosan (陶山) o Toedo (退陶); títol pòstum Munsun (文純) (1501 - 1570 (calendari lunar; en el gregorià, la mort cau a principis de gener de 1571)), Ongye-ri, districte de Yean, província de Gyeongsang (actual Andong, Corea del Sud). Funcionari i erudit de la dinastia Joseon. Va aprovar els exàmens civils el 1534 i va servir en diversos càrrecs a la cort, però va renunciar-hi reiteradament per retirar-se a estudiar i ensenyar a la seva regió natal. Allà va fundar el Dosan Seodang (c. 1561), nucli del futur Dosan Seowon. És considerat, juntament amb Yi I (Yulgok), el pensador neoconfucià més important de Corea. Va protagonitzar amb Gi Dae-seung el debat de les Quatre-Set (사단칠정론) i va escriure el Seonghak sipdo (聖學十圖, 1568), dedicat al rei Seonjo.",
+    "context_historic": "Primera meitat de la dinastia Joseon (1392-1910), sota els regnats de Jungjong, Injong, Myeongjong i Seonjo. L'època va estar marcada per les purgues de lletrats (sahwa), com la Gimyo sahwa (1519) i l'Eulsa sahwa (1545). En el context de la segona, el seu germà Yi Hae va morir camí de l'exili el 1550. El neoconfucianisme de Zhu Xi es va consolidar com a ortodòxia d'estat. Es va estendre la xarxa d'acadèmies privades (seowon) i es va reforçar la figura del lletrat retirat al camp, dedicat al cultiu moral. En literatura convivien la poesia en xinès clàssic (hanmun) i la poesia vernacla en hangul, sobretot el sijo.",
+    "context_obra": "陶山十二曲 (도산십이곡, Dosan sibi-gok), 'Dotze cançons de Dosan', amb l'epíleg 陶山十二曲跋 (Dosan sibi-gok bal) (1565 (l'epíleg està datat l'any eulchuk del període Jiajing, 嘉靖乙丑, que correspon a 1565)) - Poesia vernacla coreana: cicle de dotze sijo (시조) de forma regular (pyeong-sijo), en coreà mitjà amb escriptura mixta de caràcters xinesos i hangul. Toegye les va compondre durant el seu retir al Dosan Seodang. A l'epíleg explica que les cançons coreanes del seu temps no el satisfeien: el Hallim byeolgok (翰林別曲) i cançons similars li semblaven arrogants i llicencioses, i el Jangyukga de Yi Byeol, tot i que l'apreciava, li semblava massa desenfadat i mancat de serietat. Va escriure aquests poemes en coreà perquè, a diferència de la poesia xinesa, es podien cantar. Volia que els infants les apresessin, les cantessin al matí i al vespre i fins i tot les ballessin, per purificar el cor de qui canta i de qui escolta. Per tant, la finalitat de l'obra és alhora estètica i pedagògica i moral.",
+    "influencies": [
+      "Zhu Xi (朱熹) i l'escola Cheng-Zhu del neoconfucianisme",
+      "Els Quatre Llibres, especialment el Zhongyong (中庸) i el Daxue (大學)",
+      "El Shijing (詩經, Llibre de les Odes)",
+      "Mencius i la doctrina de la bondat de la natura humana",
+      "Tao Yuanming (陶淵明), model de retir rural (incert com a influència directa en aquesta obra, però l'associació amb 'Dosan' i l'ideal de recès és habitual en la crítica)",
+      "Yi Eon-jeok (李彦迪, Hoejae), precursor coreà de l'escola del li (理)",
+      "Yi Byeol (李鼈) i el seu Jangyukga (藏六歌), que Toegye esmenta al seu epíleg"
+    ],
+    "temes_principals": [
+      "El retir entre muntanyes i aigües, i el plaer de la natura (泉石, 烟霞, 風月)",
+      "L'expressió del propòsit o la voluntat moral (言志)",
+      "L'estudi i el camí del savi (言學), la perseverança en la via dels antics",
+      "La natura com a manifestació del principi còsmic (li): 鳶飛魚躍",
+      "La lleialtat al sobirà i l'enyorança del 'bell' (彼美一人)",
+      "La bondat de la natura humana i la crítica a la decadència dels costums"
+    ]
+  },
+  "notes_pendents": []
+}

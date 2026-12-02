@@ -1,0 +1,38 @@
+{
+  "sessio_id": "yi-hwang-(toegye)-dotze-cançons-de-la--2026-12-02",
+  "obra": {
+    "autor": "Yi Hwang (Toegye)",
+    "titol": "Dotze cançons de la muntanya Dosan",
+    "llengua": "coreà"
+  },
+  "timestamps": {
+    "inici": "2026-12-02T07:03:02.945601",
+    "ultima_activitat": "2026-12-02T07:14:29.828370"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 1,
+    "completats": [
+      "chunk_1"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "21f6cfb55c14"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 5.0,
+    "temps_total_min": 11.45
+  },
+  "errors": [],
+  "warnings": []
+}
