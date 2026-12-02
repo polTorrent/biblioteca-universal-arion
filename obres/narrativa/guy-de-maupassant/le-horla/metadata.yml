@@ -1,0 +1,48 @@
+obra:
+  titol: "Le Horla — El Horla"
+  titol_original: "Le Horla"
+  autor: "Guy de Maupassant"
+  autor_original: "Guy de Maupassant"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1887
+  any_traduccio: 2026
+  llengua_original: "francès"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    Diari íntim d'un home sol que, des de la seva casa de camp vora Rouen, veu
+    com s'ensorra la seva vida assossegada: primer un malestar difús, després
+    sonmis i insomnis, i tot seguit la certesa creixent que una presència
+    invisible conviu amb ell. L'aigua de la gerra desapareix, un got es buida
+    sol, el mirall deixa de reflectir la seva imatge, i el metge i els amics no
+    troben cap causa natural. El narrador llegeix la notícia d'una epidèmia de
+    deliris a Rio de Janeiro i anomena el visitant «el Horla»: un ésser
+    transparent que beu i respira, que es nodreix de la vida dels homes i que
+    domina la seva voluntat. Maupassant hi aboca el seu propi esfondrament
+    nerviós en un relat de terror modern, sense fantasmes ni espectres, on el
+    darrer refugi és la llum de la finestra i, quan també hi entra, el foc.
+    Primera versió del 1886 i versió definitiva del 1887; ací se'n tradueix la
+    definitiva, la publicada a la Librairie Ollendorff.
+  temes:
+    - l'invisible i la presència que no es veu
+    - la descomposició de la raó del narrador
+    - el mirall sense reflex i la voluntat sotmesa
+    - el terror modern: sense espectres, dins la ment
+    - la casa, el riu i l'aigua com a llindars
+  simbol_portada: "empty armchair facing a mirror in a dim room"
+  font_original:
+    - url: "https://fr.wikisource.org/wiki/Le_Horla,_Ollendorff/Le_Horla"
+      descripcio: "Wikisource francès — text validat de la versió definitiva del 1887, edició Ollendorff il·lustrada (1905), domini públic"
+seccions: 1
+estadistiques:
+  paraules_original: 9454
+  paraules_traduccio: 9078
+  notes: 29
+  termes_glossari: 12
+revisio:
+  estat: revisat
+  data_inici: "2026-12-03"
+  qualitat: 7.9
+  data_revisio: "2026-12-03"
+  model: "claude-sonnet-4-6"
+  requereix_revisio_humana: true
