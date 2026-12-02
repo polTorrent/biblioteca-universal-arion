@@ -1,0 +1,37 @@
+# Treny (Jan Kochanowski) — traducció interrompuda
+
+## Estat
+CRÍTIC (obra incompleta). Execució del 2026-12-02, pipeline V2, model opus.
+
+## Què ha passat
+El **límit de sessió de la subscripció Claude** s'ha esgotat a les **09:27**
+(«You've hit your session limit · resets 12pm Europe/Madrid») just en els dos
+darrers chunks de la fase de traducció (chunk 14 i chunk 15). El pipeline ha
+passat igualment a fusió i validació final, i la validació ha quedat en 40 %
+(7 errors crítics), tot i que només n'hi ha dos de reals.
+
+## Evidència
+- `traduccio.md` té les 21 primeres seccions correctes i completes
+  (ràtio traducció/original 1,0-1,3 a tots els trenys I-XVIII i al lema), però
+  el **Tren XIX «albo Sen» queda tallat al 40 %** (2.938 caràcters traduïts
+  contra 7.310 de l'original): s'atura a «Que no hagi conegut el dolor de parir
+  infants?», quan encara falten la resta del discurs de la mare i el final
+  («Tu zniknęła. Jam sie też ocknął…»).
+- **Falta l'epitafi a Hanna Kochanowska** (última secció de l'original).
+- No s'han generat `glossari.yml`, `notes.md` ni `introduccio.md`: la fase
+  d'anotació ha començat quan la quota ja era morta i els agents tornaven 429.
+- El `.pipeline_state.json` es conserva (fase `anotacio`, 13/15 chunks) i la
+  caché `.chunks_traduïts.json` també, però com que el pipeline ja ha marcat la
+  fase de traducció com a completada, una re-execució reprendrà a l'anotació i
+  **no tornarà a traduir el Tren XIX**. Cal forçar-ho: esborrar
+  `.pipeline_state.json` (la caché es pot conservar; si la fragmentació
+  coincideix, els 13 chunks bons es reaprofiten) i tornar a llançar.
+
+## Accions
+1. Esperar el reset de quota (12:00). Esborrar
+   `obres/poesia/jan-kochanowski/treny/.pipeline_state.json` i re-executar
+   `python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/poesia/jan-kochanowski/treny`
+   (còpia de la traducció parcial actual a `/tmp/traduccio.<epoch>.bak`).
+2. Revisar que el Tren XIX arribi fins al darrer vers i que l'epitafi hi sigui.
+3. Comprovar que es generen glossari, notes i introducció; si no, generar-los.
+4. Avaluar; només si ≥ 7/10, esborrar aquest fitxer i publicar.

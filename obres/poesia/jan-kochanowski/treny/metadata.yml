@@ -1,0 +1,46 @@
+obra:
+  titol: "Treny (Laments)"
+  titol_original: "Treny"
+  autor: "Jan Kochanowski"
+  autor_original: "Jan Kochanowski (1530-1584)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1580
+  any_traduccio: 2026
+  llengua_original: "polonès"
+  categoria: "poesia"
+  genere: "poesia"
+  descripcio: >
+    Dinou laments escrits per Jan Kochanowski després de la mort de la seva
+    filla petita, Orszula, el 1579, i publicats a Cracòvia el 1580. El cicle
+    arrenca amb la desfeta de tota consolació —el dol del pare, la nena morta
+    com l'olivera tendra tallada pel jardiner, la casa buida—, travessa la
+    meditació sobre la saviesa estoica i la feblesa de la raó davant el dolor,
+    i culmina en el gran somni del tren XIX, on la mare morta retorna amb la
+    criatura per mostrar al poeta que la mort de la nena ha estat un bé, puix
+    que l'ha estalviada dels mals del món. Obra central del Renaixement
+    polonès i de tota la lírica elegíaca europea, els Treny converteixen el
+    dol íntim en arquitectura poètica: el metre, la rima i l'ornament clàssic
+    sostenen, sense consolar-lo del tot, un crit que no s'estalvia cap grau
+    de desolació. El volum inclou el motiu i la dedicatòria a Orszula, el
+    poema que tanca el cicle i l'epitafi a la germana Hanna.
+  temes:
+    - dol per la filla morta
+    - mort i consolació
+    - crisi de la saviesa estoica
+    - somni i revelació
+  simbol_portada: "small olive sapling under a tall orchard tree"
+  font_original:
+    - url: "https://wolnelektury.pl/katalog/lektura/treny/"
+      descripcio: "Text complet en polonès — Wolne Lektury, segons l'edició de la Drukarnia Łazarzowa, Cracòvia, 1583 (2a ed.), digitalització de la Biblioteca Nacional de Polònia (domini públic)"
+    - url: "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny"
+      descripcio: "Testimoni alternatiu amb variants i notes filològiques — Wikiźródła, edició de 1919"
+seccions: 21
+estadistiques:
+  paraules_original: 3994
+  paraules_traduccio: 4149
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: "en_progres"
+  qualitat: 0
+  data_revisio: "2026-12-02"
