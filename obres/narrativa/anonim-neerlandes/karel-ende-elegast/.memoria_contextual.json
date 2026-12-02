@@ -1,0 +1,317 @@
+{
+  "traduccions": {
+    "coninc / coninck": {
+      "original": "coninc / coninck",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "keyser": {
+      "original": "keyser",
+      "traduccio": "emperador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hof": {
+      "original": "hof",
+      "traduccio": "cort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "crone": {
+      "original": "crone",
+      "traduccio": "corona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "onderdaen": {
+      "original": "onderdaen",
+      "traduccio": "vassall; súbdit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "grave (pl. grauen)": {
+      "original": "grave (pl. grauen)",
+      "traduccio": "comte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "here": {
+      "original": "here",
+      "traduccio": "senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "leen (leene)": {
+      "original": "leen (leene)",
+      "traduccio": "feu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "edel": {
+      "original": "edel",
+      "traduccio": "noble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "borch": {
+      "original": "borch",
+      "traduccio": "castell; plaça fortificada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lant": {
+      "original": "lant",
+      "traduccio": "terra; regne; domini",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ridder": {
+      "original": "ridder",
+      "traduccio": "cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hanghen bider kelen": {
+      "original": "hanghen bider kelen",
+      "traduccio": "penjar pel coll; ser penjat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "god": {
+      "original": "god",
+      "traduccio": "Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "engel (dengel)": {
+      "original": "engel (dengel)",
+      "traduccio": "àngel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "drochtijn": {
+      "original": "drochtijn",
+      "traduccio": "Senyor (epítet de Déu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hemelrike": {
+      "original": "hemelrike",
+      "traduccio": "regne del cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paradise": {
+      "original": "paradise",
+      "traduccio": "paradís",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghebot": {
+      "original": "ghebot",
+      "traduccio": "manament; ordre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "heyden (heydene)": {
+      "original": "heyden (heydene)",
+      "traduccio": "pagans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hem tseynen": {
+      "original": "hem tseynen",
+      "traduccio": "fer-se el senyal de la creu; persignar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alfs ghedroch": {
+      "original": "alfs ghedroch",
+      "traduccio": "engany d'esperit; malson",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "eere": {
+      "original": "eere",
+      "traduccio": "honor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lijf / leuen": {
+      "original": "lijf / leuen",
+      "traduccio": "vida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghepeyns": {
+      "original": "ghepeyns",
+      "traduccio": "pensament; reflexió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auenture": {
+      "original": "auenture",
+      "traduccio": "aventura; atzar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "waerhede": {
+      "original": "waerhede",
+      "traduccio": "veritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "wise": {
+      "original": "wise",
+      "traduccio": "savi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "stelen / dief": {
+      "original": "stelen / dief",
+      "traduccio": "robar / lladre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cleeder": {
+      "original": "cleeder",
+      "traduccio": "vestits; roba",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ghewant": {
+      "original": "ghewant",
+      "traduccio": "arnès; vestimenta (de cavaller)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "speer ende schilt": {
+      "original": "speer ende schilt",
+      "traduccio": "llança i escut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paert": {
+      "original": "paert",
+      "traduccio": "cavall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auontstont": {
+      "original": "auontstont",
+      "traduccio": "vesprada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "hauen / goet": {
+      "original": "hauen / goet",
+      "traduccio": "béns; riquesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gheneeren": {
+      "original": "gheneeren",
+      "traduccio": "guanyar-se la vida; mantenir-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ellendich": {
+      "original": "ellendich",
+      "traduccio": "desgraciat; sense terra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "wijf / vrouwe": {
+      "original": "wijf / vrouwe",
+      "traduccio": "esposa / senyora",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (autor desconegut; poeta neerlandès mitjà, probablement de Flandes o Brabant) (incert (activitat probable c. 1250-1300)), incert; l'àrea lingüística és el neerlandès mitjà occidental (Flandes/Brabant). El text conservat no permet una localització precisa. L'autor del Karel ende Elegast és desconegut i no s'ha pogut identificar amb cap nom. Era un poeta en llengua vernacla, familiaritzat amb la matèria carolíngia i amb la tradició dels cantars i romans cavallerescos. Se'l situa en el context de la literatura cortesana i popular de les ciutats flamenques i brabançones de la fi del segle XIII.",
+    "context_historic": "Els Països Baixos meridionals (comtat de Flandes, ducat de Brabant) del segle XIII: ciutats en creixement, una burgesia cada vegada més alfabetitzada i una literatura en llengua vernacla en expansió (Jacob van Maerlant, Van den vos Reynaerde, romans cavallerescos traduïts o adaptats del francès). La figura de Carlemany (748-814), coronat emperador l'any 800, era objecte d'una àmplia tradició llegendària a tot Europa (chansons de geste, Karlamagnús saga, etc.). La data del manuscrit i de la composició s'ha de verificar amb l'edició crítica.",
+    "context_obra": "Die historie van coninck Karel ende van Elegast (Karel ende Elegast) (Poema original probablement de la segona meitat del segle XIII (c. 1270-1300, segons la datació de l'edició de referència); conservat en fragments manuscrits i, sobretot, en impresos antics (incunables i edicions del segle XVI). La datació exacta és incerta.) - Romanç cavalleresc / poema narratiu carolingi en vers (amb elements de conte popular i de llegenda pietosa). No es coneix cap dedicatari ni encàrrec. Es considera una adaptació neerlandesa d'una matèria carolíngia de procedència francesa, escrita per a ser recitada o llegida davant un públic ampli. La llegenda vincula la figura de Carlemany amb la d'Elegast, un cavaller desterrat convertit en lladre, i s'ha relacionat amb tradicions sobre la conspiració contra el rei i la justícia reial. L'edició que es fa servir (A. M. Duinhoven, DBNL) conté llacunes (els versos 1356-1372 manquen a l'edició impresa).",
+    "influencies": [
+      "Tradició francesa de les chansons de geste i del cicle carolingi (possible model perdut en francès antic, de la família del Karlamagnús)",
+      "Romans cavallerescos flamencs i brabançons del segle XIII",
+      "Hagiografia i literatura exemplar medieval (motius de justícia reial i intervenció divina/angèlica)",
+      "Tradició oral i popular del conte del lladre noble"
+    ],
+    "temes_principals": [
+      "Lleialtat i fidelitat vassallàtica",
+      "Justícia reial i deure del sobirà",
+      "Intervenció divina (àngel que ordena a Carlemany d'anar a robar) i somni profètic",
+      "Honor, injustícia i rehabilitació del desterrat (Elegast)",
+      "Traïció i conspiració cortesana (Eggheric, cunyat de Carlemany)",
+      "Ambivalència moral del robatori i la noblesa del lladre"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Karel (Carlemany, rei dels francs i emperador, 748-814)",
+    "[H] Personatge històric: Elegast (Elegast/Algast, cavaller desterrat i lladre; també anomenat Elbegast en tradicions germàniques)",
+    "[H] Personatge històric: Eggheric (Eggerick, cunyat de Carlemany i traïdor conspirador)",
+    "[H] Personatge històric: L'àngel que apareix a Carlemany en somni",
+    "[H] Personatge històric: L'emperadriu (esposa de Carlemany, germana d'Eggheric)",
+    "[H] Personatge històric: Déu (invocat com a autoritat i guia)",
+    "[C] Referència cultural: El cicle carolingi i la figura llegendària de Carlemany a l'Europa medieval",
+    "[C] Referència cultural: Ingelheim (Tengelem/«Ingelheim am Rhein»), palau imperial de Carlemany a la riba del Rin",
+    "[C] Referència cultural: Institució del desterrament (verbanning) i el lladre noble com a motiu literari",
+    "[C] Referència cultural: Els somnis profètics i la comunicació divina mitjançant àngels",
+    "[C] Referència cultural: La màgia popular (herba que dóna comprensió del llenguatge animal)",
+    "[C] Referència cultural: El dret feudal: vassallatge, traïció i justícia reial",
+    "[C] Referència cultural: La tradició de la recitació pública davant l'audiència (fórmules d'invocació)",
+    "[C] Referència cultural: Situació i valors de la noblesa en un temps de cavalleria idealitzada",
+    "[T] Terme tècnic: Reimpaar (versos apariats de quatre accents)",
+    "[T] Terme tècnic: historie (relat considerat veritable, «història»)",
+    "[T] Terme tècnic: coninck / keyser (rei / emperador)",
+    "[T] Terme tècnic: Elegast (nom propi amb possible etimologia germànica)",
+    "[T] Terme tècnic: wapine / waerhede (armes / veritat)",
+    "[T] Terme tècnic: verraet (traïció)",
+    "[T] Terme tècnic: ballinc (desterrat)",
+    "[T] Terme tècnic: ridder (cavaller)",
+    "[T] Terme tècnic: Tengelem (Ingelheim)",
+    "[T] Terme tècnic: ortografia i grafies del neerlandès mitjà (u/v, i/j, abreviacions)"
+  ]
+}

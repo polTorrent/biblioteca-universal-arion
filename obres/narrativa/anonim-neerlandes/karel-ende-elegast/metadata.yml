@@ -1,0 +1,44 @@
+obra:
+  titol: "Karel ende Elegast — Carlemany i Elegast"
+  titol_original: "Die historie van coninck Karel ende van Elegast"
+  autor: "Anònim (neerlandès mitjà)"
+  autor_original: "Anoniem (Middelnederlands)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1280
+  any_traduccio: 2026
+  llengua_original: "neerlandès mitjà"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    Romanç cavalleresc anònim en vers del darrer terç del segle XIII, una de les
+    obres més cèlebres de la literatura neerlandesa medieval i text de lectura
+    obligada a les escoles dels Països Baixos fins al segle XX. A Ingelheim, la
+    nit abans de la coronació, un àngel ordena a Carlemany que surti a robar
+    d'amagat. El rei obeeix i troba al bosc el cavaller proscrit Elegast, que li
+    ensenya l'ofici del lladre honrat. Junts assalten el propi castell reial i
+    descobreixen la traïció del senescal Eggeric amb la reina; el desenllaç es
+    dirimirà en un combat judicial davant dels barons. La narració enllaça
+    l'aventura nocturna, la prova i la restitució de la justícia amb un to
+    directe, ràpid i ple de detalls concrets (el fre del cavall, els guants,
+    l'anell), i converteix el robatori manat per Déu en una lliçó sobre la
+    noblesa que no depèn del rang sinó de la paraula donada.
+  temes:
+    - justícia i traïció a la cort carolíngia
+    - el proscrit noble i la paraula donada
+    - el robatori com a prova providencial
+    - lleialtat entre senyor i vassall
+  simbol_portada: "outlaw knight riding in a nocturnal forest"
+  font_original:
+    - url: "https://www.dbnl.org/tekst/_kar001kare01_01/"
+      descripcio: "Edició d'A. M. Duinhoven, DBNL (Digitale Bibliotheek voor de Nederlandse Letteren) — text neerlandès mitjà complet, domini públic; el text TEI és a https://www.dbnl.org/nieuws/xml.php?id=_kar001kare01 (els versos 1356-1372 falten a l'edició impresa)"
+    - url: "https://nl.wikisource.org/wiki/Karel_ende_Elegast"
+      descripcio: "Referència a Wikisource neerlandès per a la tradició textual de l'obra"
+seccions: 1
+estadistiques:
+  paraules_original: 8657
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  data_inici: "2026-12-02"
