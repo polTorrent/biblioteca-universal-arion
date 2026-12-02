@@ -1,0 +1,385 @@
+{
+  "traduccions": {
+    "nummus (nummi, nummo, nummorum)": {
+      "original": "nummus (nummi, nummo, nummorum)",
+      "traduccio": "diner; el Diner (personificat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "munera (munus)": {
+      "original": "munera (munus)",
+      "traduccio": "presents, regals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pius / impius / pietas": {
+      "original": "pius / impius / pietas",
+      "traduccio": "pietós / impiu / pietat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "foedus (federa, fedus)": {
+      "original": "foedus (federa, fedus)",
+      "traduccio": "pacte, aliança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "consilium": {
+      "original": "consilium",
+      "traduccio": "consell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "praelatus (prelatis)": {
+      "original": "praelatus (prelatis)",
+      "traduccio": "prelat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ius (iure, iuris, iura)": {
+      "original": "ius (iure, iuris, iura)",
+      "traduccio": "dret",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iudex / iudicare / diiudicare": {
+      "original": "iudex / iudicare / diiudicare",
+      "traduccio": "jutge / jutjar / condemnar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ratio": {
+      "original": "ratio",
+      "traduccio": "raó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iustitia": {
+      "original": "iustitia",
+      "traduccio": "justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "curia": {
+      "original": "curia",
+      "traduccio": "cúria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "causa": {
+      "original": "causa",
+      "traduccio": "causa, plet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pecunia": {
+      "original": "pecunia",
+      "traduccio": "diners",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gratia / gratis": {
+      "original": "gratia / gratis",
+      "traduccio": "gràcia, favor / de franc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "census / censere": {
+      "original": "census / censere",
+      "traduccio": "riquesa, renda / avaluar, estimar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "venia": {
+      "original": "venia",
+      "traduccio": "perdó, indulgència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "clericus": {
+      "original": "clericus",
+      "traduccio": "clergue",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mores (morum)": {
+      "original": "mores (morum)",
+      "traduccio": "costums, bona conducta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chorus angelorum": {
+      "original": "chorus angelorum",
+      "traduccio": "cor dels àngels",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "auctoritas": {
+      "original": "auctoritas",
+      "traduccio": "autoritat (escripturària)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bursa / crumena": {
+      "original": "bursa / crumena",
+      "traduccio": "bossa / escarsella",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sancta": {
+      "original": "sancta",
+      "traduccio": "les coses santes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ablativus / dativus / genitivus": {
+      "original": "ablativus / dativus / genitivus",
+      "traduccio": "ablatius / datius / genitius",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arca": {
+      "original": "arca",
+      "traduccio": "arca, cofre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "probitas": {
+      "original": "probitas",
+      "traduccio": "probitat, honradesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "virtus": {
+      "original": "virtus",
+      "traduccio": "virtut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "largitas / parcitas": {
+      "original": "largitas / parcitas",
+      "traduccio": "generositat (liberalitat) / gasiveria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veritas / falsitas": {
+      "original": "veritas / falsitas",
+      "traduccio": "veritat / falsedat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "avaritia / avarus": {
+      "original": "avaritia / avarus",
+      "traduccio": "avarícia / avar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gloria": {
+      "original": "gloria",
+      "traduccio": "glòria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "do, das, dedi, dare": {
+      "original": "do, das, dedi, dare",
+      "traduccio": "dono, dones, he donat, donar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cupido": {
+      "original": "cupido",
+      "traduccio": "cobdícia, cobejança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fides / fidus": {
+      "original": "fides / fidus",
+      "traduccio": "fe, lleialtat / fidel, lleial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vita / vivere": {
+      "original": "vita / vivere",
+      "traduccio": "vida / viure",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex": {
+      "original": "rex",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ordo pontificalis": {
+      "original": "ordo pontificalis",
+      "traduccio": "orde pontifical, l'episcopat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "abbas / camera": {
+      "original": "abbas / camera",
+      "traduccio": "abat / cambra (tresoreria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nigri priores": {
+      "original": "nigri priores",
+      "traduccio": "priors negres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "concilium": {
+      "original": "concilium",
+      "traduccio": "concili",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lis / placitare": {
+      "original": "lis / placitare",
+      "traduccio": "plet / pledejar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "egenus / de stercore erigere": {
+      "original": "egenus / de stercore erigere",
+      "traduccio": "el pobre / alçar del femer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "periurus": {
+      "original": "periurus",
+      "traduccio": "perjur",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "agnus niveus / agnus niger": {
+      "original": "agnus niveus / agnus niger",
+      "traduccio": "anyell blanc / anyell negre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fautores / seniores": {
+      "original": "fautores / seniores",
+      "traduccio": "valedors / senyors (els notables)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "raptor / fur": {
+      "original": "raptor / fur",
+      "traduccio": "saquejador / lladre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "domina / imperialis": {
+      "original": "domina / imperialis",
+      "traduccio": "dama / imperial (de gran senyoria)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "medicus": {
+      "original": "medicus",
+      "traduccio": "metge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mensa / ferculum": {
+      "original": "mensa / ferculum",
+      "traduccio": "taula / plat (servei de taula)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pisces piperati": {
+      "original": "pisces piperati",
+      "traduccio": "peixos amb pebre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vinum francorum / vinum marinum": {
+      "original": "vinum Francorum / vinum marinum",
+      "traduccio": "vi de França / vi d'ultramar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vestes famosae et pretiosae": {
+      "original": "vestes famosae et pretiosae",
+      "traduccio": "vestits famosos i preciosos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (recull col·lectiu de poetes llatins medievals, majoritàriament clergues i goliards; algunes peces s'atribueixen a autors coneguts com Gualter de Châtillon, Felip el Canceller, Hug Primas d'Orleans, l'Arxipoeta i, amb més dubtes, Pere de Blois) (Poemes compostos entre els segles XI i XIII (majoritàriament segle XII - principis del XIII). El còdex es va copiar cap al 1220-1250.), Autors de procedència europea diversa, sobretot França, Alemanya i Anglaterra. El manuscrit es va copiar probablement a l'àrea alpina meridional de llengua alemanya (Tirol del Sud, Caríntia o Estíria; s'han proposat Seckau i Brixen/Neustift, localització incerta). Es va trobar a l'abadia benedictina de Benediktbeuern (Baviera), d'on prové el nom.. No hi ha un autor únic. Els Carmina Burana són una antologia de poesia llatina medieval, amb algunes estrofes en alt alemany mitjà i passatges macarrònics, obra de clergues cultes, estudiants i poetes errants (clerici vagantes, sovint anomenats 'goliards'). Alguns poemes es poden atribuir a autors identificats, però la major part són anònims, inclòs CB 1 'Manus ferens munera'.",
+    "context_historic": "Renaixement del segle XII: expansió de les escoles catedralícies i de les primeres universitats (París, Bolonya), mobilitat d'estudiants i clergues, reforma gregoriana i les seves tensions, querella de les investidures, croades, i creixent crítica a la corrupció de la Cúria romana i a la simonia. Hi ha un fort ressorgiment de l'estudi dels autors clàssics (Ovidi, Virgili, Horaci) juntament amb la cultura bíblica i litúrgica.",
+    "context_obra": "Carmina Burana ('Cançons de Beuern'), títol donat per Johann Andreas Schmeller a l'edició de 1847; el manuscrit és conegut com a Codex Buranus (Munic, Bayerische Staatsbibliothek, Clm 4660 i fragments Clm 4660a) (Manuscrit copiat cap al 1220-1250 (datació habitual 'c. 1230'); els poemes són dels segles XI-XIII. La datació concreta de cada una de les dotze cançons seleccionades és incerta i caldria verificar-la peça per peça.) - Lírica medieval llatina (poesia goliàrdica): cançons satíriques i morals, cançons d'amor, cançons de taverna i de joc, a més de drames religiosos en altres seccions del còdex. Antologia compilada per un o diversos copistes, probablement per encàrrec d'un entorn eclesiàstic culte de l'àrea alpina. No té dedicatari conegut. Els poemes circulaven com a cançons per ser cantades: diverses peces porten neumes sense pauta (adiastemàtics), cosa que dificulta la reconstrucció melòdica i obliga a recórrer a concordances d'altres manuscrits. El còdex va arribar a Benediktbeuern i es va descobrir allà el 1803, durant la secularització dels monestirs bavaresos. La selecció de 'dotze cançons' és pròpia d'aquesta edició: s'han de documentar les numeracions CB de cadascuna segons l'edició Hilka-Schumann-Bischoff.",
+    "influencies": [
+      "Ovidi (Ars amatoria, Amores, Metamorfosis)",
+      "Virgili (Eneida, sobretot l'episodi de Dido)",
+      "Horaci i Juvenal (tradició satírica)",
+      "La Bíblia llatina (Vulgata) i la litúrgia, freqüentment parodiades",
+      "Boeci, De consolatione Philosophiae (tema de la roda de la Fortuna)",
+      "Himnòdia i seqüències litúrgiques (models mètrics i melòdics)",
+      "Lírica trobadoresca i Minnesang (en els poemes amorosos)"
+    ],
+    "temes_principals": [
+      "Sàtira contra la cobdícia i la venalitat de la justícia i del clergat (poder del diner, 'nummus', a CB 1)",
+      "La roda de la Fortuna i la inestabilitat de la condició humana",
+      "L'amor i el desig, sovint lligats a la represa primaveral (Natura, Venus, Flora)",
+      "La vida de taverna, el vi i el joc de daus",
+      "Crítica moral i de costums de la societat i de l'Església (simonia, hipocresia)"
+    ]
+  },
+  "notes_pendents": []
+}

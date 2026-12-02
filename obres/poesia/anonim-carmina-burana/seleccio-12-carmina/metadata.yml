@@ -1,0 +1,47 @@
+obra:
+  titol: "Carmina Burana — dotze cançons"
+  titol_original: "Carmina Burana (selecta)"
+  autor: "Anònim (Carmina Burana)"
+  autor_original: "Anònim, cançoner de Benediktbeuern (s. XIII)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1230
+  any_traduccio: 2026
+  llengua_original: "llatí medieval"
+  categoria: "poesia"
+  genere: "poesia"
+  descripcio: >
+    Dotze peces del còdex dels Carmina Burana, copiat cap al 1230 al monestir
+    de Benediktbeuern i descobert el 1803. La tria recorre els tres registres
+    centrals del cançoner: la sàtira moral contra el diner i la simonia, que
+    converteix el nummus en «rei d'aquest temps» i en déu dels avars; la
+    cançó de taverna, on el joc, el vi i la companyia es tornen una litúrgia
+    paròdica; i la cançó d'amor i de primavera, amb la seva invitació
+    horaciana a deixar els estudis i el retorn de la festa. Poesia goliàrdica
+    d'escolars i clergues errants: llatí cultíssim, rima sonora, metres
+    clàssics posats al servei del desfici, la burla i el goig. El text llatí
+    s'ofereix íntegre davant de cada traducció; les peces que la tradició ha
+    fet famoses (O Fortuna, In taberna quando sumus) hi són amb la resta.
+  temes:
+    - sàtira del diner i de la simonia
+    - taverna, joc i beure
+    - primavera i desig
+    - joventut contra senectut
+    - paròdia litúrgica
+  simbol_portada: "medieval tavern cup with dice and a rose"
+  font_original:
+    - url: "https://www.hs-augsburg.de/~harsch/Chronologia/Lspost13/CarminaBurana/bur_car0.html"
+      descripcio: "Carmina Burana, ed. G. Bernt / A. Hilka / O. Schumann, Heidelberg, 1979 — Bibliotheca Augustana, Universitat d'Augsburg (text llatí complet per seccions; domini públic)"
+    - url: "https://daten.digitale-sammlungen.de/0008/bsb00085130/images/index.html"
+      descripcio: "Facsímil digital del còdex (Bayerische Staatsbibliothek, Clm 4660), citat per la mateixa edició digital"
+seccions: 12
+estadistiques:
+  paraules_original: 1736
+  paraules_traduccio: 2455
+  notes: 41
+  termes_glossari: 26
+revisio:
+  estat: revisat
+  data_inici: '2026-12-02'
+  qualitat: 7.4
+  data_revisio: '2026-12-02'
+  requereix_revisio_humana: true

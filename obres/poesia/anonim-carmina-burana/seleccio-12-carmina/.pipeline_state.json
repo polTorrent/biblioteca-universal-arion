@@ -1,0 +1,52 @@
+{
+  "sessio_id": "anònim-(carmina-bura-carmina-burana-—-dot-2026-12-02",
+  "obra": {
+    "autor": "Anònim (Carmina Burana)",
+    "titol": "Carmina Burana — dotze cançons",
+    "llengua": "llatí medieval"
+  },
+  "timestamps": {
+    "inici": "2026-12-02T17:04:50.698923",
+    "ultima_activitat": "2026-12-02T17:38:16.830198"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 8,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "ebeee82d0442",
+      "96a56b303841",
+      "d320f093dac7",
+      "a7c709f82407",
+      "69cdd58b07c0",
+      "0d57ad1fa3fc",
+      "65222be04610",
+      "e164e6404090"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.38,
+    "temps_total_min": 33.44
+  },
+  "errors": [],
+  "warnings": []
+}
