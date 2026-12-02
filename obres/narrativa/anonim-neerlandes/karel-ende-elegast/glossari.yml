@@ -1,0 +1,272 @@
+termes:
+  - original: "coninc / coninck"
+    transliteracio: ""
+    traduccio: "rei"
+    notes: |
+      Mot central del text: Carlemany és «coninc» i «keyser» alhora. En català
+      medieval «rei» i «emperador» eren igualment distints, i la traducció
+      manté la diferència perquè la paradoxa de l'obra —l'emperador manat a
+      robar— depèn d'aquest doble títol.
+
+  - original: "keyser"
+    transliteracio: ""
+    traduccio: "emperador"
+    notes: |
+      Títol de Carlemany com a sobirà del Sacre Imperi. El text el fa servir
+      al costat de «coninc» en els mateixos versos (7: «Hi was keyser ende
+      coninc mede»), i la traducció en conserva la redundància.
+
+  - original: "hof"
+    transliteracio: ""
+    traduccio: "cort"
+    notes: |
+      La cort reial d'Ingelheim, amb els seus barons i la seva etiqueta. És
+      l'espai de la vida pública que el robatori nocturn posa en suspensió.
+
+  - original: "crone"
+    transliteracio: ""
+    traduccio: "corona"
+    notes: |
+      Corona de la coronació que Carlemany espera l'endemà; símbol de la
+      dignitat que està a punt de perdre si no obeeix l'àngel.
+
+  - original: "onderdaen"
+    transliteracio: ""
+    traduccio: "vassall; súbdit"
+    notes: |
+      El qui deu obediència a un senyor. El text l'empra per als barons i per
+      la relació de Carlemany amb Déu, que el fa «onderdaen» seu.
+
+  - original: "grave (pl. grauen)"
+    transliteracio: ""
+    traduccio: "comte"
+    notes: |
+      Grau de la noblesa equivalent al comte. El senescal Eggeric és un dels
+      grans del regne, i el seu rang fa més greu la traïció.
+
+  - original: "here"
+    transliteracio: ""
+    traduccio: "senyor"
+    notes: |
+      Tractament de respecte cap a un superior; també el fa servir Elegast amb
+      Carlemany quan encara no sap qui és. La traducció el reserva per al
+      tracte cerimoniós, no per al narratiu.
+
+  - original: "leen (leene)"
+    transliteracio: ""
+    traduccio: "feu"
+    notes: |
+      Terra tinguda en canvi de fidelitat. El vincle feudal explica per què la
+      traïció d'Eggeric és, abans que res, una ruptura de la paraula donada.
+
+  - original: "edel"
+    transliteracio: ""
+    traduccio: "noble"
+    notes: |
+      Noblesa de sang i de conducta. L'obra la separa expressament del rang:
+      Elegast, proscrit, és «edel» pel que fa, i Eggeric, senescal, no ho és.
+
+  - original: "borch"
+    transliteracio: ""
+    traduccio: "castell; plaça fortificada"
+    notes: |
+      El castell reial d'Ingelheim, que els dos lladres assalten sense saber
+      que és la casa del mateix rei.
+
+  - original: "lant"
+    transliteracio: ""
+    traduccio: "terra; regne; domini"
+    notes: |
+      El territori sotmès a un senyor («Dlant was alle gader sijn», 6). La
+      traducció tria «terra» o «regne» segons el vers.
+
+  - original: "ridder"
+    transliteracio: ""
+    traduccio: "cavaller"
+    notes: |
+      El cavaller armat; el text designa així Elegast i el rei desconegut, i la
+      paraula acumula ironia quan tots dos es prenen per lladres.
+
+  - original: "hanghen bider kelen"
+    transliteracio: ""
+    traduccio: "penjar pel coll; ser penjat"
+    notes: |
+      Expressió pròpia de la justícia penal medieval: la pena dels lladres. El
+      motiu recorre tota l'obra, perquè el rei que roba s'exposa a la forca.
+
+  - original: "god"
+    transliteracio: ""
+    traduccio: "Déu"
+    notes: |
+      Instància que ordena l'acció: és Déu qui, per l'àngel, mana a Carlemany
+      que robi. El text alterna «god» amb «drochtijn» i «hemelsche vader».
+
+  - original: "engel (dengel)"
+    transliteracio: ""
+    traduccio: "àngel"
+    notes: |
+      El missatger diví que desperta el rei. La forma «dengel» és la del vers
+      amb la preposició aglutinada; la traducció no la reprodueix.
+
+  - original: "drochtijn"
+    transliteracio: ""
+    traduccio: "Senyor (epítet de Déu)"
+    notes: |
+      Epítet germànic de Déu com a senyor suprem. Es tradueix «Senyor» amb
+      majúscula, sense confondre'l amb el tractament humà «here».
+
+  - original: "hemelrike"
+    transliteracio: ""
+    traduccio: "regne del cel"
+    notes: |
+      El regne de Déu, oposat al regne terrestre de Carlemany. El paral·lelisme
+      entre tots dos regnes és un dels eixos del text.
+
+  - original: "paradise"
+    transliteracio: ""
+    traduccio: "paradís"
+    notes: |
+      La beatitud reservada als justos; el text l'evoca en boca de l'àngel com
+      a premi de l'obediència.
+
+  - original: "ghebot"
+    transliteracio: ""
+    traduccio: "manament; ordre"
+    notes: |
+      Manament diví i ordre del senyor. L'obra gira al voltant d'un manament
+      que sembla absurd (robar) i que cal complir sense discutir-lo.
+
+  - original: "heyden (heydene)"
+    transliteracio: ""
+    traduccio: "pagans"
+    notes: |
+      Els no cristians. El text els esmenta com a mesura de la meravella: el
+      que passa a Ingelheim supera el que creuen els pagans.
+
+  - original: "hem tseynen"
+    transliteracio: ""
+    traduccio: "fer-se el senyal de la creu; persignar-se"
+    notes: |
+      Geste apotropaic davant del que es pren per esperit maligne. Elegast se'l
+      fa en veure el cavaller negre, i Carlemany també.
+
+  - original: "alfs ghedroch"
+    transliteracio: ""
+    traduccio: "engany d'esperit; malson"
+    notes: |
+      Il·lusió dels àlfs, els esperits nocturns. El motiu explica per què els
+      personatges dubten si el que veuen és real o un encís.
+
+  - original: "eere"
+    transliteracio: ""
+    traduccio: "honor"
+    notes: |
+      Honor com a bé social i com a deure. L'àngel amenaça el rei de perdre
+      «lijf ende eere», la vida i l'honor, units en la mateixa fórmula.
+
+  - original: "lijf / leuen"
+    transliteracio: ""
+    traduccio: "vida"
+    notes: |
+      Vida física. La fórmula «lijf ende eere» (vida i honor) és la sanció que
+      penja sobre qui no obeeix el manament diví.
+
+  - original: "ghepeyns"
+    transliteracio: ""
+    traduccio: "pensament; reflexió"
+    notes: |
+      El discurs interior dels personatges, que el text reprodueix sovint en
+      estil directe lliure; la traducció el marca amb cursiva de pensar.
+
+  - original: "auenture"
+    transliteracio: ""
+    traduccio: "aventura; atzar"
+    notes: |
+      En el sentit cavalleresc: la prova que es presenta i que cal afrontar. El
+      text juga amb el doble valor de sort i d'empresa.
+
+  - original: "waerhede"
+    transliteracio: ""
+    traduccio: "veritat"
+    notes: |
+      Veritat com a garantia del relat: el narrador obre l'obra amb «wonder
+      ende waerhede», meravella i veritat, i el combat final la restableix.
+
+  - original: "wise"
+    transliteracio: ""
+    traduccio: "savi"
+    notes: |
+      Saviesa pràctica, la del qui sap llegir el món; Elegast és presentat com
+      a «wise» en l'ofici de la nit.
+
+  - original: "stelen / dief"
+    transliteracio: ""
+    traduccio: "robar / lladre"
+    notes: |
+      Vocabulari central: el manament és «vaert stelen» (aneu a robar). La
+      traducció manté «robar» i «lladre» també per a l'emperador, sense
+      suavitzar-los.
+
+  - original: "cleeder"
+    transliteracio: ""
+    traduccio: "vestits; roba"
+    notes: |
+      Roba com a bé moble, i com a senyal d'estat: la roba humil del rei
+      desconegut enganya Elegast.
+
+  - original: "ghewant"
+    transliteracio: ""
+    traduccio: "arnès; vestimenta (de cavaller)"
+    notes: |
+      Conjunt de peces de l'equipament cavalleresc. La qualitat de l'arnès és
+      allò que delata davant d'Elegast que el desconegut no és un pobre.
+
+  - original: "speer ende schilt"
+    transliteracio: ""
+    traduccio: "llança i escut"
+    notes: |
+      Fórmula de l'armament cavalleresc, gairebé sempre en parella; la
+      traducció en manté la cadència.
+
+  - original: "paert"
+    transliteracio: ""
+    traduccio: "cavall"
+    notes: |
+      El cavall de guerra. El text en descriu la bellesa i els guarniments, i
+      el detall del fre i del mantel serveix per a reconèixer el rang.
+
+  - original: "auontstont"
+    transliteracio: ""
+    traduccio: "vesprada"
+    notes: |
+      Moment del crepuscle, quan comença l'acció. El mot és un compost de
+      «avond» (vespre) i «stond» (hora).
+
+  - original: "hauen / goet"
+    transliteracio: ""
+    traduccio: "béns; riquesa"
+    notes: |
+      Béns mobles i cabal. El text els oposa a l'honor: Elegast no en té i en
+      canvi no li falta el cor.
+
+  - original: "gheneeren"
+    transliteracio: ""
+    traduccio: "guanyar-se la vida; mantenir-se"
+    notes: |
+      Guanyar-se el sosteniment. El mot descriu l'ofici d'Elegast, el robatori
+      com a manera de viure.
+
+  - original: "ellendich"
+    transliteracio: ""
+    traduccio: "desgraciat; sense terra"
+    notes: |
+      Pròpiament «el qui és en terra estranya», d'on «desterrat» i
+      «desgraciat». Descriu la condició d'Elegast, fora de la llei i de la
+      cort.
+
+  - original: "wijf / vrouwe"
+    transliteracio: ""
+    traduccio: "esposa / senyora"
+    notes: |
+      «Wijf» és la dona casada; «vrouwe», la dama de rang. El desenllaç lliura
+      a Elegast la muller d'Eggeric, i la traducció distingeix els dos mots.

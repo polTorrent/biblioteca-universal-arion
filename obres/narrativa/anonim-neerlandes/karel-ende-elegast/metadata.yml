@@ -36,9 +36,13 @@ obra:
 seccions: 1
 estadistiques:
   paraules_original: 8657
-  paraules_traduccio: 0
-  notes: 0
-  termes_glossari: 0
+  paraules_traduccio: 7820
+  notes: 29
+  termes_glossari: 38
 revisio:
-  estat: en_progres
+  estat: revisat
   data_inici: "2026-12-02"
+  qualitat: 7.2
+  data_revisio: "2026-12-02"
+  model: "claude-sonnet-4-6"
+  requereix_revisio_humana: true
