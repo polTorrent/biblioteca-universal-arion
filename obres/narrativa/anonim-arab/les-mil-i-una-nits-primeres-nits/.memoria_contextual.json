@@ -1,0 +1,367 @@
+{
+  "traduccions": {
+    "ملك / ملوك": {
+      "original": "مَلِك / مُلوك",
+      "traduccio": "rei",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "وزير": {
+      "original": "وَزير",
+      "traduccio": "visir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "رعية": {
+      "original": "رَعِيَّة",
+      "traduccio": "súbdits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حاكم": {
+      "original": "حاكِم",
+      "traduccio": "governant",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مملكة / بلاد": {
+      "original": "مَمْلَكة / بِلاد",
+      "traduccio": "regne / terres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "جند واعوان / عساكر": {
+      "original": "جُنْد وأعوان / عساكر",
+      "traduccio": "host i auxiliars / tropes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "خدم وحشم": {
+      "original": "خَدَم وحَشَم",
+      "traduccio": "servents i seguici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "العجم": {
+      "original": "العَجَم",
+      "traduccio": "àjam (els no-àrabs, sobretot els perses)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "السمع والطاعة": {
+      "original": "السَّمْع والطاعة",
+      "traduccio": "escoltar i obeir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "بطل / افرس": {
+      "original": "بَطَل / أَفْرَس",
+      "traduccio": "valerós / més destre a cavall",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عدل": {
+      "original": "عَدْل",
+      "traduccio": "justícia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عقل": {
+      "original": "عَقْل",
+      "traduccio": "seny",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "نفس": {
+      "original": "نَفْس",
+      "traduccio": "ànima (tècnic) / dins seu (idiomàtic)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "باطن": {
+      "original": "بَاطِن",
+      "traduccio": "interior",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "غم / قهر": {
+      "original": "غَمّ / قَهْر",
+      "traduccio": "pena / opressió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "بلية": {
+      "original": "بَلِيَّة",
+      "traduccio": "desgràcia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "انشراح": {
+      "original": "انْشِراح",
+      "traduccio": "alleujament / serenitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "موتنا خير من حياتنا": {
+      "original": "مَوتنا خير من حياتنا",
+      "traduccio": "la nostra mort serà millor que la nostra vida",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عفو": {
+      "original": "عَفْو",
+      "traduccio": "dispensa / perdó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "الله": {
+      "original": "اللّٰه",
+      "traduccio": "Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "والله اعلم": {
+      "original": "والله أعلم",
+      "traduccio": "i Déu ho sap millor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "اقسمت عليك بالله": {
+      "original": "أقسمتُ عليك بالله",
+      "traduccio": "et conjuro en nom de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "جني": {
+      "original": "جِنّي",
+      "traduccio": "geni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "دنيا": {
+      "original": "دُنْيا",
+      "traduccio": "món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عصر": {
+      "original": "عَصْر",
+      "traduccio": "tarda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عبد / عبيد": {
+      "original": "عَبْد / عَبيد",
+      "traduccio": "esclau / esclaus",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "جارية / جوار": {
+      "original": "جارِية / جَوارٍ",
+      "traduccio": "esclava",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "عاهرة": {
+      "original": "عاهِرة",
+      "traduccio": "bagassa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "فراش": {
+      "original": "فِراش",
+      "traduccio": "llit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "شباك": {
+      "original": "شُبّاك",
+      "traduccio": "finestral amb reixa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "بستان": {
+      "original": "بُسْتان",
+      "traduccio": "jardí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "فسقية": {
+      "original": "فَسْقِيّة",
+      "traduccio": "estany",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "خيام": {
+      "original": "خِيام",
+      "traduccio": "tendes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "الصيد والقنص": {
+      "original": "الصَّيْد والقَنْص",
+      "traduccio": "la caça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "خيل وبغال": {
+      "original": "خَيْل وبِغال",
+      "traduccio": "cavalls i mules",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "قصر": {
+      "original": "قَصْر",
+      "traduccio": "palau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "صندوق / علبة": {
+      "original": "صُنْدوق / عُلْبة",
+      "traduccio": "cofre / caixeta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "خرزة": {
+      "original": "خَرَزة",
+      "traduccio": "joia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ساعة": {
+      "original": "ساعة",
+      "traduccio": "estona / moment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "حكي ... انه كان فيما مضى من قديم الزمان": {
+      "original": "حُكِيَ ... أنه كان فيما مضى من قديم الزمان",
+      "traduccio": "es conta que hi havia, en el temps antic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "اسودت الدنيا في وجهه": {
+      "original": "اسودّت الدنيا في وجهه",
+      "traduccio": "el món se li va enfosquir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "واقعها": {
+      "original": "واقَعَها",
+      "traduccio": "va jeure amb ella",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "مرج / عين / البحر المالح": {
+      "original": "مَرْج / عَيْن / البحر المالح",
+      "traduccio": "prat / font / mar salada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "سيف": {
+      "original": "سَيْف",
+      "traduccio": "espasa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Anònim (obra col·lectiva de transmissió oral i escrita; sense autor individual identificable). Títol àrab de l'obra: Alf layla wa-layla (Incert: el nucli persa (Hazār afsān) es data abans del segle X; el corpus àrab es va formar entre els segles VIII-IX i XIV-XVI, amb addicions posteriors), Incert: estrats d'origen indi i persa, amb elaboració principal a Bagdad, i posteriorment a Egipte (el Caire) i Síria. No hi ha un autor únic: Les mil i una nits és una compilació col·lectiva de contes d'origen indi, persa i àrab, transmesos per via oral i després escrita per narradors, copistes i compiladors anònims. El nucli primitiu seria el llibre persa Hazār afsān ('Mil faules'), traduït a l'àrab en època abbàssida; segons el testimoni d'al-Masʿūdī (s. X) i d'Ibn al-Nadīm (Fihrist, s. X) ja circulava a Bagdad. Els cicles posteriors es van enriquir amb material bagdadí i, sobretot, caironès de l'època mameluca.",
+    "context_historic": "El corpus reflecteix successivament la Pèrsia sassànida (nucli llunyà), el califat abbàssida de Bagdad (segles VIII-X, amb figures com Hārūn al-Rashīd) i el Caire dels fatimites, ayyubites i mamelucs (segles XII-XVI). Són societats urbanes, comercials i cosmopolites amb gran diversitat religiosa i social, i la narrativa reflecteix el món dels mercaders, artesans, cortesans, esclaus i el submón urbà. La mostra proporcionada s'inscriu en el conte-marc, que es pot considerar d'origen indo-persa.",
+    "context_obra": "ألف ليلة وليلة (Alf layla wa-layla); la mostra correspon a «حكايات الملك شهريار وأخيه الملك شاه زمان» (Ḥikāyāt al-malik Shahriyār wa-akhīhi al-malik Shāh Zamān), inici del conte-marc (Procés llarg i acumulatiu: nucli persa anterior al s. X; formació del corpus àrab entre els ss. IX-XVI. El manuscrit sirià més antic conservat (Galland / manuscrit de la BnF) és del s. XV; un fragment papirològic del s. IX (Nabia Abbott) n'és el testimoni més antic. Les edicions impreses principals: Calcuta I (1814-18), Bulaq (1835), Breslau (Habicht, 1825-38), Calcuta II (1839-42).) - Col·lecció de contes d'emmarcament (narrativa popular àrab): contes meravellosos, faules d'animals, relats d'amor, relats de mercaders i aventures, anècdotes històriques i humorístiques, contes d'exemplaritat. No va ser composta per encàrrec ni dedicada a ningú; és el resultat d'una acumulació col·lectiva de narradors i copistes per a públic urbà. El conte-marc narra que el rei sassànida Shahriyār, traït per la seva dona, decideix casar-se cada nit amb una verge i executar-la l'endemà; Shahrazād (Scheherazade), filla del visir, es ofereix voluntàriament i evita la mort explicant cada nit un conte que deixa inacabat, fins que després de 1001 nits el rei renuncia al seu propòsit. La mostra inclou el pròleg del conte on el rei Shahriyār i el seu germà Shāh Zamān són presentats; Shāh Zamān és convidat a visitar el seu germà i descobreix la infidelitat de la seva dona abans de partir.",
+    "influencies": [
+      "Narrativa índia (tradició del Panchatantra i literatura d'emmarcament)",
+      "Literatura persa sassànida (Hazār afsān)",
+      "Literatura d'adab abbàssida (relats d'exemplaritat i d'entreteniment)",
+      "Tradició oral dels contacontes (ḥakawātī) del món àrab",
+      "Folklore islàmic, jueu i cristià oriental",
+      "Literatura de maqāmāt i d'anècdotes històriques"
+    ],
+    "temes_principals": [
+      "El poder de la narració com a mitjà de supervivència i de transformació moral",
+      "Traïció, infidelitat i la relació entre homes i dones",
+      "Destí, providència i voluntat divina (qadar, maktūb)",
+      "Justícia, tirania i el bon govern",
+      "Fortuna i infortuni, viatge i aventura comercial",
+      "Meravella (ʿajab) i món sobrenatural (genis, màgia)"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Shahriyār (rei, personatge del conte-marc)",
+    "[H] Personatge històric: Shāh Zamān (germà de Shahriyār, rei de Samarcanda en la tradició)",
+    "[H] Personatge històric: Shahrazād (Scheherazade; narradora)",
+    "[H] Personatge històric: Dunyāzād (germana de Shahrazād)",
+    "[H] Personatge històric: El visir (pare de Shahrazād)",
+    "[H] Personatge històric: Els reis 'de Sāsān' (dinastia sassànida; referència llegendària)",
+    "[H] Personatge històric: Hārūn al-Rashīd (califa; apareix en cicles posteriors)",
+    "[H] Personatge històric: Genis (jinn/ʿifrīt)",
+    "[C] Referència cultural: «Reis de Sāsān»: dinastia sassànida de Pèrsia (224-651 d.C.); la referència és llegendària i anacrònica",
+    "[C] Referència cultural: «Ponent de l'Índia i del Sind» (maghrib al-Hind wa-l-Sind): geografia imprecisa i fabulosa; Sind correspon a la vall de l'Indus",
+    "[C] Referència cultural: Fórmula «Déu sap més» (wa-llāhu aʿlam), marca de distanciament del narrador respecte de la veracitat",
+    "[C] Referència cultural: Fórmula «sentim i obeïm» (al-samʿ wa-l-ṭāʿa): fórmula de submissió al poder",
+    "[C] Referència cultural: Estructura de l'autoritat: rei, visir, exèrcit (jund), serveis (khadam wa-ḥasham)",
+    "[C] Referència cultural: Convencions de la narrativa oral: nits, interrupcions al matí, versos intercalats",
+    "[C] Referència cultural: Contes d'emmarcament de tradició índia",
+    "[C] Referència cultural: Concepte islàmic de destí i providència",
+    "[C] Referència cultural: Costums de l'hospitalitat i les visites entre reis",
+    "[T] Terme tècnic: layla (nit)",
+    "[T] Terme tècnic: ḥikāya (conte, relat)",
+    "[T] Terme tècnic: ḥakā / ḥukiya (es va explicar)",
+    "[T] Terme tècnic: wazīr (visir)",
+    "[T] Terme tècnic: malik (rei)",
+    "[T] Terme tècnic: sajʿ (prosa rimada)",
+    "[T] Terme tècnic: jinn / ʿifrīt (genis)",
+    "[T] Terme tècnic: al-samʿ wa-l-ṭāʿa (sentim i obeïm)",
+    "[T] Terme tècnic: ʿajab / ʿajāʾib (meravella, prodigis)",
+    "[T] Terme tècnic: adab (literatura de cortesia i erudició)",
+    "[T] Terme tècnic: ḥasham (seguici)",
+    "[T] Terme tècnic: ʿaṣr wa-awān (època i temps; parell sinònim formulari)",
+    "[T] Terme tècnic: ʿarabiyya wusṭā / àrab mitjà (registre lingüístic)"
+  ]
+}

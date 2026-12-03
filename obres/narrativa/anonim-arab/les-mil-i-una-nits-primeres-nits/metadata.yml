@@ -1,0 +1,44 @@
+obra:
+  titol: "Les mil i una nits — primeres nits"
+  titol_original: "ألف ليلة وليلة (الجزء الأول، مطلع الكتاب)"
+  autor: "Anònim àrab"
+  autor_original: "مؤلف مجهول"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1100
+  any_traduccio: 2026
+  llengua_original: "àrab"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    Selecció del començament del cicle més cèlebre de la narrativa mundial:
+    el rei Shahriar, traït per la dona, mata cada nit la seva esposa fins que
+    Shahrazad s'ofereix a casar-s'hi i comença a contar històries que deixa
+    sempre a mitges per sobreviure a l'alba. Aquesta tria recull el marc
+    complet i les tres primeres nits encadenades — el relat del mercader i el
+    geni, els dos vells i les seves bèsties, i el del rei Yunan i el metge
+    Duban —, és a dir, el mecanisme exacte pel qual el llibre engrapa: una
+    mort suspesa, una història dins d'una altra, i una paraula que només val
+    si continua demà. Text àrab de la tradició manuscrita egípcia, sense
+    l'ornament afegit de les reescriptures victorianes.
+  temes:
+    - la paraula com a condemna i com a salvació
+    - la deslleialtat i la venjança del rei
+    - la narració dins la narració (estructura de caixes)
+    - el destí i l'atzar en el conte oriental
+    - la justícia arbitrària dels poderosos
+  simbol_portada: "a round moon over a domed palace, a single lit lamp in a window"
+  font_original:
+    - url: "https://ar.wikisource.org/wiki/%D8%A3%D9%84%D9%81_%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D9%84%D9%8A%D9%84%D8%A9/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+      descripcio: "Wikisource àrab, «Les mil i una nits», volum I, domini públic; se n'ha pres el marc i les tres primeres nits (fins a «حكاية الحمال مع البنات», exclosa)"
+seccions: 5
+estadistiques:
+  paraules_original: 11691
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  data_inici: "2026-12-03"
+  qualitat: 0
+  model: "claude-sonnet-4-6"
+  requereix_revisio_humana: false
