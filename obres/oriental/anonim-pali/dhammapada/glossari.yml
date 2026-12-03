@@ -1,0 +1,563 @@
+# Glossari del Dhammapada
+# Termes pāli fonamentals del budisme theravāda emprats en aquesta traducció.
+# Les entrades segueixen l'ordre en què la llengua de destí els fa servir.
+
+termes:
+  - id: "dhamma"
+    pali: "dhamma"
+    grec: "dhamma"
+    transliteracio: "dhamma"
+    traduccio: "estats mentals"
+    definicio: >
+      En plural (dhammā), els fenòmens o estats mentals que sorgeixen i passen.
+      El Dhammapada enceta la col·lecció amb aquest terme: la ment els precedeix
+      i els modela. En singular, dhamma és també la doctrina, la llei o la
+      naturalesa de les coses, i és el nom que rep el text mateix.
+
+  - id: "ment"
+    pali: "manas, citta"
+    grec: "manas, citta"
+    transliteracio: "manas, citta"
+    traduccio: "ment"
+    definicio: >
+      manas designa l'òrgan del pensament i la voluntat; citta, la ment com a
+      estat i com a cor. El text els presenta com el principi de tota acció:
+      parlar o obrar amb la ment corrompuda o serena determina el sofriment o
+      la felicitat que en segueixen.
+
+  - id: "dukkha"
+    pali: "dukkha"
+    grec: "dukkha"
+    transliteracio: "dukkha"
+    traduccio: "sofriment"
+    definicio: >
+      El malestar, la insatisfacció i el dolor inherents a l'existència
+      condicionada. No és només el dolor físic, sinó la inquietud que travessa
+      tota experiència sotmesa al naixement i a la mort.
+
+  - id: "sukha"
+    pali: "sukha"
+    grec: "sukha"
+    transliteracio: "sukha"
+    traduccio: "felicitat"
+    definicio: >
+      El benestar, el plaer i la comoditat. En el primer capítol, la felicitat
+      segueix l'home de ment serena com l'ombra que no se separa mai.
+
+  - id: "vera"
+    pali: "vera"
+    grec: "vera"
+    transliteracio: "vera"
+    traduccio: "odi"
+    definicio: >
+      L'enemistat, el rancor, la hostilitat que es cova amb el record dels
+      greuges. El text afirma que l'odi no s'apaga mai amb odi, sinó amb la
+      benvolença.
+
+  - id: "mettā"
+    pali: "mettā"
+    grec: "mettā"
+    transliteracio: "mettā"
+    traduccio: "benvolença"
+    definicio: >
+      L'amor benvolent, el desig desinteressat que els altres siguin feliços.
+      És el remei que el Dhammapada oposa a l'odi i una de les quatre actituds
+      il·limitades (brahmavihāra).
+
+  - id: "indriya"
+    pali: "indriya"
+    grec: "indriya"
+    transliteracio: "indriya"
+    traduccio: "sentits"
+    definicio: >
+      Les facultats sensorials i espirituals —vista, oïda, olfacte, gust, tacte
+      i ment—. Refernar-les (saṃvuta) és una de les condicions del camí.
+
+  - id: "appamāda"
+    pali: "appamāda"
+    grec: "appamāda"
+    transliteracio: "appamāda"
+    traduccio: "atents"
+    definicio: >
+      La vigilància, la diligenència, el no-deixar-se anar. La tradició el
+      presenta com l'arrel de tots els béns: «l'atenció és el camí de
+      l'immortal, la negligència el de la mort».
+
+  - id: "sati"
+    pali: "sati"
+    grec: "sati"
+    transliteracio: "sati"
+    traduccio: "atenció plena"
+    definicio: >
+      La consciència atenta i memoriosa, la capacitat de retenir i de tenir
+      present l'objecte contemplat; en el satipaṭṭhāna, es dirigeix al cos, a
+      les sensacions, a la ment i als fenòmens.
+
+  - id: "sīla"
+    pali: "sīla"
+    grec: "sīla"
+    transliteracio: "sīla"
+    traduccio: "virtut"
+    definicio: >
+      La conducta moral, la disciplina dels preceptes que sosté la pràctica. El
+      Dhammapada l'esmenta juntament amb el domini de si i la veritat com el
+      que fa algú digne de l'hàbit monàstic.
+
+  - id: "puñña"
+    pali: "puñña"
+    grec: "puñña"
+    transliteracio: "puñña"
+    traduccio: "mèrit"
+    definicio: >
+      L'acció bona i l'acumulació de fruits favorables que en deriva. El mèrit
+      no allibera per si mateix, però sosté la vida religiosa i procura un
+      renaixement feliç.
+
+  - id: "āsava"
+    pali: "āsava"
+    grec: "āsava"
+    transliteracio: "āsava"
+    traduccio: "efluents"
+    definicio: >
+      Literalment «influxos» o «efluents»: les tendències profundes que s'escorren
+      de la ment i la mantenen en el cicle del naixement. L'arahant és «qui ha
+      destruït els efluents» (khīṇāsava).
+
+  - id: "kilesa"
+    pali: "kilesa, mala"
+    grec: "kilesa, mala"
+    transliteracio: "kilesa, mala"
+    traduccio: "impureses"
+    definicio: >
+      Els defectes que embruten la ment (cobdícia, odi, ofuscació i els seus
+      derivats). Com la pluja en una teulada malmesa, la passió entra en una
+      ment no cultivada.
+
+  - id: "upādāna"
+    pali: "upādāna"
+    grec: "upādāna"
+    transliteracio: "upādāna"
+    traduccio: "adherències"
+    definicio: >
+      L'aferrament, la presa, l'apropiació. El text parla de les cinc
+      adherències i de qui n'ha travessat el riu; l'alliberament consisteix a
+      deixar-les anar.
+
+  - id: "taṇhā"
+    pali: "taṇhā"
+    grec: "taṇhā"
+    transliteracio: "taṇhā"
+    traduccio: "l'enfiladissa"
+    definicio: >
+      La set, el desig àvid, metafòricament comparat a la māluvā, la liana que
+      s'enrosca pels arbres i els ofega. Menteix i creix on troba terreny i
+      arrela; cal tallar-la d'arrel.
+
+  - id: "khandha"
+    pali: "khandha"
+    grec: "khandha"
+    transliteracio: "khandha"
+    traduccio: "agregats"
+    definicio: >
+      Els cinc components de la persona —forma, sensació, percepció, formacions
+      i consciència— que el text identifica amb el sofriment: «aquest cos és
+      l'arrel del dolor».
+
+  - id: "rūpa"
+    pali: "rūpa"
+    grec: "rūpa"
+    transliteracio: "rūpa"
+    traduccio: "forma"
+    definicio: >
+      El cos, la matèria, el primer dels cinc agregats. La seva bellesa i la
+      seva fragilitat són tema recurrent dels versos sobre la impermanència.
+
+  - id: "saṅkhāra"
+    pali: "saṅkhāra"
+    grec: "saṅkhāra"
+    transliteracio: "saṅkhāra"
+    traduccio: "formacions"
+    definicio: >
+      Les disposicions volitives i els compostos que la voluntat construeix;
+      quart agregat i factor que empeny el renaixement. «Totes les formacions
+      són impermanents» és el primer dels tres segells.
+
+  - id: "nimitta"
+    pali: "nimitta"
+    grec: "nimitta"
+    transliteracio: "nimitta"
+    traduccio: "signes"
+    definicio: >
+      El senyal, la marca, l'aparença que la ment reté d'un objecte. Qui no
+      segueix els signes deixa de ser arrossegat per l'atractiu o la repulsió.
+
+  - id: "papañca"
+    pali: "papañca"
+    grec: "papañca"
+    transliteracio: "papañca"
+    traduccio: "proliferació"
+    definicio: >
+      El pensament que s'enrama sense fi en conceptualitzacions i disputes. Qui
+      ha «tallat la proliferació» no hi és arrossegat; l'alliberament n'és
+      l'extinció (nippapañca).
+
+  - id: "amata"
+    pali: "amata"
+    grec: "amata"
+    transliteracio: "amata"
+    traduccio: "l'immortal"
+    definicio: >
+      Literalment «el no-mort»: el nirvāṇa, l'estat lliure de naixement i de
+      mort. El seu camí és l'atenció; qui l'ha assolit no se sotmet al senyoriu
+      de la mort.
+
+  - id: "suññatā"
+    pali: "suñña, suññatā"
+    grec: "suñña, suññatā"
+    transliteracio: "suñña, suññatā"
+    traduccio: "buidor"
+    definicio: >
+      La buidor: la manca d'un jo i d'una possessió estable. L'home que ha fet
+      el buit en si mateix no deixa petjada que els déus puguin seguir.
+
+  - id: "samādhi"
+    pali: "samādhi"
+    grec: "samādhi"
+    transliteracio: "samādhi"
+    traduccio: "samādhi"
+    definicio: >
+      La concentració, el recolliment de la ment en un sol objecte. És el
+      darrer factor del camí òctuple i la base de la visió savia.
+
+  - id: "samatha"
+    pali: "samatha"
+    grec: "samatha"
+    transliteracio: "samatha"
+    traduccio: "recolliment"
+    definicio: >
+      La tranquil·litat, la calma obtinguda per la concentració. El savi es fa
+      una illa amb l'esforç, la vigilància, la contenció i el govern de si.
+
+  - id: "paññā"
+    pali: "paññā"
+    grec: "paññā"
+    transliteracio: "paññā"
+    traduccio: "saviesa"
+    definicio: >
+      La comprensió il·luminadora, la visió directa dels tres segells. Superior
+      a la virtut i a la concentració, culmina el camí i talla els lligams.
+
+  - id: "samana"
+    pali: "samaṇa"
+    grec: "samaṇa"
+    transliteracio: "samaṇa"
+    traduccio: "samaṇa"
+    definicio: >
+      El renunciant, el qui ha sortit del món per a la pràctica. El text
+      distingeix el samana autèntic, que ha deixat els efluents, del que només
+      n'exhibeix la forma.
+
+  - id: "bhikkhu"
+    pali: "bhikkhu"
+    grec: "bhikkhu"
+    transliteracio: "bhikkhu"
+    traduccio: "bhikkhu"
+    definicio: >
+      El monjo mendicant de la Saṃgha. Els capítols del monjo i del brāhmaṇa
+      descriuen la seva conducta: contenció dels sentits, moderació en el menjar,
+      aïllament i disciplina.
+
+  - id: "pātimokkha"
+    pali: "pātimokkha"
+    grec: "pātimokkha"
+    transliteracio: "pātimokkha"
+    traduccio: "pātimokkha"
+    definicio: >
+      El codi bàsic de disciplina del monjo, el text dels preceptes que recita
+      la comunitat en les reunions d'uposatha.
+
+  - id: "pabbajita"
+    pali: "pabbajita"
+    grec: "pabbajita"
+    transliteracio: "pabbajita"
+    traduccio: "pabbajita"
+    definicio: >
+      El qui ha «sortit de casa» per la vida sense llar: el renunciant iniciat.
+      El text en fa lloa només quan és diligent en la pràctica.
+
+  - id: "saṃgha"
+    pali: "saṅgha"
+    grec: "saṅgha"
+    transliteracio: "saṅgha"
+    traduccio: "Saṃgha"
+    definicio: >
+      La comunitat dels deixebles del Buddha; juntament amb el Buddha i el
+      Dhamma, forma els tres refugis. La Saṃgha excel·lent és la dels qui han
+      entrat al corrent.
+
+  - id: "arahant"
+    pali: "arahant"
+    grec: "arahant"
+    transliteracio: "arahant"
+    traduccio: "l'arahant"
+    definicio: >
+      El qui ha acabat la tasca, ha destruït els efluents i no renaixerà: el
+      sant complet del theravāda. El capítol setè li és dedicat.
+
+  - id: "brāhmaṇa"
+    pali: "brāhmaṇa"
+    grec: "brāhmaṇa"
+    transliteracio: "brāhmaṇa"
+    traduccio: "brāhmaṇa"
+    definicio: >
+      El brāhman. El text, però, en desplaça la definició: no és el qui ho és
+      per naixement ni pel cabell blanc, sinó el qui és noble per la conducta i
+      pel coneixement.
+
+  - id: "bhovādi"
+    pali: "bhovādi"
+    grec: "bhovādi"
+    transliteracio: "bhovādi"
+    traduccio: "bhovādī"
+    definicio: >
+      El qui diu «bho», el qui s'adreça als altres amb un «senyor» altiu. És el
+      brāhman de naixement, carregat de béns i de vasta erudició.
+
+  - id: "māra"
+    pali: "Māra"
+    grec: "Māra"
+    transliteracio: "Māra"
+    traduccio: "Māra"
+    definicio: >
+      El temptador, el senyor del món del desig i de la mort. El text el fa
+      comparèixer com el vent que abat l'arbre feble però no la roca.
+
+  - id: "tathāgata"
+    pali: "tathāgata"
+    grec: "tathāgata"
+    transliteracio: "tathāgata"
+    traduccio: "tathāgates"
+    definicio: >
+      El «benvingut així» o «qui ha anat així»: títol que el Buddha es dona a
+      si mateix. El text en parla en plural, els Budes que han seguit el mateix
+      camí.
+
+  - id: "dharma"
+    pali: "dhamma"
+    grec: "dhamma"
+    transliteracio: "dharma"
+    traduccio: "Dharma"
+    definicio: >
+      Grafia sànscrita de dhamma, emprada en el text en el sentit de doctrina i
+      de llei universal. «El Dharma dels Budes» és el que els il·luminats
+      ensenyen i el que els versos honoren.
+
+  - id: "llei"
+    pali: "dhamma"
+    grec: "dhamma"
+    transliteracio: "dhamma"
+    traduccio: "llei"
+    definicio: >
+      La llei moral i natural que regeix les coses. «Aquesta és la llei eterna»:
+      l'odi no s'apaga amb odi.
+
+  - id: "saṃsāra"
+    pali: "saṃsāra"
+    grec: "saṃsāra"
+    transliteracio: "saṃsāra"
+    traduccio: "saṃsāra"
+    definicio: >
+      El vagareig circular pels naixements i les morts. Els versos el descriuen
+      com un corrent que arrossega els negligents.
+
+  - id: "nibbāna"
+    pali: "nibbāna"
+    grec: "nibbāna"
+    transliteracio: "nibbāna"
+    traduccio: "nibbāna"
+    definicio: >
+      L'extinció del desig, de l'odi i de l'ofuscació; la fi del sofriment. És
+      el terme últim del camí i la pau que el text anomena «la felicitat més
+      alta».
+
+  - id: "bodhi"
+    pali: "bodhi"
+    grec: "bodhi"
+    transliteracio: "bodhi"
+    traduccio: "despertar"
+    definicio: >
+      La il·luminació, el desvetllament del Buddha. El text parla del «tamboret
+      del despertar» (bodhimaṇḍa) on l'il·luminat seu i on Māra no el venç.
+
+  - id: "ahimsa"
+    pali: "avihiṃsā"
+    grec: "avihiṃsā"
+    transliteracio: "avihiṃsā"
+    traduccio: "no-violència"
+    definicio: >
+      L'abstenció de ferir. El text l'enllaça amb la virtut i amb la paciència
+      davant la violència dels altres.
+
+  - id: "paṭigha"
+    pali: "paṭigha"
+    grec: "paṭigha"
+    transliteracio: "paṭigha"
+    traduccio: "l'aversió"
+    definicio: >
+      La repulsió, el rebuig, el mal humor cap a allò desagradable. Juntament
+      amb el desig, és un dels tres focs que cremen l'home.
+
+  - id: "saṃyojana"
+    pali: "saṃyojana"
+    grec: "saṃyojana"
+    transliteracio: "saṃyojana"
+    traduccio: "lligam"
+    definicio: >
+      El jou, la cadena que lliga a l'existència. «El qui ha tallat tots els
+      lligams» és l'alliberat.
+
+  - id: "anuttara"
+    pali: "anuttara, nippapañca"
+    grec: "anuttara, nippapañca"
+    transliteracio: "anuttara, nippapañca"
+    traduccio: "l'Inexpressable"
+    definicio: >
+      Allò que no té res al damunt (anuttara) i que no es deixa formular per la
+      proliferació conceptual (nippapañca): l'estat d'alliberament, del qual el
+      text diu que l'anhel és saviesa.
+
+  - id: "tagara"
+    pali: "tagara"
+    grec: "tagara"
+    transliteracio: "tagara"
+    traduccio: "tagara"
+    definicio: >
+      Arbust aromàtic de l'Índia (Tabernaemontana coronaria) emprat en perfums.
+      El text el compara amb el sàndal i el gessamí: la fragància de la virtut
+      no va contra el vent.
+
+  - id: "eṇi"
+    pali: "eṇi"
+    grec: "eṇi"
+    transliteracio: "eṇi"
+    traduccio: "d'antílop"
+    definicio: >
+      L'antílop negre. El «bosc d'antílops» (eṇimiga) és el lloc solitari on es
+      retira el monjo, com l'animal que fuig del brogit.
+
+  - id: "bhāvanā"
+    pali: "bhāvanā"
+    grec: "bhāvanā"
+    transliteracio: "bhāvanā"
+    traduccio: "cultiu mental"
+    definicio: >
+      El desenvolupament, la conreu deliberat de la ment (de bhū, «fer créixer»);
+      en el text, el monjo s'hi delecta com a fruit del seu camí.
+
+  - id: "vera-article"
+    pali: "vera"
+    grec: "vera"
+    transliteracio: "vera"
+    traduccio: "l'odi"
+    definicio: >
+      L'odi concret, el rancor que es manifesta en un moment donat: el text
+      oposa els qui el coven als qui el deixen anar.
+
+  - id: "niraya"
+    pali: "niraya"
+    grec: "niraya"
+    transliteracio: "niraya"
+    traduccio: "l'infern"
+    definicio: >
+      El niraya, el món de la pena, el més baix dels renaixements. El capítol
+      vint-i-dos descriu els actes que hi menen.
+
+  - id: "niraya-pl"
+    pali: "niraya"
+    grec: "niraya"
+    transliteracio: "niraya"
+    traduccio: "inferns"
+    definicio: >
+      Els diversos inferns de la cosmologia budista, tants com menes de falta.
+
+  - id: "akuppa"
+    pali: "akuppa, āneñja"
+    grec: "akuppa, āneñja"
+    transliteracio: "akuppa, āneñja"
+    traduccio: "l'imperturbable"
+    definicio: >
+      Allò que no es pot commoure ni fer trontollar: la fermesa del qui ha
+      assolit l'alliberament, que cap vent ni cap amenaça no mouen.
+
+  - id: "nāga"
+    pali: "nāga"
+    grec: "nāga"
+    transliteracio: "nāga"
+    traduccio: "l'elefant"
+    definicio: >
+      L'elefant, i per extensió el noble que suporta el jou i camina sol. El
+      capítol vint-i-tres fa de l'elefant salvatge la imatge del monjo que suporta
+      la disciplina.
+
+  - id: "maraṇa"
+    pali: "maraṇa"
+    grec: "maraṇa"
+    transliteracio: "maraṇa"
+    traduccio: "mort"
+    definicio: >
+      La mort, el tall de la vida. El text la presenta com el que s'emporta el
+      negligent com la riuada s'emporta el poble adormit.
+
+  - id: "danta"
+    pali: "danta"
+    grec: "danta"
+    transliteracio: "danta"
+    traduccio: "domat"
+    definicio: >
+      El qui s'ha dominat, participant passiu de dama (domini de si). No és una
+      feblesa sinó l'acabament de l'ensinistrament interior.
+
+  - id: "danta-pl"
+    pali: "danta"
+    grec: "danta"
+    transliteracio: "danta"
+    traduccio: "domats"
+    definicio: >
+      Els qui s'han dominat; dit dels budes i dels arahants, que ningú no pot
+      desviar.
+
+  - id: "pamatta"
+    pali: "pamatta"
+    grec: "pamatta"
+    transliteracio: "pamatta"
+    traduccio: "negligent"
+    definicio: >
+      El qui viu descuidat, sense vigilància (contrari d'appamāda). La
+      negligència és, per al text, el camí de la mort.
+
+  - id: "pamatta-pl"
+    pali: "pamatta"
+    grec: "pamatta"
+    transliteracio: "pamatta"
+    traduccio: "negligents"
+    definicio: >
+      Els negligents, els qui deixen passar l'ocasió de la pràctica; la seva
+      sort és el sofriment i el renaixement.
+
+  - id: "samana-ca"
+    pali: "samaṇa"
+    grec: "samaṇa"
+    transliteracio: "samaṇa"
+    traduccio: "samana"
+    definicio: >
+      Forma catalanitzada de samaṇa, el renunciant; el text en fa el retret
+      d'aquells que només en duen el nom.
+
+  - id: "brahmana-ca"
+    pali: "brāhmaṇa"
+    grec: "brāhmaṇa"
+    transliteracio: "brāhmaṇa"
+    traduccio: "brahmana"
+    definicio: >
+      Grafia catalanitzada de brāhmaṇa; el vers final del capítol vint-i-sis
+      reuneix les definicions que fan el brāhman autèntic.

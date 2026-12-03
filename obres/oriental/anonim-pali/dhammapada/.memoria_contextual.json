@@ -489,6 +489,202 @@
       "context": null,
       "justificacio": "Glossari inicial",
       "primera_aparicio": "glossari"
+    },
+    "manas (mano-)": {
+      "original": "manas (mano-)",
+      "traduccio": "ment",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sanantana": {
+      "original": "sanantana",
+      "traduccio": "etern, immemorial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "subha / asubha": {
+      "original": "subha / asubha",
+      "traduccio": "atractiu / repulsiu (contemplació de l'atractiu / del repulsiu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sankappa (samma- / miccha-)": {
+      "original": "saṅkappa (sammā- / micchā-)",
+      "traduccio": "intenció (correcta / errònia)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "raga": {
+      "original": "rāga",
+      "traduccio": "passió, cobejança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dosa": {
+      "original": "dosa",
+      "traduccio": "aversió",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "moha": {
+      "original": "moha",
+      "traduccio": "ofuscació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "upadana": {
+      "original": "upādāna",
+      "traduccio": "aferrament (no aferrant-se)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vimutti": {
+      "original": "vimutti",
+      "traduccio": "alliberament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pamada": {
+      "original": "pamāda",
+      "traduccio": "negligència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "appamada": {
+      "original": "appamāda",
+      "traduccio": "vigilància, diligència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sati": {
+      "original": "sati",
+      "traduccio": "atenció plena",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "samyojana": {
+      "original": "saṃyojana",
+      "traduccio": "lligams, cadenes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "kama": {
+      "original": "kāma",
+      "traduccio": "plaers sensuals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pandita / bala": {
+      "original": "paṇḍita / bāla",
+      "traduccio": "savi / neci",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "medhavin / dhira": {
+      "original": "medhāvin / dhīra",
+      "traduccio": "assenyat / ferm (savi)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dama / sannama": {
+      "original": "dama / saññama",
+      "traduccio": "domini (de si) / contenció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jhayin": {
+      "original": "jhāyin",
+      "traduccio": "meditatiu, que medita",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "saddhamma": {
+      "original": "saddhamma",
+      "traduccio": "el veritable Dhamma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maccu": {
+      "original": "maccu",
+      "traduccio": "mort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "paja / jana": {
+      "original": "pajā / jana",
+      "traduccio": "gent, multitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "yasas": {
+      "original": "yasas",
+      "traduccio": "renom, prestigi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "agara": {
+      "original": "agāra",
+      "traduccio": "casa (mal / ben coberta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bhojana / mattannuta": {
+      "original": "bhojana / mattaññutā",
+      "traduccio": "menjar / mesura (moderació)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cakka / chaya": {
+      "original": "cakka / chāyā",
+      "traduccio": "roda / ombra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "usukara / tejana": {
+      "original": "usukāra / tejana",
+      "traduccio": "fletxer / fletxa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "assa": {
+      "original": "assa",
+      "traduccio": "cavall (feble / veloç)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pasada / pabbata / sela": {
+      "original": "pāsāda / pabbata / sela",
+      "traduccio": "torre (palau) / muntanya / roca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
     }
   },
   "personatges": {},
@@ -513,46 +709,5 @@
       "Ideal del savi (paṇḍita), del monjo (bhikkhu) i del veritable brahman (definit per la conducta, no pel naixement)"
     ]
   },
-  "notes_pendents": [
-    "[H] Personatge històric: Buda (Gotama, Tathāgata, Sugata) — mencionat com a mestre i ideal",
-    "[H] Personatge històric: Māra — personificació de la mort, el desig i la temptació (vv. 7-8, 34, 40, 46, 57, 274-276, entre d'altres)",
-    "[H] Personatge històric: Maghavā / Inda (Indra, rei dels déus) — v. 30",
-    "[H] Personatge històric: Yama — senyor del regne dels morts (vv. 44-45, 235, 237)",
-    "[H] Personatge històric: Brahmā — v. 105, 230",
-    "[H] Personatge històric: Déus (deva) i gandhabba — v. 105, 420",
-    "[H] Personatge històric: Al comentari (no al text dels versos): personatges com Cakkhupāla, Maṭṭhakuṇḍalī, Tissa, Devadatta, Aṅgulimāla, Kisāgotamī, Paṭācārā, el rei Pasenadi de Kosala — útils per a notes però caldrà verificar-ne l'aparició en el passatge concret",
-    "[C] Referència cultural: Sistema de castes i la redefinició budista del 'brahman' (cap. 26)",
-    "[C] Referència cultural: Cosmologia índia: renaixement, regnes infernals (niraya), regnes celestials (sagga)",
-    "[C] Referència cultural: Imatges de la vida agrícola i rural de l'Índia antiga: carro de bous, rec, conreu, fletxers",
-    "[C] Referència cultural: L'elefant de guerra i l'elefant domat (cap. 23) com a metàfora de l'autocontrol",
-    "[C] Referència cultural: Pràctiques ascètiques i crítica de les austeritats externes (cabell trenat, pell de cérvol, cendres, dejuni: vv. 141, 394)",
-    "[C] Referència cultural: Pràctica del sacrifici védic (vv. 106-108) i la seva relativització",
-    "[C] Referència cultural: Vida monàstica: almoina (piṇḍapāta), retir al bosc, túnica groga (kāsāva, v. 9-10)",
-    "[C] Referència cultural: Topografia mítica i real de la plana del Ganges",
-    "[C] Referència cultural: La flor de lotus sorgint del fang (vv. 58-59)",
-    "[T] Terme tècnic: dhamma (pl. dhammā): ensenyament, llei, veritat, però també 'fenòmens/estats mentals' (com al v. 1) — polisèmia crucial per a la traducció",
-    "[T] Terme tècnic: mano / citta / viññāṇa: ment, cor-ment, consciència",
-    "[T] Terme tècnic: dukkha: sofriment, insatisfacció",
-    "[T] Terme tècnic: sukha: benestar, felicitat",
-    "[T] Terme tècnic: kamma (sànscr. karma): acció intencional i les seves conseqüències",
-    "[T] Terme tècnic: nibbāna (sànscr. nirvāṇa): extinció, alliberament",
-    "[T] Terme tècnic: appamāda: vigilància, diligència, no-negligència",
-    "[T] Terme tècnic: sati: atenció plena, record",
-    "[T] Terme tècnic: taṇhā: set, desig ansiós",
-    "[T] Terme tècnic: vera: odi, enemistat",
-    "[T] Terme tècnic: arahant: el que ha assolit l'alliberament",
-    "[T] Terme tècnic: bhikkhu: monjo mendicant",
-    "[T] Terme tècnic: samaṇa: asceta errant",
-    "[T] Terme tècnic: brāhmaṇa: brahman (sacerdot, reinterpretat com a persona virtuosa)",
-    "[T] Terme tècnic: paṇḍita / bāla: savi / neci",
-    "[T] Terme tècnic: sīla, samādhi, paññā: virtut, concentració, saviesa",
-    "[T] Terme tècnic: magga: camí (Noble Camí Octuple)",
-    "[T] Terme tècnic: cattāri ariyasaccāni: les Quatre Nobles Veritats (v. 190-191)",
-    "[T] Terme tècnic: anicca, dukkha, anattā: impermanència, sofriment, no-jo (vv. 277-279)",
-    "[T] Terme tècnic: saṅkhāra: formacions condicionades",
-    "[T] Terme tècnic: āsava: corrents/impureses mentals",
-    "[T] Terme tècnic: kilesa / mala: impureses, contaminacions",
-    "[T] Terme tècnic: Tisaraṇa: Buda, Dhamma, Saṅgha (els tres refugis)",
-    "[T] Terme tècnic: vagga: capítol; gāthā: vers"
-  ]
+  "notes_pendents": []
 }
