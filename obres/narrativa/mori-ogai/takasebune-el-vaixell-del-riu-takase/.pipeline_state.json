@@ -1,0 +1,46 @@
+{
+  "sessio_id": "mori-ōgai-el-vaixell-del-riu-t-2026-12-03",
+  "obra": {
+    "autor": "Mori Ōgai",
+    "titol": "El vaixell del riu Takase",
+    "llengua": "japonès"
+  },
+  "timestamps": {
+    "inici": "2026-12-03T04:02:47.066909",
+    "ultima_activitat": "2026-12-03T04:24:01.387552"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 5,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "a13b05a2087a",
+      "aea6f25719e5",
+      "36cc9515c052",
+      "c63f7d30e21b",
+      "9cd31b6feadc"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.6,
+    "temps_total_min": 21.24
+  },
+  "errors": [],
+  "warnings": []
+}
