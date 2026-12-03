@@ -1,0 +1,26 @@
+data: 2026-12-03
+puntuacio: 8.0/10
+supervisor: Hermes (millora contínua — avaluació dimensional del pipeline)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Eliminat el títol duplicat (el chunk 1 retraduïa l'encapçalament) i tancat el comentari de font
+  - Marcador [1] tret de dins el comentari HTML perquè sigui visible a la pàgina
+  - "Traduït del armeni" → "de l'armeni"
+  - Glossari de 55 termes creat a partir dels termes recollits pel glossarista (la fase glossari no els desava a disc)
+
+millores_recomanades:
+  - Portada pendent: Venice respon 402 (límit de despesa DIEM de la clau). Generar-la quan es reposi el saldo.
+  - Reduir l'espaiat del capçal de font (la nota [1] hi queda enganxada)
+
+observacions:
+  - 7/7 chunks aprovats, qualitat mitjana 8.0/10, cap marca d'error ni metadades filtrades
+  - Traducció íntegra del relat (3.907 paraules armènies → 5.128 catalanes); final complet
+  - 15 notes crítiques i 13 estampes respectades
+  - Llengua original poc representada al catàleg (armeni dialectal de Lori)

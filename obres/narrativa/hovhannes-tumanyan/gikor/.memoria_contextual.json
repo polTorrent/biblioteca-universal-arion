@@ -1,41 +1,412 @@
 {
-  "traduccions": {},
+  "traduccions": {
+    "մարդ դառնալ": {
+      "original": "մարդ դառնալ",
+      "traduccio": "fer-se home (esdevenir una persona de profit)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աշխարք (անիրավ աշխարք)": {
+      "original": "աշխարք (անիրավ աշխարք)",
+      "traduccio": "món (món injust)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "դարդ": {
+      "original": "դարդ",
+      "traduccio": "neguit (cuita)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "սովորել": {
+      "original": "սովորել",
+      "traduccio": "aprendre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "քաղաք": {
+      "original": "քաղաք",
+      "traduccio": "ciutat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "գյուղ (գեղ)": {
+      "original": "գյուղ (գեղ)",
+      "traduccio": "poble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "քաղաքացի": {
+      "original": "քաղաքացի",
+      "traduccio": "ciutadà (habitant de ciutat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "գյուղացի (գեղացի)": {
+      "original": "գյուղացի (գեղացի)",
+      "traduccio": "pagès",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "պայման": {
+      "original": "պայման",
+      "traduccio": "tracte (acord de servei)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ծառա (ծառա տալ)": {
+      "original": "ծառա (ծառա տալ)",
+      "traduccio": "criat (posar de criat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աշկերտ": {
+      "original": "աշկերտ",
+      "traduccio": "aprenent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "կռիվ": {
+      "original": "կռիվ",
+      "traduccio": "baralla",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "հացի թանգություն": {
+      "original": "հացի թանգություն",
+      "traduccio": "carestia del pa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աստված (աստոծ)": {
+      "original": "աստված (աստոծ)",
+      "traduccio": "Déu (Senyor Déu)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "հալալ": {
+      "original": "հալալ",
+      "traduccio": "honrat (de mà neta)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "գոգնոց": {
+      "original": "գոգնոց",
+      "traduccio": "davantal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "խուրջին": {
+      "original": "խուրջին",
+      "traduccio": "sarró (alforja doble)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "դաստա թութուն": {
+      "original": "դաստա թութուն",
+      "traduccio": "manats de tabac",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ղոնախ (ղոնախ ընկնել)": {
+      "original": "ղոնախ (ղոնախ ընկնել)",
+      "traduccio": "allotjament d'hoste (allotjar-se)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "սամովար": {
+      "original": "սամովար",
+      "traduccio": "samovar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "տախտ": {
+      "original": "տախտ",
+      "traduccio": "tarima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "չիբուխ": {
+      "original": "չիբուխ",
+      "traduccio": "pipa llarga (txibuk)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "իրիկնահաց": {
+      "original": "իրիկնահաց",
+      "traduccio": "sopar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "թինկ տալ": {
+      "original": "թինկ տալ",
+      "traduccio": "recolzar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "թավլաչի": {
+      "original": "թավլաչի",
+      "traduccio": "quadrerot (probable)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "բազար": {
+      "original": "բազար",
+      "traduccio": "mercat (bazar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "բազազ": {
+      "original": "բազազ",
+      "traduccio": "draper",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "դուքան (խանութ)": {
+      "original": "դուքան (խանութ)",
+      "traduccio": "botiga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "բիձա": {
+      "original": "բիձա",
+      "traduccio": "oncle (tractament respectuós)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աղա": {
+      "original": "աղա",
+      "traduccio": "senyor (aga)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "խազեին": {
+      "original": "խազեին",
+      "traduccio": "amo",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ջան": {
+      "original": "ջան",
+      "traduccio": "estimat (partícula afectiva)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ապի": {
+      "original": "ապի",
+      "traduccio": "pare (vocatiu familiar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "քորփա": {
+      "original": "քորփա",
+      "traduccio": "tendre (innocent)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ղարիբ": {
+      "original": "ղարիբ",
+      "traduccio": "foraster (desvalgut)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "փեչ (բուխարի)": {
+      "original": "փեչ (բուխարի)",
+      "traduccio": "estufa (llar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "կալ (կալսել)": {
+      "original": "կալ (կալսել)",
+      "traduccio": "era (batre)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "շկոլա (գրաճանաչ)": {
+      "original": "շկոլա (գրաճանաչ)",
+      "traduccio": "escola (que sap llegir)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "պաչել (թշերը պաչել)": {
+      "original": "պաչել (թշերը պաչել)",
+      "traduccio": "besar (besar les galtes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "փող": {
+      "original": "փող",
+      "traduccio": "diners",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "նստիլ-վերկենալ": {
+      "original": "նստիլ-վերկենալ",
+      "traduccio": "saber estar (seure i aixecar-se)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "թեյ (չայ)": {
+      "original": "թեյ (չայ)",
+      "traduccio": "te",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "հաց": {
+      "original": "հաց",
+      "traduccio": "pa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "անիրավ աշխարք": {
+      "original": "անիրավ աշխարք",
+      "traduccio": "el món injust",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աչքաբաց": {
+      "original": "աչքաբաց",
+      "traduccio": "espavilat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "քաղաքացի / գեղացի (գյուղացի)": {
+      "original": "քաղաքացի / գեղացի (գյուղացի)",
+      "traduccio": "ciutadà / vilatà (pagès)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ծառա": {
+      "original": "ծառա",
+      "traduccio": "criat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "աստված (աստոծ), տեր": {
+      "original": "Աստված (աստոծ), տեր",
+      "traduccio": "Déu; Senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "դուքան / խանութ": {
+      "original": "դուքան / խանութ",
+      "traduccio": "botiga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ղոնախ (ընկնել)": {
+      "original": "ղոնախ (ընկնել)",
+      "traduccio": "demanar acolliment / allotjar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "թութուն / դաստա": {
+      "original": "թութուն / դաստա",
+      "traduccio": "tabac / manat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "փեչ / բուխարի": {
+      "original": "փեչ / բուխարի",
+      "traduccio": "estufa / llar de foc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "կալ": {
+      "original": "կալ",
+      "traduccio": "era",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "չայի գդալ": {
+      "original": "չայի գդալ",
+      "traduccio": "cullereta de te",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "շկոլա / գրաճանանչ": {
+      "original": "շկոլա / գրաճանանչ",
+      "traduccio": "escola / alfabetitzat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": {
-    "autor_bio": "Hovhannes Tadevosi Tumanyan (armeni: Հովհաննես Թադևոսի Թումանյան) (19 de febrer de 1869 - 23 de març de 1923), Dsegh (Ձեղ), regió de Lori, al nord de l'actual Armènia (aleshores Imperi Rus, governació de Tiflis). Fill d'un capellà de poble, Tumanyan va estudiar a Dsegh, Djalaloglu i a l'escola Nersisian de Tiflis, tot i que no va completar els estudis superiors. Va viure sobretot a Tiflis, on va ser el centre de la vida literària armènia i va presidir la Unió d'Escriptors Armenis del Caucas. Durant la Primera Guerra Mundial i el genocidi armeni va dur a terme tasques humanitàries per als refugiats; és considerat el poeta nacional d'Armènia.",
-    "context_historic": "Armènia oriental formava part de l'Imperi Rus des de les guerres russo-perses de 1804-1828. Tiflis era el gran centre cultural i econòmic dels armenis del Caucas, amb una burgesia urbana en ascens. Cal considerar la rusificació, la capitalització de l'economia, l'emigració dels camperols cap a les ciutats, la revolució de 1905, la Primera Guerra Mundial, el genocidi armeni de 1915 i la fundació de la primera República d'Armènia (1918) i després la sovietització (1920).",
-    "context_obra": "Գիքորը (Gikor'), també transcrit Gikor (Primer esborrany el 1895 (segons la mostra proporcionada); versió publicada a la revista «Hasker» (Tiflis, 1907); edició en llibre el 1909. Cal contrastar aquestes dates amb l'edició crítica.) - Narració breu / novel·la curta realista (en prosa) de crítica social. Narra el destí d'un nen camperol enviat a la ciutat (Tiflis) com a aprenent o criat. L'obra reflecteix l'explotació infantil i la ruptura entre el món rural i l'urbà a finals del segle XIX. La informació sobre dedicatòries concretes és incerta; no consta cap dedicatòria verificada. Segons la tradició crítica, la narració es basa en un fet o en tipus reals observats pel mateix autor a Tiflis (cal verificar).",
+    "autor_bio": "Hovhannes Tumanyan (armeni: Հովհաննես Թումանյան; Hovhannes Toumanian / Ovanes Tumanian en transcripcions russa i francesa) (19 de febrer de 1869 (calendari gregorià; 7 de febrer segons el julià) - 23 de març de 1923), Dsegh (Դսեղ), província de Lori, al nord d'Armènia, aleshores dins l'Imperi Rus (governació de Tiflis); va morir a Moscou. Poeta, narrador, traductor i figura pública armeni, considerat el poeta nacional d'Armènia. Va créixer a Dsegh, va estudiar a l'escola Nersisyan i a la Hovnanyan de Tiflis, i va viure a Tiflis, que va esdevenir el centre de la seva activitat literària i cívica (el seu cercle, anomenat «Vernatun», reunia escriptors i artistes). Va presidir la Unió d'Escriptors Armenis i va ser molt actiu en l'ajuda humanitària als refugiats i orfes durant la Primera Guerra Mundial i els conflictes armeno-georgians i armeno-tàrtars de 1918-1919.",
+    "context_historic": "Armènia oriental sota domini de l'Imperi Rus; Tiflis era el gran centre cultural armeni, amb una burgesia armènia en ascens, expansió del capitalisme, migració de camperols cap a les ciutats i creixement d'un proletariat urbà. Època de la represa del nacionalisme cultural armeni, les matances hamidianes (1894-1896), la revolució russa de 1905, la Primera Guerra Mundial, el genocidi armeni (1915) i la fundació de la Primera República d'Armènia (1918) i després la sovietització (1920-1921). Gikor reflecteix la situació de la infància camperola empobrida que emigrava a la ciutat per treballar.",
+    "context_obra": "Գիքորը (Gikor'ə; «Gikor») (Primer esborrany de 1895 (segons l'encapçalament de l'edició); publicat a la revista «Hasker» (Tiflis) el 1907 i com a llibre el 1909 (dades extretes de la mostra proporcionada; convé verificar-les amb l'edició crítica)) - Narració breu / novel·la curta realista (en prosa) amb elements de drama social. Tumanyan va ser testimoni de la vida dels camperols que enviaven els fills a Tiflis com a aprenents o serveis domèstics en famílies i botigues. La història del noi Gikor, enviat pel pare des del poble a la ciutat com a mosso, serveix per denunciar l'explotació infantil i la duresa de la vida urbana per als camperols pobres. Tumanyan hi va treballar durant força anys abans de la versió final. Cal evitar atribuir a l'obra una dedicatòria concreta, ja que no n'he pogut verificar cap.",
     "influencies": [
-      "Folklore armeni (contes, llegendes, quartetes populars)",
-      "Realisme rus del segle XIX (Puixkin, Lérmontov, Gógol, Tolstoi)",
-      "Literatura armènia oriental precedent (Khatxatur Abovian, Raffi, Hovhannes Hovhannisian)",
-      "Tradició èpica armènia (David de Sasun)",
-      "Poesia persa i literatura europea (en un grau que caldria verificar)"
+      "Folklore armeni (contes, cançons populars i llegendes, que va recopilar i reelaborar)",
+      "Literatura realista armenia del segle XIX (Khatxatur Abovian, Raffi, Hakob Paronian)",
+      "Literatura russa realista (Puixkin, Lérmontov, Gógol, Tolstoi, Gorki)",
+      "Poesia i epopeia persa i índia (traduccions i adaptacions de temes orientals)",
+      "Literatura europea (Goethe, Byron, Shakespeare, Hugo, que va traduir o conèixer)",
+      "Tradició de l'epopeia armenia (David de Sassun)"
     ],
     "temes_principals": [
-      "Explotació infantil i injustícia social",
-      "Contrast entre camp i ciutat",
-      "Pobresa camperola i desarrelament",
-      "Inversió de la innocència i destrucció de la infantesa",
-      "Compassió i tràgic fatalisme"
+      "L'explotació i la vulnerabilitat de la infància de classe baixa",
+      "El xoc entre el món rural i la ciutat (Tiflis) i l'alienació de l'emigrant camperol",
+      "La injustícia social i la indiferència de les classes benestants",
+      "La nostàlgia de la llar i del poble",
+      "El destí tràgic i la compassió humana"
     ]
   },
-  "notes_pendents": [
-    "[H] Personatge històric: Gikor (Գիքոր), el nen protagonista de dotze anys",
-    "[H] Personatge històric: Hambo (Համբո), el pare camperol",
-    "[H] Personatge històric: La mare de Gikor (sense nom a la mostra)",
-    "[H] Personatge històric: Personatges urbans (amo, mestre, criats) a verificar en el text complet",
-    "[C] Referència cultural: Tiflis (actual Tbilissi) com a ciutat multiètnica de l'Imperi Rus amb forta presència armènia",
-    "[C] Referència cultural: Vida camperola armènia de finals del segle XIX (sistema de treball i dependència)",
-    "[C] Referència cultural: Pràctica de col·locar els fills com a aprenents o criats a la ciutat",
-    "[C] Referència cultural: Dialecte rural armeni (Lori) reflectit en el diàleg, amb formes com «քորփա» i «գցիլ»",
-    "[C] Referència cultural: Costums familiars, religioses i festives de la comunitat armènia del Caucas",
-    "[C] Referència cultural: Moneda, mesures i càrrecs de l'Imperi Rus en el context urbà",
-    "[T] Terme tècnic: քորփա (k'orpa): terme dialectal/afectiu, que designa el nen petit o pobre; significat exacte per verificar",
-    "[T] Terme tècnic: գցիլ (gtsil): forma dialectal de l'infinitiu «գցել» (llençar, deixar)",
-    "[T] Terme tècnic: Armeni oriental (Ashkharhabar modern) amb marques dialectals",
-    "[T] Terme tècnic: Tun (տուն) i vocabulari de la casa camperola",
-    "[T] Terme tècnic: Termes d'oficis urbans i de servei domèstic (a revisar en el text complet)"
-  ]
+  "notes_pendents": []
 }

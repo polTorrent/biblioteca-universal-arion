@@ -1,0 +1,388 @@
+# Glossari de Gikor (Գիքորը), Hovhannes Tumanyan, 1907
+# Termes armenis (parlar dialectal de Lori) i de la vida de ciutat.
+
+termes:
+  - id: "marddarnal"
+    armeni: "մարդ դառնալ"
+    transliteracio: "marddaṙnal"
+    traduccio: "fer-se home (esdevenir una persona de profit)"
+    definicio: >
+      Literalment «fer-se home». Expressió que resumeix l'ideal d'Hambo: que el fill deixi de ser criatura i es guanyi el respecte com a adult treballador.
+
+  - id: "asxark"
+    armeni: "աշխարք (անիրավ աշխարք)"
+    transliteracio: "ašxarkʿaniravašxarkʿ"
+    traduccio: "món (món injust)"
+    definicio: >
+      El món, entès com a espai hostil i injust on els pobres perden els fills. Dicotomia poble/ciutat que travessa tot el relat.
+
+  - id: "dard"
+    armeni: "դարդ"
+    transliteracio: "dard"
+    traduccio: "neguit (cuita)"
+    definicio: >
+      Penya, neguit, angoixa. Paraula del parlar dialectal de Lori per al dolor moral.
+
+  - id: "sovorel"
+    armeni: "սովորել"
+    transliteracio: "sovorel"
+    traduccio: "aprendre"
+    definicio: >
+      Aprendre; també acostumar-se. Dit del nen que s'ha d'adaptar a la feina i a la ciutat.
+
+  - id: "ka-ak"
+    armeni: "քաղաք"
+    transliteracio: "kʿałakʿ"
+    traduccio: "ciutat"
+    definicio: >
+      La ciutat, aquí Tiflis: lloc de promesa i d'humiliació.
+
+  - id: "gyow"
+    armeni: "գյուղ (գեղ)"
+    transliteracio: "gyowłgeł"
+    traduccio: "poble"
+    definicio: >
+      El poble, la casa pairal. Forma dialectal գեղ en boca dels personatges.
+
+  - id: "ka-akaci"
+    armeni: "քաղաքացի"
+    transliteracio: "kʿałakʿacʿi"
+    traduccio: "ciutadà (habitant de ciutat)"
+    definicio: >
+      Ciutadà, habitant de la ciutat, oposat al pagès.
+
+  - id: "gyow-aci"
+    armeni: "գյուղացի (գեղացի)"
+    transliteracio: "gyowłacʿigełacʿi"
+    traduccio: "pagès"
+    definicio: >
+      Pagès, camperol; condició social de la família de Gikor.
+
+  - id: "payman"
+    armeni: "պայման"
+    transliteracio: "payman"
+    traduccio: "tracte (acord de servei)"
+    definicio: >
+      Tracte, acord de servei entre l'amo i el pare del nen.
+
+  - id: "cara"
+    armeni: "ծառա (ծառա տալ)"
+    transliteracio: "caṙacaṙatal"
+    traduccio: "criat (posar de criat)"
+    definicio: >
+      Criat; «ծառա տալ» és posar algú de criat a servei d'un altre.
+
+  - id: "askert"
+    armeni: "աշկերտ"
+    transliteracio: "aškert"
+    traduccio: "aprenent"
+    definicio: >
+      Aprenent; el noi que encara no cobra i aprèn l'ofici.
+
+  - id: "kriv"
+    armeni: "կռիվ"
+    transliteracio: "kṙiv"
+    traduccio: "baralla"
+    definicio: >
+      Baralla, disputa. Obre el relat a casa dels pares.
+
+  - id: "hacitangowtyown"
+    armeni: "հացի թանգություն"
+    transliteracio: "hacʿitʿangowtʿyown"
+    traduccio: "carestia del pa"
+    definicio: >
+      Carestia del pa; la fam que empeny les famílies a vendre els fills.
+
+  - id: "astvac"
+    armeni: "աստված (աստոծ)"
+    transliteracio: "astvacastoc"
+    traduccio: "Déu (Senyor Déu)"
+    definicio: >
+      Déu. La forma աստոծ és la pronúncia dialectal que recullen els diàlegs.
+
+  - id: "halal"
+    armeni: "հալալ"
+    transliteracio: "halal"
+    traduccio: "honrat (de mà neta)"
+    definicio: >
+      Honrat, de mà neta; dit del treballador lleial.
+
+  - id: "gognoc"
+    armeni: "գոգնոց"
+    transliteracio: "gognocʿ"
+    traduccio: "davantal"
+    definicio: >
+      Davantal; el de la mare, amb què s'eixuga els ulls.
+
+  - id: "xowrjin"
+    armeni: "խուրջին"
+    transliteracio: "xowrǰin"
+    traduccio: "sarró (alforja doble)"
+    definicio: >
+      Sarró, alforja doble de viatge.
+
+  - id: "dastatowtown"
+    armeni: "դաստա թութուն"
+    transliteracio: "dastatʿowtʿown"
+    traduccio: "manats de tabac"
+    definicio: >
+      Manats de tabac, en la mesura habitual del mercat.
+
+  - id: "onax"
+    armeni: "ղոնախ (ղոնախ ընկնել)"
+    transliteracio: "łonaxłonaxënknel"
+    traduccio: "allotjament d'hoste (allotjar-se)"
+    definicio: >
+      Allotjament d'hoste; «ղոնախ ընկնել» és allotjar-se a casa d'algú.
+
+  - id: "samovar"
+    armeni: "սամովար"
+    transliteracio: "samovar"
+    traduccio: "samovar"
+    definicio: >
+      Samovar, estri de coure el te, present a la casa de l'hoste.
+
+  - id: "taxt"
+    armeni: "տախտ"
+    transliteracio: "taxt"
+    traduccio: "tarima"
+    definicio: >
+      Tarima baixa on es fan els àpats i es reposen els hostes.
+
+  - id: "cibowx"
+    armeni: "չիբուխ"
+    transliteracio: "čʿibowx"
+    traduccio: "pipa llarga (txibuk)"
+    definicio: >
+      Pipa llarga oriental (txibuk).
+
+  - id: "iriknahac"
+    armeni: "իրիկնահաց"
+    transliteracio: "iriknahacʿ"
+    traduccio: "sopar"
+    definicio: >
+      Sopar; àpat del vespre.
+
+  - id: "tinktal"
+    armeni: "թինկ տալ"
+    transliteracio: "tʿinktal"
+    traduccio: "recolzar-se"
+    definicio: >
+      Recolzar-se enrere, repenjar-se.
+
+  - id: "tavlaci"
+    armeni: "թավլաչի"
+    transliteracio: "tʿavlačʿi"
+    traduccio: "quadrerot (probable)"
+    definicio: >
+      Quadrerot, home d'espatlles amples; probablement amb valor irònic.
+
+  - id: "bazar"
+    armeni: "բազար"
+    transliteracio: "bazar"
+    traduccio: "mercat (bazar)"
+    definicio: >
+      Mercat, basar; lloc on es contracta la criatura.
+
+  - id: "bazaz"
+    armeni: "բազազ"
+    transliteracio: "bazaz"
+    traduccio: "draper"
+    definicio: >
+      Draper, mercader de roba.
+
+  - id: "dowkan"
+    armeni: "դուքան (խանութ)"
+    transliteracio: "dowkʿanxanowtʿ"
+    traduccio: "botiga"
+    definicio: >
+      Botiga; forma dialectal դուքան per խանութ.
+
+  - id: "bija"
+    armeni: "բիձա"
+    transliteracio: "bija"
+    traduccio: "oncle (tractament respectuós)"
+    definicio: >
+      Oncle; tractament respectuós adreçat a un home gran.
+
+  - id: "a-a"
+    armeni: "աղա"
+    transliteracio: "ała"
+    traduccio: "senyor (aga)"
+    definicio: >
+      Senyor, amo; tractament de respecte i de subordinació.
+
+  - id: "xazein"
+    armeni: "խազեին"
+    transliteracio: "xazein"
+    traduccio: "amo"
+    definicio: >
+      Amo, patró; el botiguer que es queda el nen.
+
+  - id: "jan"
+    armeni: "ջան"
+    transliteracio: "ǰan"
+    traduccio: "estimat (partícula afectiva)"
+    definicio: >
+      Particula afectiva, «estimat», afegida darrere el nom.
+
+  - id: "api"
+    armeni: "ապի"
+    transliteracio: "api"
+    traduccio: "pare (vocatiu familiar)"
+    definicio: >
+      Pare, en vocatiu familiar del parlar infantil.
+
+  - id: "korpa"
+    armeni: "քորփա"
+    transliteracio: "kʿorpʿa"
+    traduccio: "tendre (innocent)"
+    definicio: >
+      Tendre, criatura innocent que encara no s'ha fet home.
+
+  - id: "arib"
+    armeni: "ղարիբ"
+    transliteracio: "łarib"
+    traduccio: "foraster (desvalgut)"
+    definicio: >
+      Foraster, desvalgut, sense casa ni protector.
+
+  - id: "pec"
+    armeni: "փեչ (բուխարի)"
+    transliteracio: "pʿečʿbowxari"
+    traduccio: "estufa (llar)"
+    definicio: >
+      Estufa, llar de foc.
+
+  - id: "kal"
+    armeni: "կալ (կալսել)"
+    transliteracio: "kalkalsel"
+    traduccio: "era (batre)"
+    definicio: >
+      Era de batre; «կալսել» és batre el gra.
+
+  - id: "skola"
+    armeni: "շկոլա (գրաճանաչ)"
+    transliteracio: "školagračanačʿ"
+    traduccio: "escola (que sap llegir)"
+    definicio: >
+      Escola; «que sap llegir» és el nen que ha anat a l'escola russa.
+
+  - id: "pacel"
+    armeni: "պաչել (թշերը պաչել)"
+    transliteracio: "pačʿeltʿšerëpačʿel"
+    traduccio: "besar (besar les galtes)"
+    definicio: >
+      Besar; besar les galtes com a comiat.
+
+  - id: "po"
+    armeni: "փող"
+    transliteracio: "pʿoł"
+    traduccio: "diners"
+    definicio: >
+      Diners; el que Gikor somia enviar a la germana.
+
+  - id: "nstilverkenal"
+    armeni: "նստիլ-վերկենալ"
+    transliteracio: "nstilverkenal"
+    traduccio: "saber estar (seure i aixecar-se)"
+    definicio: >
+      Saber estar-se, seure i aixecar-se com cal davant els grans.
+
+  - id: "tey"
+    armeni: "թեյ (չայ)"
+    transliteracio: "tʿeyčʿay"
+    traduccio: "te"
+    definicio: >
+      Te; forma թեյ i forma dialectal չայ.
+
+  - id: "hac"
+    armeni: "հաց"
+    transliteracio: "hacʿ"
+    traduccio: "pa"
+    definicio: >
+      Pa; aliment bàsic i mesura de la misèria.
+
+  - id: "aniravasxark"
+    armeni: "անիրավ աշխարք"
+    transliteracio: "aniravašxarkʿ"
+    traduccio: "el món injust"
+    definicio: >
+      el món injust
+
+  - id: "ackabac"
+    armeni: "աչքաբաց"
+    transliteracio: "ačʿkʿabacʿ"
+    traduccio: "espavilat"
+    definicio: >
+      espavilat
+
+  - id: "ka-akacige-aci"
+    armeni: "քաղաքացի / գեղացի (գյուղացի)"
+    transliteracio: "kʿałakʿacʿigełacʿigyowłacʿi"
+    traduccio: "ciutadà / vilatà (pagès)"
+    definicio: >
+      ciutadà / vilatà (pagès)
+
+  - id: "cara-2"
+    armeni: "ծառա"
+    transliteracio: "caṙa"
+    traduccio: "criat"
+    definicio: >
+      criat
+
+  - id: "astvac-2"
+    armeni: "աստված (աստոծ), տեր"
+    transliteracio: "astvacastocter"
+    traduccio: "Déu; Senyor"
+    definicio: >
+      Déu; Senyor
+
+  - id: "dowkanxanowt"
+    armeni: "դուքան / խանութ"
+    transliteracio: "dowkʿanxanowtʿ"
+    traduccio: "botiga"
+    definicio: >
+      botiga
+
+  - id: "onax-2"
+    armeni: "ղոնախ (ընկնել)"
+    transliteracio: "łonaxënknel"
+    traduccio: "demanar acolliment / allotjar-se"
+    definicio: >
+      demanar acolliment / allotjar-se
+
+  - id: "towtowndasta"
+    armeni: "թութուն / դաստա"
+    transliteracio: "tʿowtʿowndasta"
+    traduccio: "tabac / manat"
+    definicio: >
+      tabac / manat
+
+  - id: "pecbowxari"
+    armeni: "փեչ / բուխարի"
+    transliteracio: "pʿečʿbowxari"
+    traduccio: "estufa / llar de foc"
+    definicio: >
+      estufa / llar de foc
+
+  - id: "kal-2"
+    armeni: "կալ"
+    transliteracio: "kal"
+    traduccio: "era"
+    definicio: >
+      era
+
+  - id: "cayigdal"
+    armeni: "չայի գդալ"
+    transliteracio: "čʿayigdal"
+    traduccio: "cullereta de te"
+    definicio: >
+      cullereta de te
+
+  - id: "skolagracananc"
+    armeni: "շկոլա / գրաճանանչ"
+    transliteracio: "školagračanančʿ"
+    traduccio: "escola / alfabetitzat"
+    definicio: >
+      escola / alfabetitzat
