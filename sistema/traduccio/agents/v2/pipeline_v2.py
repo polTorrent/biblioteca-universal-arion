@@ -1076,6 +1076,11 @@ class PipelineV2:
                         motiu = detectar_truncament(chunk, traduccio_neta)
                         if motiu is not None:
                             chunks_truncats.append(i + 1)
+                            if os.environ.get("ARION_DEBUG_CHUNK"):
+                                print(
+                                    f"[DEBUG] chunk {i+1} ORIGINAL_TAIL={chunk[-300:]!r}\n"
+                                    f"[DEBUG] chunk {i+1} TRAD_TAIL={traduccio_neta[-400:]!r}"
+                                )
 
                     # Completessa: `detectar_truncament` no veu una traducció que
                     # acaba amb punt però ha perdut un passatge sencer a dins
