@@ -1,0 +1,54 @@
+{
+  "sessio_id": "eça-de-queirós-el-suau-miracle-2026-12-03",
+  "obra": {
+    "autor": "Eça de Queirós",
+    "titol": "El suau miracle",
+    "llengua": "portuguès"
+  },
+  "timestamps": {
+    "inici": "2026-12-03T05:01:51.696005",
+    "ultima_activitat": "2026-12-03T05:22:09.144166"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 9,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "5d033df6bda9",
+      "11b075ea3dfb",
+      "54972c39098e",
+      "f1380dffc4f4",
+      "844a08863fcc",
+      "42dd6a73fa62",
+      "ddcdc2077cf9",
+      "60d052454124",
+      "808368102a6b"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.78,
+    "temps_total_min": 20.29
+  },
+  "errors": [],
+  "warnings": []
+}

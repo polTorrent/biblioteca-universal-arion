@@ -1,0 +1,34 @@
+obra:
+  any_original: 1897
+  any_traduccio: 2026
+  autor: Eça de Queirós
+  autor_original: José Maria de Eça de Queirós
+  categoria: narrativa
+  descripcio: 'Conte de Nadal d''Eça de Queirós: la ciutat d''Enganin espera, entre
+    olivars i riquesa, el pas d''un profeta que fa miracles; només una pobra vídua
+    cega i el seu fill malalt hi tenen posada tota l''esperança. Peça breu i intensa
+    del darrer Eça, on la compassió supera el miracle espectacular.'
+  estadistiques:
+    paragrafs_original: 27
+    paraules_original: 2944
+  font_original: https://pt.wikisource.org/wiki/O_suave_milagre
+  genere: narrativa
+  llengua_original: portuguès
+  simbol_portada: a small clay oil lamp beside an old wooden door at dusk
+  titol: El suau miracle
+  titol_original: O suave milagre
+  traductor: Biblioteca Arion (IA + comunitat)
+avaluacio_final:
+  aprovat: true
+  correccions_pendents: 0
+  data: '2026-12-03T05:22:09'
+  errors_alts: 0
+  errors_critics: 0
+  puntuacions:
+    global: 7.8
+  requereix_revisio_humana: true
+  total_errors: 0
+revisio:
+  data_revisio: '2026-12-03'
+  estat: revisat
+  qualitat: 7.8

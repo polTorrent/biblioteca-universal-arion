@@ -1,0 +1,309 @@
+{
+  "traduccions": {
+    "rabi": {
+      "original": "Rabi",
+      "traduccio": "rabí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "profeta": {
+      "original": "Profeta",
+      "traduccio": "profeta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "reino de deus": {
+      "original": "reino de Deus",
+      "traduccio": "regne de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "messias": {
+      "original": "Messias",
+      "traduccio": "Messies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sinagoga": {
+      "original": "Sinagoga",
+      "traduccio": "sinagoga",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "livros": {
+      "original": "Livros",
+      "traduccio": "Llibres (les Escriptures)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "espada de fogo": {
+      "original": "espada de fogo",
+      "traduccio": "espasa de foc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lepra": {
+      "original": "lepra",
+      "traduccio": "lepra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "demonios": {
+      "original": "demónios",
+      "traduccio": "dimonis",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "feiticeiro": {
+      "original": "feiticeiro",
+      "traduccio": "mag (bruixot)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aras": {
+      "original": "aras",
+      "traduccio": "altars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "familia pontifical": {
+      "original": "família pontifical",
+      "traduccio": "família pontifical (sacerdotal)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "milagre": {
+      "original": "milagre",
+      "traduccio": "miracle",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "decuriao romano": {
+      "original": "Decurião Romano",
+      "traduccio": "decurió romà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "muralhas": {
+      "original": "muralhas",
+      "traduccio": "muralles",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "portas da cidade": {
+      "original": "portas da cidade",
+      "traduccio": "portes de la ciutat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "velhos": {
+      "original": "velhos",
+      "traduccio": "ancians",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servos": {
+      "original": "servos",
+      "traduccio": "servents",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "aqueduto": {
+      "original": "Aqueduto",
+      "traduccio": "aqüeducte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ditames": {
+      "original": "ditames",
+      "traduccio": "dictàmens (preceptes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "esperanca": {
+      "original": "esperança",
+      "traduccio": "esperança",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "orgulho": {
+      "original": "orgulho",
+      "traduccio": "orgull",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "douto": {
+      "original": "douto",
+      "traduccio": "docte",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "seareiros": {
+      "original": "seareiros",
+      "traduccio": "llaurador de sembrats (camperols)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bilha": {
+      "original": "bilha",
+      "traduccio": "gerra (càntir)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cajado": {
+      "original": "cajado",
+      "traduccio": "bastó de pastor (gaiato)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lagar": {
+      "original": "lagar",
+      "traduccio": "trull (premsa de vi o d'oli)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "eira": {
+      "original": "eira",
+      "traduccio": "era",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sesta": {
+      "original": "sesta",
+      "traduccio": "migdiada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "latada": {
+      "original": "latada",
+      "traduccio": "emparrat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sarmentos, cepas e parra": {
+      "original": "sarmentos, cepas e parra",
+      "traduccio": "sarments, ceps i pàmpols",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "olmo": {
+      "original": "olmo",
+      "traduccio": "om",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "celeiro": {
+      "original": "celeiro",
+      "traduccio": "graner",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "manto": {
+      "original": "manto",
+      "traduccio": "mantell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "alfaias": {
+      "original": "alfaias",
+      "traduccio": "estris (béns, parament)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "toldos": {
+      "original": "toldos",
+      "traduccio": "tendals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arado": {
+      "original": "arado",
+      "traduccio": "arada (arada de llaurar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "balsamo": {
+      "original": "bálsamo",
+      "traduccio": "bàlsam",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "reses e manadas": {
+      "original": "reses e manadas",
+      "traduccio": "caps de bestiar i ramats",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soleira": {
+      "original": "soleira",
+      "traduccio": "llindar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "José Maria de Eça de Queirós (també escrit Eça de Queiroz) (25 de novembre de 1845 - 16 d'agost de 1900), Póvoa de Varzim, Portugal (nascut); va viure a Vila do Conde i va estudiar a Coimbra. Va morir a París.. Eça de Queirós fou el principal novel·lista portuguès del segle XIX i figura màxima del realisme i el naturalisme a Portugal. Format en dret a la Universitat de Coimbra, va participar en la «Questão Coimbrã» i en les Conferências do Casino (1871), i després va exercir la carrera consular (Havana, Newcastle, Bristol, París). Va escriure novel·les com O Crime do Padre Amaro (1875), O Primo Basílio (1878) i Os Maias (1888), i va morir a París, on era cònsol.",
+    "context_historic": "Portugal de la segona meitat del segle XIX, sota la monarquia constitucional (Regeneração) i amb una forta sensació de decadència nacional després de l'esplendor colonial. La «Geração de 70» (Antero de Quental, Teófilo Braga, Oliveira Martins) va impulsar la renovació ideològica i literària, criticant el romanticisme, el clericalisme i la societat burgesa. Cap al final de segle s'hi afegeixen la crisi de l'Ultimatum britànic (1890) i la crisi de la monarquia, que van desembocar en la república de 1910.",
+    "context_obra": "O suave milagre (Publicat el 1897 a la Revista Moderna (París); recollit pòstumament a Contos (1902). Data exacta de redacció: incert (probablement 1896-1897).) - Conte (narrativa breu) d'inspiració evangèlica i caràcter moral i hagiogràfic. Escrit en la maduresa de l'autor, quan era cònsol a París. Pertany al grup de relats de la darrera etapa, de temàtica religiosa i to espiritual i humanitari (com «São Cristóvão» o «Frei Genebro»), amb una reelaboració literària de l'ambient evangèlic. Dedicatòria: incert.",
+    "influencies": [
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Charles Baudelaire i els parnassians",
+      "Proudhon i el pensament social francès",
+      "Antero de Quental i la Geração de 70",
+      "Charles Dickens",
+      "Ernest Renan (Vie de Jésus)"
+    ],
+    "temes_principals": [
+      "La bondat i la caritat com a veritable miracle",
+      "La fe i la incredulitat davant el prodigi",
+      "La figura de Jesús i la seva humanitat",
+      "El contrast entre el miracle extraordinari i l'acte quotidià de tendresa",
+      "La compassió envers els humils i els qui pateixen"
+    ]
+  },
+  "notes_pendents": []
+}
