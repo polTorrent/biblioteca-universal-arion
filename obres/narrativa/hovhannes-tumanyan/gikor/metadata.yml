@@ -1,0 +1,45 @@
+obra:
+  titol: "Gikor"
+  titol_original: "Գիքորը (Gik'orě)"
+  autor: "Hovhannes Tumanyan"
+  autor_original: "Հովհաննես Թումանյան"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1907
+  any_traduccio: 2026
+  llengua_original: "armeni"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    Un camperol armeni, Hambo, arrenca el fill de dotze anys de la casa pairal
+    per portar-lo a Tiflis i llogar-lo de mosso a un botiguer, convençut que així
+    el farà «home». Gikor, criatura de poble que no entén les maneres de la ciutat,
+    passa de la meravella a la humiliació: la mestressa li parla i no l'entén, el
+    mosso gran l'apallissa, el botiguer el colpeja per una credença, i les nits són
+    un plor sota la manta amb el record de la mare. En tretze estampes curtes i
+    d'una economia despietada, Tumanyan acompanya el nen fins a la febre i la mort
+    lluny de casa, i tanca amb el pare que torna sol pel mateix camí, reconeixent
+    cada pedra del trajecte. Un dels relats més estimats de la literatura armènia
+    i una denúncia seca de la misèria que ven els fills.
+  temes:
+    - la separació del fill i la casa
+    - el nen de poble desarrelat a la ciutat
+    - la violència dels grans i del diner
+    - la nostàlgia i el camí de tornada
+    - el pare que sobreviu al fill
+  simbol_portada: "small boy in oversized shoes carrying a bread bowl over a bridge"
+  font_original:
+    - url: "https://hy.wikisource.org/wiki/%D4%B3%D5%AB%D6%84%D5%B8%D6%80%D5%A8"
+      descripcio: "Wikisource armeni — text complet, edició ԵԼԺ հ5 (pàg. 77-591), domini públic"
+seccions: 13
+estadistiques:
+  paraules_original: 3900
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  data_inici: "2026-12-03"
+  qualitat: 0
+  data_revisio: ""
+  model: "claude-sonnet-4-6"
+  requereix_revisio_humana: true

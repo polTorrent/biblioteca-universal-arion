@@ -1,0 +1,41 @@
+{
+  "traduccions": {},
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Hovhannes Tadevosi Tumanyan (armeni: Հովհաննես Թադևոսի Թումանյան) (19 de febrer de 1869 - 23 de març de 1923), Dsegh (Ձեղ), regió de Lori, al nord de l'actual Armènia (aleshores Imperi Rus, governació de Tiflis). Fill d'un capellà de poble, Tumanyan va estudiar a Dsegh, Djalaloglu i a l'escola Nersisian de Tiflis, tot i que no va completar els estudis superiors. Va viure sobretot a Tiflis, on va ser el centre de la vida literària armènia i va presidir la Unió d'Escriptors Armenis del Caucas. Durant la Primera Guerra Mundial i el genocidi armeni va dur a terme tasques humanitàries per als refugiats; és considerat el poeta nacional d'Armènia.",
+    "context_historic": "Armènia oriental formava part de l'Imperi Rus des de les guerres russo-perses de 1804-1828. Tiflis era el gran centre cultural i econòmic dels armenis del Caucas, amb una burgesia urbana en ascens. Cal considerar la rusificació, la capitalització de l'economia, l'emigració dels camperols cap a les ciutats, la revolució de 1905, la Primera Guerra Mundial, el genocidi armeni de 1915 i la fundació de la primera República d'Armènia (1918) i després la sovietització (1920).",
+    "context_obra": "Գիքորը (Gikor'), també transcrit Gikor (Primer esborrany el 1895 (segons la mostra proporcionada); versió publicada a la revista «Hasker» (Tiflis, 1907); edició en llibre el 1909. Cal contrastar aquestes dates amb l'edició crítica.) - Narració breu / novel·la curta realista (en prosa) de crítica social. Narra el destí d'un nen camperol enviat a la ciutat (Tiflis) com a aprenent o criat. L'obra reflecteix l'explotació infantil i la ruptura entre el món rural i l'urbà a finals del segle XIX. La informació sobre dedicatòries concretes és incerta; no consta cap dedicatòria verificada. Segons la tradició crítica, la narració es basa en un fet o en tipus reals observats pel mateix autor a Tiflis (cal verificar).",
+    "influencies": [
+      "Folklore armeni (contes, llegendes, quartetes populars)",
+      "Realisme rus del segle XIX (Puixkin, Lérmontov, Gógol, Tolstoi)",
+      "Literatura armènia oriental precedent (Khatxatur Abovian, Raffi, Hovhannes Hovhannisian)",
+      "Tradició èpica armènia (David de Sasun)",
+      "Poesia persa i literatura europea (en un grau que caldria verificar)"
+    ],
+    "temes_principals": [
+      "Explotació infantil i injustícia social",
+      "Contrast entre camp i ciutat",
+      "Pobresa camperola i desarrelament",
+      "Inversió de la innocència i destrucció de la infantesa",
+      "Compassió i tràgic fatalisme"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Gikor (Գիքոր), el nen protagonista de dotze anys",
+    "[H] Personatge històric: Hambo (Համբո), el pare camperol",
+    "[H] Personatge històric: La mare de Gikor (sense nom a la mostra)",
+    "[H] Personatge històric: Personatges urbans (amo, mestre, criats) a verificar en el text complet",
+    "[C] Referència cultural: Tiflis (actual Tbilissi) com a ciutat multiètnica de l'Imperi Rus amb forta presència armènia",
+    "[C] Referència cultural: Vida camperola armènia de finals del segle XIX (sistema de treball i dependència)",
+    "[C] Referència cultural: Pràctica de col·locar els fills com a aprenents o criats a la ciutat",
+    "[C] Referència cultural: Dialecte rural armeni (Lori) reflectit en el diàleg, amb formes com «քորփա» i «գցիլ»",
+    "[C] Referència cultural: Costums familiars, religioses i festives de la comunitat armènia del Caucas",
+    "[C] Referència cultural: Moneda, mesures i càrrecs de l'Imperi Rus en el context urbà",
+    "[T] Terme tècnic: քորփա (k'orpa): terme dialectal/afectiu, que designa el nen petit o pobre; significat exacte per verificar",
+    "[T] Terme tècnic: գցիլ (gtsil): forma dialectal de l'infinitiu «գցել» (llençar, deixar)",
+    "[T] Terme tècnic: Armeni oriental (Ashkharhabar modern) amb marques dialectals",
+    "[T] Terme tècnic: Tun (տուն) i vocabulari de la casa camperola",
+    "[T] Terme tècnic: Termes d'oficis urbans i de servei domèstic (a revisar en el text complet)"
+  ]
+}
