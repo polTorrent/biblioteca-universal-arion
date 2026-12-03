@@ -1,0 +1,38 @@
+obra:
+  titol: "El capot"
+  titol_original: "Шинель"
+  autor: "Nikolai Gógol"
+  autor_original: "Николай Васильевич Гоголь"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 1842
+  any_traduccio: 2026
+  llengua_original: "rus"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    El relat més cèlebre de Gógol i una de les pedres angulars de la prosa
+    moderna: Akaki Akakievitx, funcionari gris d'un departament de Sant
+    Petersburg que només sap copiar papers, estalvia fins a la misèria per
+    encarregar un capot nou. El dia que el lluu, li roben al mig d'una plaça
+    deserta, i la seva recerca pel laberint burocràtic —davant d'un superior
+    que l'escridassa perquè no sap l'ordre dels tràmits— acaba en febre, en
+    mort i en una revenja fantasmagòrica pels carrers de la ciutat. Sàtira i
+    compassió indissolubles, amb la famosa sentència «jo sóc el teu germà».
+  temes:
+    - la pobresa i la dignitat ofesa
+    - la burocràcia com a màquina d'aniquilació
+    - el capot com a objecte de desig i de sentit
+    - la pietat i el seu revers: la revenja del fantasma
+    - Sant Petersburg com a ciutat fantasmagòrica
+  simbol_portada: "a shabby worn overcoat hanging on a nail in a dark room"
+  font_original:
+    - url: "https://ru.wikisource.org/wiki/%D0%A8%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)/%D0%9F%D0%A1%D0%A1_1938_(%D0%A1%D0%9E)"
+      descripcio: "Wikisource rus, text complet segons l'edició de les Obres completes (Acadèmia de Ciències de l'URSS, 1938, t. 3); domini públic"
+seccions: 1
+estadistiques:
+  paragrafs_original: 93
+  paraules_original: 10041
+revisio:
+  estat: pendent
+  data_inici: "2026-12-03"
+  requereix_revisio_humana: true
