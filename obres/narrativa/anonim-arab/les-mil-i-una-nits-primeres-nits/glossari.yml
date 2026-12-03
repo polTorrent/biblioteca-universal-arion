@@ -1,0 +1,284 @@
+# Glossari de Les mil i una nits — primeres nits
+# Termes àrabs del marc narratiu i de les tres primeres nits: càrrecs, institucions,
+# objectes i fórmules de la tradició manuscrita egípcia.
+
+termes:
+  - id: "malik"
+    original: "مَلِك / مُلوك"
+    transliteracio: "malik / mulūk"
+    traduccio: "rei / reis"
+    definicio: >
+      Sobirà d'un regne. Al text designa els dos germans protagonistes del marc
+      i, per extensió, qualsevol governant amb poder de vida i mort sobre els
+      seus súbdits.
+    usos: [1, 2, 3]
+
+  - id: "wazir"
+    original: "وَزير"
+    transliteracio: "wazīr"
+    traduccio: "visir"
+    definicio: >
+      Primer ministre i mà dreta del sobirà: executa les ordres del rei, mana els
+      exèrcits i pot arribar a governar una província en nom seu.
+    usos: [1, 2]
+
+  - id: "rayya"
+    original: "رَعِيَّة"
+    transliteracio: "raʿiyya"
+    traduccio: "súbdits"
+    definicio: >
+      Conjunt dels governats, entesos com el ramat que el pastor ha de guardar;
+      la seva estima és el senyal del bon govern.
+    usos: [1]
+
+  - id: "hakim"
+    original: "حاكِم"
+    transliteracio: "ḥākim"
+    traduccio: "governant"
+    definicio: >
+      Qui exerceix el govern i dicta justícia. Al marc s'oposa al rei just i
+      mesurat, i descriu l'home que es deixa dur per la sospita.
+    usos: [1]
+
+  - id: "jund"
+    original: "جُنْد وأعوان / عساكر"
+    transliteracio: "jund wa-aʿwān / ʿasākir"
+    traduccio: "host i auxiliars / tropes"
+    definicio: >
+      Terminologia militar: la tropa permanent del príncep i els destacaments que
+      l'acompanyen en campanya. Al text serveix per mesurar la potència del rei.
+    usos: [1, 2]
+
+  - id: "khadam"
+    original: "خَدَم وحَشَم"
+    transliteracio: "khadam wa-ḥasham"
+    traduccio: "servents i seguici"
+    definicio: >
+      Personal de palau i comitiva: criats, patges i escortes que envolten el
+      sobirà i formen part de la seva exhibició de poder.
+    usos: [1, 2]
+
+  - id: "ajam"
+    original: "العَجَم"
+    transliteracio: "al-ʿajam"
+    traduccio: "àjam (els no-àrabs, sobretot els perses)"
+    definicio: >
+      Els estrangers per oposició als àrabs, amb un matís despectiu; al text
+      assenyala l'origen persa dels reis de la llegenda.
+    usos: [1]
+
+  - id: "adl"
+    original: "عَدْل"
+    transliteracio: "ʿadl"
+    traduccio: "justícia"
+    definicio: >
+      Equitat del governant, virtut suprema del rei en la literatura d'espills de
+      prínceps; el seu contrari obre la porta a la tirania.
+    usos: [1]
+
+  - id: "aql"
+    original: "عَقْل"
+    transliteracio: "ʿaql"
+    traduccio: "seny"
+    definicio: >
+      Intel·ligència pràctica i facultat de refrenar-se; la pèrdua de seny davant
+      la traïció conjugal és el motor del marc.
+    usos: [1]
+
+  - id: "nafs"
+    original: "نَفْس"
+    transliteracio: "nafs"
+    traduccio: "ànima; en sentit idiomàtic, el propi interior"
+    definicio: >
+      L'ànima o el jo. En expressions com «tenia una nafra a dins» marca l'espai
+      íntim on es cou el dolor.
+    usos: [1, 2]
+
+  - id: "ghamm"
+    original: "غَمّ / قَهْر"
+    transliteracio: "ghamm / qahr"
+    traduccio: "pena / opressió"
+    definicio: >
+      Parella de mots per al neguit: la tristesa que envaeix i l'ofec que n'oprimeix
+      el pit.
+    usos: [1]
+
+  - id: "baliyya"
+    original: "بَلِيَّة"
+    transliteracio: "baliyya"
+    traduccio: "desgràcia"
+    definicio: >
+      Calamitat que sobrevé. Al text, el rei compara la seva desgràcia amb la del
+      germà per mesurar-ne la gravetat.
+    usos: [1]
+
+  - id: "inširah"
+    original: "انْشِراح"
+    transliteracio: "inširāḥ"
+    traduccio: "alleujament / serenitat"
+    definicio: >
+      Expansió del cor, oposada a l'opressió; designa l'alleujament que sent el
+      qui descobreix que la seva sort no és la pitjor.
+    usos: [1]
+
+  - id: "afw"
+    original: "عَفْو"
+    transliteracio: "ʿafw"
+    traduccio: "dispensa / perdó"
+    definicio: >
+      Exempció d'explicar o de complir; al diàleg, fórmula de cortesia perquè
+      l'altre rellevi d'una resposta incòmoda.
+    usos: [1]
+
+  - id: "allah"
+    original: "الله"
+    transliteracio: "Allāh"
+    traduccio: "Déu"
+    definicio: >
+      Nom de la divinitat; les invocacions i els juraments en nom seu pauten la
+      narració i segellen les promeses.
+    usos: [1, 2, 3]
+
+  - id: "wallahu-alam"
+    original: "والله أَعْلَم"
+    transliteracio: "wa-llāhu aʿlam"
+    traduccio: "i Déu ho sap millor"
+    definicio: >
+      Fórmula de reserva intel·lectual que tanca una afirmació: el narrador
+      reconeix el límit del seu saber davant l'omnisciència divina.
+    usos: [1]
+
+  - id: "aqsamt"
+    original: "أَقْسَمْتُ عَلَيْكَ بِالله"
+    transliteracio: "aqsamt ʿalayka bi-llāh"
+    traduccio: "et conjuro en nom de Déu"
+    definicio: >
+      Fórmula d'adjuració que obliga moralment l'interlocutor a respondre o a
+      obeir; negar-s'hi seria faltar al jurament.
+    usos: [1]
+
+  - id: "jinni"
+    original: "جِنّي"
+    transliteracio: "jinnī"
+    traduccio: "geni"
+    definicio: >
+      Ésser invisible de la tradició preislàmica incorporat a la demonologia
+      àrab, capaç d'adoptar forma i de sotmetre's a qui li pren el nom o el segella.
+    usos: [2, 3]
+
+  - id: "ifrit"
+    original: "عِفْريت"
+    transliteracio: "ʿifrīt"
+    traduccio: "efrit / ifrit"
+    definicio: >
+      El més fort i maligne dels genis; al relat del pescador, el que surt de la
+      gerra després de segles de captiveri.
+    usos: [2]
+
+  - id: "abd"
+    original: "عَبْد / عَبيد"
+    transliteracio: "ʿabd / ʿabīd"
+    traduccio: "esclau / esclaus"
+    definicio: >
+      Captiu sotmès al servei domèstic; la seva presència constant als jardins i
+      a les cambres explica la gelosia dels reis.
+    usos: [1, 3]
+
+  - id: "jariya"
+    original: "جارِيَة / جَوار"
+    transliteracio: "jāriya / jawār"
+    traduccio: "esclava"
+    definicio: >
+      Dona esclava, sovint instruïda i destinada al servei de palau o al plaer
+      del senyor.
+    usos: [1]
+
+  - id: "qasr"
+    original: "قَصْر"
+    transliteracio: "qaṣr"
+    traduccio: "palau"
+    definicio: >
+      Residència fortificada del sobirà; les seves finestres sobre el jardí són
+      l'escenari de la deslleialtat descoberta.
+    usos: [1]
+
+  - id: "bustan"
+    original: "بُسْتان"
+    transliteracio: "bustān"
+    traduccio: "jardí"
+    definicio: >
+      Jardí clos de palau amb aigua corrent, lloc d'esbarjo i alhora de vigilància
+      per als qui miren des de dalt.
+    usos: [1]
+
+  - id: "fisqiyya"
+    original: "فِسْقِيَّة"
+    transliteracio: "fisqiyya"
+    traduccio: "estany"
+    definicio: >
+      Bassa o font de revestiment de pedra als jardins; al relat del marc, on es
+      banyen les esclaves i on apareixerà l'efrit.
+    usos: [1, 3]
+
+  - id: "sanduq"
+    original: "صُنْدوق / عُلْبَة"
+    transliteracio: "ṣundūq / ʿulba"
+    traduccio: "cofre / caixeta"
+    definicio: >
+      Recipient de càrrega. El cofre que porta l'efrit i la caixa que en surt
+      contenen la donzella raptada.
+    usos: [3]
+
+  - id: "sayf"
+    original: "سَيْف"
+    transliteracio: "sayf"
+    traduccio: "espasa"
+    definicio: >
+      Sabre de fulla corba; apareix a les escenes de venjança i de càstig i és
+      l'instrument del terror conjugal.
+    usos: [1, 3]
+
+  - id: "sa-a"
+    original: "ساعة"
+    transliteracio: "sāʿa"
+    traduccio: "estona / moment"
+    definicio: >
+      Porció de temps indefinida; al text, «passada una hora de dia» marca el
+      compàs de les aparicions.
+    usos: [1, 3]
+
+  - id: "haki"
+    original: "حُكِيَ ... انَّهُ كانَ في ما مَضى مِن قَديمِ الزَّمان"
+    transliteracio: "ḥukiya … innahu kāna fī-mā maḍā min qadīmi z-zamān"
+    traduccio: "es conta que hi havia, en el temps antic"
+    definicio: >
+      Obertura formulària del conte, amb el verb impersonal «es conta» i la
+      remissió a un passat remot i indefinit; senyal convencional de la ficció.
+    usos: [1]
+
+  - id: "iswaddat"
+    original: "اسْوَدَّتِ الدُّنْيا في وَجْهِه"
+    transliteracio: "iswaddat ad-dunyā fī wajhihi"
+    traduccio: "el món se li va enfosquir"
+    definicio: >
+      Expressió idiomàtica: el món es torna negre davant els ulls del qui rep un
+      cop, imatge del desmai o de la desesperació.
+    usos: [1]
+
+  - id: "waqa-a"
+    original: "واقَعَها"
+    transliteracio: "wāqaʿahā"
+    traduccio: "va jeure amb ella"
+    definicio: >
+      Verb de l'acte carnal; al relat s'oposa al simple «abraçar» i assenyala el
+      consum de la trobada.
+    usos: [1]
+
+  - id: "dinia"
+    original: "دُنْيا"
+    transliteracio: "dunyā"
+    traduccio: "món"
+    definicio: >
+      El món present, amb els seus béns i les seves proves, davant el món futur;
+      al text, el seny «se'n va anar del món» traduït com a pèrdua del cap.
+    usos: [1]
