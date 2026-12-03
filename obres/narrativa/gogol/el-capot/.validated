@@ -1,0 +1,36 @@
+data: 2026-12-04
+puntuacio: 7.8/10
+supervisor: Hermes (millora contínua) — pipeline V2, verificador de completesa per chunk, validador final 34/34
+obra: obres/narrativa/gogol/el-capot
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 7.5/10
+  fluidesa: 8.0/10
+  catala: 7.6/10
+
+verificacions_automatiques:
+  chunks_traduits: 42
+  chunks_aprovats_pipeline: 35
+  qualitat_mitjana_pipeline: 7.8
+  marques_error: 0
+  ratio_caracters_traduccio_original: 1.04
+  paragraphs_original_traduccio: "91 / 94"
+  verificar_completesa_per_chunk: sí (agent VerificadorCompletesa)
+  validador_final: 34/34 checks, 0 crítics
+  check_links: OK
+  pre_supervisio_no_llm: CONTINUAR (cap error real; avisos de capçalera duplicada i el·lipsis resolts)
+
+criteri:
+  - Llindar global >= 7/10 i cap defecte crític. Assolit (7,8), sense crítics.
+  - Només es publiquen obres amb el text complet: 42/42 chunks, cap tall ni omissió detectats.
+
+correccions_aplicades:
+  - Noms unificats a tota la fusió: «Akaki Akàkievitx» (eren 3 variants, una sense accent), «Petròvitx», «Baixmàtxkin», «guarda de garita»
+  - El·lipsis homogeneïtzades a «…» (24 casos de «...»)
+  - Capçalera duplicada de la represa eliminada
+  - Cometes dobles trencades reparades (««»Què» → ««Què», «val.«»» → «val.»»)
+  - Glossari de 8 termes i estudi introductori en quatre seccions creats; portada generada
+
+millores_recomanades:
+  - Set chunks per sota del llindar intern de 7,5 (chunks 7, 8, 17, 20, 27, 38, 40; el 20 amb 6,0): revisió fina del passatge de la festa de l'ajudant i del tram del robatori

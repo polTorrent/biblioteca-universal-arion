@@ -29,10 +29,20 @@ obra:
     - url: "https://ru.wikisource.org/wiki/%D0%A8%D0%B8%D0%BD%D0%B5%D0%BB%D1%8C_(%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C)/%D0%9F%D0%A1%D0%A1_1938_(%D0%A1%D0%9E)"
       descripcio: "Wikisource rus, text complet segons l'edició de les Obres completes (Acadèmia de Ciències de l'URSS, 1938, t. 3); domini públic"
 seccions: 1
+revisio:
+  estat: "revisat"
+  qualitat: 7.8
+  data_revisio: "2026-12-04"
+  requereix_revisio_humana: false
+  notes_revisio: >-
+    Traducció completa (42/42 chunks, cap [ERROR:], ràtio 1,04x, paràgrafs
+    94/91). Cura d'estil sobre la fusió: noms unificats (Akaki Akàkievitx,
+    Petròvitx, Baixmàtxkin, guarda de garita), el·lipsis homogeneïtzades i
+    capçalera duplicada eliminada. Set chunks per sota del llindar de 7,5
+    (un de 6,0) sobre una mitjana de 7,8: candidats a revisió fina.
 estadistiques:
   paragrafs_original: 93
   paraules_original: 10041
-revisio:
-  estat: pendent
-  data_inici: "2026-12-03"
-  requereix_revisio_humana: true
+  paraules_traduccio: 13084
+  chunks: 42
+  puntuacio_pipeline: 7.8

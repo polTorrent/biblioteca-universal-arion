@@ -1,0 +1,89 @@
+# Glossari d'«El capot» (Шинель)
+# Nikolai Gógol, 1842. Termes de la realitat administrativa de Sant Petersburg
+# i del vocabulari gogolià que la traducció ha de sostenir amb precisió.
+
+termes:
+  - id: "xinel"
+    rus: "шинель"
+    transliteracio: "xinel'"
+    traduccio: "capot"
+    definicio: >
+      Abric llarg de drap, peça exterior de l'uniforme i, en l'època, la peça
+      d'abric més corrent dels funcionaris. El mot dona títol a l'obra i designa
+      l'objecte de desig d'Akaki Akàkievitx: la seva consecució l'humanitza als
+      ulls dels companys i la seva pèrdua el mata.
+    usos: [2, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+
+  - id: "departament"
+    rus: "департамент"
+    transliteracio: "departament"
+    traduccio: "departament"
+    definicio: >
+      Subdivisió administrativa d'un ministeri. El narrador en omet el nom
+      (un «cert departament») i converteix l'oficina en un espai genèric i
+      anihilador, on copiar papers és l'única activitat.
+    usos: [1, 3]
+
+  - id: "vitsmundir"
+    rus: "вицмундир"
+    transliteracio: "vitsmundir"
+    traduccio: "uniforme de funcionari"
+    definicio: >
+      Peça de l'uniforme reglamentari de la carrera civil, amb coll i botons
+      de coure. El color «farinós rogenc» del d'Akaki Akàkievitx —en lloc del
+      verd preceptiu— assenyala la seva deixadesa i la seva pobresa.
+    usos: [1, 2]
+
+  - id: "tituliarni-sovietnik"
+    rus: "титулярный советник"
+    transliteracio: "tituliarni soviétnik"
+    traduccio: "conseller titular"
+    definicio: >
+      Novè i més baix grau civil de la Taula de Rangs instaurada per Pere el
+      Gran el 1722. L'«etern conseller titular» és el funcionari que, per
+      manca de padrins i de caràcter, no ascendirà mai; l'expressió fixa la
+      condició social del protagonista i el to de mofa del narrador.
+    usos: [4, 5]
+
+  - id: "budotxnik"
+    rus: "будочник"
+    transliteracio: "budòtxnik"
+    traduccio: "guarda de garita"
+    definicio: >
+      Sentinella de la policia urbana apostada en una garita (будка), armada
+      amb una alabarda. És qui troba Akaki Akàkievitx desmaiat i, més tard,
+      qui no veu res mentre li roben el capot: la indiferència de la força
+      pública davant el ciutadà.
+    usos: [19, 20]
+
+  - id: "kvartalni"
+    rus: "квартальный"
+    transliteracio: "kvartàlni"
+    traduccio: "comissari de barri"
+    definicio: >
+      Cap de la policia d'un districte urbà (часть), subordinat del comissari
+      de districte. La seva fama de fer promeses i no complir-les mai és el
+      consell que rep Akaki Akàkievitx quan denuncia el robatori.
+    usos: [20, 21]
+
+  - id: "znatxitelnoie-litso"
+    rus: "значительное лицо"
+    transliteracio: "znatxítelnoie litsó"
+    traduccio: "personatge important"
+    definicio: >
+      Fórmula impersonal («una persona important») amb què el narrador designa
+      un alt funcionari sense donar-ne mai el nom. L'home, acabat d'ascendir,
+      compensa la seva insignificança d'ahir escridassant els subordinats;
+      és qui reb Akaki Akàkievitx amb un reny i li espatlla la salut.
+    usos: [22, 23, 24, 25]
+
+  - id: "skaz"
+    rus: "сказ"
+    transliteracio: "skaz"
+    traduccio: "relat oral"
+    definicio: >
+      Modalitat narrativa en primera persona que imita la parla oral: el
+      narrador dubta, es corregeix, interpel·la el lector i confessa les seves
+      llacunes («no recordo de quina ciutat»). És el procediment central de la
+      prosa de Gógol, analitzat per Borís Eikhenbaum el 1919, i la seva
+      preservació ha estat el criteri principal de la traducció.
