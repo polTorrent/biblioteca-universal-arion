@@ -1,0 +1,66 @@
+obra:
+  titol: El Dhammapada
+  titol_original: Dhammapada
+  titol_romanitzat: Dhammapada
+  autor: Anònim (tradició budista theravāda)
+  traductor: Biblioteca Universal Arion (IA + revisió humana)
+  any_original: c. s. III aC
+  any_traduccio: 2026
+  llengua_original: pali
+  categoria: oriental
+  genere: oriental
+  font_original: https://gretil.sub.uni-goettingen.de/gretil/2_pali/1_tipit/2_sut/5_khudd/dhampdpu.htm
+  simbol_portada: buddhist lotus flower and palm-leaf manuscript
+  descripcio: >
+    El Dhammapada («El camí de la doctrina») és una de les obres més cèlebres del
+    Cànon Pali i de tota la literatura budista. Reuneix 423 versos breus, distribuïts
+    en vint-i-sis capítols, que condensaven la paraula del Buddha sobre la ment, la
+    vigilància, el desig, la mort, l'error i l'alliberament. El text és alhora
+    aforístic i popular: cada capítol encadena imatges memorables (la fletxa, el
+    carro, el lotus, el riu) al servei d'una ètica de l'atenció i de la serenor.
+    Traduït a centenars de llengües, ha estat una font constant de la poesia i la
+    filosofia religioses de l'Àsia i, des del segle XIX, també d'Occident.
+  temes:
+    - ètica budista
+    - atenció i vigilància
+    - desig
+    - mort i impermanència
+    - saviesa
+    - alliberament
+    - poesia didàctica
+tradicio_textual:
+  versions_principals:
+    - llengua: pali
+      tipus: Cànon Pali (Khuddakanikāya), transmissió theravāda de Sri Lanka i el sud-est asiàtic
+      nota: Text transmès en el Tipiṭaka i fixat per la tradició monàstica; les recensions birmana, singalesa i tailandesa difereixen en lletres i en l'ordre d'alguns versos
+    - llengua: pali
+      tipus: edició crítica d'O. von Hinüber i K. R. Norman (Pali Text Society, 1995)
+      nota: Edició de referència utilitzada com a base del text digital
+  edicio_base: Edició de von Hinüber i Norman (PTS 1995), text digital de GRETIL
+seccions: 26
+estadistiques:
+  paraules_original: 5616
+  paraules_traduccio: 0
+  notes: 0
+  termes_glossari: 0
+revisio:
+  estat: en_progres
+  qualitat: 0
+llicencia:
+  tipus: CC BY-SA 4.0
+  nota: Text original de domini públic (obra de l'antiguitat); edició digital de GRETIL sota CC BY-SA 4.0
+context_historic: >
+  El Dhammapada pertany al Khuddakanikāya, la col·lecció menor del Sutta Piṭaka,
+  i és un dels textos més difosos del budisme theravāda. La tradició l'atribueix
+  al Buddha i el situa en el segle III aC, quan el canon es fixà oralment i després
+  per escrit; la crítica el considera una compilació d'aforismes d'origen divers,
+  coincidents en part amb altres textos com el Mahābhārata o el Jātaka. Cada vers
+  és una unitat autònoma, i els capítols apleguen materials per afinitat temàtica:
+  els parells de la ment, la vigilància, l'home savi, el monjo, el brāhmaṇa. La
+  seva forma sentenciosa el féu fàcil de memoritzar i de recitar, i explica la
+  seva difusió per tota l'Àsia.
+avaluacio_final:
+  data: ''
+  puntuacions: {}
+  aprovat: false
+  requereix_revisio_humana: true
