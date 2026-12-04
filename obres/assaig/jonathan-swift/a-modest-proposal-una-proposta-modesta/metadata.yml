@@ -30,7 +30,10 @@ estadistiques:
   notes: 18
   termes_glossari: 11
 revisio:
-  estat: "revisat"
-  qualitat: 7.7
-  data_revisio: "2026-11-18"
+  estat: "validat"
+  qualitat: 8.0
+  data_revisio: "2026-12-05"
+  correccions_aplicades:
+    - "«criadores incansables» → «criadores constants» (constant breeders)"
+    - "«més mirats» → «més estalviadors» (more thrifty)"
   pendent: ""

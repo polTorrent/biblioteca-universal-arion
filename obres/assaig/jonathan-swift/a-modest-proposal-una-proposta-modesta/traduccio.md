@@ -39,7 +39,7 @@ La carn d'infant serà de temporada tot l'any, però més abundant pel març, i 
 
 Ja he calculat la despesa de criar el fill d'un captaire (llista on hi compto tots els qui viuen en barraques, els jornalers i quatre cinquenes parts dels pagesos) en uns dos xílings l'any, parracs inclosos; i crec que cap senyor no es faria enrere a l'hora de pagar deu xílings per la canal d'una criatura ben grassa, que, com ja he dit, donarà quatre plats de carn excel·lent i nutritiva quan només hagi de dinar amb algun amic en particular o amb la seva pròpia família. Així l'hisendat aprendrà a ser un bon terratinent i es farà popular entre els seus arrendataris; la mare hi guanyarà vuit xílings de benefici net, i estarà en condicions de treballar fins que en tingui una altra.
 
-Els qui siguin més mirats (com cal confessar que exigeixen els temps) podran escorxar el cadàver; la pell, adobada amb art, farà uns guants admirables per a les dames i unes botes d'estiu per als senyors elegants.
+Els qui siguin més estalviadors (com cal confessar que exigeixen els temps) podran escorxar el cadàver; la pell, adobada amb art, farà uns guants admirables per a les dames i unes botes d'estiu per als senyors elegants.
 
 Pel que fa a la nostra ciutat de Dublín, es podran habilitar macells als indrets més convenients, i podem estar segurs que no mancaran carnissers; tot i que jo recomanaria més aviat comprar els infants vius i preparar-los calents, tot just sortits del ganivet, com fem amb els garrins rostits a l'espit.
 
@@ -57,7 +57,7 @@ En segon lloc, els arrendataris més pobres tindran alguna cosa de valor que ser
 
 En tercer lloc, atès que mantenir cent mil criatures de dos anys en amunt no es pot calcular en menys de deu xílings per cap i any, el capital de la nació augmentarà així en cinquanta mil lliures anuals, sense comptar el benefici d'un plat nou a les taules de tots els senyors benestants del regne que tinguin el gust una mica refinat. I els diners circularan entre nosaltres, perquè el gènere serà íntegrament producte del nostre país i de la nostra indústria.
 
-En quart lloc, les criadores incansables, a més de guanyar vuit xílings esterlins l'any amb la venda dels fills, es veuran lliures de la despesa de mantenir-los passat el primer any.
+En quart lloc, les criadores constants, a més de guanyar vuit xílings esterlins l'any amb la venda dels fills, es veuran lliures de la despesa de mantenir-los passat el primer any.
 
 En cinquè lloc, aquest aliment duria també molta clientela a les tavernes, on els taverners seran sens dubte prou prudents per procurar-se les millors receptes per amanir-lo a la perfecció. Així els locals s'ompliran de tots els senyors distingits, que amb raó presumeixen de saber menjar bé; i un cuiner hàbil, que sap complaure els convidats, s'enginyarà a fer-lo tan car com vulguin.
 

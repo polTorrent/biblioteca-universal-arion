@@ -1,0 +1,25 @@
+data: 2026-12-05
+puntuacio: 8.0/10
+supervisor: Hermes (pre_supervisio --no-llm + revisió manual)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 7.5/10
+  format: 8/10
+  metadata: 8.5/10
+
+correccions_aplicades:
+  - «les criadores incansables» → «les criadores constants» (constant breeders)
+  - «els qui siguin més mirats» → «els qui siguin més estalviadors» (more thrifty)
+
+millores_recomanades:
+  - El glossari (11 termes ben definits) no té marcadors al text; migrar-lo a terme[T] amb id per terme
+  - Revisar «un greuge més, i dels grossos» (grievance more, and of the grossest), possible millora de to
+
+observacions:
+  - Text complet: 100,8 % de longitud respecte de l'original, cap bloc d'error ni omissió
+  - Les 18 notes crítiques coincideixen una a una amb les crides [1]–[18] del text
+  - Ironia comptable de Swift sostinguda amb precisió monetària (xílings, corones, lliures)
+  - Cap resta d'anglès ni castellà; prosa catalana natural, registre de pamflet il·lustrat
+  - Original verificat a Wikisource (The Works of the Rev. Jonathan Swift, vol. 9, 1729)
