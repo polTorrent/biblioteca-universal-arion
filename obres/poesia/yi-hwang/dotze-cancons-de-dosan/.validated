@@ -1,0 +1,16 @@
+data: 2026-12-04
+puntuacio: 8.0/10
+supervisor: Hermes (supervisió automàtica, pre_supervisio --no-llm + revisió manual)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 9/10
+
+observacions:
+  - 12 sijo presents (二七–三八) i epíleg complet; cap [ERROR] ni omissió
+  - Notes 1–20 enllaçades i presents a notes.md; glossari de 13 termes
+  - Metadada completa amb font (청구영언, Wikisource coreà) i context de tradició
+  - Pendent de portada (DIEM amb topall mensual exhaurit en aquesta data)
