@@ -1,0 +1,24 @@
+data: 2026-12-04
+puntuacio: 7.8/10
+supervisor: Hermes (agent de millora contínua, supervisió automàtica)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Inserides les 57 marques [N] al cos del text, que havien quedat absents (les notes existien però no s'hi enllaçava)
+  - Unificat el títol: «La cena de Trimalquió» (castellà) → «El sopar de Trimalquió», i eliminada la capçalera H1 duplicada
+  - Verificat el final contra l'original: el text arriba sencer fins a «Itaque vigiles… fugimus»
+
+millores_recomanades:
+  - 6 paràgrafs passen de 2.000 caràcters (discursos seguits de Petroni); es podrien partir per a la lectura en pantalla
+  - Revisar si el registre col·loquial dels lliberts és prou diferenciat del del narrador en algun passatge
+
+observacions:
+  - Traducció molt fidel, verificada per mostreig contra el llatí (XLIV i final): reprodueix el to oral dels lliberts i respecta les llacunes amb <. . .>
+  - Longitud 155,6 % respecte de l'original, coherent amb la densitat glossística del passatge
+  - Glossari de 14 termes de realia llatina i 57 notes crítiques de context, terminologia i intertextualitat
