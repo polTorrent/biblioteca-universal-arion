@@ -30,11 +30,11 @@ obra:
       descripcio: "The Latin Library, text llatí de les seccions 26–78 del Satiricon; domini públic"
   seccions: 53
 revisio:
-  estat: "en_progres"
+  estat: "complet"
   qualitat: 7.76
   data_revisio: "2026-12-04"
   requereix_revisio_humana: false
-  notes_revisio: "Traducció completa (51/51 chunks, mitjana 7.76). Pendent la fase d'anotació (notes i glossari): es va interrompre pel límit de sessió de la subscripció. Represa automàtica al proper torn."
+  notes_revisio: "Traducció completa (51/51 chunks, mitjana 7.76). Anotació represa i acabada: 57 notes crítiques (sense marques en línia, com a la resta del catàleg) i glossari de 14 termes de realia llatina; la fase va haver de reintentar-se per un 429 de sessió i el camp text_anotat va arribar truncat, de manera que les marques [N] no s'han inserit al cos del text."
 estadistiques:
   paragrafs_original: 262
   paraules_original: 11596

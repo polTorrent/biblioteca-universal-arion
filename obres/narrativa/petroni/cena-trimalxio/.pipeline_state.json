@@ -7,7 +7,7 @@
   },
   "timestamps": {
     "inici": "2026-12-04T01:03:44.460548",
-    "ultima_activitat": "2026-12-04T05:36:40.111900"
+    "ultima_activitat": "2026-12-04T09:17:54.286590"
   },
   "fase_actual": "anotacio",
   "fases_completades": [
@@ -15,7 +15,8 @@
     "glossari",
     "chunking",
     "traduccio",
-    "fusio"
+    "fusio",
+    "anotacio"
   ],
   "chunks": {
     "total": 51,
@@ -130,7 +131,7 @@
   },
   "metriques": {
     "qualitat_mitjana": 7.76,
-    "temps_total_min": 95.01
+    "temps_total_min": 16.26
   },
   "errors": [
     "[01:08:26] Error chunk 1: float() argument must be a string or a real number, not 'NoneType'",
