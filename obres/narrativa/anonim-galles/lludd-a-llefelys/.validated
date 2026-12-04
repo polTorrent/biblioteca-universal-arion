@@ -1,0 +1,24 @@
+data: 2026-12-04
+puntuacio: 8.0/10
+supervisor: Hermes (consolidació) — pre_supervisio.py --no-llm + revisió manual de mostra i de completesa; puntuació provinent de l'avaluació dimensional del pipeline
+obra: obres/narrativa/anonim-galles/lludd-a-llefelys
+
+dimensions:
+  global: 8.0/10
+
+verificacions_automatiques:
+  pre_supervisio_no_llm: SUPERVISAR (cap error real, cap avís de qualitat)
+  marques_error: 0
+  ratio_caracters_traduccio_original: 1.10
+  completesa_pct: 102.4
+  notes: 19/19 marcadors enllaçats amb notes.md
+  glossari_termes: 25
+  metadata: camps obligatoris complets
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (8,0), sense crítics.
+
+observacions:
+  - Relat curt del Mabinogion (gal·lès), original complet de 1.884 paraules i traducció de 1.929.
+  - Contrast de mostra amb l'original: correspondència frase a frase sostinguda, sense omissions ni afegits.
+  - Registre narratiu arcaïtzant adequat; glossari de noms i institucions complet.
