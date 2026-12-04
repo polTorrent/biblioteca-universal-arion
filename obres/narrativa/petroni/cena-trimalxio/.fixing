@@ -1,0 +1,19 @@
+# Pendent: fase d'anotació (notes + glossari)
+
+## Estat
+Traducció COMPLETA: 51/51 chunks, mitjana 7.76/10, ratio 1.56, sense [ERROR],
+sense truncaments ni omissions (check_completesa OK, pre_supervisio SUPERVISAR).
+La traducció acaba al darrer passatge de l'original (fugida del banquet).
+
+## Què falta
+La fase d'anotació (`anotacio`) va fallar amb límit de sessió de la subscripció
+(429 usage_limit_reached) en acabar la traducció. No hi ha `notes.md` ni
+`glossari.yml`.
+
+## Accions
+1. Tornar a llançar el pipeline (ruta absoluta) quan la quota sigui FREE:
+   `python3 /home/jo/biblioteca-universal-arion/sistema/traduccio/traduir_pipeline.py /home/jo/biblioteca-universal-arion/obres/narrativa/petroni/cena-trimalxio`
+   La traducció es recupera de la caché i només s'executa l'anotació.
+2. Revisar que les notes ([T]/[L]/[H]/[C]) apuntin passatges reals i que el
+   glossari reculli els col·loquialismes dels lliberts.
+3. Esborrar aquest fitxer en acabar bé.
