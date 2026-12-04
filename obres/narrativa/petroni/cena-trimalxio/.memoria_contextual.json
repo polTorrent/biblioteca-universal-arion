@@ -1,0 +1,402 @@
+{
+  "traduccions": {
+    "flammeum": {
+      "original": "flammeum",
+      "traduccio": "vel nupcial (flammeum)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "embasicoetas": {
+      "original": "embasicoetas",
+      "traduccio": "embasicetes (embasicoetas)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "fax": {
+      "original": "fax",
+      "traduccio": "torxa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nuptiae": {
+      "original": "nuptiae",
+      "traduccio": "noces",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "thalamus": {
+      "original": "thalamus",
+      "traduccio": "cambra nupcial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cubiculum": {
+      "original": "cubiculum",
+      "traduccio": "cambra, dormitori",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lectus": {
+      "original": "lectus",
+      "traduccio": "llit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libera cena": {
+      "original": "libera cena",
+      "traduccio": "sopar lliure, sopar de franc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "triclinium": {
+      "original": "triclinium",
+      "traduccio": "triclini, menjador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "horologium": {
+      "original": "horologium",
+      "traduccio": "rellotge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bucinator": {
+      "original": "bucinator",
+      "traduccio": "trompeta, tocador de bucina",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "agmen": {
+      "original": "agmen",
+      "traduccio": "rengle, comitiva",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "balneum": {
+      "original": "balneum",
+      "traduccio": "banys",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "frigida (aqua)": {
+      "original": "frigida (aqua)",
+      "traduccio": "aigua freda, sala freda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "unguentum": {
+      "original": "unguentum",
+      "traduccio": "ungüent, perfum",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tunica russea": {
+      "original": "tunica russea",
+      "traduccio": "túnica vermella",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pila": {
+      "original": "pila",
+      "traduccio": "pilota",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prasinus / prasinatus": {
+      "original": "prasinus / prasinatus",
+      "traduccio": "verd porro; vestit de verd",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "follis": {
+      "original": "follis",
+      "traduccio": "sac, bossa (de pilotes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "spado": {
+      "original": "spado",
+      "traduccio": "eunuc",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "matella": {
+      "original": "matella",
+      "traduccio": "orinal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pater familiae": {
+      "original": "pater familiae",
+      "traduccio": "pare de família, cap de casa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "servus": {
+      "original": "servus",
+      "traduccio": "esclau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dominus / dominicus": {
+      "original": "dominus / dominicus",
+      "traduccio": "amo, senyor; de l'amo",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "plagae": {
+      "original": "plagae",
+      "traduccio": "cops, assots",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cubitum ponere": {
+      "original": "cubitum ponere",
+      "traduccio": "recolzar el colze, sopar (ajagut)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "iatraliptes": {
+      "original": "iatraliptes",
+      "traduccio": "massatgista",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "falernum (vinum)": {
+      "original": "Falernum (vinum)",
+      "traduccio": "Falern, vi de Falern",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "propinare": {
+      "original": "propinare",
+      "traduccio": "brindar, beure a la salut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gausapa": {
+      "original": "gausapa",
+      "traduccio": "mantell de llana pelfuda",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "coccinus": {
+      "original": "coccinus",
+      "traduccio": "d'escarlata, de grana",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lectica": {
+      "original": "lectica",
+      "traduccio": "llitera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cursores phalerati": {
+      "original": "cursores phalerati",
+      "traduccio": "corredors guarnits amb fàleres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "chiramaxium": {
+      "original": "chiramaxium",
+      "traduccio": "carretó de mà",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "deliciae": {
+      "original": "deliciae",
+      "traduccio": "favorit, preferit",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "symphoniacus": {
+      "original": "symphoniacus",
+      "traduccio": "músic",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tibia": {
+      "original": "tibia",
+      "traduccio": "flauta (aulos)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libellus": {
+      "original": "libellus",
+      "traduccio": "rètol, cartell",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ostiarius": {
+      "original": "ostiarius",
+      "traduccio": "porter",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cingulum cerasinum": {
+      "original": "cingulum cerasinum",
+      "traduccio": "cinturó de color cirera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lanx": {
+      "original": "lanx",
+      "traduccio": "safata, plata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pica": {
+      "original": "pica",
+      "traduccio": "garsa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "limen": {
+      "original": "limen",
+      "traduccio": "llindar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "lautitiae / lautus": {
+      "original": "lautitiae / lautus",
+      "traduccio": "luxes, refinaments; ric, opulent",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "soleatus / soleae": {
+      "original": "soleatus / soleae",
+      "traduccio": "amb sandàlies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "canis catena vinctus": {
+      "original": "canis catena vinctus",
+      "traduccio": "gos encadenat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Petroni Àrbitre (Petronius Arbiter). Se l'identifica amb el cortesà neronià que Tàcit anomena Gai Petroni, i que altres fonts (Plini el Vell, Plutarc) anomenen Titus Petronius, probablement Titus Petronius Niger. La identificació és la tesi majoritària, però no és segura. (c. 27 d.C. (naixement incert) – 66 d.C.), Incert. Probablement de l'aristocràcia senatorial romana. Les hipòtesis d'un origen a Massília (Marsella) o a la Campània no tenen prou base documental.. Segons Tàcit (Annals XVI, 17-20), va ser procònsol de Bitínia i cònsol (sufecte, c. 62 d.C.). Va entrar al cercle íntim de Neró com a 'elegantiae arbiter', l'àrbitre del bon gust de la cort. Denunciat per Tigel·lí, que l'acusava d'amistat amb el conspirador Escevi, es va suïcidar a Cumes el 66 d.C. Ho va fer obrint-se i tancant-se les venes mentre conversava amb els amics. Al seu testament va deixar per escrit els vicis de l'emperador en lloc d'adular-lo.",
+    "context_historic": "Època de Neró (54-68 d.C.), dinastia julioclàudia. La cort era luxosa i teatralitzada, amb un clima polític de delacions i purgues, sobretot després de la conjura de Pisó (65 d.C.), que va acabar amb els suïcidis forçats de Sèneca i Lucà. En l'àmbit social, els lliberts (antics esclaus) enriquits tenien un pes creixent i la riquesa comercial convivia amb la tradició aristocràtica. En el literari és l'anomenada 'edat de plata', marcada pel debat entre retòrica declamatòria i classicisme, amb Sèneca i Lucà com a figures dominants.",
+    "context_obra": "Cena Trimalchionis (episodi dels Satyrica / Satyricon libri, capítols 26.7–78). Nota: la mostra comença al cap. 26, amb el final de l'episodi de Quartil·la (les 'noces' de Gitó i Pànnquis). La Cena pròpiament dita comença a 26.7. (c. 60-66 d.C. (datació neroniana, majoritària avui; les datacions posteriors són minoritàries)) - Novel·la llatina en forma de sàtira menippea (prosimetrum), d'intenció paròdica i còmica. La Cena funciona com un 'banquet' (simposi) paròdic dins la tradició de Plató i Horaci (Sàtires II, 8, el sopar de Nasidiè).. No en tenim cap dedicatòria ni testimoni directe sobre la intenció de l'autor. S'ha suggerit que es llegia en recitacions per a l'entorn de Neró. L'acció passa en una 'Graeca urbs' de la Campània sense nom (sovint s'hi ha volgut veure Puteoli; és incert). L'obra original era extensíssima, potser de 16 llibres o més. N'han sobreviscut fragments dels llibres XIV-XVI, aproximadament. La Cena es conserva gairebé sencera gràcies a un únic manuscrit, el Codex Traguriensis (Parisinus lat. 7989), trobat a Trogir (Dalmàcia) cap al 1650 i publicat el 1664.",
+    "influencies": [
+      "Sàtira menippea (Menip de Gàdara; Varró, Saturae Menippeae; Sèneca, Apocolocyntosis)",
+      "Novel·la grega d'amor i aventures, que parodia",
+      "Contes milesis (Aristides de Milet, traduït per Sisenna)",
+      "Homer i Virgili, objecte de paròdia èpica (la ira de Príap com a contrapunt de la de Posidó)",
+      "Mim i comèdia popular",
+      "Epicureisme (actitud vital atribuïda per Tàcit)",
+      "Retòrica escolar i declamació (crítica a l'inici conservat de l'obra)"
+    ],
+    "temes_principals": [
+      "La riquesa ostentosa i el mal gust del nou ric (Trimalquió, el llibert enriquit)",
+      "La mobilitat social i el món dels lliberts: del treball esclau a la fortuna comercial",
+      "La mort i la fugacitat de la vida (l'esquelet de plata, el testament, la tomba, el simulacre del propi funeral)",
+      "La paròdia de la cultura literària i mitològica (erudició confusa de Trimalquió)",
+      "El menjar com a espectacle i engany (plats disfressats, l'espectacle culinari com a teatre)",
+      "La Fortuna i l'astrologia com a governants del destí"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Trimalquió (C. Pompeius Trimalchio Maecenatianus), llibert enriquit i amfitrió",
+    "[H] Personatge històric: Fortunata, esposa de Trimalquió",
+    "[H] Personatge històric: Encolpi, narrador",
+    "[H] Personatge històric: Ascilt, company d'Encolpi",
+    "[H] Personatge històric: Gitó, jove amant d'Encolpi",
+    "[H] Personatge històric: Agamèmnon, professor de retòrica",
+    "[H] Personatge històric: Menelau, ajudant d'Agamèmnon",
+    "[H] Personatge històric: Quartil·la, sacerdotessa de Príap (episodi previ)",
+    "[H] Personatge històric: Psique i Pànnquis (episodi previ)",
+    "[H] Personatge històric: Habinnas, marmolista i sevir augustal",
+    "[H] Personatge històric: Escintil·la, esposa d'Habinnas",
+    "[H] Personatge històric: Hermeros, Dama, Seleuc, Fileros, Ganímedes, Equió, Nicèros i Proculus, lliberts convidats",
+    "[H] Personatge històric: Creso, el noi preferit de Trimalquió",
+    "[H] Personatge històric: Mecenàs, de qui Trimalquió pren el cognom 'Maecenatianus'",
+    "[H] Personatge històric: Publili Siri i Ciceró, comparats per Trimalquió",
+    "[H] Personatge històric: La Sibil·la de Cumes",
+    "[H] Personatge històric: Mitologia citada amb confusions: Dèdal, Níobe, el cavall de Troia, Ifigenia, Aquil·les, Hèlena, Diomedes i Ganimedes, Cassandra, Aníbal i Troia, Ulisses i el Cíclop",
+    "[H] Personatge històric: Petraites, gladiador famós",
+    "[H] Personatge històric: Mercuri, Fortuna, els Lars i el Genius de Trimalquió",
+    "[H] Personatge històric: Príap",
+    "[C] Referència cultural: El banquet romà: triclini, ordre dels llits i dels convidats, gustatio, plats principals, secundae mensae",
+    "[C] Referència cultural: Els lliberts i els seviri Augustales (culte imperial municipal)",
+    "[C] Referència cultural: Termes públiques i rituals del bany",
+    "[C] Referència cultural: Bronze corinti i la llegenda del seu origen en l'incendi de Corint (Trimalquió l'atribueix a Aníbal)",
+    "[C] Referència cultural: Vi falern 'opimià' de cent anys (referència a l'any consular d'Opimi, 121 a.C., ironia cronològica)",
+    "[C] Referència cultural: Zodíac i astrologia popular",
+    "[C] Referència cultural: Saturnals i el pilleus (barret de llibert)",
+    "[C] Referència cultural: Homeristes: recitadors i actors d'escenes homèriques",
+    "[C] Referència cultural: Monuments funeraris i testaments romans; el sepulcre de Trimalquió com a paròdia",
+    "[C] Referència cultural: Jocs de gladiadors i espectacles municipals",
+    "[C] Referència cultural: Creença en homes llop (versipellis) i bruixes (strigae)",
+    "[C] Referència cultural: La Sibil·la tancada en una gerra: 'Σίβυλλα, τί θέλεις; — ἀποθανεῖν θέλω'",
+    "[C] Referència cultural: Comerç marítim i fortunes comercials de la Campània",
+    "[C] Referència cultural: Llibres de comptes, propietats i administració d'esclaus (dispensator, atriensis)",
+    "[T] Terme tècnic: libertus / libertinus (llibert)",
+    "[T] Terme tècnic: sevir Augustalis",
+    "[T] Terme tècnic: triclinium, lectus summus / medius / imus",
+    "[T] Terme tècnic: gustatio, cena, secundae mensae",
+    "[T] Terme tècnic: mulsum (vi amb mel)",
+    "[T] Terme tècnic: structor, carptor, nomenclator, atriensis, dispensator, cellarius (oficis d'esclaus)",
+    "[T] Terme tècnic: embasicoetas (grecisme obscur de l'episodi de Quartil·la, de significat discutit)",
+    "[T] Terme tècnic: flammeum (vel nupcial)",
+    "[T] Terme tècnic: apophoreta (regals que s'emporten els convidats)",
+    "[T] Terme tècnic: lanx, ferculum, repositorium (vaixella i safates)",
+    "[T] Terme tècnic: Lares, Genius",
+    "[T] Terme tècnic: versipellis (home llop), strigae (bruixes)",
+    "[T] Terme tècnic: sermo vulgaris / sermo plebeius (llatí parlat dels lliberts)",
+    "[T] Terme tècnic: prosimetrum, sàtira menippea",
+    "[T] Terme tècnic: cave canem",
+    "[T] Terme tècnic: Graeca urbs, colonia"
+  ]
+}

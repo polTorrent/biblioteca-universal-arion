@@ -1,0 +1,43 @@
+obra:
+  titol: "La cena de Trimalquió"
+  titol_original: "Cena Trimalchionis (Satyricon 26–78)"
+  autor: "Petroni"
+  autor_original: "Petronius Arbiter"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 60
+  any_traduccio: 2026
+  llengua_original: "llatí"
+  categoria: "narrativa"
+  genere: "narrativa"
+  descripcio: >
+    El fragment més cèlebre del Satiricon, la novel·la llatina més estranya que
+    ens ha arribat: Encolpi i els seus companys són convidats al banquet d'un
+    llibert enriquit, Trimalquió, que exhibeix la seva fortuna en un festí
+    inacabable de plats-monstre, espectacles i ostentació. Al seu entorn, un
+    cor de lliberts xerraires parla com el carrer de Puteoli —ple de
+    col·loquialismes, dites i errors— mentre la mort, la inanitat i el gust
+    del vi planen sobre taula. El retrat més viu i més cruel de la Roma
+    imperial que ens ha deixat l'antiguitat.
+  temes:
+    - el nou ric i la vanitat del luxe
+    - la paraula dels lliberts com a retrat social
+    - la mort present al banquer
+    - la paròdia de la cultura i del mite
+    - el cos, el menjar i l'excés
+  simbol_portada: "a lavish Roman banquet table with a small bronze skeleton and silver dishes"
+  font_original:
+    - url: "https://www.thelatinlibrary.com/petronius1.html"
+      descripcio: "The Latin Library, text llatí de les seccions 26–78 del Satiricon; domini públic"
+  seccions: 53
+revisio:
+  estat: "en_progres"
+  qualitat: 0
+  data_revisio: "2026-12-04"
+  requereix_revisio_humana: false
+  notes_revisio: "Traducció nova en curs (pipeline V2)."
+estadistiques:
+  paragrafs_original: 0
+  paraules_original: 11554
+  paraules_traduccio: 0
+  chunks: 0
+  puntuacio_pipeline: 0
