@@ -1,0 +1,224 @@
+{
+  "traduccions": {
+    "судьба": {
+      "original": "судьба",
+      "traduccio": "destí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "необходимость (по необходимости)": {
+      "original": "необходимость (по необходимости)",
+      "traduccio": "necessitat (per necessitat)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "имя": {
+      "original": "имя",
+      "traduccio": "nom (de pila)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "добродетель": {
+      "original": "добродетель",
+      "traduccio": "virtut",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "департамент": {
+      "original": "департамент",
+      "traduccio": "departament",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чин": {
+      "original": "чин",
+      "traduccio": "rang (de la Taula de Rangs)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "титулярныи советник": {
+      "original": "титулярный советник",
+      "traduccio": "conseller titular",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "капитан-исправник": {
+      "original": "капитан-исправник",
+      "traduccio": "capità-ispràvnik",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "столоначальник": {
+      "original": "столоначальник",
+      "traduccio": "cap de secció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "сенат": {
+      "original": "сенат",
+      "traduccio": "Senat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "квартальныи офицер": {
+      "original": "квартальный офицер",
+      "traduccio": "oficial de barri",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "сословие (должностные сословия)": {
+      "original": "сословие (должностные сословия)",
+      "traduccio": "estament (estaments de càrrecs públics)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "канцелярия": {
+      "original": "канцелярия",
+      "traduccio": "cancelleria",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чиновник для письма": {
+      "original": "чиновник для письма",
+      "traduccio": "funcionari copista",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "чиновник": {
+      "original": "чиновник",
+      "traduccio": "funcionari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "окрестить": {
+      "original": "окрестить",
+      "traduccio": "batejar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "кум / кума": {
+      "original": "кум / кума",
+      "traduccio": "padrí / padrina",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "мученик": {
+      "original": "мученик",
+      "traduccio": "màrtir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "календарь (святцы)": {
+      "original": "календарь (святцы)",
+      "traduccio": "calendari (santoral)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "всуе": {
+      "original": "всуе",
+      "traduccio": "en va",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "башмак": {
+      "original": "башмак",
+      "traduccio": "sabata",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "сапоги": {
+      "original": "сапоги",
+      "traduccio": "botes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "подметки": {
+      "original": "подметки",
+      "traduccio": "soles (de sabata)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "вицмундир": {
+      "original": "вицмундир",
+      "traduccio": "uniforme de funcionari",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "родильница": {
+      "original": "родильница",
+      "traduccio": "partera / dona que acaba de parir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "покоиница": {
+      "original": "покойница",
+      "traduccio": "la difunta",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "рябоват": {
+      "original": "рябоват",
+      "traduccio": "una mica marcat de verola",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "геморроидальныи (цвет лица)": {
+      "original": "геморроидальный (цвет лица)",
+      "traduccio": "(color de cara) hemorroidal",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Nikolai Vassílievitx Gógol (rus: Николай Васильевич Гоголь; ucraïnès: Микола Васильович Гоголь-Яновський) (1809 - 1852 (nascut el 20 de març / 1 d'abril de 1809 segons el calendari gregorià; mort el 21 de febrer / 4 de març de 1852)), Sorotxíntsi (Velyki Sorotxíntsi), governació de Poltava, Imperi Rus (actual Ucraïna). Escriptor d'origen ucraïnès que va escriure en rus. Es va traslladar a Sant Petersburg el 1828 i va treballar breument com a funcionari, experiència que va nodrir les seves narracions petersburgueses. Va publicar Les vetllades en una masia prop de Dikanka (1831-1832), Taras Bulba, Mirgorod, l'obra teatral L'inspector (1836) i la novel·la Les ànimes mortes (1842); va viure llargs períodes a l'estranger (sobretot a Roma) i va morir a Moscou després d'una profunda crisi religiosa i espiritual.",
+    "context_historic": "Rússia sota el règim autocràtic de Nicolau I (1825-1855), posterior a la revolta decabrista, amb censura estricta, una burocràcia rígida basada en la Taula de Rangs (instituïda per Pere el Gran el 1722) i una forta jerarquia social. Sant Petersburg era la capital administrativa i símbol de la modernitat imposada, amb una gran massa de petits funcionaris (txinóvniki) de baixa condició. Culturalment, és l'època del romanticisme tardà i de l'inici del realisme rus, amb debats entre eslavòfils i occidentalistes.",
+    "context_obra": "Шинель (Xinel) (Concebuda cap a 1839-1841 i redactada principalment entre 1839 i 1841, a Roma i Sant Petersburg; publicada el 1842) - Novel·la curta / relat llarg (povest') realista amb elements grotescos i fantàstics. Forma part dels 'Contes petersburguesos' (Peterburgskie povesti). Va ser publicada el 1842 al volum tercer de les Obres de N. Gógol (Sotxinénia N. Gógolia). Segons una tradició recollida pels contemporanis, l'argument parteix d'una anècdota sobre un funcionari pobre que somiava amb comprar-se una escopeta de caça i la va perdre; la tradició es considera tradicionalment com a font possible, però cal tractar-la amb cautela. Gógol va treballar el text durant la seva estada a Roma.",
+    "influencies": [
+      "Folklore i cultura cosaca ucraïnesos",
+      "Romanticisme alemany (E.T.A. Hoffmann)",
+      "Alexandr Pushkin (amic i mentor; li va suggerir arguments com L'inspector i Les ànimes mortes)",
+      "Laurence Sterne i la tradició humorística",
+      "Tradició de la novel·la picaresca i de la sàtira europea",
+      "Pensament religiós ortodox (en la darrera etapa)"
+    ],
+    "temes_principals": [
+      "La deshumanització del petit funcionari dins la maquinària burocràtica",
+      "La pobresa, la marginació social i la indiferència col·lectiva",
+      "L'objecte (el capot) com a desig, identitat i sentit de la vida",
+      "La injustícia i la venjança fantàstica (el fantasma)",
+      "La compassió cristiana i la fraternitat humana ('el 'tinc germans' de la veu del funcionari')",
+      "La crítica a la jerarquia i a l'autoritat (el 'personatge important')"
+    ]
+  },
+  "notes_pendents": []
+}
