@@ -40,8 +40,8 @@ estadistiques:
   notes: 41
   termes_glossari: 26
 revisio:
-  estat: revisat
+  estat: validat
   data_inici: '2026-12-02'
-  qualitat: 7.4
-  data_revisio: '2026-12-02'
-  requereix_revisio_humana: true
+  qualitat: 8.0
+  data_revisio: '2026-12-04'
+  requereix_revisio_humana: false

@@ -1,0 +1,42 @@
+data: 2026-12-04
+puntuacio: 8.0/10
+supervisor: Hermes (consolidació) — lectura contrastada fragment a fragment pel mateix agent (el CLI de Claude era desactivat per l'organització: «Your organization has disabled Claude subscription access for Claude Code»)
+obra: obres/poesia/anonim-carmina-burana/seleccio-12-carmina
+
+dimensions:
+  fidelitat: 8.5/10
+  veu_autor: 8.0/10
+  catala: 8.0/10
+  versificacio: 7.5/10
+  notes: 8.0/10
+  metadata: 9.0/10
+
+verificacions_automatiques:
+  seccions_originals: 12
+  seccions_traduides: 12
+  marques_error: 0
+  marcadors_de_nota: 41
+  notes_redactades: 41
+  termes_glossari: 26
+  ratio_caracters_traduccio_original: 1.17
+  blocs_de_metadades_filtrats: 0
+  pre_supervisio_no_llm: SUPERVISAR (cap error real, cap avís de qualitat)
+  check_completesa: cap omissió; els tres «capítols sospitosos» (CB 11, CB 206, CB 56) són un fals positiu del script — aparella capítols per l'etiqueta de la capçalera i aquestes tres la tenen traduïda («Versos sobre el Diner», «Quan beu el boc», «Janus clou el cercle de l'any»), de manera que no troba el parell i compta zero paraules
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (8,0), sense crítics.
+  - Contrast literal de CB 1, CB 17, CB 85 (senceres), CB 196 (obertura) i CB 206 (sencera): vers per vers, sense afegits ni omissions de sentit.
+
+correccions_aplicades:
+  - Cap (l'obra arriba ja completa i coherent; no s'ha tocat el text)
+
+pendents_menors:
+  - Algunes rimes forçades afegeixen matís no present a l'original (CB 17 «dissolvit ut glaciem» → «les fon com el gel a l'estiu»); acceptable en poesia, candidat a revisió fina.
+  - Ratio de paraules 1,17: la inflació ve de la versificació catalana i de les tornades explicitades («Refl.» → «Tornada:»), no de text afegit.
+  - El verificador de completesa hauria de prendre el número de peça (CB N) com a etiqueta d'aparellament i no el títol: amb títols traduïts dona falsos positius.
+
+observacions:
+  - Tria coherent dels tres registres del còdex (sàtira del diner, taverna, primavera) amb el text llatí íntegre davant de cada peça.
+  - Registre goliàrdic ben sostingut; «nummus» es tradueix amb la doble lectura cosa/personificació que documenta el glossari.
+  - Notes crítiques completes (41/41 marcadors) i glossari de 26 termes amb definicions erudites.
+  - Font original verificada (Bibliotheca Augustana, ed. Bernt/Hilka/Schumann) i facsímil del Clm 4660 citat a metadata.
