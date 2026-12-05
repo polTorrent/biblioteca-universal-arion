@@ -1,0 +1,23 @@
+data: 2026-12-05
+puntuacio: 7.7/10
+supervisor: Hermes (pre_supervisio --no-llm + revisió manual de passatges)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 7.5/10
+
+correccions_aplicades:
+  - Cap (text ja complet: 58/58 notes enllaçades, cap ancoratge orfe, cap bloc de metadades filtrat)
+
+millores_recomanades:
+  - Densitat d'anotació alta al pròleg (5 notes en 7 versos): es podria fusionar-ne alguna
+  - Ratio traducció/original 1,59 uniforme als cinc llibres: revisar si hi ha perífrasi sobrera en algun passatge
+
+observacions:
+  - pre_supervisio --no-llm: cap error real, cap pagament fallit, glossari 46 termes, metadata completa
+  - check_completesa: mediana 1,59 uniforme, sense omissions confirmades
+  - Mostra contrastada amb el llatí (I.1 llop i anyell, I.2 granotes i rei, I.12 cérvol a la font): fidel, sense invenció
+  - Versos catalans llegibles i notes erudites ben documentades (Isop, Pisístrat, llibert d'August)
