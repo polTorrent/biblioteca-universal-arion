@@ -1,0 +1,32 @@
+data: 2026-12-05
+puntuacio: 8.2/10
+supervisor: Hermes (consolidació) — revisió manual + segon parer llama-3.3-70b via Venice (el CLI de Claude té el limit setmanal esgotat i l'API key caducada)
+obra: obres/narrativa/mori-ogai/takasebune-el-vaixell-del-riu-takase
+
+dimensions:
+  fidelitat: 8.5/10
+  veu_autor: 8.0/10
+  fluidesa: 8.5/10
+  glossari: 8.5/10
+  format: 8.0/10
+  metadata: 8.0/10
+
+verificacions_automatiques:
+  linies_original_traduccio: 90/90 (correspondència 1:1 de paràgrafs)
+  marques_error: 0
+  text_japones_residual: 0
+  notes: 15/15 enllaçades al cos del text
+  ratio_caracters_traduccio_original: 2.43 (normal en japonès→català)
+  pre_supervisio_no_llm: SUPERVISAR (cap error real; sol avís, un paràgraf llarg legítim)
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (8,2), sense crítics.
+  - Mostreig de fidelitat sobre 4 passatges contrastats amb l'original japonès (Aozora Bunko): 8-9/10, cap omissió ni addició de contingut.
+
+correccions_aplicades:
+  - Grafia del protagonista unificada a «Shōbē» (庄兵衞): hi havia «Shōbe» 22 cops, «Shōbē» 1 i «Shōbee» a metadata, glossari i introducció.
+  - metadata: estat «validat», qualitat 8,2, data de revisió 2026-12-05.
+
+pendents_menors:
+  - «鬼の栖む所» (lloc habitat per oni) traduït per «lloc on visquin ogres»: s'accepta, però «onís» seria més precís per al folklore japonès.
+  - El paràgraf 76 (monòleg de Kisuke) fa 5.627 caràcters en una sola línia; llegible, però el build no el parteix.

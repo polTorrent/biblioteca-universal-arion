@@ -11,13 +11,13 @@ obra:
   genere: "narrativa"
   descripcio: >
     Un petit bot que puja i baixa el riu Takase, a Kyoto, porta els condemnats
-    a l'exili insular. Dins seu, el funcionari de la policia Shōbee escortat
+    a l'exili insular. Dins seu, el funcionari de la policia Shōbē escortat
     el jove Kisuke i el germà d'aquest, i, en la llarga nit de navegació, fa
     parlar el pres. Kisuke explica el seu delicte amb una serenitat
     desconcertant: va matar el germà petit, que es moria de dolor i de misèria
     i li va demanar la navalla per acabar-se, i ara, en lloc de plànyer-se,
     agraeix a l'Estat la pena, perquè li assegura el menjar, la feina i un lloc
-    on quedar-se quiet. Shōbee, home de llei, no sap si això és homicidi o
+    on quedar-se quiet. Shōbē, home de llei, no sap si això és homicidi o
     misericòrdia, i la seva perplexitat davant de la felicitat dels pobres és
     el vertader nucli del relat. Ōgai, metge i narrador, hi poleix una de les
     peces més tenses i més breus de la prosa japonesa moderna: deu pàgines per
@@ -39,9 +39,9 @@ estadistiques:
   notes: 15
   termes_glossari: 32
 revisio:
-  estat: revisat
+  estat: validat
   data_inici: "2026-12-03"
-  qualitat: 7.6
-  data_revisio: "2026-12-03"
+  qualitat: 8.2
+  data_revisio: "2026-12-05"
   model: "claude-sonnet-4-6"
   requereix_revisio_humana: false
