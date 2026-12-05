@@ -1,0 +1,49 @@
+obra:
+  titol: "Pervigilium Veneris — la vetlla de Venus"
+  titol_original: "Pervigilium Veneris"
+  autor: "Anònim (poema llatí tardà)"
+  autor_original: "Anònim, atribuït dubtosament a Tiberià (s. IV dC)"
+  traductor: "Biblioteca Universal Arion"
+  any_original: 350
+  any_traduccio: 2026
+  llengua_original: "llatí"
+  categoria: "poesia"
+  genere: "poesia"
+  descripcio: >
+    Noranta-dos versos anònims en septenaris trocaics que celebren la vigília
+    de la festa de Venus primaveral. El poema, transmissor d'un himne litúrgic
+    pagà, fa de l'arribada de la primavera una teologia de la generació
+    universal: Venus presideix un tribunal als camps d'Hybla, els déus rurals
+    s'hi apleguen, la terra es cobreix de flor i el món sencer coneix els camins
+    de néixer. El refrany —«Demà estimi qui mai no ha estimat, i qui ha estimat,
+    demà estimi»— sosté tota la composició. El final és un dels moments més
+    colpidors de la lírica llatina tardana: el poeta, que ha escoltat el cant de
+    la tòrtora germana de Filomela, calla, i el silenci se l'empassa com es va
+    empassar els habitants d'Amicles. Datació i autoria són discutides; se sol
+    situar al segle IV, en un ambient culte i pagà que mira amb nostàlgia el
+    calendari festiu antic. El text llatí s'ofereix íntegre davant de cada
+    estrofa.
+  temes:
+    - primavera i generació universal
+    - Venus i la festa
+    - himne pagà tardà
+    - els déus rurals
+    - el poeta que calla
+  simbol_portada: "spring myrtle bough with roses and a nightingale"
+  font_original:
+    - url: "https://www.thelatinlibrary.com/pervig.html"
+      descripcio: "Pervigilium Veneris, text llatí complet — The Latin Library (domini públic)"
+    - url: "https://www.tha.de/~harsch/Chronologia/Lspost04/Pervigilium/pve_text.html"
+      descripcio: "Edició de Hans Armin Gärtner, Stuttgart 1988 — Bibliotheca Augustana (testimoni alternatiu)"
+seccions: 11
+estadistiques:
+  paraules_original: 680
+  paraules_traduccio: 911
+  notes: 15
+  termes_glossari: 12
+revisio:
+  estat: validat
+  data_inici: '2026-12-05'
+  qualitat: 8.4
+  data_revisio: '2026-12-05'
+  requereix_revisio_humana: false

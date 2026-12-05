@@ -1,0 +1,35 @@
+data: 2026-12-05
+puntuacio: 8.4/10
+supervisor: Hermes (obra nova) — jutge claude-opus-4-7 via Venice (el CLI de Claude tenia l'accés de subscripció desactivat per l'organització i la clau API caducada) sobre tres passatges contrastats amb el llatí
+obra: obres/poesia/anonim-llati/pervigilium-veneris
+
+dimensions:
+  fidelitat: 8.7/10
+  vers_catala: 8.0/10
+  veu_to: 9.3/10
+  precisio_referents: 7.7/10
+  omissions: 8.3/10
+
+verificacions_automatiques:
+  versos_originals: 91
+  versos_traduits: 91
+  refranys: 10
+  marques_error: 0
+  ratio_paraules_traduccio_original: 1.34
+  pre_supervisio_no_llm: SUPERVISAR (cap error real; ratio 136 %)
+  alineacio_per_estrofa: exacta (10 estrofes amb refrany final, cap vers orfe)
+
+criteri:
+  - Llindar >= 7/10 global i cap defecte crític. Assolit (8,4), sense crítics.
+  - Estructura verificada estrofa a estrofa: mateix nombre de versos, refrany repetit als deu llocs de l'original.
+  - Referents mítics resolts amb nota i glossari (Dione, Favoni, Cípride, Delia, Hybla, Tereu, Filomela, Febus, Amicles).
+
+correccions_aplicades:
+  - Segona passada de refinament: registre hímnic sostingut, «la qui aparella els amors» per copulatrix, noms propis explícits davant del marcador de nota
+  - «pontus» traduït com a mar i no com a pont (dos llocs)
+  - «bipedes equos» → «cavalls marins bípedes» (hipocamps)
+  - «murtre» → «murta»; «feréstegues» → «de feres»; «esteses» → «estenen»
+
+pendents_menors:
+  - El refrany es manté en llatí a tots els llocs, com a esquelet rítmic del cant; valorar-ne una versió catalana fixa si es prepara edició de lectura.
+  - «flagello myrteo» traduït «tija de murta»; el llatí suggereix més aviat una verga flexible.
