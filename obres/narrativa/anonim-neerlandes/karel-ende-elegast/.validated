@@ -1,0 +1,17 @@
+data: 2026-12-05
+puntuacio: 8.0/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + revisió de mostra)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 8/10
+  metadata: 8/10
+
+observacions:
+  - Traducció completa: acaba amb els versos finals de l'original (comiat i amén), inclòs el lloc de la llacuna transmesa (versos 1356-1372), que es declara a la capçalera.
+  - check_completesa: cap omissió confirmada; ràtio 1,072 global i cap desviació per capítol.
+  - 29/29 notes enllaçades i presents a notes.md; glossari de 38 termes de cultura cavalleresca i feudal.
+  - Mostra contrastada amb l'original en tres punts (proemi del rei adormit a Ingelheim, discurs d'Elegast sobre Eggeric d'Eggermonde, desenllaç del combat): fidelitat alta, vers català regular i veu narrativa sostinguda.
+  - Punt feble: els diàlegs tancats amb punts suspensius (4 casos) són llegits pel detector com a possible «placeholder»; contrastats amb l'original, són elisions legítimes de la frase.

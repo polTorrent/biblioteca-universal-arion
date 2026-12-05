@@ -42,7 +42,7 @@ estadistiques:
 revisio:
   estat: revisat
   data_inici: "2026-12-02"
-  qualitat: 7.2
-  data_revisio: "2026-12-02"
+  qualitat: 8.0
+  data_revisio: "2026-12-05"
   model: "claude-sonnet-4-6"
-  requereix_revisio_humana: true
+  requereix_revisio_humana: false
