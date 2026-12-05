@@ -1,0 +1,24 @@
+data: 2026-12-05
+puntuacio: 7.5/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + revisió de mostra)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 7.5/10
+  glossari: 7.5/10
+  format: 7.5/10
+  metadata: 8.5/10
+
+correccions_aplicades:
+  - Cap correcció de text en aquesta revisió; l'obra arriba amb 25 notes enllaçades 1:1 i check_completesa net.
+
+millores_recomanades:
+  - Glossari reconstruït a partir de la memòria de sessió (el desat de l'agent glossarista va fallar): revisar-ne algunes definicions a mà.
+  - Els passatges lacunars de la taula (¶380-400) es resolen amb claudàtors; es podrien contrastar amb la composició ETCSL 1.4.1 en una passada humana.
+  - Unificar la grafia del topònim «Unug» / «Uruk» segons la convenció editorial triada.
+
+observacions:
+  - Text sumeri en transliteració ETCSL (ed. Black et al.), amb translació catalana coherent i registre poètic sostingut.
+  - Estructura dels set portals fidel a l'original, amb l'ordre invers de sostracció de la regalia respectat.
+  - 25 notes crítiques de tipus Terminologia/Context Cultural, totes enllaçades; 18 termes de glossari.
+  - Complet: check_completesa sense omissions confirmades; ratio 1,81 per la concisió del sumeri.

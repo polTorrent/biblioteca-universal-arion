@@ -25,8 +25,8 @@ estadistiques:
   notes: 25
   termes_glossari: 18
 revisio:
-  estat: "revisat"
+  estat: "validat"
   qualitat: 7.5
-  data_revisio: "2026-11-18"
-  model: "claude-sonnet-4-6"
+  data_revisio: "2026-12-05"
+  model: "cap (pre_supervisio --no-llm + check_completesa + revisió de mostra)"
   pendent: "cap"
