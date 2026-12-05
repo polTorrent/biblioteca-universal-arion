@@ -1,0 +1,17 @@
+data: 2026-12-05
+puntuacio: 7.5/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + revisió de mostra)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+observacions:
+  - Traducció completa dels 2/2 chunks; el text acaba amb el darrer poema de l'original, sense tall ni omissió.
+  - check_completesa: cap omissió confirmada; ràtio 1,845 (inflació natural àrab→català per la concisió de l'àrab i la transliteració de noms propis), cap capítol amb desviació sospitosa.
+  - 36/36 notes enllaçades i presents a notes.md; glossari de 26 termes amb transliteració segons Wehr/Lane i definicions solvents.
+  - Mostra contrastada amb l'original en tres punts (proemi sobre la recopilació, galeria de dites dels pobles, poema dels tamarius de Najd): fidelitat alta i prosa catalana sostinguda, amb els noms propis transcrits amb criteri.
+  - Punt feble: el vers amb llacuna del text transmès es tradueix amb «… … …» i cal la nota [24] per entendre'l (correcte, però poc llegidor); la veu és la d'un assaig erudit, no calen registres més literaris.
