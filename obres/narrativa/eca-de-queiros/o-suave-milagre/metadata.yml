@@ -29,6 +29,6 @@ avaluacio_final:
   requereix_revisio_humana: true
   total_errors: 0
 revisio:
-  data_revisio: '2026-12-03'
-  estat: revisat
+  data_revisio: '2026-12-05'
+  estat: validat
   qualitat: 7.8

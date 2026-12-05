@@ -1,0 +1,25 @@
+data: 2026-12-05
+puntuacio: 7.8/10
+supervisor: Hermes (pre_supervisio --no-llm + revisió manual de passatges)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - «enganin» → «Enganim» (topònim en minúscula a l'inici)
+  - «néscios» → «necis» (castellanisme)
+  - «liris» → «lliris» (forma catalana)
+
+millores_recomanades:
+  - Generar portada (pendent: clau DIEM amb límit de despesa exhaurit, error 402 de Venice)
+  - Algun paràgraf molt llarg (>2000 caràcters) ve de l'original; no cal partir-lo
+
+observacions:
+  - pre_supervisio --no-llm: cap error real, cap pagament fallit, glossari 19 termes, metadata completa
+  - check_completesa: mediana 1,078 uniforme, sense omissions confirmades
+  - 14/14 notes enllaçades, cap ancoratge orfe, cap bloc de metadades filtrat
+  - Mostra contrastada amb el portuguès (font dels Vergers, el centurió i la filla malalta, la vídua i el nen): fidel, sense invenció
