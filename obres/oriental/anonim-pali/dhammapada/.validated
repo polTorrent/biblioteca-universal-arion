@@ -1,0 +1,27 @@
+data: 2026-12-06
+puntuacio: 7.3/10
+supervisor: Hermes (pre_supervisio --no-llm + control estructural i mostreig anti-al·lucinació)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+comprovacions:
+  - Puntuació dimensional del pipeline V2: global 7.3/10 (aprovat)
+  - pre_supervisio --no-llm: cap quality_issue, 0 errors reals, 0 errors de pagament
+  - Estructura: 25 capítols a l'original i 26 marques de secció a la traducció (la 1a és títol)
+  - Notes: 65 referències [N] a traduccio.md i 65 notes numerades a notes.md — correspondència exacta
+  - Glossari: 59 termes definits
+  - Duplicats: 12 línies repetides sobre 683 (tornades legítimes del text pali), cap bloc [ERROR]
+  - Mostreig anti-al·lucinació: versos dels capítols 1-2 contrastats amb l'original, traducció fidel
+
+observacions:
+  - Traducció literària sòlida i continguda, adequada al registre sentenciós del text
+  - Inflació de longitud 199,7%: esperable en pali (vers molt comprimit) amb glosses i notes
+  - Revisió amb LLM pendent de restablir-se (subscripció Claude bloquejada per l'organització)
+
+millores_recomanades:
+  - Passar una avaluació dimensional amb LLM quan es restableixi l'accés a Claude
