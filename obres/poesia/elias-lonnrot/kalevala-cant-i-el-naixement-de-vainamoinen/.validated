@@ -1,0 +1,17 @@
+data: 2026-12-05
+puntuacio: 7.3/10
+supervisor: Hermes (pre_supervisio --no-llm + mostreig manual)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 7/10
+  format: 7/10
+  metadata: 8/10
+
+observacions:
+  - Cant primer complet (22 seccions), 19 notes crítiques i glossari de 14 termes
+  - Fidelitat contrastada per mostreig contra l'original finès de Wikisource
+  - Versosil·làbic de quatre peus conservat amb al·literació
+  - Pre-supervisió sense errors reals ni incidències de pagament
+  - Pendents menors: portada.png no generada; llargada relativa alta (177 %) per l'expansió natural del català envers els compostos finesos
