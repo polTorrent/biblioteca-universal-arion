@@ -1,0 +1,17 @@
+data: 2026-12-05
+puntuacio: 8.0/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + revisió de mostra)
+
+dimensions:
+  catala: 8.5/10
+  fidelitat: 8.5/10
+  glossari: 8.5/10
+  format: 7/10
+  metadata: 8/10
+
+observacions:
+  - Traducció completa: el text acaba amb la frase final de l'original («il va donc falloir que je me tue, moi !»), sense cap tall ni omissió.
+  - check_completesa: cap omissió confirmada; ràtio 96 % (contracció natural francès→català, no pèrdua de text).
+  - 29/29 notes enllaçades i presents a notes.md; glossari de 12 termes amb definicions solvents (inclou la decisió de mantenir «el Horla» invariable).
+  - Mostra contrastada amb l'original (escena dels cinc mil francs, retorn del bosc, escena del mirall): fidelitat alta, prosa catalana natural i veu de diari íntim ben sostinguda.
+  - Punt feble: el separador puntejat de l'original es reprodueix com a línia sencera de punts al mig del text; la resta de format és correcte.
