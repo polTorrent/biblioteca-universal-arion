@@ -1,0 +1,26 @@
+data: 2026-12-05
+puntuacio: 7.8/10
+supervisor: Hermes agent (pre_supervisio --no-llm + check_completesa + revisió manual)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Tres «» dobles en incisos de diàleg («», va dir, «») reduïts a « simple
+
+millores_recomanades:
+  - Revisar la puntuació de les acotacions de diàleg en una lectura final (convenció catalana d'incís)
+  - Cap altra correcció pendent detectada
+
+observacions:
+  - Traducció completa i fidel del relat de Tieck (1797); desenllaç contrastat
+    amb l'original alemany, sense omissions (ratio 1,015)
+  - Prosa catalana natural, amb la veu del narrador i el to del fantàstic
+    romàntic ben sostinguts
+  - 14 notes crítiques enllacades una a una al text i glossari de 15 termes
+    amb definicions contextualitzades
+  - Metadata completa (font Projekt Gutenberg-DE, simbol de portada específic)
