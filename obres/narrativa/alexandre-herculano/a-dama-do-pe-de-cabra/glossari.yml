@@ -1,0 +1,64 @@
+# Glossari de «La dama peu de cabra» (A Dama do Pé-de-Cabra)
+# Alexandre Herculano, 1851. Termes del món medieval portuguès i del vocabulari
+# de la llegenda que la traducció ha de sostenir amb precisió.
+
+termes:
+  - id: "jogral"
+    portugues: "jogral"
+    traduccio: "joglar"
+    definicio: "Artista medieval ambulant que recitava i cantava poemes i històries per a la noblesa i el poble. Herculano el presenta com a font fictícia de la tradició que narra."
+
+  - id: "d-diogo-lopes-senhor-de-biscaia"
+    portugues: "D. Diogo Lopes, senhor de Biscaia"
+    traduccio: "don Diogo Lopes, senyor de Biscaia"
+    definicio: "Protagonista de la llegenda, noble caçador basc inspirat en el llinatge històric dels Haro, senyors de Biscaia. Es deixa seduir per una dama misteriosa i accepta de no fer mai més el senyal de la creu."
+
+  - id: "rico-homem"
+    portugues: "rico-homem"
+    traduccio: "ricohom"
+    definicio: "Membre de la més alta noblesa medieval peninsular, amb terres, vassalls i dret a cridar host. El femení «rica-dona» (ricadona) designa la dama d'aquest rang, com la mare de don Diogo."
+
+  - id: "arras"
+    portugues: "arras"
+    traduccio: "arres"
+    definicio: "Donació que el nuvi feia a la núvia en el moment del casament, segons l'ús medieval. Aquí la dama en demana una de pretesament modesta però que amaga una trampa."
+
+  - id: "persignar-se-sinal-da-cruz"
+    portugues: "persignar-se / sinal da cruz"
+    traduccio: "persignar-se / senyal de la creu"
+    definicio: "Gest cristià de protecció i devoció que la dama prohibeix a don Diogo. Aquesta renúncia és la clau que revela la naturalesa diabòlica de la dama."
+
+  - id: "pe-de-cabra"
+    portugues: "pé-de-cabra"
+    traduccio: "peu de cabra"
+    definicio: "Tret físic de la dama, amb els peus forcats com els d'una cabra, que tradicionalment delata l'origen demoníac. Dona títol a la llegenda."
+
+  - id: "caes-de-mafamede"
+    portugues: "cães de Mafamede"
+    traduccio: "gossos de Mafoma"
+    definicio: "Insult medieval cristià adreçat als musulmans, seguidors de Mafoma. Reflecteix l'ideari de Reconquesta de don Diogo."
+
+  - id: "santiago"
+    portugues: "Santiago"
+    traduccio: "Sant Jaume"
+    definicio: "L'apòstol Jaume, patró d'Espanya i de la Reconquesta, que té un gran culte a Galícia. Don Diogo pretén compensar el pecat amb una donació a l'apòstol."
+
+  - id: "monteiro-montaria"
+    portugues: "monteiro / montaria"
+    traduccio: "caçador de muntanya / cacera"
+    definicio: "El monteiro és el caçador d'ofici o d'afició de caça major, i la montaria la cacera de senglars i óssos a la muntanya. La traducció ha de mantenir l'ambient cinegètic nobiliari."
+
+  - id: "armada"
+    portugues: "armada"
+    traduccio: "parada"
+    definicio: "Lloc d'espera o aguait del caçador on aguarda la peça que els batedors hi fan sortir. El terme tècnic cinegètic és ambigu per a un lector actual."
+
+  - id: "alao"
+    portugues: "alão"
+    traduccio: "alà"
+    definicio: "Gos de presa gran i robust, usat en la caça de feres i en la guerra. A la llegenda és Silvano, el gos favorit de don Diogo, oposat a la podenca de la dama."
+
+  - id: "inigo-guerra-e-dona-sol"
+    portugues: "Inigo Guerra e Dona Sol"
+    traduccio: "Inigo Guerra i Dona Sol"
+    definicio: "Fills de don Diogo i de la dama misteriosa, prova viva de la seva unió. Representen la descendència de l'enllaç entre el llinatge dels senyors de Biscaia i l'ésser sobrenatural."

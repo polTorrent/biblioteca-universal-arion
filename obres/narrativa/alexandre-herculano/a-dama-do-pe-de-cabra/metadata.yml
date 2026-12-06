@@ -13,6 +13,7 @@ obra:
   estadistiques:
     paragrafs_original: 288
     paraules_original: 7875
+    paraules_traduccio: 8621
   font_original: https://pt.wikisource.org/wiki/A_Dama_do_P%C3%A9-de-Cabra
   genere: narrativa
   llengua_original: portuguès
@@ -20,3 +21,12 @@ obra:
   titol: La dama peu de cabra
   titol_original: A Dama do Pé-de-Cabra
   traductor: Biblioteca Arion (IA + comunitat)
+revisio:
+  data_revisio: '2026-12-06'
+  any_traduccio: 2026
+  estat: revisat
+  model: claude-sonnet-5-5
+  notes_revisio: 'Traducció directa del portuguès, amb atenció a la veu del joglar i
+    al to de llegenda romàntica. Glossari de termes medievals i onomàstica. Revisió
+    estructural sense omissions (ratios 1,06-1,10 per capítol).'
+  qualitat: 7.7

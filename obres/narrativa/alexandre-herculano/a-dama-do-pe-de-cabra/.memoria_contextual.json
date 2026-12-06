@@ -1,5 +1,279 @@
 {
-  "traduccions": {},
+  "traduccions": {
+    "bruxas": {
+      "original": "bruxas",
+      "traduccio": "bruixes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "almas penadas": {
+      "original": "almas penadas",
+      "traduccio": "ànimes en pena",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tropelias de satanas": {
+      "original": "tropelias de Satanás",
+      "traduccio": "malifetes de Satanàs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "demonio": {
+      "original": "demônio",
+      "traduccio": "dimoni",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "com seiscentos diabos": {
+      "original": "com seiscentos diabos",
+      "traduccio": "amb sis-cents diables",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "s. tome": {
+      "original": "S. Tomé",
+      "traduccio": "sant Tomàs (apòstol)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "persignar-se": {
+      "original": "persignar-se",
+      "traduccio": "senyar-se",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sinal da cruz": {
+      "original": "sinal da cruz",
+      "traduccio": "senyal de la creu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "benzeduras": {
+      "original": "benzeduras",
+      "traduccio": "benediccions / senyals de benedicció",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caes de mafamede": {
+      "original": "cães de Mafamede",
+      "traduccio": "gossos de Mafoma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mouros / mourisca": {
+      "original": "mouros / mourisca",
+      "traduccio": "moros / (guerra) morisca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "santiago": {
+      "original": "Santiago",
+      "traduccio": "Sant Jaume (apòstol)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "herdade": {
+      "original": "herdade",
+      "traduccio": "heretat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "senhor de biscaia": {
+      "original": "senhor de Biscaia",
+      "traduccio": "senyor de Biscaia",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rico-homem": {
+      "original": "rico-homem",
+      "traduccio": "ric home",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rica-dona": {
+      "original": "rica-dona",
+      "traduccio": "rica dona",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vassalos": {
+      "original": "vassalos",
+      "traduccio": "vassalls",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "linhagem": {
+      "original": "linhagem",
+      "traduccio": "llinatge",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "semel de reis": {
+      "original": "semel de reis",
+      "traduccio": "ceptre/estirp de reis (a revisar)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cavaleiro": {
+      "original": "cavaleiro",
+      "traduccio": "cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "a la fe de cavaleiro": {
+      "original": "a la fé de cavaleiro",
+      "traduccio": "a fe de cavaller",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arras": {
+      "original": "arras",
+      "traduccio": "arres",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dote": {
+      "original": "dote",
+      "traduccio": "dot",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "legado": {
+      "original": "legado",
+      "traduccio": "llegat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "monteiro": {
+      "original": "monteiro",
+      "traduccio": "caçador (de muntanya), muntanyer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "montarias": {
+      "original": "montarias",
+      "traduccio": "cacera major / batudes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "armada": {
+      "original": "armada",
+      "traduccio": "parany / pas de caça",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "assomada": {
+      "original": "assomada",
+      "traduccio": "cim / pas",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "porco montes": {
+      "original": "porco montês",
+      "traduccio": "porc senglar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "estevais": {
+      "original": "estevais",
+      "traduccio": "estepars",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "jogral": {
+      "original": "jogral",
+      "traduccio": "joglar",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "tradicao": {
+      "original": "tradição",
+      "traduccio": "tradició",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "descrer / descridos": {
+      "original": "descrer / descridos",
+      "traduccio": "descreure / descreguts",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "desporto e folganca": {
+      "original": "desporto e folgança",
+      "traduccio": "esbarjo i gresca",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "devassidoes": {
+      "original": "devassidões",
+      "traduccio": "llicenciositats / dissolucions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pecado": {
+      "original": "pecado",
+      "traduccio": "pecat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "palavra": {
+      "original": "palavra",
+      "traduccio": "paraula (donada)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mula": {
+      "original": "mula",
+      "traduccio": "mula",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pes forcados como os de cabra": {
+      "original": "pés forcados como os de cabra",
+      "traduccio": "peus forcats com els de cabra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
   "personatges": {},
   "decisions_estil": [],
   "context_investigacio": null,
