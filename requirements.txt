@@ -4,6 +4,7 @@
 Jinja2>=3.1.0
 PyYAML>=6.0
 markdown>=3.5
+rich>=13.0.0
 
 # Translation pipeline (optional - only needed for new translations)
 anthropic>=0.40.0
