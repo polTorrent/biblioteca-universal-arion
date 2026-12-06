@@ -1,0 +1,31 @@
+data: 2026-12-06
+puntuacio: 7.5/10
+supervisor: Hermes (pre_supervisio --no-llm + control estructural i mostreig anti-al·lucinació)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 7.5/10
+  format: 7.5/10
+  metadata: 8/10
+
+comprovacions:
+  - Qualitat mitjana del pipeline V2: 7.57/10 (per sobre del llindar 7)
+  - pre_supervisio --no-llm: 0 errors reals, 0 errors de pagament, cap bloc [ERROR]
+  - Estructura: cinc actes i totes les escenes presents; el final de l'obra (v. 1149-1160, subhasta i comiat) hi és sencer
+  - Notes: 46 notes al fitxer, les 38 del cos (9-46) enllaçades una a una des de la traducció; les 1-8 són de capçalera (títol, personatges, argument)
+  - Glossari: 18 termes definits (peniculus, palla, spinter, el·lèbor…), coherent amb el text
+  - Duplicats: només noms de personatge i el gag repetit «Bajanades!» (v. 621-625), cap repetició espúria
+  - Mostreig anti-al·lucinació: passatges 340-380, 465-500, 700-750, 900-905 i 1145-1160 contrastats amb el llatí (Lindsay, Oxford 1904) — traducció fidel, sense addicions alienes
+  - Inflació de longitud 137%: normal en llatí versificat i comprimit
+
+observacions:
+  - Comèdia de confusió traduïda amb oralitat i ritme escènics; el gag funciona en veu alta
+  - S'han enllaçat les notes del cos, que abans eren òrfenes (només 1 referència en tot el text) i una nota duplicada en línia
+  - S'han desmarcat les 8 marques de vers entre claudàtors ([810]…) que el generador confonia amb referències de nota
+  - Revisió amb LLM pendent de restablir-se (subscripció Claude bloquejada per l'organització)
+
+millores_recomanades:
+  - Passar una avaluació dimensional amb LLM quan es restableixi l'accés a Claude
+  - Unificar el marcatge de versos: ara la majoria de números de vers queden com a text lliure i no hi són tots
+  - Revisar les rèpliques assignades a «MEN.»/«MENECME» a l'acte V, on el canvi de bessó fa ambigu el parlant

@@ -38,13 +38,13 @@ L'avi patern, que s'havia quedat amb l'altre nét,
 li posa el nom del raptat:
 de Sosicles en fa un Menecm.
 El noi, quan es fa gran, busca el germà
-per totes les costes. Després arriba a Epidamne,
+per totes les costes. Després arriba a Epidamne[^15],
 on s'havia criat el nen raptat.
 Tothom pren el foraster pel ciutadà Menecm
 i el crida pel nom: la meretriu, la dona i el sogre.
 Al final, els dos germans es reconeixen.
 
-PRÒLEG
+PRÒLEG[^9]
 
 Primer de tot, i de bon començament,
 us saludo i us desitjo sort, a vosaltres i a mi,
@@ -55,16 +55,16 @@ Ara escolteu l'argument i estigueu atents;
 el diré amb el mínim de paraules que pugui.
 I això és el que fan els poetes a les comèdies:
 
-Diuen tots que la història va passar a Atenes,
+Diuen tots que la història va passar a Atenes[^10],
 perquè us sembli més grega encara.
 Jo, en canvi, només us la situaré allà on es diu que va passar de debò.
-I és que aquesta història, sí, grequeja,
+I és que aquesta història, sí, grequeja[^11],
 però no atiqueja: sicilianitzeja i prou.
 Aquest era el preàmbul de l'argument.
 Ara us el serviré ben mesurat,
-no pas a mòdis, ni a trimòdis, sinó a graners sencers!
+no pas a mòdis, ni a trimòdis, sinó a graners sencers[^12]!
 Tanta és la generositat que tinc per explicar-vos-el.
-A Siracusa hi havia un mercader, ja vell,
+A Siracusa[^13] hi havia un mercader, ja vell,
 que va tenir dos fills bessons.
 Els nens s'assemblaven tant, de cara,
 que la dida que els alletava no els distingia,
@@ -74,7 +74,7 @@ jo no els he vist pas, que ningú de vosaltres no es pensi.
 Quan els nois van fer set anys, el pare
 va carregar un gran vaixell amb un munt de mercaderies.
 Hi va pujar un dels bessons
-i se'l va endur amb ell a Tàrent, a fer negoci.
+i se'l va endur amb ell a Tàrent[^14], a fer negoci.
 L'altre el va deixar a casa, amb la mare.
 Va ser casualitat que a Tàrent hi hagués jocs quan hi va arribar.
 Molts mortals s'hi havien aplegat, com sempre que hi ha jocs,
@@ -121,7 +121,7 @@ Així li van caure al nen unes riqueses immenses.
 Ara l'altre bessó, el que és de Siracusa,
 avui arribarà a Epidamne amb el seu esclau
 per buscar aquest bessó seu, el germà de debò.
-Aquesta ciutat és Epidamne, mentre duri aquesta funció;
+Aquesta ciutat és Epidamne, mentre duri aquesta funció[^16];
 quan se'n representi una altra, serà una altra vila,
 com solen canviar també les famílies:
 ara hi cau un alcavot, ara un jove, ara un vell,
@@ -141,11 +141,11 @@ fan una ximpleria, i ben grossa, si vols saber la meva.
 
 És un pobre desgraciat, si a una desgràcia se n'hi afegeix una altra, encara li vénen més ganes d'escapar-se i de fer-ne alguna de grossa. I és que de les cadenes sempre se'n surt, d'una manera o altra: els engrillonats passen la llima per l'anella, o a cop de pedra fan saltar el rebló. Bajanades, tot això.
 
-Si vols tenir ben guardat algú perquè no et fugi, l'has de lligar amb el menjar i el beure. Lliga-li el morro a una taula ben plena. Mentre li vagis posant al davant, a betzef i al seu gust, cada dia, tot el que vulgui menjar i beure, per Pòl·lux, que no fugirà mai, ni que hagi fet un delicte que li costi el cap. El tindràs ben guardat, mentre el tinguis lligat amb aquesta cadena.
+Si vols tenir ben guardat algú perquè no et fugi, l'has de lligar amb el menjar i el beure. Lliga-li el morro a una taula ben plena. Mentre li vagis posant al davant, a betzef i al seu gust, cada dia, tot el que vulgui menjar i beure, per Pòl·lux[^17], que no fugirà mai, ni que hagi fet un delicte que li costi el cap. El tindràs ben guardat, mentre el tinguis lligat amb aquesta cadena.
 
 Són unes cadenes molt flexibles, aquestes de cuina: com més les estires, més t'estrenyen.
 
-És que jo me'n vaig a casa d'aquest Menecme, on fa temps que em van condemnar; hi vaig de bon grat, que m'encadeni. Aquell home no alimenta la gent: la cria, la reviscola, i ningú no cura millor que ell. El jove és així: serveix uns sopars dignes de Ceres, a tot drap, i aixeca les taules amb unes piles de safates tan altes que, per agafar res del capdamunt, t'has d'estar dret damunt el llit.
+És que jo me'n vaig a casa d'aquest Menecme, on fa temps que em van condemnar; hi vaig de bon grat, que m'encadeni. Aquell home no alimenta la gent: la cria, la reviscola, i ningú no cura millor que ell. El jove és així: serveix uns sopars dignes de Ceres[^18], a tot drap, i aixeca les taules amb unes piles de safates tan altes que, per agafar res del capdamunt, t'has d'estar dret damunt el llit.
 
 Però ja fa uns quants dies que he fet un parèntesi: a casa m'han domat, entre els meus.
 
@@ -161,7 +161,7 @@ I.ii
 
 MENECME: Si no fossis tan roïna, tan beneita, tan indomable, tan fora de tu, aborriries tu mateixa el que veus que el teu home aborreix.
 
-Si d'ara endavant, després d'avui, me'n tornes a fer una de semblant, et faré tornar a casa del teu pare, de vídua i de portes enfora.
+Si d'ara endavant, després d'avui, me'n tornes a fer una de semblant, et faré tornar a casa del teu pare, de vídua i de portes enfora[^19].
 
 Perquè cada cop que vull sortir, em retens, em crides enrere, m'atabales a preguntes:
 
@@ -169,7 +169,7 @@ on vaig, què em porto entre mans, quin negoci tinc,
 
 què busco, què duc, què he fet pel carrer.
 
-Me n'he portat un duaner a casa! Ho he d'explicar tot,
+Me n'he portat un duaner[^20] a casa! Ho he d'explicar tot,
 
 tot el que he fet i tot el que faig.
 
@@ -195,9 +195,9 @@ perquè si sopa fora, és de mi de qui es venja, ben bé, i no pas d'ella.
 
 MEN. Visca! Per Hèrcules, a força de bronques he aconseguit treure la dona de la porta!
 
-On són els admiradors d'un marit com jo? Què esperen per portar-me regals i felicitar-me tots plegats, que he lluitat com un valent?
+On són els admiradors d'un marit com jo? Què esperen per portar-me regals i felicitar-me tots plegats, que he lluitat com un valent[^21]?
 
-Aquest mantell, que acabo de pispar a la dona allà dins, el porto a una dona de la vida.
+Aquest mantell[^22], que acabo de pispar a la dona allà dins, el porto a una dona de la vida.
 
 130
 
@@ -223,7 +223,7 @@ oh, Oportunitat meva,
 
 hola! P. Hola! M. Com va? P. Aquí em tens, estrenyent la mà
 
-al meu geni tutelar.
+al meu geni tutelar[^23].
 
 MEN. No podies arribar en un moment millor que ara.
 
@@ -237,7 +237,7 @@ Ja ho sabré, si hi ha hagut algun entrebanc, quan en vegi les restes.
 
 MEN. Digues, has vist mai un quadre pintat a la paret,
 
-on l'àguila s'endú Ganimedes, o on Venus s'endú Adonis?
+on l'àguila s'endú Ganimedes[^24], o on Venus s'endú Adonis?
 
 PEN. Sovint. Però a mi, què se me'n dóna, d'aquestes pintures?
 MEN. Au, mira'm. A que faig prou bé el paper?
@@ -323,7 +323,7 @@ MEN.: Jo, ballar? Per Hèrcules, has perdut el seny.
 
 PEN.: Jo, o més aviat tu? Si no balles, treu-te'l, doncs.
 
-MEN.: Me l'he endut avui amb un risc enorme. Al meu parer, el cinyell d'Hipòlita…
+MEN.: Me l'he endut avui amb un risc enorme. Al meu parer, el cinyell d'Hipòlita[^25]…
 
 MEN. Hèrcules mai no se'n va endur res amb tant de risc com aquest.
 Pren-la, que ets l'única que em segueix el gust.
@@ -332,7 +332,7 @@ ER. Així és un enamorat de debò.
 
 PEN. Sí, un que té pressa per anar a parar a la misèria.
 
-MEN. Aquesta peça la vaig comprar l'any passat per a la dona. Quatre mines.
+MEN. Aquesta peça la vaig comprar l'any passat per a la dona. Quatre mines[^26].
 
 PEN. Quatre mines ben llençades, tal com surt als comptes.
 
@@ -402,7 +402,7 @@ MENECME
 A buscar el meu germà, el bessó.
 
 MESSENIÓ
-I això quan s'acabarà, de buscar-lo? Fa sis anys que hi suem. Histres, hispans, massaliotes, il·liris, tot el mar de dalt, la Grècia de fora, totes les costes d'Itàlia, fins on arriba el mar: ho hem voltat tot. Si haguessis buscat una agulla, ja l'hauries trobada fa temps, creu-me, només que se'n veiés una mica.
+I això quan s'acabarà, de buscar-lo? Fa sis anys que hi suem. Histres[^27], hispans, massaliotes, il·liris, tot el mar de dalt, la Grècia de fora, totes les costes d'Itàlia, fins on arriba el mar: ho hem voltat tot. Si haguessis buscat una agulla, ja l'hauries trobada fa temps, creu-me, només que se'n veiés una mica.
 
 Busquem un home mort entre els vius! Si fos viu, ja l'hauríem trobat fa temps.
 
@@ -412,7 +412,7 @@ MESS. Busques tres peus al gat! Per què no tornem a casa, si no és que volem e
 
 MEN. Fes el que et manen, menja el que et donen i vés amb compte, que et sabrà greu. No facis nosa: això no es farà a la teva manera.
 
-MESS. Ja ho veig: amb aquesta paraula, em recordes que sóc esclau! No es pot dir més i més clar amb menys paraules. Però, tot i així, no puc estar-me de parlar. Ho sents, Menecme? Quan miro la bossa, per Hèrcules, anem ben pelats per al viatge. Si no tornes a casa, em sembla que quan no et quedi res, buscant el bessó, tot seran gemecs. Perquè aquesta gent és així: els epidamnis són uns vividors i uns bevedors de primera. A més, en aquesta ciutat hi viuen trampistes i llagoters a balquena. I pel que fa a les dones de mala vida, més falagueres que aquestes no n'hi ha enlloc del món. Per això a aquesta ciutat li van posar el nom d'Epidamne.
+MESS. Ja ho veig: amb aquesta paraula, em recordes que sóc esclau! No es pot dir més i més clar amb menys paraules. Però, tot i així, no puc estar-me de parlar. Ho sents, Menecme? Quan miro la bossa, per Hèrcules, anem ben pelats per al viatge. Si no tornes a casa, em sembla que quan no et quedi res, buscant el bessó, tot seran gemecs. Perquè aquesta gent és així: els epidamnis són uns vividors i uns bevedors de primera. A més, en aquesta ciutat hi viuen trampistes i llagoters a balquena. I pel que fa a les dones de mala vida, més falagueres que aquestes no n'hi ha enlloc del món. Per això a aquesta ciutat li van posar el nom d'Epidamne[^28].
 
 perquè quasi ningú no es queda aquí sense sortir-ne escaldat.
 
@@ -468,7 +468,7 @@ MEN. Respon-me, noi: a quant es venen aquí els garrins sans per al sacrifici?
 
 CIL. Amb diners.
 
-MEN. Doncs agafa un diner meu: fes-te purificar a compte meu. Perquè jo ho tinc ben clar, que ets boig de cap a peus. Mira que empipar-me a mi, que no et conec de res, siguis qui siguis!
+MEN. Doncs agafa un diner meu: fes-te purificar[^29] a compte meu. Perquè jo ho tinc ben clar, que ets boig de cap a peus. Mira que empipar-me a mi, que no et conec de res, siguis qui siguis!
 
 CIL. Sóc Cilindre! Que no et sona el meu nom?
 
@@ -632,7 +632,7 @@ ER. Au, si et plau, maca, prou de fer el beneit i vine amb mi per aquí.
 
 MEN. Busques un altre home, dona; a mi no.
 
-ER. Que no et conec, Menecm, fill de Mosc? Tu que dius que vas néixer a Siracusa, a Sicília, on va regnar el rei Agàtocles, després Fíntias i, en tercer lloc, Líparo. Ell, en morir, va deixar el regne a Hieró, que ara hi mana?
+ER. Que no et conec, Menecm, fill de Mosc? Tu que dius que vas néixer a Siracusa, a Sicília, on va regnar el rei Agàtocles, després Fíntias i, en tercer lloc, Líparo. Ell, en morir, va deixar el regne a Hieró, que ara hi mana?[^30]
 
 MEN. No menteixes pas, dona.
 
@@ -680,7 +680,7 @@ ACTE III
 
 ESCENA 1
 
-PENÍCUL. Fa més de trenta anys que sóc al món, i en tot aquest temps no he fet mai cap bestiesa més gran ni més greu que la d'avui, quan, pobre de mi, em vaig capbussar enmig de l'assemblea. I mentre jo m'hi estava badant, Menecme se'm va escapolir i se'n va anar a casa de l'amiga, em penso, sense voler-me endur amb ell. Que tots els déus enviïn a perdre qui va ser el primer a empescar-se […]
+PENÍCUL. Fa més de trenta anys que sóc al món, i en tot aquest temps no he fet mai cap bestiesa més gran ni més greu que la d'avui, quan, pobre de mi, em vaig capbussar enmig de l'assemblea[^31]. I mentre jo m'hi estava badant, Menecme se'm va escapolir i se'n va anar a casa de l'amiga, em penso, sense voler-me endur amb ell. Que tots els déus enviïn a perdre qui va ser el primer a empescar-se […]
 
 fer una assemblea, ell, que ocupa la gent que ja té prou feina.
 Per a això, no calia triar-hi gent sense feina,
@@ -694,7 +694,7 @@ que no tenen res a fer, que ni els conviden ni conviden ningú:
 Si fos així, avui jo no hauria perdut el dinar,
 que aquell em volia donar, tan cert com que sóc viu.
 Hi aniré: encara m'anima l'esperança de recollir-ne les engrunes.
-Però què veig? Menecme surt de casa amb la corona al cap.
+Però què veig? Menecme surt de casa amb la corona al cap[^32].
 S'ha acabat el festí! Per Pòl·lux, arribo ben a l'hora, ja ho veig.
 Miraré què fa, aquest home. Després m'hi acostaré i li parlaré.
 
@@ -761,7 +761,7 @@ ESCLAVA Menecme, Erotió diu que t'estima molt. Ja que hi vas, et demana que de 
 
 525
 
-que hi afegeixis una unça d'or més i que facis refer el fermall nou.
+que hi afegeixis una unça d'or més i que facis refer el fermall[^33] nou.
 
 MEN. Això i qualsevol altra cosa que vulgui que li arreglin: digues-li que me n'ocuparé, sigui el que sigui.
 
@@ -869,7 +869,7 @@ MENECME Quin costum més pesat i més enutjós, aquest que ens ha caigut a sobre
 
 I els millors són els qui més el practiquen:
 
-tots volen tenir molts clients.
+tots volen tenir molts clients[^34].
 
 Si són bons o dolents, no s'ho plantegen pas;
 
@@ -893,7 +893,7 @@ i estafadors,
 
 que s'han fet la fortuna amb l'usura o amb perjuris,
 
-que tenen la ment posada en… †
+que tenen la ment posada en… †[^35]
 
 584a
 
@@ -901,7 +901,7 @@ Quan els citen a ells, citen també els patrons.
 
 [perquè som nosaltres qui parlem en defensa del que ells han fet malament]
 
-L'afer es porta davant el poble, davant el pretor o davant l'edil.
+L'afer es porta davant el poble, davant el pretor[^36] o davant l'edil.
 
 Avui mateix, un client m'ha tingut amoïnat de mala manera, i no he fet el que volia…
 
@@ -1137,7 +1137,7 @@ MEN. Però què t'he fet, jo, perquè no pugui ni parlar-te?
 
 MAT. I encara m'ho preguntes? Mira que n'és, de cara dura, aquest home!
 
-MEN. Dona, saps per què els grecs deien que Hècuba era una gossa?
+MEN. Dona, saps per què els grecs deien que Hècuba era una gossa[^37]?
 
 MAT. Jo no, no ho sé.
 
@@ -1163,7 +1163,7 @@ MEN. Estàs bé del cap? Quines malifetes meves?
 
 MAT. Em fregues de casa el mantell i l'or per a la teva dona, i te'ls emportes d'amagat cap a la teva amiga! Ho dic prou clar?
 
-MEN. Per Hèrcules, dona, si ho saps, digue'm quin beuratge he de prendre per poder aguantar aquesta insolència teva! Qui deus pensar que sóc, no ho sé. Jo a tu ni et conec: et conec tant com Portàon!
+MEN. Per Hèrcules, dona, si ho saps, digue'm quin beuratge he de prendre per poder aguantar aquesta insolència teva! Qui deus pensar que sóc, no ho sé. Jo a tu ni et conec: et conec tant com Portàon[^38]!
 
 MAT. De mi te'n pots riure, però d'ell, pel Pòl·lux, no: del meu pare, que arriba ara mateix. Per què no et gires a mirar? I a ell, el coneixes?
 
@@ -1222,14 +1222,14 @@ SEN. Ara mateix ho sabré, que m'ho expliqui ell tal com ha anat. Vaig a trobar-
 
 Per què fas aquesta cara tan trista? I ella, per què t'ha deixat plantat tota enfadada?
 
-[810] MENECME. Vell, siguis qui siguis i et diguis com et diguis, prenc per testimoni el gran Júpiter i tots els déus...
+810 MENECME. Vell, siguis qui siguis i et diguis com et diguis, prenc per testimoni el gran Júpiter i tots els déus...
 VELL. Per què? Per quin motiu, de tots els motius possibles?
 MENECME. ... que jo no he fet cap mal a aquesta dona, que m'acusa d'haver-li pispat aquesta [...] de casa i d'haver-me-la endut. [...] ho havia jurat. Si mai he posat el peu a la casa on viu, que em converteixi en el més desgraciat dels desgraciats!
 
-[817] VELL. Estàs bé del cap? Com pots desitjar això, o negar haver posat mai el peu a la casa on vius? Ets boig de lligar!
+817 VELL. Estàs bé del cap? Com pots desitjar això, o negar haver posat mai el peu a la casa on vius? Ets boig de lligar!
 MENECME. Tu, vell, dius que visc en aquella casa?
 
-[820] VELL. I tu ho neges?
+820 VELL. I tu ho neges?
 MENECME. I tant que ho nego, per Hèrcules!
 VELL. Au, va, per Hèrcules, ~que et fots de mi~; a no ser que aquesta nit us hàgiu mudat. Vine cap aquí, filla. Tu què dius? Que us n'heu anat?
 MATRONA. I cap a on, i per què, si us plau?
@@ -1237,7 +1237,7 @@ VELL. Per Pòl·lux, no ho sé.
 MATRONA. Segur que es burla de tu, aquest. No ho veus?
 VELL. Ja n'hi ha prou, Menecme, de bromes. Anem al gra.
 
-[825] MENECME. Digues-me, si us plau, què tinc jo a veure amb tu? Qui ets i d'on véns?
+825 MENECME. Digues-me, si us plau, què tinc jo a veure amb tu? Qui ets i d'on véns?
 
 [...]
 
@@ -1251,7 +1251,7 @@ MATRONA. Com s'estira i badalla! I ara què fem, pare?
 
 VELL. Aparta't d'aquí, filla meva, tan lluny d'ell com puguis.
 
-MENECME. Euhoe, Bacus, Bromi! Em crides a caçar al bosc? Et sento, sí, però no puc moure'm d'aquí: a l'esquerra em vigila aquesta dona, una gossa rabiosa, i al darrere hi ha un boc ~ ~ que en tota la seva vida ha enfonsat més d'un ciutadà innocent amb testimonis falsos.
+MENECME. Euhoe, Bacus, Bromi[^39]! Em crides a caçar al bosc? Et sento, sí, però no puc moure'm d'aquí: a l'esquerra em vigila aquesta dona, una gossa rabiosa, i al darrere hi ha un boc ~ ~ que en tota la seva vida ha enfonsat més d'un ciutadà innocent amb testimonis falsos.
 
 VELL. Que et caigui a sobre el que et mereixes! MENECME. Mira, Apol·lo m'ho mana per boca de l'oracle: que li cremi els ulls amb torxes enceses!
 
@@ -1269,7 +1269,7 @@ MENECME. Faré el que m'ordenes, Apol·lo.
 VELL. Corre cap a casa, tan de pressa com puguis, que aquest no et rebenti el cap amb els seus crits.
 MATRONA. Hi corro. Si et plau, pare, vigila'l, que no se'n vagi enlloc. Pobra de mi! Que n'he de sentir, de coses així!
 
-MENECME. Això ha anat bé: ja me l'he tret de sobre. Ara aquest, el més brètol dels brètols, aquest Titó barbut i tremolós, que presumeix de ser fill de Cigne! Em manes que li esmicoli els membres, els ossos i les articulacions amb aquell bastó que duu.
+MENECME. Això ha anat bé: ja me l'he tret de sobre. Ara aquest, el més brètol dels brètols, aquest Titó[^40] barbut i tremolós, que presumeix de ser fill de Cigne! Em manes que li esmicoli els membres, els ossos i les articulacions amb aquell bastó que duu.
 VELL. Rebràs, ja ho veuràs, si em toques o t'acostes un pam més.
 MENECME. Faré el que m'ordenes. Agafaré una destral de dos talls i aquest vell el deixaré fet estelles, fins a l'os, entranyes incloses.
 VELL. Ara sí que me n'he de guardar, i de debò! Aquest em fa por: amb les amenaces que fa, un dia em farà alguna malifeta.
@@ -1325,7 +1325,7 @@ esperant el metge, fins que torni de la feina.
 
 Per fi arriba, el pesat, amb prou feines deslliurat dels seus malalts.
 
-Diu que ha embenat una cama trencada a Esculapi,     885
+Diu que ha embenat una cama trencada a Esculapi[^41],     885
 
 i un braç a Apol·lo. Ara em poso a pensar,
 
@@ -1336,7 +1336,7 @@ Mira, ja ve. Vinga, a pas de formiga!
 V.iv
 
 METGE: Què m'havies dit que tenia, aquest home? Explica'm, vell.
-És posseït pels esperits o tocat del bolet? Digues-m'ho.
+És posseït pels esperits o tocat del bolet[^42]? Digues-m'ho.
 No serà letargia o hidropesia, el que té?
 
 VELL: Per això et porto, perquè m'ho diguis a mi
@@ -1447,7 +1447,7 @@ MED. Saps què és el millor que pots fer?
 
 Allà el podré tractar al meu aire. VELL: Endavant, com vulguis.
 
-METGE: Ja et faré beure el·lèbor[^1] uns vint dies.
+METGE: Ja et faré beure el·lèbor[^43] uns vint dies.
 
 MENECME: I jo et penjaré i et clavaré agullons durant trenta dies!
 
@@ -1473,7 +1473,6 @@ Què faig, ara? Vull anar a casa: la dona no em deixa; i aquí no em deixa entra
 
 Me'n quedo aquí: a la nit, si més no, crec que em deixaran entrar a casa.
 
-[^1]: L'el·lèbor era una planta que els antics receptaven com a remei contra la follia.
 
 965
 V. Vi
@@ -1579,7 +1578,7 @@ MEN. No menteixo. Cap esclau meu no m'ha fet mai una cosa com la que m'has fet t
 
 MESS. Doncs, si dius que no sóc teu, deixa'm marxar lliure.
 
-MEN. Per mi, per Hèrcules, sigues lliure i vés on vulguis.
+MEN. Per mi, per Hèrcules, sigues lliure[^44] i vés on vulguis.
 
 MESS. Ho dius de debò?
 
@@ -1597,14 +1596,14 @@ MESS. Te la tornaré sencera, tal com me la vas donar. Espera'm aquí.
 
 MENECME
 Avui m'ha passat de tot, i tot ben estrany!
-Uns diuen que jo no sóc qui sóc, i em tanquen la porta al nas…  [1040]
+Uns diuen que jo no sóc qui sóc, i em tanquen la porta al nas…  1040
 
 [… Llacuna al text original…]  [1040a]
 
 I l'altre, el que fa un moment em reclamava diners, el que deia que era esclau meu, ⟨el meu salvador, ⟩ el que acabo d'alliberar jo mateix!
 Diu que em portarà la bossa amb els diners.
 Si me la porta, li diré que se'n vagi d'aquí, lliure, allà on vulgui,
-perquè no em vingui a reclamar els diners quan hagi recobrat el seny.  [1045]
+perquè no em vingui a reclamar els diners quan hagi recobrat el seny.  1045
 El sogre i el metge deien que jo havia perdut el seny. Què deu passar? Tot plegat és molt estrany.
 Per a mi, tot això és ni més ni menys que un somni.
 Bé, ara entraré a casa d'aquesta dona, per més enfadada que estigui amb mi,
@@ -1613,12 +1612,12 @@ a veure si la puc convèncer que em torni el mantell, per endur-me'l a casa.
 ACTE V, ESCENA VIII
 
 MENECME (SOSICLES)
-Que jo t'he trobat avui en algun lloc? I tens la barra de dir-ho, desvergonyit,  [1050]
+Que jo t'he trobat avui en algun lloc? I tens la barra de dir-ho, desvergonyit,  1050
 després de dir-te que vinguessis aquí?
 
 MESSENIÓ
 Però si fa un moment que t'he arrencat d'entre ells, quan quatre homes et duien en alt, aquí mateix, davant d'aquesta casa! Tu cridaves demanant auxili als déus i als homes, i jo he corregut cap a tu i, a cop de puny, t'he arrabassat d'entre ells, ho volguessin o no.
-I perquè t'he salvat, m'has alliberat.  [1055]
+I perquè t'he salvat, m'has alliberat.  1055
 I ara que et reclamo els diners i el bagatge, tu, tan de pressa com pots…
 
 t'has avançat a sortir-me al pas per negar el que has fet.
@@ -1742,9 +1741,9 @@ SOS. Ara que tot ha sortit com volíem, germà, tornem tots dos a la pàtria. ME
 
 MEN. Què? MESS. Que em deixeu fer el pregó. MEN. Te'l deixaré fer. MESS. Doncs, ja mateix, voleu que proclami l'encant? MEN. Sí, d'aquí a set dies.
 
-MESS. Encant a casa de Menecme, de bon matí, d'aquí a set dies! Es vendran esclaus, mobles, finques, cases, tot! Es vendrà tot el que tingui comprador, i al comptat! Es vendrà també la dona, si es presenta algú que la vulgui! I em sembla que, amb tot l'encant, amb prou feines en trauran cinc milions.
+MESS. Encant a casa de Menecme[^45], de bon matí, d'aquí a set dies! Es vendran esclaus, mobles, finques, cases, tot! Es vendrà tot el que tingui comprador, i al comptat! Es vendrà també la dona, si es presenta algú que la vulgui! I em sembla que, amb tot l'encant, amb prou feines en trauran cinc milions.
 
-I ara, espectadors, adéu-siau, i aplaudiu-nos de gust!
+I ara, espectadors, adéu-siau, i aplaudiu-nos de gust[^46]!
 
 ---
 
