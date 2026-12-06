@@ -1,0 +1,24 @@
+data: 2026-12-06
+puntuacio: 7.7/10
+supervisor: Hermes (validació automàtica del pipeline V2)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8/10
+  glossari: 7.5/10
+  format: 7.5/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Glossari generat a part (la fase del pipeline no va poder parsejar la resposta)
+  - Restituït el subtítol original «Rimance d'un joglar (segle XI)» a la capçalera
+  - Portada generada amb el símbol de metadata (petjada de peülla)
+
+millores_recomanades:
+  - Revisió humana del registre del joglar en els passatges de to més directe
+  - Comprovar la nota 1 (títol de la secció) i la numeració de notes a la «Trova Primera»
+
+observacions:
+  - Text complet: ratios per capítol 1,06-1,10, sense omissions (check_completesa)
+  - Validació estructural del pipeline al 94,3% (pot publicar)
+  - Traducció via Gondola per bloqueig de la subscripció Claude (403 d'organització)
