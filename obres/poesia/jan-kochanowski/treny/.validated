@@ -1,0 +1,46 @@
+data: 2026-12-06
+puntuacio: 7.2/10
+supervisor: Hermes (consolidació) — pre_supervisio --no-llm + check_completesa + revisió estructural i mostreig anti-al·lucinació (CLI de Claude desautenticat: OAuth amb accés de subscripció desactivat per l'organització)
+obra: obres/poesia/jan-kochanowski/treny
+
+dimensions:
+  fidelitat: 7.5/10
+  veu_autor: 7.5/10
+  fluidesa: 8.0/10
+  correccio_linguistica: 8.0/10
+  completesa: 9.0/10
+  format: 8.0/10
+
+verificacions_automatiques:
+  seccions_original: 21
+  seccions_traduccio: 21
+  coincidencia_encapcalaments: 1:1 i mateix ordre
+  notes: 43
+  marcadors_de_nota_usats: 43
+  notes_orfes: 0
+  marques_error: 0
+  ratio_paraules_traduccio_original: 1.28
+  pre_supervisio_no_llm: SUPERVISAR (128,2% de completitud, 0 errors reals, 0 errors de pagament, cap problema de qualitat)
+  check_completesa: sense omissions confirmades, cap capítol amb desviació sospitosa (ratis per secció 1,15–1,36)
+  glossari: 30 termes
+
+criteri:
+  - Llindar de consolidació: >= 7/10 global i cap defecte crític. Assolit (7,2), sense crítics.
+  - Contrast directe amb l'original polonès (Tren I, Tren XVII, Tren XIX final i epitafi): fidelitat sostinguda, sense addicions ni omissions; l'esquema de rima apariat de l'original es preserva en els passatges mostrejats.
+
+mostreig:
+  - Tren I: «Wszytki płacze, wszytki łzy Heraklitowe» → «Tots els plors, totes les llàgrimes d'Heràclit» (amb notes a Heràclit, Simònides i el drac del rossinyol).
+  - Tren XVII: «Pańska ręka mię dotknęła, / Wszytkę mi radość odjęła» → «La mà del Senyor m'ha tocat, / tota l'alegria m'ha llevat» (rima conservada).
+  - Tren XIX: «Tego sie, synu, trzymaj, a ludzkie przygody / Ludzkie noś» → «Atén-te a això, fill: l'humana desventura / porta-la humanament».
+  - Epitafi: «I TYŚ, HANNO, ZA SIOSTRĄ PRĘDKO POSPIESZYŁA» → «I TU, HANNA, CUITARES DARRERE LA GERMANA» (versals mantinguts).
+
+pendents_menors:
+  - La rima apariada es resol sovint amb ampliació de vers (128% de longitud); en una revisió fina caldria comprovar l'isosil·labisme de tots els apariats.
+  - metadata.yml marca requereix_revisio_humana: true; es conserva el senyal.
+  - Portada pendent (generar_portades.py no executat: el pipeline no la genera).
+
+observacions:
+  - Obra completa (21/21 seccions, del motiu i la dedicatòria a l'epitafi), sense JSON residual ni bloc [ERROR].
+  - Metre silàbic polonès (13a) reproduït en versos apariats catalans; to elegíac sense concessions.
+  - Notes crítiques 1:1 amb els marcadors del cos i glossari de 30 termes (treny, fraszki, Orszula, estoïcisme…).
+  - Cobertura: ràtio per secció homogènia, sense cap tall ni passatge perdut.
