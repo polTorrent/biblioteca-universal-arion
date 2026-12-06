@@ -1,0 +1,25 @@
+data: 2026-12-06
+puntuacio: 7.2/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + mostreig anti-al·lucinació)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 7.5/10
+  glossari: 8/10
+  format: 6.5/10
+  metadata: 8/10
+
+correccions_aplicades:
+  - Cap correcció de text: l'obra ja venia revisada pel pipeline (6/6 chunks, mitjana 7.17)
+
+millores_recomanades:
+  - traduccio.md: les notes van enllaçades amb [N] i no amb [^N]; el build les resol, però el format V2 (terme[T]) és el recomanat
+  - El títol apareix dues vegades (capçalera pròpia i títol de l'obra); unificar quan es refaci el format
+
+observacions:
+  - Poema en xinès clàssic (chữ Hán) amb transliteració Hán-Việt a l'original; no és una versió Nôm
+  - Complet: acaba on acaba l'original; 58/58 notes enllaçades i presents a notes.md, 56 termes de glossari
+  - Ratio traducció/original 1,28 (inflació normal del català respecte del xinès), check_completesa net
+  - Mostreig anti-al·lucinació en tres passatges (notes 1 i 2, versos 錦字題詩 / 金錢問卜 / 幾度黃昏): fidelitat alta, cap afegitó inventat
+  - Veu poètica catalana sostinguda, amb repeticions rituals («espetega, espetega») ben resoltes
+  - Cap caràcter xinès residual ni marca [ERROR]

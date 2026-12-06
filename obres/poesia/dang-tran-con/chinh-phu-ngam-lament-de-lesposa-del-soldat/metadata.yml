@@ -42,9 +42,9 @@ estadistiques:
   notes: 58
   termes_glossari: 56
 revisio:
-  estat: "revisat"
-  qualitat: 7.17
-  data_revisio: "2026-11-13"
+  estat: "validat"
+  qualitat: 7.2
+  data_revisio: "2026-12-06"
   model: "claude-opus-4-7 (subscripció, cost €0)"
   notes_supervisio: "Pipeline V2: 6/6 chunks, qualitat per chunk 8.0/7.0x5, mitjana 7.17. Fidelitat verificada per mostreig contra l'original Hán; 58 notes i 56 termes de glossari; cap marca [ERROR] ni caràcter xinès residual."
 llicencia:
