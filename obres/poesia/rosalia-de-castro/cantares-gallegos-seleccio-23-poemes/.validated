@@ -1,0 +1,22 @@
+data: 2026-12-06
+puntuacio: 7.5/10
+supervisor: Hermes (pre_supervisio --no-llm + check_completesa + mostreig anti-al·lucinació)
+
+dimensions:
+  catala: 7.5/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7.5/10
+  metadata: 9/10
+
+verificacions:
+  - pre_supervisio --no-llm: original íntegre (9.430 paraules), traducció 106,5 %, 0 errors reals
+  - check_completesa: 23/23 composicions, mediana de ràtio 1,07, cap desviació sospitosa
+  - notes: 44/44 referències enllacades, numeració coincident amb notes.md
+  - glossari: 39 termes; metadata completa amb font, nota d'edició i descripció
+  - mostreig anti-al·lucinació (poemes 1, 13 i 20): fidelitat alta, sense addicions ni omissions
+
+observacions:
+  - Traducció fidel i de to popular adequat, amb el diminutiu afectiu gallec ben resolt
+  - Composicions 15 i 16 revisades a part el 2026-11-25 (7.0 → 8.1 i 7.2)
+  - Punt feble conegut: mètrica irregular en algunes coples (llicència assumida en poesia popular)

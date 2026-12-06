@@ -32,7 +32,7 @@ estadistiques:
 revisio:
   estat: complet
   qualitat: 7.5
-  data_revisio: '2026-11-25'
+  data_revisio: '2026-12-06'
   pagerank: null
   nota: >
     Revisió 2026-11-25: glossari erudit de 39 termes (diminutius afectius, lèxic
@@ -41,3 +41,5 @@ revisio:
     dimensional: 15 = 8.1/10 (aprovada), 16 = 7.2/10 (fidelitat 8.0, encara fluixa
     de mètrica). Mitjana de l'obra 7.5/10. Cap text ni nota perduts (23/23
     composicions, 44/44 notes, ràtio 106 %).
+    Validació 2026-12-06: pre_supervisio --no-llm sense errors, check_completesa
+    23/23 i mostreig anti-al·lucinació (poemes 1, 13, 20) correcte → .validated.
