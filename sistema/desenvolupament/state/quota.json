@@ -1,9 +1,9 @@
 {
   "status": "LIMIT",
-  "reason": "You've hit your weekly limit · resets Nov 25, 7am (Europe/Madrid)",
-  "reset": "resets Nov 25, 7am (Europe/Madrid)",
+  "reason": "You've hit your weekly limit · resets 7am (Europe/Madrid)",
+  "reset": "resets 7am (Europe/Madrid)",
   "rc": 1,
-  "ts": "2026-11-21T08:00:31Z",
+  "ts": "2026-12-01T08:00:32Z",
   "cost": 0,
   "model": "haiku"
 }

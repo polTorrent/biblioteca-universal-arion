@@ -37,9 +37,14 @@ echo ""
 # Iniciar dashboard
 start_in_tmux "hermes-dashboard" "hermes dashboard --host 0.0.0.0 --port 9119 --no-open --insecure --tui"
 
-# Iniciar gateway — només si no hi ha cap procés corrent
-if pgrep -f "[h]ermes gateway" > /dev/null; then
-    echo "✓ hermes-gateway ja està corrent (pid $(pgrep -f '[h]ermes gateway' | head -1))"
+# Iniciar gateway — només si no hi ha cap procés corrent. El pid es llegeix del
+# fitxer de bloqueig: `pgrep -f "hermes gateway"` no casa amb l'argv real
+# (`hermes_cli/main.py gateway run`) i donava un «✗ Error» fals a cada shell. 1-12-2026.
+_gw_pid() { grep -o '"pid": *[0-9]*' /home/jo/.hermes/gateway.lock 2>/dev/null | grep -o '[0-9]*'; }
+_gw_corrent() { local p; p=$(_gw_pid); [ -n "$p" ] && kill -0 "$p" 2>/dev/null; }
+
+if _gw_corrent; then
+    echo "✓ hermes-gateway ja està corrent (pid $(_gw_pid))"
 else
     start_in_tmux "hermes-gateway" "hermes gateway run"
 fi
@@ -51,8 +56,8 @@ echo "Dashboard:"
 tmux capture-pane -t hermes-dashboard -p 2>/dev/null | tail -5 || echo "  (output no disponible)"
 echo ""
 echo "Gateway:"
-if pgrep -f "[h]ermes gateway" > /dev/null; then
-    echo "  corrent (pid $(pgrep -f '[h]ermes gateway' | head -1))"
+if _gw_corrent; then
+    echo "  corrent (pid $(_gw_pid))"
 else
     tmux capture-pane -t hermes-gateway -p 2>/dev/null | tail -5 || echo "  (no hi ha cap gateway corrent)"
 fi
