@@ -1,0 +1,25 @@
+obra:
+  titol: Vida de Carlemany
+  titol_original: Vita Karoli Magni
+  autor: Einhard
+  autor_original: Einhardus
+  traductor: Biblioteca Arion
+  any_original: c. 830
+  any_traduccio: 2026
+  llengua_original: llatí
+  categoria: assaig
+  genere: assaig
+  font_original: https://www.thelatinlibrary.com/ein.html
+  descripcio: Biografia de Carlemany escrita pel seu cortesà Einhard, model medieval
+    del retrat del príncep, amb la seva política, les conquestes, la vida privada i la mort.
+  seccions: 33
+  simbol_portada: an imperial crown on a stone pedestal
+estadistiques:
+  paraules_original: 7962
+  paraules_traduccio: 11429
+  notes: 39
+  termes_glossari: 15
+revisio:
+  estat: revisat
+  qualitat: 7.83
+  data_revisio: '2026-12-07'

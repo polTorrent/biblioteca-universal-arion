@@ -1,0 +1,73 @@
+{
+  "sessio_id": "einhard-vida-de-carlemany-2026-12-07",
+  "obra": {
+    "autor": "Einhard",
+    "titol": "Vida de Carlemany",
+    "llengua": "llatí"
+  },
+  "timestamps": {
+    "inici": "2026-12-07T04:04:33.393958",
+    "ultima_activitat": "2026-12-07T05:12:57.175638"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 17,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17",
+      "chunk_3",
+      "chunk_7"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "06ade628e4bf",
+      "3d6584fac830",
+      "806bf6484e16",
+      "aff5be3c6a4e",
+      "0d4490eea63c",
+      "e132fb27a286",
+      "d0ea1fca8762",
+      "016f091a1967",
+      "47c26e2423ab",
+      "a7680d3ab7a5",
+      "2f4d9ff6279d",
+      "1ee97d4d98e7",
+      "ee3f6d581b37",
+      "9e3341012e72",
+      "77ced6f0f11f",
+      "dbd34c641e51",
+      "543bd75a515a"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.83,
+    "temps_total_min": 7.09
+  },
+  "errors": [
+    "[04:35:08] No es publica res — chunks amb omissions de contingut: chunk_3, chunk_7",
+    "[04:45:40] No es publica res — chunks amb omissions de contingut: chunk_3"
+  ],
+  "warnings": []
+}

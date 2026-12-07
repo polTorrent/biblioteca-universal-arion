@@ -1,0 +1,35 @@
+Validador: Hermes — millora contínua (creació d'obres, backend Gondola)
+Data: 2026-12-07
+Puntuació: 7.83/10 (mitjana dimensional dels chunks; avaluador AvaluadorSimple, claude-sonnet-5-5) · ValidadorFinal: 94,1% (0 crítics)
+Supervisor: traduir_pipeline.py V2 (Gondola, claude-sonnet-5-5, ~0,9 $) + ValidadorFinal + revisió manual del chunk 3
+Log: /tmp/run-einhard5.log
+
+dimensions:
+  fidelitat: 8.0/10
+  veu_autor: 8.0/10
+  fluidesa: 7.5/10
+  global: 7.83/10
+
+Notes: |
+  Obra nova: «Vida de Carlemany» d'Einhard (llatí → català).
+  - Original íntegre de la Latin Library (7.962 paraules, 33 capítols, pròleg
+    de Valafrid i pròleg d'Einhard), capítols amb la numeració de la font.
+  - Traducció: 11.429 paraules, 0 marques [ERROR:], cap text llatí pendent,
+    cap bloc de metadades del refinador. 39 notes crítiques, 15 termes de
+    glossari, introducció de 383 paraules, portada generada (DIEM).
+  - La subscripció Claude està desactivada per l'organització
+    (oauth_not_allowed_for_organization), així que la traducció s'ha fet pel
+    backend alternatiu Gondola, segons references/backend-alternatiu-subscripcio.md.
+  - Incidència: el chunker parteix a mitja frase i el traductor va ometre la
+    frase inicial del chunk 3 dues vegades (reparada a mà, contrastada amb
+    «Neque regi aliud relinquebatur…»); el chunk 7, igualment oms a la primera
+    passada, es va retraduir sol. Després s'ha re-executat l'anotació per
+    recuperar els marcadors [^N] que una represa havia perdut.
+  - ValidadorFinal: 32/34 comprovacions, 0 crítics. Avisos: nombre de
+    paràgrafs (l'original és en blocs de capítol) i glossari amb termes llatins
+    que no apareixen literalment a la traducció, perquè es tradueixen.
+
+Pendent de revisió humana: cap de bloquejant. Millorables: tensar la
+terminologia institucional al glossari (maiores domus, comes palatii) amb la
+forma catalana ja fixada a la traducció, i revisar la fluïdesa del capítol 3
+després de la reparació manual.

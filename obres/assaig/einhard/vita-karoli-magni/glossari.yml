@@ -1,0 +1,120 @@
+termes:
+  - original: "maiores domus"
+    transliteracio: "maiores domus"
+    traduccio: "majordoms de palau"
+    definicio: >-
+      Títol dels prefectes del palau merovingi, màxims detentors del poder reial
+      en nom d'uns reis reduïts a la inacció; equival a «major de palau».
+    context: "opes et potentia regni penes palatii praefectos, qui maiores domus dicebantur, tenebantur"
+
+  - original: "praefectus aulae"
+    transliteracio: "praefectus aulae"
+    traduccio: "majordom de palau"
+    definicio: >-
+      Càrrec de govern del palau reial; administrava el regne i assignava al rei
+      una paga precària, signe del seu poder efectiu damunt del monarca.
+    context: "quod ei praefectus aulae prout videbatur exhibebat"
+
+  - original: "aula / palatium"
+    transliteracio: "aula"
+    traduccio: "palau; cort"
+    definicio: >-
+      La residència reial i, per extensió, el cercle de cortesans on es dirimia
+      la vida política i s'educaven els servidors del príncep.
+    context: "in aula Karoli, amatoris sapientiae, tantum gloriae incrementi meruit"
+
+  - original: "comes"
+    transliteracio: "comes"
+    traduccio: "comte"
+    definicio: >-
+      Dignitat franca: cap d'un districte (comitatus) amb funcions militars i
+      judicials, delegat del rei; Carlemany els confià les províncies conquerides.
+    context: "Anshelmus comes palatii"
+
+  - original: "comes palatii"
+    transliteracio: "comes palatii"
+    traduccio: "comte del palau"
+    definicio: >-
+      Alt càrrec de la cort, encarregat de la disciplina i de la justícia dins el
+      palau i de sotmetre al rei les causes que hi requereixen la seva sentència.
+    context: "si comes palatii litem aliquam esse diceret, quae sine eius iussu definiri non posset"
+
+  - original: "dux"
+    transliteracio: "dux"
+    traduccio: "duc"
+    definicio: >-
+      Cap militar d'un poble o d'una marca fronterera; el seu comandament és
+      típicament gentilici i més autònom que el del comte.
+    context: "dux gentis Aragisus"
+
+  - original: "sacramentum (fidelitatis)"
+    transliteracio: "sacramentum"
+    traduccio: "jurament (de fidelitat)"
+    definicio: >-
+      Jurament prestat pels sotmesos al rei per garantir l'obediència i la
+      fidelitat; la seva ruptura justificava la repressió.
+    context: "legatisque ob sacramenta fidelitatis a Beneventanis exigenda atque suscipienda"
+
+  - original: "primores / optimates"
+    transliteracio: "primores"
+    traduccio: "prohoms; principals"
+    definicio: >-
+      L'aristocràcia del regne: els magnats que formaven el seu entorn polític i
+      que podien fer o desfer una conjura contra el sobirà.
+    context: "quosdam e primoribus Francorum, qui eum vana regni promissione inlexerant"
+
+  - original: "imperator"
+    transliteracio: "imperator"
+    traduccio: "emperador"
+    definicio: >-
+      Títol romà de sobirania suprema; Carlemany el rebé el 800, i el text en fa
+      el centre de la seva legitimitat i de la suspicàcia bizantina.
+    context: "propter susceptum a se imperatoris nomen"
+
+  - original: "patricius Romanorum"
+    transliteracio: "patricius Romanorum"
+    traduccio: "patrici dels romans"
+    definicio: >-
+      Títol atorgat pel papat al sobirà franc com a protector de Roma: dignitat
+      d'origen romà tardà reassignada per la cancelleria pontifícia.
+    context: "Karolus gratia dei rex Francorum et Langobardorum ac patricius Romanorum"
+
+  - original: "res publica"
+    transliteracio: "res publica"
+    traduccio: "estat; cosa pública"
+    definicio: >-
+      L'organització política del regne i el seu interès comú, expressió manllevada
+      del llatí clàssic i del vocabulari eclesiàstic.
+    context: "diversis et multis perturbationibus Francorum res publica fluctuaret"
+
+  - original: "pagus"
+    transliteracio: "pagus"
+    traduccio: "comarca; gau"
+    definicio: >-
+      Circumscripció territorial de base ètnica a la Francònia, designada amb el
+      mot germànic «gau», que servia per a la identificació d'origen.
+    context: "in orientali Francia in pago qui dicitur Moingewi"
+
+  - original: "regnum"
+    transliteracio: "regnum"
+    traduccio: "regne"
+    definicio: >-
+      El conjunt de territoris sotmesos al rei i el seu poder; en l'obra, objecte
+      de partició entre hereus, de conquesta i d'ampliació.
+    context: "totum regni corpus ex aequo partirentur"
+
+  - original: "fidelis orator"
+    transliteracio: "fidelis orator"
+    traduccio: "fidel pregador"
+    definicio: >-
+      Fórmula eclesiàstica per al qui prega per un altre; aquí designa la comunitat
+      monàstica de Fulda com a intercessora del rei.
+    context: "fidelibus oratoribus nostris"
+
+  - original: "homuncio"
+    transliteracio: "homuncio"
+    traduccio: "homenet"
+    definicio: >-
+      Diminutiu afectiu i irònic d'«homo», aplicat a Einhard mateix per subratllar
+      la seva escassa presència física davant la seva vàlua intel·lectual.
+    context: "Predictus itaque homuncio — nam statura despicabilis videbatur —"

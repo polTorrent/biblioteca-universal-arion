@@ -1,0 +1,280 @@
+{
+  "traduccions": {
+    "palatinus": {
+      "original": "palatinus",
+      "traduccio": "palatí",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "palatium / palacium / aula": {
+      "original": "palatium / palacium / aula",
+      "traduccio": "palau; cort",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperator": {
+      "original": "imperator",
+      "traduccio": "emperador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rex francorum et langobardorum": {
+      "original": "rex Francorum et Langobardorum",
+      "traduccio": "rei dels francs i dels llombards",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "patricius romanorum": {
+      "original": "patricius Romanorum",
+      "traduccio": "patrici dels romans",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "res publica": {
+      "original": "res publica",
+      "traduccio": "estat; cosa pública",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "regnum": {
+      "original": "regnum",
+      "traduccio": "regne",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pagus": {
+      "original": "pagus",
+      "traduccio": "comarca; gau",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "francia orientalis": {
+      "original": "Francia orientalis",
+      "traduccio": "Francònia oriental",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "familiaritas": {
+      "original": "familiaritas",
+      "traduccio": "familiaritat; confiança íntima",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "maiestas regia": {
+      "original": "maiestas regia",
+      "traduccio": "majestat reial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "minister": {
+      "original": "minister",
+      "traduccio": "servidor; ministre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sapientia": {
+      "original": "sapientia",
+      "traduccio": "saviesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "scientia": {
+      "original": "scientia",
+      "traduccio": "coneixement; ciència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "philosophari": {
+      "original": "philosophari",
+      "traduccio": "filosofar; dedicar-se a l'estudi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "prudentia": {
+      "original": "prudentia",
+      "traduccio": "prudència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "probitas": {
+      "original": "probitas",
+      "traduccio": "probitat; rectitud",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "honestas morum": {
+      "original": "honestas morum",
+      "traduccio": "honestedat de costums; rectitud moral",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "subtilitas": {
+      "original": "subtilitas",
+      "traduccio": "subtilesa; agudesa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "veritas": {
+      "original": "veritas",
+      "traduccio": "veritat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "oculata fides": {
+      "original": "oculata fides",
+      "traduccio": "testimoni ocular",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "deus / omnipotens deus": {
+      "original": "Deus / omnipotens Deus",
+      "traduccio": "Déu / Déu totpoderós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "gratia dei": {
+      "original": "gratia dei",
+      "traduccio": "per la gràcia de Déu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "divinitus provisa libratio": {
+      "original": "divinitus provisa libratio",
+      "traduccio": "equilibri provist per la providència divina",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "abbas": {
+      "original": "abbas",
+      "traduccio": "abat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cenobium / monasterium": {
+      "original": "cenobium / monasterium",
+      "traduccio": "cenobi; monestir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "congregatio": {
+      "original": "congregatio",
+      "traduccio": "comunitat; congregació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "orator (fidelis orator)": {
+      "original": "orator (fidelis orator)",
+      "traduccio": "orador (de pregària); fidel intercessor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "martyr": {
+      "original": "martyr",
+      "traduccio": "màrtir",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "pedagogium": {
+      "original": "pedagogium",
+      "traduccio": "tutela; escola; educació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "nutritura / nutritor": {
+      "original": "nutritura / nutritor",
+      "traduccio": "criança, educació / protector, mestre",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "homuncio": {
+      "original": "homuncio",
+      "traduccio": "homenet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "otium": {
+      "original": "otium",
+      "traduccio": "oci (erudit)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "monumenta": {
+      "original": "monumenta",
+      "traduccio": "monuments; obres escrites",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "res gestae": {
+      "original": "res gestae",
+      "traduccio": "gestes; fets",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vita et conversatio": {
+      "original": "vita et conversatio",
+      "traduccio": "vida i manera de viure",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Einhard (Einhardus, Eginhardus, Einhartus; en alemany Eginhard) (c. 770 - 14 de març de 840), Vall del Main, a la Francònia oriental (Francia orientalis), probablement la regió de Seligenstadt; educat a l'abadia de Fulda. Einhard va néixer d'una família de condició modesta o mitjana i fou educat al monestir de Fulda, d'on va passar a la cort de Carlemany cap al 791-796, on va destacar com a erudit i artífex (supervisor d'obres públiques). Sota Lluís el Piadós va ser conseller i amic de la família imperial; cap al 830 es va retirar de la vida cortesana i va fundar els monestirs de Seligenstadt i Michelstadt, on va viure fins a la mort amb la seva esposa Imma (Emma) fins al 836 aproximadament.",
+    "context_historic": "Imperi carolingi, cap al final del s. VIII i la primera meitat del s. IX. Època del 'Renaixement carolingi': impuls a l'educació, la correcció dels textos i la recuperació de la cultura clàssica llatina i patrística. Coronació imperial de Carlemany a Roma el Nadal de l'any 800. Després de la mort de Carlemany (814), el regnat de Lluís el Piadós va viure les tensions successòries i les guerres civils entre els seus fills, que desembocarien en la partició de Verdun (843).",
+    "context_obra": "Vita Karoli Magni (també Vita Caroli Magni; en alguns manuscrits Vita et gesta Caroli Magni imperatoris) (Datació debatuda: tradicionalment c. 817-830; alguns estudiosos la situen cap al 828-836. Una datació més antiga (cap al 821-829) també ha estat defensada. Incert.) - Biografia històrica (vita) de tradició clàssica, modelada sobre Suetoni; no és una hagiografia.. Escrita després de la mort de Carlemany (814), probablement a petició o amb el desig de preservar la memòria de l'emperador, a qui Einhard devia la seva educació i carrera (cf. el prefaci: 'nutrimentum'). Segons el prefaci, es dedica a la memòria de Carlemany i fou escrita per tal que la seva vida no quedés sense testimoni. Podria dirigir-se als cercles de la cort de Lluís el Piadós, i potser a la reflexió sobre el model de governant. El text que figura a The Latin Library inclou un prefaci atribuït a Walafrid Strabo (Walafridi Prologus), afegit posteriorment (c. 840s), a més del prefaci propi d'Einhard.",
+    "influencies": [
+      "Suetoni (De vita Caesarum, especialment la Vida d'August, model estructural i d'expressions)",
+      "Cicerone (Tusculanae disputationes i altres obres, font de mots i frases)",
+      "Annals reials francs (Annales regni Francorum), font principal pels fets històrics",
+      "Virgili i altres autors clàssics llatins",
+      "Tradició hagiogràfica i cultura de l'escola palatina d'Alcuí",
+      "Sant Agustí (De civitate Dei, que segons la tradició Carlemany apreciava)"
+    ],
+    "temes_principals": [
+      "Les guerres i les conquestes de Carlemany (Saxons, llombards, àvars, Hispània, bretons, danesos)",
+      "La personalitat, l'aparença física, els costums i la vida privada de l'emperador",
+      "L'administració, la legislació i el govern de l'imperi",
+      "El cultiu de les lletres, les arts i la religió (esforços educatius, devoció, construcció de la capella d'Aquisgrà)",
+      "La memòria i la llegitimitat dinàstica (de merovingis a carolingis; la coronació imperial el 800)",
+      "Les relacions diplomàtiques amb Bizanci i el califat abbàssida (Harun al-Rashid)"
+    ]
+  },
+  "notes_pendents": []
+}
