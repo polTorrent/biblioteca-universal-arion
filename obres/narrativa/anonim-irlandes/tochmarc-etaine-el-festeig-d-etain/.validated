@@ -1,0 +1,28 @@
+Validador: Hermes — millora contínua (validació d'obra acabada, revisió manual)
+Data: 2026-12-07
+Puntuació: 7.4/10 (avaluació dimensional del pipeline, claude-opus-5-5) · pre_supervisio estàtic: 121,7% de completesa, «només supervisió»
+Supervisor: revisió manual del text bilateral (inici, seccions II, II bis i III, finals d'obra) + comprovació d'estructura, notes i glossari
+Log: /tmp/run-einhard5.log (pipeline); pre_supervisio --no-llm sobre aquesta obra
+
+dimensions:
+  fidelitat: 7.5/10 (mostreig: §I ¶1–15, §II ¶1–9, §II bis ¶1–9, §III inici i final)
+  veu_autor: 7.5/10 (prosa sàgica i poema final mantinguts amb el to de la font)
+  completesa: 8.0/10
+  global: 7.4/10
+
+Notes: |
+  Obra del cicle mitològic irlandès (irlandès mitjà, s. IX–XI), original íntegre
+  del CELT (UCC, text G300012, ed. Bergin-Best, Ériu 12, 1938) amb les tres
+  redaccions i la segona còpia del Llibre Groc de Lecan.
+  - Estructura: 4 seccions (I, II, II bis, III) idèntiques a l'original;
+    213 línies d'original contra 336 de traducció (les línies de la traducció
+    són molt més curtes).
+  - Traducció: 9.496 paraules, 0 marques [ERROR:], cap text irlandès pendent,
+    finals de secció i acròstics conservats.
+  - Notes: 51 notes crítiques, 51/51 enllaçades des del cos, cap òrfena ni
+    referència sense nota; glossari de 56 termes; les llacunes de l'original
+    (p. ex. §II bis ¶6, §I ¶18) es declaren explícitament amb [llacuna].
+  - Punt feble menor: els acròstics de tancament de secció es tradueixen
+    abreujats («F.I.N.I.D.» → «FI.»), i el poema dels quatre treballs de §III
+    reordena lleugerament els versos per metre, sense perdre cap dels quatre
+    elements. No bloquegen.

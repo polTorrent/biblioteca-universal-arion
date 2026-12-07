@@ -21,8 +21,8 @@ estadistiques:
   notes: 51
   termes_glossari: 56
 revisio:
-  estat: "revisat"
+  estat: "validat"
   qualitat: 7.4
-  data_revisio: "2026-11-18"
+  data_revisio: "2026-12-07"
   model: "claude-opus-5-5"
   pendent: "cap"
