@@ -26,7 +26,8 @@ estadistiques:
   notes: 17
   termes_glossari: 14
 revisio:
-  estat: complet
+  estat: revisat
   qualitat: 7.6
   data_revisio: "2026-12-07"
-  revisor: "pipeline V2 (avaluació dimensional)"
+  revisor: "pipeline V2 (avaluació dimensional) + supervisió estàtica Hermes"
+  pendent: ""

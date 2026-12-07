@@ -1,0 +1,26 @@
+data: 2026-12-07
+puntuacio: 7.6/10
+supervisor: pipeline V2 (avaluació dimensional) + supervisió estàtica Hermes
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8/10
+  format: 7/10
+  metadata: 8/10
+
+verificacions:
+  - "check_completesa: cap omissió ni truncament (ratio 1.008)"
+  - "pre_supervisio --no-llm: original complet, traducció 100,8%, 0 errors reals"
+  - "Notes: 17 notes, totes referenciades al text (1-17)"
+  - "Els '…' del text corresponen a abreviatures vulgars presents a l'original"
+
+millores_recomanades:
+  - "Unificar el guió de diàleg amb el criteri de la casa (emprar «—» i cometes angulars de manera consistent)"
+  - "Notes 1-17: revisar si cal ampliar-ne alguna amb referència bibliogràfica"
+
+observacions:
+  - "Prosa catalana viva i ajustada al to satíric i oral de l'original rioplatenc"
+  - "Fidelitat alta: contrast de passatges contra l'original de Wikisource sense desviacions"
+  - "Glossari de 14 termes (cultura gauxtesca i federal) ben definit"
+  - "Metadata completa amb context històric i font"
