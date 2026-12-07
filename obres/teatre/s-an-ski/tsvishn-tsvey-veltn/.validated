@@ -1,0 +1,24 @@
+data: 2026-12-07
+puntuacio: 8.1/10
+supervisor: Hermes (validació automàtica; avaluadors del pipeline 8,1/10)
+
+dimensions:
+  catala: 8/10
+  fidelitat: 8.5/10
+  glossari: 8.5/10
+  format: 7.5/10
+  metadata: 9/10
+
+comprovacions:
+  - check_completesa: sense omissions confirmades (ratio 1,052)
+  - pre_supervisio --no-llm: SUPERVISAR, 0 errors reals
+  - Mostreig manual original/traducció: fidel, veu dramàtica mantinguda
+
+millores_recomanades:
+  - Falta portada.png (Venice/DIEM va respondre 402 límit de la clau; pendent de generar)
+  - Revisar ús de '...' com a placeholder en rèpliques (probablement legítim en teatre)
+
+observacions:
+  - Tragèdia central del teatre yiddish, 4 actes, 50 notes crítiques i glossari de 125 termes
+  - Registre oral i coral adequat a l'obra; blocs llargs són acotacions, no error de chunking
+  - Text complet respecte de l'original de Wikisource (yi)
