@@ -1,0 +1,45 @@
+obra:
+  titol: "La font de la flor de préssec"
+  titol_original: 桃花源記并詩
+  titol_romanitzat: Táohuā yuán jì bìng shī
+  autor: Tao Yuanming (陶淵明)
+  autor_original: 陶淵明（陶潛）
+  traductor: Biblioteca Universal Arion (IA + revisió humana)
+  any_original: 421
+  any_traduccio: 2026
+  llengua_original: xinès clàssic
+  categoria: oriental
+  genere: prosa clàssica xinesa
+  font_original: https://zh.wikisource.org/wiki/桃花源記
+  simbol_portada: "a blossoming peach branch over a mountain stream, ink wash"
+  descripcio: >
+    Peça breu en prosa del poeta i eremita Tao Yuanming (365-427), dels volts
+    del 421. Un pescador de Wuling, seguint el curs d'un rierol, travessa un
+    bosc de presseguers florits i troba una bretxa a la muntanya; a dins hi ha
+    un poble feliç que, fugint de les guerres dels Qin, viu al marge del món i
+    de la història («no saben que hi ha hagut una dinastia Han, i encara menys
+    els Wei i els Jin»). La narració, fundadora de l'utopia xinesa, va seguida
+    d'un poema de setze versos que glosa la mateixa comunitat perfecta. Text
+    de domini públic, pres de l'edició crítica del 箋註陶淵明集.
+  temes:
+    - utopia
+    - eremitisme
+    - fugida del món
+    - taoisme
+    - edat daurada perduda
+tradicio_textual:
+  versions_principals:
+    - llengua: xinès clàssic
+      tipus: 箋註陶淵明集 (edició de Sibu Congkan)
+      url: https://zh.wikisource.org/wiki/桃花源記
+seccions: 2
+estadistiques:
+  paraules_original: 481  # caràcters xinesos del text
+  paraules_traduccio: 814
+  notes: 14
+  termes_glossari: 14
+revisio:
+  estat: complet
+  qualitat: 8.0
+  data_revisio: "2026-12-07"
+  nota: "Traducció completa (1/1 chunks, qualitat 8,0/10, cap tall). Glossarista del pipeline va fallar en el parseig del JSON: glossari escrit a mà a partir de les equivalències registrades. Validador: 7 errors crítics inicials per glossari/introducció/portada absents, resolts."

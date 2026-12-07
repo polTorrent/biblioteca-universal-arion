@@ -1,0 +1,38 @@
+{
+  "sessio_id": "tao-yuanming-(陶淵明)-la-font-de-la-flor-d-2026-12-07",
+  "obra": {
+    "autor": "Tao Yuanming (陶淵明)",
+    "titol": "La font de la flor de préssec",
+    "llengua": "xinès clàssic"
+  },
+  "timestamps": {
+    "inici": "2026-12-07T02:03:47.504942",
+    "ultima_activitat": "2026-12-07T02:12:28.121616"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "anotacio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 1,
+    "completats": [
+      "chunk_1"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "23fbc931372a"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 8.0,
+    "temps_total_min": 8.68
+  },
+  "errors": [],
+  "warnings": []
+}

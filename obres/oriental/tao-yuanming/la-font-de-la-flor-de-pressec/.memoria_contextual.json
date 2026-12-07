@@ -1,0 +1,295 @@
+{
+  "traduccions": {
+    "太元": {
+      "original": "太元",
+      "traduccio": "era Taiyuan",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "郡": {
+      "original": "郡",
+      "traduccio": "comandància",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "太守": {
+      "original": "太守",
+      "traduccio": "governador (de la comandància)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "王稅": {
+      "original": "王稅",
+      "traduccio": "impost reial",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "世": {
+      "original": "世",
+      "traduccio": "època; generació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "紀曆": {
+      "original": "紀曆",
+      "traduccio": "calendari; registres cronològics",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "絶境": {
+      "original": "絶境",
+      "traduccio": "indret aïllat; paratge apartat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "隱逸": {
+      "original": "隱逸",
+      "traduccio": "reclusió; vida retirada",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "高尚士": {
+      "original": "高尚士",
+      "traduccio": "home d'ànim elevat; reclús virtuós",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "問津": {
+      "original": "問津",
+      "traduccio": "preguntar pel gual",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "天紀": {
+      "original": "天紀",
+      "traduccio": "ordre celestial; ordre del Cel",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "賢者避世": {
+      "original": "賢者避世",
+      "traduccio": "els savis fugen del seu temps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "鷄犬相聞": {
+      "original": "鷄犬相聞",
+      "traduccio": "se senten els galls i els gossos d'una banda a l'altra",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "智慧": {
+      "original": "智慧",
+      "traduccio": "astúcia; enginy calculador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "淳薄": {
+      "original": "淳薄",
+      "traduccio": "la simplicitat i la frivolitat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "游方士": {
+      "original": "游方士",
+      "traduccio": "els qui es mouen dins les convencions; la gent del món",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "塵囂": {
+      "original": "塵囂",
+      "traduccio": "la pols i el brogit (del món)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "契": {
+      "original": "契",
+      "traduccio": "afins; ànimes germanes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "怡然自樂": {
+      "original": "怡然自樂",
+      "traduccio": "plàcidament feliços per si mateixos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "四時": {
+      "original": "四時",
+      "traduccio": "les quatre estacions",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "神界": {
+      "original": "神界",
+      "traduccio": "regne meravellós; àmbit sobrenatural",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "俎豆": {
+      "original": "俎豆",
+      "traduccio": "vasos rituals (per a les ofrenes)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "桃": {
+      "original": "桃",
+      "traduccio": "presseguer",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "落英": {
+      "original": "落英",
+      "traduccio": "pètals que cauen",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "阡陌": {
+      "original": "阡陌",
+      "traduccio": "senders entre els camps",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "桑竹": {
+      "original": "桑竹",
+      "traduccio": "moreres i bambús",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "菽稷": {
+      "original": "菽稷",
+      "traduccio": "llegums i mill",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "春蠶": {
+      "original": "春蠶",
+      "traduccio": "cucs de seda de primavera",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "黃髮垂髫": {
+      "original": "黃髮垂髫",
+      "traduccio": "vells i infants",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "斑白": {
+      "original": "斑白",
+      "traduccio": "els de cabells grisos",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "酒": {
+      "original": "酒",
+      "traduccio": "vi (de cereal)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "殺鷄作食": {
+      "original": "殺鷄作食",
+      "traduccio": "matar un pollastre i fer un àpat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "衣裳": {
+      "original": "衣裳",
+      "traduccio": "vestits",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "外人": {
+      "original": "外人",
+      "traduccio": "la gent de fora",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "邑人": {
+      "original": "邑人",
+      "traduccio": "els veïns del poble",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "妻子": {
+      "original": "妻子",
+      "traduccio": "dona i fills",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "步": {
+      "original": "步",
+      "traduccio": "passa",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "漁人": {
+      "original": "漁人",
+      "traduccio": "el pescador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "Tao Yuanming (陶淵明; nom de cortesia Yuanliang 元亮; segons algunes fonts, nom personal posterior Tao Qian 陶潛; nom pòstum privat Jingjie 靖節, «Pur i Íntegre»; s'autoanomenà també Wuliu xiansheng 五柳先生, «el Mestre dels Cinc Salzes») (365? - 427 d.C. (data de mort ben establerta; la de naixement és incerta, i s'han proposat també 352, 372 i 376)), Chaisang 柴桑, comandància de Xunyang 尋陽 (prop de l'actual Jiujiang 九江, província de Jiangxi, Xina). Nascut en una família de la petita noblesa empobrida, era besnét del general Tao Kan 陶侃 (259-334), personatge cèlebre de la dinastia Jin. Ocupà diversos càrrecs oficials menors de manera intermitent entre el 393 i el 405, any en què dimití com a magistrat de Pengze 彭澤 al cap d'uns vuitanta dies, segons la tradició perquè es negà a 'doblegar l'esquena per cinc mesures d'arròs'. Va viure la resta de la seva vida retirat al camp, conreant la terra i escrivint, i va morir en la pobresa.",
+    "context_historic": "Visqué a la fi de la dinastia Jin Oriental (317-420), quan el nord de la Xina estava sota domini de pobles no han i la cort meridional, establerta a Jiankang (actual Nanjing), patia lluites de faccions, rebel·lions (Sun En, 399-402), la usurpació de Huan Xuan (403-404) i finalment l'ascens del general Liu Yu, que el 420 enderrocà els Jin i fundà la dinastia Liu Song (420-479). Culturalment dominaven el neotaoisme o 'estudis del misteri' (xuanxue 玄學), la poesia filosòfica (xuanyan shi 玄言詩), la difusió del budisme i el costum aristocràtic del recés (yin 隱). La tradició interpreta la seva retirada com un gest de lleialtat als Jin i de rebuig a la corrupció política, tot i que aquesta lectura és discutida.",
+    "context_obra": "桃花源記并詩 (Taohua yuan ji bing shi, 'Relació de la Font de la Flor de Préssec, amb poema'); la part en prosa és coneguda com a 桃花源記 (Taohua yuan ji) i el poema com a 桃花源詩 (Taohua yuan shi) (Incert; sovint datada cap al 421 d.C., poc després de la caiguda dels Jin (420), però no hi ha prova concloent. L'acció se situa a l'era Taiyuan 太元 (376-396) de l'emperador Xiaowu de Jin.) - Prosa narrativa del gènere ji 記 ('relació', 'crònica'), amb elements de relat d'estranyeses (zhiguai 志怪) i d'utopia, seguida d'un poema en versos pentasíl·labs (wuyan shi 五言詩). No consta cap dedicatari. L'obra combina una llegenda probablement de circulació oral sobre una comunitat amagada a la regió de Wuling amb la reflexió de l'autor sobre el recés i la societat ideal. Una versió molt semblant apareix al Soushen houji 搜神後記 (Continuació de 'A la recerca dels esperits'), una col·lecció atribuïda tradicionalment a Tao Yuanming, tot i que l'atribució és dubtosa. Sovint s'ha llegit com a crítica de la decadència política de la fi dels Jin i de la usurpació dels Liu Song, però aquesta interpretació al·legòrica és especulativa.",
+    "influencies": [
+      "Laozi (Daodejing), especialment el capítol 80 sobre el 'país petit de població escassa' (小國寡民)",
+      "Zhuangzi i el pensament taoista de la naturalitat (ziran 自然)",
+      "Confucianisme: Analectes (Lunyu) i l'ideal del savi que es retira en temps de desordre",
+      "Neotaoisme (xuanxue) de l'època Wei-Jin",
+      "Poesia de Ruan Ji 阮籍 i dels Set Savis del Bosc de Bambú",
+      "Shijing (Llibre de les Odes) i poesia de l'era Han",
+      "Tradició historiogràfica dels reclusos (Shiji, Hanshu)"
+    ],
+    "temes_principals": [
+      "La utopia rural: una comunitat pacífica i autosuficient, sense impostos ni govern (秋熟靡王稅)",
+      "El recés del món com a resposta al desordre polític (fugida de la tirania dels Qin)",
+      "L'aïllament i el temps suspès: els habitants ignoren els Han, i encara més els Wei i els Jin",
+      "La impossibilitat de retrobar el paradís: el pescador perd el camí i la recerca oficial fracassa",
+      "Harmonia amb la natura i el cicle de les estacions (四時自成歲)",
+      "Contrast entre la puresa original i la corrupció del món exterior (淳薄既異源)"
+    ]
+  },
+  "notes_pendents": []
+}
