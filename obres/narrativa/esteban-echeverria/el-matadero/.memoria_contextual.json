@@ -1,0 +1,271 @@
+{
+  "traduccions": {
+    "federal / federales": {
+      "original": "federal / federales",
+      "traduccio": "federal / federals",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "unitario / unitarios": {
+      "original": "unitario / unitarios",
+      "traduccio": "unitari / unitaris",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "restaurador": {
+      "original": "Restaurador",
+      "traduccio": "el Restaurador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "federacion": {
+      "original": "Federación",
+      "traduccio": "la Federació",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "abastecedores": {
+      "original": "abastecedores",
+      "traduccio": "abastidors",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "matadero": {
+      "original": "matadero",
+      "traduccio": "escorxador",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "novillo": {
+      "original": "novillo",
+      "traduccio": "jònec / bou jove",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "cuaresma": {
+      "original": "cuaresma",
+      "traduccio": "Quaresma",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "vigilia y abstinencia": {
+      "original": "vigilia y abstinencia",
+      "traduccio": "vigília i abstinència",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "bula": {
+      "original": "Bula",
+      "traduccio": "la Butlla",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "sustine, abstine": {
+      "original": "sustine, abstine",
+      "traduccio": "suporta, abstén-te",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "epicteto": {
+      "original": "Epicteto",
+      "traduccio": "Epictet",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ab initio": {
+      "original": "ab initio",
+      "traduccio": "des del principi (ab initio)",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "imperio inmaterial sobre las conciencias y estomagos": {
+      "original": "imperio inmaterial sobre las conciencias y estómagos",
+      "traduccio": "imperi immaterial sobre les consciències i els estómacs",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "herejotes": {
+      "original": "herejotes",
+      "traduccio": "heretgets / heretgots",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "mandamientos carnificinos": {
+      "original": "mandamientos carnificinos",
+      "traduccio": "manaments carnificins",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "beatos y beatas": {
+      "original": "beatos y beatas",
+      "traduccio": "beats i beates",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "novenario": {
+      "original": "novenario",
+      "traduccio": "novena",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "rogativas": {
+      "original": "rogativas",
+      "traduccio": "rogatives",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "procesion": {
+      "original": "procesión",
+      "traduccio": "processó",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "el altisimo": {
+      "original": "el Altísimo",
+      "traduccio": "l'Altíssim",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "ungidos del senor": {
+      "original": "ungidos del Señor",
+      "traduccio": "ungits del Senyor",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "diluvio": {
+      "original": "diluvio",
+      "traduccio": "diluvi",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "arca de noe": {
+      "original": "arca de Noé",
+      "traduccio": "arca de Noè",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "dia del juicio": {
+      "original": "día del juicio",
+      "traduccio": "dia del judici",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "libertinos": {
+      "original": "libertinos",
+      "traduccio": "llibertins",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "impiedad / herejias / blasfemias": {
+      "original": "impiedad / herejías / blasfemias",
+      "traduccio": "impietat / heretgies / blasfèmies",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barranca": {
+      "original": "barranca",
+      "traduccio": "barranc / penya-segat",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "caserio": {
+      "original": "caserío",
+      "traduccio": "caseriu",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    },
+    "barquichuelos": {
+      "original": "barquichuelos",
+      "traduccio": "barquetes",
+      "context": null,
+      "justificacio": "Glossari inicial",
+      "primera_aparicio": "glossari"
+    }
+  },
+  "personatges": {},
+  "decisions_estil": [],
+  "context_investigacio": {
+    "autor_bio": "José Esteban Antonio Echeverría Espinosa (2 de setembre de 1805 - 19 de gener de 1851), Buenos Aires (Virregnat del Río de la Plata, actual Argentina); va morir a Montevideo (Uruguai), on era exiliat. Poeta, narrador i pensador argentí, introductor del Romanticisme al Río de la Plata després d'una estada a París (1826-1830), on es va formar en les lletres romàntiques franceses. De retorn a Buenos Aires va publicar 'Elvira o la novia del Plata' (1832) i 'Los consuelos' (1834), i sobretot 'La cautiva' (1837), inclosa a 'Rimas' (1837). Com a líder de la Joven Generación Argentina i de l'Asociación de Mayo (Salón Literario de 1837), va ser perseguit pel règim de Rosas i es va exiliar a Montevideo (1840), on va morir.",
+    "context_historic": "Argentina postindependent (després de la Revolució de Maig de 1810), marcada per les guerres civils entre unitaris i federals. Juan Manuel de Rosas, líder federal, va governar la província de Buenos Aires de 1829 a 1832 i de 1835 a 1852, amb un règim autoritari, el control de la premsa i la repressió política exercida a través de la Mazorca (grup parapolicial). Els intel·lectuals de la Generació del 37 combinaven el Romanticisme literari amb el liberalisme i el socialisme utòpic (saint-simonisme) i buscaven una literatura nacional pròpia, alhora que una oposició política a la dictadura.",
+    "context_obra": "El matadero (Probablement c. 1838-1840 (la datació exacta és incerta; es considera escrit durant el període de la dictadura de Rosas, abans o al voltant de l'exili de 1840). Inèdit en vida de l'autor.) - Narració breu (conte o relat) d'orientació costumista, amb caràcter d'al·legoria política i de sàtira; sovint considerada un dels primers textos del realisme en la literatura hispanoamericana.. Escrit com a denúncia de la tirania rosista, no es va publicar durant la vida de l'autor. El manuscrit va ser trobat entre els seus papers i el va editar Juan María Gutiérrez a la 'Revista del Río de la Plata' (Buenos Aires, 1871), en què s'integrava en les obres pòstumes. Gutiérrez va situar la seva composició cap al 1839-1840. Hi ha dubtes sobre si l'autor el considerava acabat. No consta una dedicatòria clara.",
+    "influencies": [
+      "Romanticisme europeu (Byron, Victor Hugo, Lamartine, Chateaubriand)",
+      "Saint-simonisme i pensament social francès",
+      "Liberalisme polític i Il·lustració",
+      "Costumisme espanyol i literatura de costums (possible influència, incert quant a models concrets)",
+      "Generació del 37 (Alberdi, Gutiérrez, Sarmiento)"
+    ],
+    "temes_principals": [
+      "La violència política i la barbàrie del règim federal de Rosas",
+      "L'oposició entre civilització i barbàrie (tema central del pensament liberal argentí)",
+      "L'al·legoria política: l'escorxador com a metàfora del país sota la dictadura",
+      "La tortura i l'humiliació del jove unitari per part de la xusma federal",
+      "La crítica a l'ús polític de la religió i del poder eclesiàstic (quaresma, veda de carn)",
+      "La deshumanització i la degradació moral de la plebs"
+    ]
+  },
+  "notes_pendents": [
+    "[H] Personatge històric: Juan Manuel de Rosas (el Restaurador, al·ludit com a figura del poder)",
+    "[H] Personatge històric: El jove unitari (personatge anònim, víctima)",
+    "[H] Personatge històric: Matasiete (jutge de l'escorxador, carnisser)",
+    "[H] Personatge històric: El jutge de l'escorxador (autoritat local, caricatura del poder federal)",
+    "[H] Personatge històric: Els carnissers, els menuts (negres i mulates, 'achuradores'), les dones de la plebs",
+    "[H] Personatge històric: El bou (animal sacrificat, amb valor simbòlic)",
+    "[H] Personatge històric: Els unitaris (oposició política) i els federals (partidaris de Rosas)",
+    "[H] Personatge històric: Noè (referència irònica a l'arca)",
+    "[H] Personatge històric: Els historiadors espanyols d'Amèrica (cronistes)",
+    "[C] Referència cultural: El règim de Rosas i la divisa federal (el color vermell, el 'cintillo' i el lema 'Viva la Federación')",
+    "[C] Referència cultural: La Mazorca (grup parapolicial) i el culte a la imatge de Rosas",
+    "[C] Referència cultural: L'enfrontament entre unitaris i federals",
+    "[C] Referència cultural: La quaresma i la veda de carn, la intervenció de l'Església i el context religiós",
+    "[C] Referència cultural: El temporal i la inundació de Buenos Aires (referència a l'estat dels camins i al clima)",
+    "[C] Referència cultural: L'escorxador de la Convalescencia (o del Alto, segons la tradició; la identificació és discutida) a Buenos Aires",
+    "[C] Referència cultural: La 'xusma' i la plebs urbana; els gauchos, els mulats i els negres",
+    "[C] Referència cultural: Els cronistes d'Índies i el to de la crònica històrica parodiat a l'obertura",
+    "[C] Referència cultural: Les formes de vestir i la barba unitària (barba en U, levita i bigotis) com a marca política",
+    "[C] Referència cultural: La paraula 'salvaje unitario', insult polític de l'època",
+    "[T] Terme tècnic: matadero (escorxador)",
+    "[T] Terme tècnic: unitario / federal",
+    "[T] Terme tècnic: Restaurador (títol de Rosas)",
+    "[T] Terme tècnic: Mazorca",
+    "[T] Terme tècnic: achuradores (persones que recullen les menudències)",
+    "[T] Terme tècnic: achuras (menuts, vísceres)",
+    "[T] Terme tècnic: degolladores (carnissers que degollen)",
+    "[T] Terme tècnic: chiripá, poncho, facón (vestimenta i armes gauchesques)",
+    "[T] Terme tècnic: lazo, boleadoras (eines camperoles)",
+    "[T] Terme tècnic: cuaresma (quaresma)",
+    "[T] Terme tècnic: 'Viva la Federación' i 'Mueran los salvajes unitarios' (consignes polítiques)",
+    "[T] Terme tècnic: federal / cintillo punzó (divisa vermella)",
+    "[T] Terme tècnic: voseo i rioplatenc (trets lingüístics)",
+    "[T] Terme tècnic: argot i insults rioplatencs (a anotar amb cura)"
+  ]
+}

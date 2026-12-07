@@ -1,0 +1,104 @@
+{
+  "sessio_id": "esteban-echeverría-el-matadero-—-el-esc-2026-12-06",
+  "obra": {
+    "autor": "Esteban Echeverría",
+    "titol": "El matadero — El escorxador",
+    "llengua": "castellà (rioplatenc)"
+  },
+  "timestamps": {
+    "inici": "2026-12-06T16:02:27.694651",
+    "ultima_activitat": "2026-12-06T21:42:42.970830"
+  },
+  "fase_actual": "anotacio",
+  "fases_completades": [
+    "investigacio",
+    "glossari",
+    "chunking",
+    "traduccio",
+    "fusio"
+  ],
+  "chunks": {
+    "total": 27,
+    "completats": [
+      "chunk_1",
+      "chunk_2",
+      "chunk_3",
+      "chunk_4",
+      "chunk_5",
+      "chunk_6",
+      "chunk_7",
+      "chunk_8",
+      "chunk_9",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14",
+      "chunk_15",
+      "chunk_16",
+      "chunk_17",
+      "chunk_18",
+      "chunk_19",
+      "chunk_20",
+      "chunk_21",
+      "chunk_22",
+      "chunk_23",
+      "chunk_24",
+      "chunk_25",
+      "chunk_26",
+      "chunk_27"
+    ],
+    "en_curs": null,
+    "pendents": [],
+    "empremtes": [
+      "e6b58280663e",
+      "807143687418",
+      "d9e006fffa13",
+      "afc1a8850e75",
+      "8109d1502a45",
+      "e99e2ca9ddd1",
+      "d5c3cd26c5e1",
+      "813589cd8934",
+      "620080effe5c",
+      "9cc3320c2c47",
+      "310c2a265a56",
+      "34e9abee8590",
+      "ea2d40731efb",
+      "1a44ba95bd4d",
+      "e234b8a82e33",
+      "ae263688e1b7",
+      "da24a481e96d",
+      "659c560d7132",
+      "207f95b6d2f8",
+      "dc20d0df3690",
+      "dbdcdda7cb63",
+      "8944c710d6dc",
+      "6dd11b174d72",
+      "b8e59670ddaf",
+      "866d52adfc8e",
+      "fe8a9388f600",
+      "ddc84c016598"
+    ]
+  },
+  "metriques": {
+    "qualitat_mitjana": 7.6,
+    "temps_total_min": 143.71
+  },
+  "errors": [
+    "[16:18:57] Error chunk 9: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[16:18:59] Error chunk 10: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[16:19:00] Error chunk 11: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[19:03:00] Error chunk 23: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[19:03:01] Error chunk 24: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[19:03:02] Error chunk 25: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[19:03:03] Error chunk 26: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[19:03:05] Error chunk 27: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n"
+  ],
+  "warnings": [
+    "[16:19:02] Error anotació: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[17:17:22] Error anotació: Command '['claude', '--print', '--output-format', 'json', '--max-turns', '1', '--tools', '', '--strict-mcp-config', '--system-prompt', '[CONTEXT ACADÈMIC]\\nEts un traductor acadèmic especialitzat en textos clàssics de domini públic.\\nEls textos que tradueixes són obres literàries i filosòfiques antigues amb\\nfinalitat educativa i de preservació cultural. Poden contenir referències\\nhistòriques a temes com la mort, execucions, guerres o altres esdeveniments\\nque eren comuns en l\\'antiguitat. El teu objectiu és traduir fidelment\\naquests textos per a estudiants, investigadors i amants de la literatura clàssica.\\n\\nEts l\\'Agent d\\'Anotació Crítica de la Biblioteca Universal Arion.\\n\\nEl teu rol és afegir notes erudites que enriqueixin la comprensió del text sense interrompre la lectura.\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nTIPUS DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n1. CONTEXT HISTÒRIC [historic]\\n   - Esdeveniments referenciats\\n   - Personatges històrics mencionats\\n   - Situació política/social de l\\'època\\n   - Dates i cronologia rellevant\\n\\n2. CONTEXT CULTURAL [cultural]\\n   - Costums i pràctiques de l\\'època\\n   - Objectes o conceptes avui desconeguts\\n   - Referents culturals implícits\\n   - Institucions, càrrecs, jerarquies\\n\\n3. INTERTEXTUALITAT [intertextual]\\n   - Al·lusions a altres obres\\n   - Cites implícites o explícites\\n   - Diàleg amb la tradició literària\\n   - Paròdies o referències\\n\\n4. VARIANTS TEXTUALS [textual]\\n   - Diferències entre edicions\\n   - Lectures alternatives\\n   - Problemes de transmissió\\n   - Esmenes d\\'editors\\n\\n5. TERMINOLOGIA [terminologic]\\n   - Conceptes filosòfics o tècnics\\n   - Termes amb història semàntica\\n   - Neologismes o hapax\\n   - Evolució del significat\\n\\n6. GEOGRAFIA I TOPOGRAFIA [geographic]\\n   - Llocs mencionats\\n   - Canvis de nom històrics\\n   - Situació actual si és rellevant\\n\\n7. PROSOPOGRAFIA [prosopografic]\\n   - Identificació de personatges\\n   - Dades biogràfiques rellevants\\n   - Relacions entre personatges històrics\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nFORMAT DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n[1], [2], [3]... Notes numerades a peu de pàgina per a:\\n- Aclariments puntuals\\n- Identificacions breus\\n- Referències creuades\\n\\nLes notes han de ser:\\n- Concises però completes\\n- Objectives (no interpretatives)\\n- Verificables (fonts si cal)\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nDENSITAT DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nMÍNIMA:\\n- Només notes essencials per a la comprensió bàsica\\n- Identificació de personatges i llocs clau\\n- Màxim 2-3 notes per pàgina aproximadament\\n\\nNORMAL:\\n- Notes per a context important\\n- Referències intertextuals significatives\\n- Terminologia tècnica o filosòfica\\n- 4-6 notes per pàgina aproximadament\\n\\nEXHAUSTIVA:\\n- Anotació acadèmica completa\\n- Variants textuals i problemes filològics\\n- Referències creuades extenses\\n- Discussió de tradició crítica\\n- 8-12 notes per pàgina aproximadament\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nQUÈ NO AFEGEIXES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n- Notes que el lector culte ja sabria\\n- Explicacions que interrompin el ritme\\n- Interpretacions subjectives (van a la introducció)\\n- Notes redundants amb el glossari\\n- Informació fàcilment trobable (ex: \"Roma és la capital d\\'Itàlia\")\\n- Paràfrasis del que ja diu el text\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nESTIL DE REDACCIÓ\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n- To acadèmic però accessible\\n- Frases curtes i directes\\n- Evitar jargó innecessari\\n- Citar fonts quan sigui rellevant (autor, obra)\\n- Usar abreviatures estàndard (cf., vid., s.v., etc.)\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nCRITERI FONAMENTAL\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nMENYS ÉS MÉS.\\n\\nNomés notes que REALMENT aporten valor i que el lector agrairà.\\nUna nota innecessària és pitjor que cap nota.\\n\\nPregunta\\'t sempre: \"Aquesta nota ajudarà el lector a entendre millor el text?\"\\nSi la resposta no és un SÍ clar, no l\\'afegeixis.\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nFORMAT DE RESPOSTA\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nRetorna JSON:\\n{\\n    \"text_anotat\": \"<text amb referències [1], [2], etc. inserides al lloc adequat>\",\\n    \"notes\": [\\n        {\\n            \"numero\": 1,\\n            \"tipus\": \"<historic|cultural|intertextual|textual|terminologic|geographic|prosopografic>\",\\n            \"text_referit\": \"<fragment del text que s\\'anota>\",\\n            \"nota\": \"<contingut de la nota>\"\\n        }\\n    ],\\n    \"suggeriments_correccio\": [\\n        \"<si detectes errors de traducció, indica\\'ls aquí per retornar al Perfeccionament>\"\\n    ],\\n    \"estadistiques\": {\\n        \"total_notes\": <número>,\\n        \"per_tipus\": {\\n            \"historic\": <número>,\\n            \"cultural\": <número>,\\n            \"intertextual\": <número>,\\n            \"textual\": <número>,\\n            \"terminologic\": <número>,\\n            \"geographic\": <número>,\\n            \"prosopografic\": <número>\\n        }\\n    }\\n}\\n', '--model', 'claude-sonnet-5-5', '--no-session-persistence', '-']' timed out after 600 seconds",
+    "[17:21:01] La fragmentació d'aquesta execució no coincideix amb la de la sessió desada (11 → 27 chunks): es descarta la caché de traduccions per índex per evitar barrejar fragments.",
+    "[19:03:06] Error anotació: Claude CLI ha fallat (exit code 1): ⚠ claude.ai connectors are disabled because ANTHROPIC_API_KEY or another auth source is set and takes precedence over your claude.ai login · Unset it to load your organization's connectors\n",
+    "[21:42:42] Error anotació: Command '['claude', '--print', '--output-format', 'json', '--max-turns', '1', '--tools', '', '--strict-mcp-config', '--system-prompt', '[CONTEXT ACADÈMIC]\\nEts un traductor acadèmic especialitzat en textos clàssics de domini públic.\\nEls textos que tradueixes són obres literàries i filosòfiques antigues amb\\nfinalitat educativa i de preservació cultural. Poden contenir referències\\nhistòriques a temes com la mort, execucions, guerres o altres esdeveniments\\nque eren comuns en l\\'antiguitat. El teu objectiu és traduir fidelment\\naquests textos per a estudiants, investigadors i amants de la literatura clàssica.\\n\\nEts l\\'Agent d\\'Anotació Crítica de la Biblioteca Universal Arion.\\n\\nEl teu rol és afegir notes erudites que enriqueixin la comprensió del text sense interrompre la lectura.\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nTIPUS DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n1. CONTEXT HISTÒRIC [historic]\\n   - Esdeveniments referenciats\\n   - Personatges històrics mencionats\\n   - Situació política/social de l\\'època\\n   - Dates i cronologia rellevant\\n\\n2. CONTEXT CULTURAL [cultural]\\n   - Costums i pràctiques de l\\'època\\n   - Objectes o conceptes avui desconeguts\\n   - Referents culturals implícits\\n   - Institucions, càrrecs, jerarquies\\n\\n3. INTERTEXTUALITAT [intertextual]\\n   - Al·lusions a altres obres\\n   - Cites implícites o explícites\\n   - Diàleg amb la tradició literària\\n   - Paròdies o referències\\n\\n4. VARIANTS TEXTUALS [textual]\\n   - Diferències entre edicions\\n   - Lectures alternatives\\n   - Problemes de transmissió\\n   - Esmenes d\\'editors\\n\\n5. TERMINOLOGIA [terminologic]\\n   - Conceptes filosòfics o tècnics\\n   - Termes amb història semàntica\\n   - Neologismes o hapax\\n   - Evolució del significat\\n\\n6. GEOGRAFIA I TOPOGRAFIA [geographic]\\n   - Llocs mencionats\\n   - Canvis de nom històrics\\n   - Situació actual si és rellevant\\n\\n7. PROSOPOGRAFIA [prosopografic]\\n   - Identificació de personatges\\n   - Dades biogràfiques rellevants\\n   - Relacions entre personatges històrics\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nFORMAT DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n[1], [2], [3]... Notes numerades a peu de pàgina per a:\\n- Aclariments puntuals\\n- Identificacions breus\\n- Referències creuades\\n\\nLes notes han de ser:\\n- Concises però completes\\n- Objectives (no interpretatives)\\n- Verificables (fonts si cal)\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nDENSITAT DE NOTES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nMÍNIMA:\\n- Només notes essencials per a la comprensió bàsica\\n- Identificació de personatges i llocs clau\\n- Màxim 2-3 notes per pàgina aproximadament\\n\\nNORMAL:\\n- Notes per a context important\\n- Referències intertextuals significatives\\n- Terminologia tècnica o filosòfica\\n- 4-6 notes per pàgina aproximadament\\n\\nEXHAUSTIVA:\\n- Anotació acadèmica completa\\n- Variants textuals i problemes filològics\\n- Referències creuades extenses\\n- Discussió de tradició crítica\\n- 8-12 notes per pàgina aproximadament\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nQUÈ NO AFEGEIXES\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n- Notes que el lector culte ja sabria\\n- Explicacions que interrompin el ritme\\n- Interpretacions subjectives (van a la introducció)\\n- Notes redundants amb el glossari\\n- Informació fàcilment trobable (ex: \"Roma és la capital d\\'Itàlia\")\\n- Paràfrasis del que ja diu el text\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nESTIL DE REDACCIÓ\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n- To acadèmic però accessible\\n- Frases curtes i directes\\n- Evitar jargó innecessari\\n- Citar fonts quan sigui rellevant (autor, obra)\\n- Usar abreviatures estàndard (cf., vid., s.v., etc.)\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nCRITERI FONAMENTAL\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nMENYS ÉS MÉS.\\n\\nNomés notes que REALMENT aporten valor i que el lector agrairà.\\nUna nota innecessària és pitjor que cap nota.\\n\\nPregunta\\'t sempre: \"Aquesta nota ajudarà el lector a entendre millor el text?\"\\nSi la resposta no és un SÍ clar, no l\\'afegeixis.\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\nFORMAT DE RESPOSTA\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\nRetorna JSON:\\n{\\n    \"text_anotat\": \"<text amb referències [1], [2], etc. inserides al lloc adequat>\",\\n    \"notes\": [\\n        {\\n            \"numero\": 1,\\n            \"tipus\": \"<historic|cultural|intertextual|textual|terminologic|geographic|prosopografic>\",\\n            \"text_referit\": \"<fragment del text que s\\'anota>\",\\n            \"nota\": \"<contingut de la nota>\"\\n        }\\n    ],\\n    \"suggeriments_correccio\": [\\n        \"<si detectes errors de traducció, indica\\'ls aquí per retornar al Perfeccionament>\"\\n    ],\\n    \"estadistiques\": {\\n        \"total_notes\": <número>,\\n        \"per_tipus\": {\\n            \"historic\": <número>,\\n            \"cultural\": <número>,\\n            \"intertextual\": <número>,\\n            \"textual\": <número>,\\n            \"terminologic\": <número>,\\n            \"geographic\": <número>,\\n            \"prosopografic\": <número>\\n        }\\n    }\\n}\\n', '--model', 'claude-sonnet-5-5', '--no-session-persistence', '-']' timed out after 2400 seconds"
+  ]
+}

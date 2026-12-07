@@ -1,0 +1,32 @@
+obra:
+  titol: "El matadero — El escorxador"
+  titol_original: "El matadero"
+  autor: Esteban Echeverría
+  autor_original: Esteban Echeverría
+  traductor: Biblioteca Arion
+  any_original: "c. 1838-1840 (publicat pòstumament, 1871)"
+  any_traduccio: 2026
+  llengua_original: castellà (rioplatenc)
+  categoria: narrativa
+  genere: narració
+  descripcio: >
+    Narració fundacional de la literatura argentina, escrita cap al 1838-1840
+    i publicada pòstumament el 1871. Durant la Quaresma, després d'una
+    inundació que deixa Buenos Aires sense carn, l'escorxador de la
+    Convalescència es converteix en un microcosmos brutal on els carnissers
+    federals del règim de Rosas, amb la seua jerga i la seua violència,
+    sotmeten un jove unitari que gosa plantar-los cara. Peça inaugural del
+    relat rioplatenc i sàtira política ferotge contra el rosisme.
+  simbol_portada: "cattle slaughterhouse with hanging carcasses"
+  font_original: "https://es.wikisource.org/wiki/El_matadero"
+seccions: 1
+estadistiques:
+  paraules_original: 6087
+  paraules_traduccio: 6136
+  notes: 17
+  termes_glossari: 14
+revisio:
+  estat: complet
+  qualitat: 7.6
+  data_revisio: "2026-12-07"
+  revisor: "pipeline V2 (avaluació dimensional)"
